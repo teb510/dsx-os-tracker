@@ -760,6 +760,11 @@
    "name": "Fluid Inference",
    "type": "Organization"
   },
+  "Flux159": {
+   "blog": "https://suyogs.com",
+   "name": "Suyog Sonwalkar",
+   "type": "User"
+  },
   "Fox658": {
    "blog": "",
    "name": "Fox658",
@@ -1004,6 +1009,11 @@
    "blog": "",
    "name": "Jonghwan Hyun",
    "type": "User"
+  },
+  "JsonApiClient": {
+   "blog": "",
+   "name": "JsonApiClient",
+   "type": "Organization"
   },
   "Jtmitc09": {
    "blog": "",
@@ -2925,6 +2935,11 @@
    "name": "Corey Ballou",
    "type": "User"
   },
+  "cdalin": {
+   "blog": "",
+   "name": "cdalin",
+   "type": "User"
+  },
   "cddjr": {
    "blog": "",
    "name": "\u5927\u867e",
@@ -4115,6 +4130,11 @@
    "name": "Hoon",
    "type": "User"
   },
+  "htrixtec": {
+   "blog": "",
+   "name": "HTRIX",
+   "type": "User"
+  },
   "hubertyoo": {
    "blog": "",
    "name": "Jiahao Yu",
@@ -4999,6 +5019,11 @@
    "blog": "",
    "name": "macky-droid",
    "type": "User"
+  },
+  "maestrano": {
+   "blog": "maestrano.com",
+   "name": "Maestrano",
+   "type": "Organization"
   },
   "mail2nsrajesh": {
    "blog": "",
@@ -7981,6 +8006,16 @@
    "org": "Outschool",
    "v": 2
   },
+  "BrunoChauvet": {
+   "checked_at": "2026-11-29T15:39:25.691454+00:00",
+   "confidence": "high",
+   "domain": "",
+   "evidence": "explicit profile company Sharon AI; rokt.com commit email is also corporate but the profile names Sharon AI; 28 commits to Maestrano repos are not clearly current employment",
+   "internal": false,
+   "method": "claude",
+   "org": "Sharon AI",
+   "v": 2
+  },
   "ByteKnight17": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -10252,6 +10287,16 @@
    "internal": false,
    "method": "claude",
    "org": "Lambda",
+   "v": 2
+  },
+  "benyamin-persia": {
+   "checked_at": "2026-11-29T15:39:25.691454+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile company; generic bio; only personal hotmail.com commit email and no org commits",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "besdollma": {
@@ -14164,6 +14209,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "No employer signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "prasadr7": {
+   "checked_at": "2026-11-29T15:39:25.691454+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile fields, org memberships, or org commits",
    "internal": false,
    "method": "claude",
    "org": "",

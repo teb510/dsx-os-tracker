@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T15:47:09.841595+00:00",
+ "generated_at": "2026-11-29T15:47:21.128931+00:00",
  "items": [
   {
    "first_seen": "2026-11-28T15:47:09.841595+00:00",
@@ -792,6 +792,27 @@
    "source": "explainx.ai",
    "title": "Tool-Call Parser in Rust: NVIDIA frontend-crates Guide",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVWo5TG5RbDlmY2pyb2h0UnAwa1dQci1WSlVza0hRb3N0U2NPc05BaUpJdGpxaUJUUEw1VlZocWpKMW1waUkwYXN3OVMybTI5VVQtVE5VMTRUUDdCVVR0QUxMXzRHTDYwQ09tczBvLTYwa1kwNnlKMWVwUC12cVFSRU5wdHRyMmgzd0JLamphT0JuLVY4cEF6Tw?oc=5"
+  },
+  {
+   "first_seen": "2026-11-29T15:47:21.128931+00:00",
+   "id": "c2fe71e978cc5d15",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports ASUS launching a ProArt GR1X mini PC in the US; no connection to tracked DSX projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-11-18T16:13:52+00:00",
+   "snippet": "",
+   "source": "Wisevoter",
+   "title": "ASUS Launches ProArt GR1X Mini PC in US",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaHo4V2xSODFBU3ZIbl9YYU41U3ZzcVNyOVYwZnJFOEJTR0xuTnBzWjhnUVdHd0ZvRUdjVEd0aloyTl9zTlo3Mmg4aFZlRHFqQV9oTUV4NEh0cVRncTF3V0NISGFvSUpWVHNyY1pWaE1YbExwaWFQSzVlWnZsSUJ6TWJR?oc=5"
   },
   {
    "first_seen": "2026-11-27T04:37:07.432774+00:00",
@@ -1654,6 +1675,27 @@
    "source": "WKYT",
    "title": "Future of AI faces new questions after Nvidia CEO resigns",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSW9pS2thbW5vU3dSN25CbDFicGRMTFFub1VJNXJGX1pYYXRBYUJKeGpMUllDVE8xTTVVMmlWczFqblczbjZRZGU2dUdidXIzck5BSjRxN2k4VXh6S2c5NTRMRVFnNEl1cW5ueUpBWlh4VnctQTJmZE56bEVVaWhjdmRUaWRFdm1ybUFIZnFCeWfSAaQBQVVfeXFMTjlpQlBJZThQUDgzdkVTcUZWWXhDa3BYU0REVTRmSUIwZE1tSmRDZGFWYnhQbGF4bHZtdlVWeVB2NjQ5bjU3YkEzNzZsMlN0VS1UbUh2SGxRaEVhc25CNjFoMmY0dlNEbFUtRUx0MDI4Z3BMdWQ4RTVHZWVLb1RyVHlSU1plSWtLZGljSnRRM0hvbjJNZXRiZ0Z3MDluSlh1VXpqZDM?oc=5"
+  },
+  {
+   "first_seen": "2026-11-29T15:47:21.128931+00:00",
+   "id": "b62b943e63bc1075",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports Nvidia privately confirmed chip tracking to fight smuggling; general export-control news, not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-12T08:00:00+00:00",
+   "snippet": "",
+   "source": "MIT Technology Review",
+   "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZRHNvWGxhc3RWbEt3ZTZ2emhUel9EUzFrU01YVE1hUno1bS1uU3d1SldtbVNvWG5RMTk2VGpNX09sNmtPQXR6RzZnMi1VOGxjT184RV9pLXpLLTc5OFlnV2twcGZUaVJMajBsZXplLVV1UHNYS05uNGRjcFltQdIBgwFBVV95cUxOUDNQX2tCZFM2MTYydndJcXVfdWNLUUNQQkZYSVQ2ZHRxWXZkc2ZGSEZRZ0g4SDltVVVISXdBZUktMC05ZUFBaWlyclZhcmVtRUE3UktNRlFzMGY3aDZQVTFVSTBsZ1NIWFRPRGh0a2V6eDlhbHJDd1VUdWJhYkpmOFp1RQ?oc=5"
   },
   {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",
@@ -2615,7 +2657,8 @@
    "origin": "google:\"DSX OS\" NVIDIA",
    "origins": [
     "google:\"DSX OS\" NVIDIA",
-    "google:\"NVIDIA DSX\""
+    "google:\"NVIDIA DSX\"",
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
    ],
    "published": "2026-11-06T06:10:05+00:00",
    "snippet": "",
@@ -2921,6 +2964,27 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWi03REYyMmtCODhYZnRGZEFIY19tcW1aM3N1Vkp1cGZEdndPOWxlU013dW1Ecm5FR2poRGJFTk9JZFlwem5IR0ZibHR6cmhBbVlHVkhsdXAzS19TdldvbHh5ZDJYeWFxeEotamozZ21NZklBLWpFVWxqVnY2N0tpYkk0OWRmUGxURGhaQUVWWnROQmp5WC1BallVU1E?oc=5"
   },
   {
+   "first_seen": "2026-11-29T15:47:21.128931+00:00",
+   "id": "0d0e778275c31198",
+   "llm": {
+    "category": "customer_adoption",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Fermaca unveils an NVIDIA-powered AI factory platform for Mexico and Latin America, relating to the DSX AI Factory ecosystem."
+   },
+   "origin": "google:\"DSX AI Factory\"",
+   "origins": [
+    "google:\"DSX AI Factory\""
+   ],
+   "published": "2026-11-04T08:00:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance Singapore",
+   "title": "Fermaca Unveils NVIDIA-Powered AI Factory Platform to Power Mexico and Latin America",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXVCSEVLT0VRSnRPRGxTSlZCdkRfMjNQT2JLclowSF9UMDNubmw0cU5fSmZ1dWZrTy1NR3NjWEplWVJueHZ3LUN6blZHY1BpUHVRdnlQSjhGeTVLd01ocGtvV2RzNVdzSmVhcE9EaTdVcXZIdVV6OGt5Y280ajJfbkVIcTFQWThYR0E?oc=5"
+  },
+  {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",
    "id": "8ea5adbc478ce0a4",
    "llm": {
@@ -3159,7 +3223,8 @@
    "origins": [
     "google:\"NVIDIA DSX\"",
     "google:\"NVIDIA Kubernetes Engine\" OR NVKE",
-    "google:\"AI factory\" NVIDIA open source Kubernetes"
+    "google:\"AI factory\" NVIDIA open source Kubernetes",
+    "google:\"DSX AI Factory\""
    ],
    "published": "2026-11-02T08:00:00+00:00",
    "snippet": "",
