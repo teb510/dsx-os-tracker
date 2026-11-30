@@ -230,6 +230,11 @@
    "name": "Angie-ch",
    "type": "User"
   },
+  "AnhNguyen0704": {
+   "blog": "https://my-name-production.up.railway.app/",
+   "name": "Red Hood",
+   "type": "User"
+  },
   "AniketForges": {
    "blog": "",
    "name": "Aniket Kumar",
@@ -1340,6 +1345,11 @@
    "name": "Moto-tree-folders",
    "type": "Organization"
   },
+  "MotorolaMobilityLLC": {
+   "blog": "http://www.motorola.com/",
+   "name": "Motorola Mobility",
+   "type": "Organization"
+  },
   "Moveuk": {
    "blog": "https://dul2.tistory.com/",
    "name": "Moveuk",
@@ -1735,6 +1745,11 @@
    "name": "Mohammed Shahid",
    "type": "User"
   },
+  "ShamanAIFramework": {
+   "blog": "",
+   "name": "Shaman AI",
+   "type": "Organization"
+  },
   "Shivkumar13": {
    "blog": "",
    "name": "Shivkumar Anil Ople",
@@ -1928,6 +1943,11 @@
   "ToriTyler": {
    "blog": "",
    "name": "ToriTyler",
+   "type": "User"
+  },
+  "TouHouQing": {
+   "blog": "https://tohoqing.com/",
+   "name": "Touhou Qing",
    "type": "User"
   },
   "Track-Itt": {
@@ -2340,6 +2360,11 @@
    "name": "aimultiple-benchmark",
    "type": "User"
   },
+  "aishwaryasharmaccoew": {
+   "blog": "",
+   "name": "Aishwarya Sharma",
+   "type": "User"
+  },
   "aivrar": {
    "blog": "",
    "name": "aivrar",
@@ -2550,6 +2575,11 @@
    "name": "Antonin Vidon",
    "type": "User"
   },
+  "aosp-mirror-neo": {
+   "blog": "https://android.googlesource.com/",
+   "name": "Android Open Source Project Mirror (unofficial)",
+   "type": "Organization"
+  },
   "apache": {
    "blog": "https://www.apache.org/",
    "name": "The Apache Software Foundation",
@@ -2699,6 +2729,11 @@
    "blog": "",
    "name": "balagcpcloud",
    "type": "User"
+  },
+  "bazel-contrib": {
+   "blog": "",
+   "name": "Bazel Contrib",
+   "type": "Organization"
   },
   "beacon-observability": {
    "blog": "",
@@ -3795,6 +3830,11 @@
    "name": "Ivan Fursov",
    "type": "User"
   },
+  "fyf-buaa": {
+   "blog": "",
+   "name": "fyf-buaa",
+   "type": "User"
+  },
   "gab-evals-33-commits": {
    "blog": "",
    "name": "gab-evals-33-commits",
@@ -4339,6 +4379,11 @@
    "blog": "",
    "name": "iumyx2612",
    "type": "User"
+  },
+  "iw-all-stars": {
+   "blog": "",
+   "name": "iw-all-stars",
+   "type": "Organization"
   },
   "ja-zoe": {
    "blog": "",
@@ -4945,6 +4990,11 @@
    "name": "Loc Luong",
    "type": "User"
   },
+  "loft-demos": {
+   "blog": "",
+   "name": "vCluster Demos",
+   "type": "Organization"
+  },
   "loft-sh": {
    "blog": "https://vcluster.com",
    "name": "vCluster Labs",
@@ -5064,6 +5114,11 @@
    "blog": "",
    "name": "Mark Hembrow",
    "type": "User"
+  },
+  "marklogic-community": {
+   "blog": "https://community.progress.com/s/products/marklogic",
+   "name": "MarkLogic Community",
+   "type": "Organization"
   },
   "marutva2pt": {
    "blog": "",
@@ -6655,6 +6710,11 @@
    "name": "Sofyan Ajridi",
    "type": "User"
   },
+  "solidfire": {
+   "blog": "http://netapp.com",
+   "name": "SolidFire",
+   "type": "Organization"
+  },
   "sonykvarghese27": {
    "blog": "",
    "name": "sonykvarghese27",
@@ -6763,6 +6823,11 @@
   "sunny821": {
    "blog": "",
    "name": "DockThon",
+   "type": "User"
+  },
+  "sunnyhong1981": {
+   "blog": "",
+   "name": "sunny.hong",
    "type": "User"
   },
   "supercontainers": {
@@ -7485,6 +7550,11 @@
    "name": "Yi-Chia Chen",
    "type": "User"
   },
+  "yechuan51": {
+   "blog": "",
+   "name": "yechuan51",
+   "type": "User"
+  },
   "yinyuscloor": {
    "blog": "yinyu1895@gmail.com",
    "name": "yinyu",
@@ -7903,6 +7973,16 @@
    "org": "",
    "v": 2
   },
+  "Arizona-dev": {
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "confidence": "high",
+   "domain": "cegedim.com",
+   "evidence": "profile company @Cegedim.Cloud and cegedim.com commit email",
+   "internal": false,
+   "method": "claude",
+   "org": "Cegedim",
+   "v": 2
+  },
   "AshutoshRautela": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -7966,13 +8046,14 @@
    "v": 2
   },
   "Birdrock": {
-   "checked_at": "2026-11-27T03:54:41.535906+00:00",
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
    "confidence": "high",
    "domain": "broadcom.com",
-   "evidence": "broadcom.com commit email",
+   "evidence": "broadcom.com commit email; commits to cloudfoundry are community work, not employer evidence",
    "internal": false,
    "method": "claude",
-   "org": "Broadcom"
+   "org": "Broadcom",
+   "v": 2
   },
   "Bluexvy": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -8116,6 +8197,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "Csant01": {
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "confidence": "high",
+   "domain": "loft.sh",
+   "evidence": "profile company @loft-sh and loft.sh commit email",
+   "internal": false,
+   "method": "claude",
+   "org": "vCluster Labs",
    "v": 2
   },
   "Cyrill-sri": {
@@ -9812,6 +9903,16 @@
    "org": "",
    "web_checked_at": "2026-11-27T04:41:09.187566+00:00"
   },
+  "andlee-NVDA": {
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "confidence": "high",
+   "domain": "nvidia.com",
+   "evidence": "profile company @NVIDIA and nvidia.com commit email",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "andompesta": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -10944,6 +11045,16 @@
    "org": "",
    "v": 2,
    "web_checked_at": "2026-11-27T04:41:09.187566+00:00"
+  },
+  "darrylych": {
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no company, bio, or org signal; only gmail.com commit email",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
   },
   "datdo-msft": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -12442,6 +12553,16 @@
    "org": "",
    "v": 2
   },
+  "jml-derek": {
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only gmail.com commit emails; 2 commits to CodeLinaro-mirror, too little signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "jmmclean": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -13529,6 +13650,16 @@
    "org": "",
    "v": 2
   },
+  "mmoore71": {
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no company or org signal; only gmail.com commit email; personal blog domain only",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "mmou-nv": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -14090,6 +14221,16 @@
    "org": "IBM",
    "v": 2
   },
+  "pcbeingused33": {
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only gmail.com commit emails; commits spread across many unrelated orgs; 26 NVIDIA commits (1% share) with no write access",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "pcbeingused333": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -14435,6 +14576,16 @@
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
   },
+  "redhat-telco-guy": {
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "confidence": "high",
+   "domain": "redhat.com",
+   "evidence": "profile company Red Hat and redhat.com commit email",
+   "internal": false,
+   "method": "claude",
+   "org": "Red Hat",
+   "v": 2
+  },
   "reebxu459": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "low",
@@ -14599,6 +14750,16 @@
    "org": "",
    "v": 2
   },
+  "roma-glushko": {
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "confidence": "medium",
+   "domain": "nvidia.com",
+   "evidence": "profile company @NVIDIA and NVIDIA public org membership, but a datarobot.com commit email conflicts",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "ronaldosaheki": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -14738,6 +14899,16 @@
    "internal": false,
    "method": "claude",
    "org": "UC San Diego",
+   "v": 2
+  },
+  "sakibhasan512": {
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no company, org, or corporate email signal; only gmail.com",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "salinawu": {
@@ -15739,6 +15910,16 @@
    "org": "Mirantis",
    "v": 2
   },
+  "vaibhav61": {
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile company; only gmail.com; 2 commits to kubernetes-sigs (community, not employer)",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "vb0402": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -15935,6 +16116,16 @@
    "internal": false,
    "method": "claude",
    "org": "Iluvatar CoreX",
+   "v": 2
+  },
+  "withjam": {
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "confidence": "medium",
+   "domain": "withjam.com",
+   "evidence": "withjam.com commit email; 13 commits to Shaman AI loco-app and 5 to MarkLogic Community repos",
+   "internal": false,
+   "method": "claude",
+   "org": "WithJam",
    "v": 2
   },
   "wongma7": {
@@ -16192,6 +16383,16 @@
    "internal": true,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "youssef-lyceum": {
+   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "confidence": "high",
+   "domain": "lyceum.technology",
+   "evidence": "lyceum.technology commit email; a single commit to an NVIDIA repo is not enough for internal",
+   "internal": false,
+   "method": "claude",
+   "org": "Lyceum",
    "v": 2
   },
   "youyoungnam": {

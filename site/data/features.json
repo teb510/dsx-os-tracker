@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T15:49:26.060129+00:00",
+ "generated_at": "2026-11-30T19:41:07.127859+00:00",
  "repos": {
   "ai-dynamo/dynamo": {
    "classified_at": "2026-11-27T03:31:45.237315+00:00",
@@ -13887,6 +13887,704 @@
    "model": "claude-opus-5-5",
    "name": "nvkr",
    "summary": "NVKR is consolidating NVKE node images, packages and components into one signed composite Release, now built on GitHub, GitLab and Tekton. Current work centers on validators, hardware E2E, qualification reporting and S3 delivery, so that consumers can independently verify what they deploy."
+  },
+  "dsx-ai-factory/remediation-orchestrator": {
+   "classified_at": "2026-11-30T19:41:07.127859+00:00",
+   "features": [
+    {
+     "id": "screentest-spec-pipelines",
+     "last_activity": "2026-11-25",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 132,
+       "state": "open",
+       "title": "feat(screentest): read pipeline phases and scope from the registered spec"
+      },
+      {
+       "kind": "pr",
+       "number": 169,
+       "state": "open",
+       "title": "feat(screentest): drive topology views from registered specs"
+      },
+      {
+       "kind": "pr",
+       "number": 178,
+       "state": "open",
+       "title": "feat(screentest): select results views from the pipeline registry"
+      },
+      {
+       "kind": "pr",
+       "number": 75,
+       "state": "merged",
+       "title": "feat(screentest): register spec pipelines at tick start"
+      },
+      {
+       "kind": "pr",
+       "number": 73,
+       "state": "merged",
+       "title": "feat(screentest): add the screentest pipeline registry tables"
+      },
+      {
+       "kind": "pr",
+       "number": 188,
+       "state": "open",
+       "title": "feat(screentest): reset selected hosts to a pipeline phase"
+      },
+      {
+       "kind": "pr",
+       "number": 171,
+       "state": "open",
+       "title": "feat(screentest): launch saved requests through on_fact"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-16",
+     "status": "in_progress",
+     "summary": "Pipelines, phases and topology views read from a registered spec instead of a hard-coded catalog, so new pipelines need no code change.",
+     "theme": "Screen testing",
+     "title": "Drive screentest pipelines from registered specs"
+    },
+    {
+     "id": "orchestration-on-fact",
+     "last_activity": "2026-11-26",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 93,
+       "state": "merged",
+       "title": "feat(orchestration): orchestration module interface and controller"
+      },
+      {
+       "kind": "pr",
+       "number": 192,
+       "state": "open",
+       "title": "feat(breakfix): breakfix module"
+      },
+      {
+       "kind": "pr",
+       "number": 171,
+       "state": "open",
+       "title": "feat(screentest): launch saved requests through on_fact"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-17",
+     "status": "in_progress",
+     "summary": "Modules register on_fact triggers that a shared controller polls, matches and deduplicates, so break-fix and screen tests launch from provider facts.",
+     "theme": "Orchestration",
+     "title": "Fact-triggered workflows through a shared controller"
+    },
+    {
+     "id": "breakfix-module",
+     "last_activity": "2026-11-26",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 192,
+       "state": "open",
+       "title": "feat(breakfix): breakfix module"
+      },
+      {
+       "kind": "pr",
+       "number": 72,
+       "state": "merged",
+       "title": "feat(screentest): hand kubernetes failures to breakfix by maintenance request"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-16",
+     "status": "in_progress",
+     "summary": "An experimental Break-Fix module lets workflows accept or skip repair for each provider observation, with configurable polling and timeouts.",
+     "theme": "Remediation",
+     "title": "Break-fix workflows for provider observations"
+    },
+    {
+     "id": "nvsentinel-validation-handoff",
+     "last_activity": "2026-11-20",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 66,
+       "state": "open",
+       "title": "feat(kubernetes): complete suspended NVSentinel validation jobs"
+      },
+      {
+       "kind": "pr",
+       "number": 140,
+       "state": "merged",
+       "title": "fix(kubernetes): discover native requests and guard acknowledgments"
+      },
+      {
+       "kind": "pr",
+       "number": 79,
+       "state": "merged",
+       "title": "fix(kubernetes): harden NVSentinel remediation dispatch"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-14",
+     "status": "in_progress",
+     "summary": "NRO reads NVSentinel remediation requests and can complete suspended validation Jobs, so health verdicts can gate return to service.",
+     "theme": "Health signals",
+     "title": "Connect NVSentinel events and validation verdicts to repairs"
+    },
+    {
+     "id": "escalation-with-evidence",
+     "last_activity": null,
+     "milestone": null,
+     "refs": [],
+     "size": "M",
+     "started": null,
+     "status": "proposed",
+     "summary": "When automation cannot finish a repair, the node goes to an owner or provider ticket with diagnostics and history attached.",
+     "theme": "Escalation",
+     "title": "Escalate failed repairs with diagnostics attached"
+    },
+    {
+     "id": "kubernetes-diagnostic-exports",
+     "last_activity": "2026-11-20",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 148,
+       "state": "merged",
+       "title": "feat(kubernetes): add diagnostic resource and container log reads"
+      },
+      {
+       "kind": "pr",
+       "number": 94,
+       "state": "merged",
+       "title": "feat(kubernetes): report pod readiness and deletion in list_pods"
+      },
+      {
+       "kind": "pr",
+       "number": 70,
+       "state": "merged",
+       "title": "feat(kubernetes): DCA-10965 close exec_in_pod's parity gaps with ssh.bash"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-15",
+     "status": "shipped",
+     "summary": "Workflows export pods, nodes, events and container logs as lazy files, keeping large diagnostic payloads out of workflow history.",
+     "theme": "Observability",
+     "title": "Export Kubernetes diagnostics outside Temporal history"
+    },
+    {
+     "id": "generated-onboarding-forms",
+     "last_activity": "2026-11-23",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 102,
+       "state": "merged",
+       "title": "feat(modules): read the onboarding form from a ConfigDescriptor method"
+      },
+      {
+       "kind": "pr",
+       "number": 105,
+       "state": "merged",
+       "title": "feat(onboarding): generate forms for the public table modules"
+      },
+      {
+       "kind": "pr",
+       "number": 104,
+       "state": "merged",
+       "title": "feat(onboarding): generate the mqtt form"
+      },
+      {
+       "kind": "pr",
+       "number": 108,
+       "state": "merged",
+       "title": "feat(onboarding): generate the bcm, llm, objectstore and claim forms"
+      },
+      {
+       "kind": "pr",
+       "number": 111,
+       "state": "open",
+       "title": "feat(onboarding): generate the touchless form"
+      },
+      {
+       "kind": "pr",
+       "number": 110,
+       "state": "open",
+       "title": "feat(onboarding): generate the datainsight form"
+      },
+      {
+       "kind": "pr",
+       "number": 109,
+       "state": "open",
+       "title": "refactor(modules): move the public hand-written forms onto their configs"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-17",
+     "status": "in_progress",
+     "summary": "Module configs describe their own onboarding forms, so tenants can set up most modules without writing raw TOML.",
+     "theme": "Onboarding",
+     "title": "Generate tenant onboarding forms from module configs"
+    },
+    {
+     "id": "site-wide-rbac",
+     "last_activity": "2026-11-24",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 98,
+       "state": "merged",
+       "title": "feat(authz): site-wide rbac role mappings"
+      },
+      {
+       "kind": "pr",
+       "number": 150,
+       "state": "open",
+       "title": "feat(helm): render site-wide RBAC role mappings from chart values"
+      },
+      {
+       "kind": "pr",
+       "number": 96,
+       "state": "merged",
+       "title": "fix(auth): reject unknown authorization providers at startup"
+      },
+      {
+       "kind": "pr",
+       "number": 186,
+       "state": "merged",
+       "title": "fix(release): backport site-wide RBAC mappings and provider validation"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-17",
+     "status": "in_progress",
+     "summary": "A deployment-wide config file maps groups and clients to roles across all tenants, removing repeated per-tenant mappings.",
+     "theme": "Security",
+     "title": "Site-wide RBAC role mappings"
+    },
+    {
+     "id": "relay-agent-helm",
+     "last_activity": "2026-11-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 157,
+       "state": "merged",
+       "title": "feat(helm): add the relay Agent chart"
+      },
+      {
+       "kind": "pr",
+       "number": 19,
+       "state": "merged",
+       "title": "feat(helm): backport multi-replica agent call-home to 0.12"
+      },
+      {
+       "kind": "pr",
+       "number": 165,
+       "state": "open",
+       "title": "feat(helm): expose optional relay SSH tunnels"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-28",
+     "status": "in_progress",
+     "summary": "A dedicated chart deploys the relay Agent with NICo credentials, mTLS and optional multi-replica call-home.",
+     "theme": "Deployment",
+     "title": "Helm charts for the relay agent"
+    },
+    {
+     "id": "nexus-service-calls",
+     "last_activity": "2026-11-20",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 84,
+       "state": "merged",
+       "title": "feat(nexus): add modular Temporal Nexus calls and service retirement"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-16",
+     "status": "shipped",
+     "summary": "Tenants opt in to calling satellite services over Temporal Nexus, with caller identity, timeouts, cancellation and bounded concurrency.",
+     "theme": "Integration",
+     "title": "Call external services through Temporal Nexus"
+    },
+    {
+     "id": "external-starlark-renderers",
+     "last_activity": "2026-11-23",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 64,
+       "state": "open",
+       "title": "feat(mcs): load external Starlark renderers"
+      },
+      {
+       "kind": "pr",
+       "number": 121,
+       "state": "open",
+       "title": "refactor(rocs)!: rename the cluster simulator from MCS to ROCS"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-14",
+     "status": "in_progress",
+     "summary": "MCS services can load trusted local Starlark renderers for application protocols over the SSH bridge while MCS keeps control of shell execution.",
+     "theme": "Operations UI",
+     "title": "Load external Starlark renderers in MCS"
+    },
+    {
+     "id": "enroot-container-runs",
+     "last_activity": "2026-11-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 125,
+       "state": "open",
+       "title": "feat(runbooks): route SNST and NVSSVT through Enroot"
+      },
+      {
+       "kind": "pr",
+       "number": 107,
+       "state": "open",
+       "title": "feat(enroot): add single-node execution harness"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-17",
+     "status": "in_progress",
+     "summary": "A single-node Enroot harness runs SNST and NVSSVT as containers behind opt-in flags, with secret references and preserved retry behavior.",
+     "theme": "Test execution",
+     "title": "Run screen tests in Enroot containers"
+    },
+    {
+     "id": "screentest-report-v2",
+     "last_activity": "2026-11-30",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 193,
+       "state": "open",
+       "title": "feat(screentest): \u2728 load report summaries and show effective counts"
+      },
+      {
+       "kind": "pr",
+       "number": 117,
+       "state": "merged",
+       "title": "feat(screentest): \u2728 add screentest report shell and stored outcome header"
+      },
+      {
+       "kind": "pr",
+       "number": 178,
+       "state": "open",
+       "title": "feat(screentest): select results views from the pipeline registry"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-18",
+     "status": "in_progress",
+     "summary": "A new report page loads per-run summaries and effective result counts, and shows stored outcome verdicts for one execution.",
+     "theme": "Reporting",
+     "title": "Rewrite the screentest report"
+    },
+    {
+     "id": "screentest-launch-scale",
+     "last_activity": "2026-11-30",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 77,
+       "state": "open",
+       "title": "feat(screentest): launch a phase's screen tests from one activity"
+      },
+      {
+       "kind": "pr",
+       "number": 189,
+       "state": "open",
+       "title": "perf: Build Starlark built-ins once per Runtime and share them across sessions"
+      },
+      {
+       "kind": "pr",
+       "number": 190,
+       "state": "open",
+       "title": "perf: Share the Runtime of a tenant config between script workflow runs"
+      },
+      {
+       "kind": "pr",
+       "number": 76,
+       "state": "open",
+       "title": "perf(touchless): (DO NOT REVIEW/MERGE, MAY CLOSE THIS) cap the launches one tick starts"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-16",
+     "status": "in_progress",
+     "summary": "A phase launches its screen tests from one activity with shared runtimes, cutting Temporal history cost on very large node counts.",
+     "theme": "Scheduling",
+     "title": "Launch screentest phases at scale"
+    },
+    {
+     "id": "lakehouse-agent-operations",
+     "last_activity": "2026-11-24",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 92,
+       "state": "open",
+       "title": "feat(lakehouse): operate the CDC pipeline with agent programs under approval and policy"
+      },
+      {
+       "kind": "pr",
+       "number": 78,
+       "state": "merged",
+       "title": "fix(agent): bind approvals to individual calls"
+      },
+      {
+       "kind": "pr",
+       "number": 85,
+       "state": "open",
+       "title": "fix(lakehouse): check Delta columns per record and reopen the stream after a column is added"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-16",
+     "status": "in_progress",
+     "summary": "Agent programs can propose lakehouse CDC pipeline actions that run only after per-call human approval and a policy decision.",
+     "theme": "Data operations",
+     "title": "Agent-operated lakehouse CDC under approval"
+    },
+    {
+     "id": "recidivism-metric-snapshots",
+     "last_activity": "2026-11-23",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 141,
+       "state": "open",
+       "title": "feat(metrics): add expiring gauge snapshot harness"
+      },
+      {
+       "kind": "pr",
+       "number": 95,
+       "state": "open",
+       "title": "fix(insights): expire recidivist metric snapshots"
+      },
+      {
+       "kind": "pr",
+       "number": 135,
+       "state": "open",
+       "title": "fix(insights): publish current recidivist identity count"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-17",
+     "status": "in_progress",
+     "summary": "Recidivism gauges publish complete current membership and expire removed hosts, so dashboards count only qualifying nodes.",
+     "theme": "Observability",
+     "title": "Expire stale recidivism metric series"
+    },
+    {
+     "id": "signed-source-releases",
+     "last_activity": "2026-11-24",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 181,
+       "state": "open",
+       "title": "fix(release): sign and verify source releases"
+      },
+      {
+       "kind": "pr",
+       "number": 182,
+       "state": "open",
+       "title": "feat(release): sign automatic release candidate tags"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-24",
+     "status": "in_progress",
+     "summary": "Release tags and source archives get SSH and Cosign signatures that are verified before promotion, so users can trust built sources.",
+     "theme": "Release",
+     "title": "Sign source releases and release candidate tags"
+    },
+    {
+     "id": "frontend-extensions",
+     "last_activity": "2026-11-24",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 184,
+       "state": "open",
+       "title": "feat(frontend): support shared application extensions"
+      },
+      {
+       "kind": "pr",
+       "number": 183,
+       "state": "open",
+       "title": "feat(frontend): expose reusable component source package"
+      }
+     ],
+     "size": "S",
+     "started": "2026-11-24",
+     "status": "in_progress",
+     "summary": "Consumers can extend the shared web application with extra entry points and reuse its component source package.",
+     "theme": "Frontend",
+     "title": "Reusable frontend extension package"
+    },
+    {
+     "id": "nicoadmin-grpc-module",
+     "last_activity": "2026-11-23",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 65,
+       "state": "open",
+       "title": "feat(nicoadmin): add opt-in generated admin gRPC module"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-14",
+     "status": "in_progress",
+     "summary": "An opt-in module exposes NICo's administrative gRPC catalog for sites whose NICo version lacks the REST endpoints.",
+     "theme": "Integration",
+     "title": "Admin gRPC access for older NICo sites"
+    },
+    {
+     "id": "launchlayer-resources",
+     "last_activity": "2026-11-19",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 89,
+       "state": "open",
+       "title": "feat(launchlayer): add SSA-authenticated resource module"
+      },
+      {
+       "kind": "issue",
+       "number": 88,
+       "state": "open",
+       "title": "Add a LaunchLayer module for dynamic remediation resource management"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-17",
+     "status": "in_progress",
+     "summary": "A module lets workflows create VPCs and asynchronous compute requests through the platform allocation authority, which assigns IDs and VNIs.",
+     "theme": "Infrastructure",
+     "title": "Provision VPCs through LaunchLayer"
+    },
+    {
+     "id": "streaming-multipart-http",
+     "last_activity": "2026-11-26",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 69,
+       "state": "open",
+       "title": "feat(http): add streaming multipart request bodies"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-14",
+     "status": "in_progress",
+     "summary": "Scripts can stream file parts into multipart requests inside the activity, avoiding full buffering of large uploads.",
+     "theme": "Scripting",
+     "title": "Stream multipart request bodies in HTTP"
+    },
+    {
+     "id": "simulator-end-to-end",
+     "last_activity": "2026-11-19",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 121,
+       "state": "open",
+       "title": "refactor(rocs)!: rename the cluster simulator from MCS to ROCS"
+      },
+      {
+       "kind": "pr",
+       "number": 101,
+       "state": "open",
+       "title": "test: cover public remediation outcomes"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-17",
+     "status": "in_progress",
+     "summary": "The renamed ROCS simulator and public remediation tests let operators try the full repair workflow before deploying on a production cluster.",
+     "theme": "Developer experience",
+     "title": "Cluster simulator for end-to-end remediation tests"
+    },
+    {
+     "id": "module-lifecycle-catalog",
+     "last_activity": "2026-11-19",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 123,
+       "state": "merged",
+       "title": "docs: define module lifecycle and publish catalog"
+      },
+      {
+       "kind": "pr",
+       "number": 86,
+       "state": "merged",
+       "title": "docs: document module prerequisites and minimal setup"
+      }
+     ],
+     "size": "S",
+     "started": "2026-11-16",
+     "status": "shipped",
+     "summary": "Every module now carries an Experimental, Stable or Deprecated designation in a published catalog.",
+     "theme": "Governance",
+     "title": "Module lifecycle designations and catalog"
+    },
+    {
+     "id": "script-try-fn",
+     "last_activity": "2026-11-15",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 67,
+       "state": "open",
+       "title": "feat(scriptrt): add try_fn for Go-backed API results"
+      }
+     ],
+     "size": "S",
+     "started": "2026-11-14",
+     "status": "in_progress",
+     "summary": "The try_fn helper lets scripts handle API failures as Result values without passing an option to each call.",
+     "theme": "Scripting",
+     "title": "Handle Go-backed API failures as results"
+    }
+   ],
+   "input_hash": "363f925b6a2dc749",
+   "model": "claude-haiku-5-5",
+   "name": "remediation-orchestrator",
+   "summary": "The project is moving from scripted repairs toward fact-triggered, spec-driven remediation tied to NVSentinel and Health Validation signals. The largest in-flight work is the screentest pipeline registry, the shared orchestration framework, and health-signal intake, while onboarding and deployment improvements ship alongside them."
   },
   "dsx-ai-factory/run-ai": {
    "classified_at": "2026-11-27T03:31:45.237315+00:00",
