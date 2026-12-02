@@ -1,6 +1,1946 @@
 {
- "generated_at": "2026-11-30T19:35:44.677339+00:00",
+ "generated_at": "2026-12-02T03:03:18.468165+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "479364a8a365dbb5",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "dynamo"
+    ],
+    "summary": "Cerebras shares jumped 17% on a multi-year Nvidia inference partnership featuring a disaggregated setup for agents."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-02T01:26:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "Cerebras Shares Jump 17% on Multi-Year Nvidia AI Inference Partnership \u2014 Disaggregated Setup Speeds Up Agents",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tZ256b05WMXJhczBMRUc3WGtSVVZYQzdiWXp5MVFQek5ZQ1ZTZTVoVjdTa0JxdDgxNjNBb2hhVEtzZGZaWjRVMzI2eUZ3QkRwQ1BWU0lJRWVmcXdvYmpYSTQxN2dDNlVlN0xVQkZpUkRMNW5iWXc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "bf6d309d265ab689",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA executive discusses physical AI, humanoid robot models and factory automation at GTC Washington, D.C."
+   },
+   "origin": "blog:blogs.nvidia.com",
+   "origins": [
+    "blog:blogs.nvidia.com"
+   ],
+   "published": "2026-12-02T01:19:00+00:00",
+   "snippet": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. \u201cWe have to actually [\u2026]",
+   "source": "blogs.nvidia.com",
+   "title": "NVIDIA\u2019s Rev Lebaredian: America\u2019s Factory Comeback Pairs Humans With Machines",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "3370637ab0ce108a",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA's Ian Buck discusses US AI infrastructure and orbital computing plans at GTC Washington, D.C."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T22:20:01+00:00",
+   "snippet": "",
+   "source": "NVIDIA Blog",
+   "title": "NVIDIA\u2019s Ian Buck: America\u2019s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKa2ZoWVZ4NkF1SkJOWGVIYzBnTVQ3THd5RVNoSWFmZjN1LXFEbEEwTGtmZE42VW8wdVhPbmV3Mms0eWNFdU9uSXJJQjR3Q1c1UHE4cjRQNGxleTZhTXc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "911b0a352e69a237",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA and SpaceX announce Kyber Galaxy, a Vera Rubin NVL72 system for orbital computing launching in 2027."
+   },
+   "origin": "blog:blogs.nvidia.com",
+   "origins": [
+    "blog:blogs.nvidia.com"
+   ],
+   "published": "2026-12-01T22:12:59+00:00",
+   "snippet": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA\u2019s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in [\u2026]",
+   "source": "blogs.nvidia.com",
+   "title": "NVIDIA\u2019s Ian Buck: America\u2019s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "0660e7344dfe10d8",
+   "llm": {
+    "category": "partnership",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "dynamo"
+    ],
+    "summary": "Cerebras and NVIDIA plan to run Dynamo inference on Cerebras Cloud, per the report."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T20:13:38+00:00",
+   "snippet": "",
+   "source": "Technobezz",
+   "title": "Cerebras and NVIDIA Plan Dynamo Inference for Cerebras Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RdWQzSDJjMVJkZEFVRGtCblIwUlRKT192NEhhanZEYkl1OU9pREd6U1RYRGFrVFpmcnU1bHd1VGRYVHFwc2V2YVBybm9YQzRwQUpDQlJwZnk2OUhwbXlUX1Q1clhnRWhrM0pjVVR2cTdnMl96ajBqSTl3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "a50c5cb29d4df248",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA expands US technology initiatives across energy, robotics, healthcare and quantum computing."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T19:05:07+00:00",
+   "snippet": "",
+   "source": "Quantum Zeitgeist",
+   "title": "NVIDIA Expands US Infrastructure For Energy, Robotics, Healthcare, Quantum",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd0NFekFTLS04SnZ1QmZ6aXVXMEZJbkRpMUNMY0VpeUNrYkdGRm05bmw0OTEyRHVJZ09SN0NJcnc1cUI0TlB6Ui1HOVdESXpLZ1hvQ3dVTUZfSGRZckhSZUR1SmlCMDFwbUVQWVJ4M0JVejJfODhYakp1a0wyYTlOZg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "fb17069fd8abb3bd",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Cerebras stock rises 19% on the Nvidia partnership deal; coverage focuses on share price."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T19:00:33+00:00",
+   "snippet": "",
+   "source": "The Tech Buzz",
+   "title": "Cerebras Stock Surges 19% on Nvidia Partnership Deal",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNEhOcVY3WjN6X2tSTDVUQ1RKekxIb1NNbTBwLWJBWm5KandTOXNTX3ZwYjFxNXFULWllNVZmQUNzZmVJV0FzUmpiRnRsbnNoT0N0Y3dXNURSV09nRnh1bDZucXFyMkpiSWJEYkJrMDhVaHdXb2s0RkdjbXNydEl5dGxaWkdzczJVaS1Wcg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "7433c670b13c4447",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "AWS makes NVIDIA Vera Rubin compute available on EC2 instances."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T18:55:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "AWS and Nvidia Roll Out Vera Rubin Compute on EC2 as Cloud AI Race Heats Up",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CTUZGdjNxamlaZXRUZGtjUnVfdEFHaHdzR0twTTFuLVdjd3BVcFQwMWJrQVhKb1BzNTVwei1sbzFjRUZKUURJSldXdjhXNEYtS3NUeHk2Rm5UQjhPOWdYZ2RvYzVVRS1lVTQzQzQ2dTlTWVhSemc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "fb9e361d72e7aecc",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA and SpaceX unveil Kyber Galaxy orbital data center concept."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T18:27:17+00:00",
+   "snippet": "",
+   "source": "TechRepublic",
+   "title": "Nvidia and SpaceX Unveil Kyber Galaxy for Orbital Data Centers",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMm15dm9DZ2l5cGNHZUFTOHVDeUNkc0lQaDhkS29vcTJRb2JVenRHOVMxNnRrS1VqdFlfNUtKaEpEWElHV0JvaWp1WEdqT2lUS0ZNOU0yMnZFVi1iaTVSNURVS3QwdDFqQzBBWlc0dGFFSGIxN0hZQzFzNGJqNUhuRkV6LTR5Z0U?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "a8fd2650a06d2a82",
+   "llm": {
+    "category": "partnership",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Siemens, NVIDIA and STULZ design 100 MW AI data center reference designs."
+   },
+   "origin": "google:\"DSX Exchange\" NVIDIA",
+   "origins": [
+    "google:\"DSX Exchange\" NVIDIA"
+   ],
+   "published": "2026-12-01T18:04:11+00:00",
+   "snippet": "",
+   "source": "Inspenet",
+   "title": "Siemens, NVIDIA and STULZ design 100 MW AI data centers",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3ZHpUVS11VXp6a1N0YTM4N2x2TWEwX2syM2NCVld5X0QybUE1NW9WQVZQeXM4bmxtUExiWExYNllXYnVfMlNmXzVrcDFIcUhOU1QxSDFQamwxcHcwdURCaEZqYlBub1FIcHZF?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "e2e793fc6cfbe467",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Cerebras shares soar 26.67% on multiyear Nvidia inference partnership; stock-focused coverage."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T17:25:51+00:00",
+   "snippet": "",
+   "source": "TradingView",
+   "title": "Cerebras Stocks Soar 26.67% on Multiyear Nvidia Inference Partnership",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONUplelJlRl96OTNLUURNVGl1aV9LX1I0X0VnQXRYWkRZYUVOQzk5Unp0ekVrOFBMc2RMNXoxbmcyOGp6ek85Y0E4d2U4bjV3bm5ZN2ZOZnJlY3lHelhNTzR4ZndrT0JzWHU0d0NiMktJOWVyRUJoUkpxdTBfQmFaZVoyYnhPTmVYQmE5TmFLQVNWbXFnZnl6VTZJcUpTb3lVZFFxcENNVEhNbnM0VTZiaV9ZZlpnVm1zSTJDVzEwVmw4VGNsWnZr?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "f8e10938f24dd532",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia deal sends Cerebras stock soaring; stock-focused coverage."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T17:25:34+00:00",
+   "snippet": "",
+   "source": "TradingView",
+   "title": "Nvidia Just Sent Cerebras Systems Stock Soaring",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYUtJTHFDc1p1VTA4aXJSajN2TEtacllHektFTk5OcXZzVDRyTzE1Rk5nU2ktSENKS3lxZnFxa0M2em1YQlBDSHQ0eHl0bmg1UENZTUNMSk1KSnZKbHEyTVc0ZHk3RFM5Ml9tSWNVTGticDVTRFFqVHpwcWdKcEtNOHFyUUlhVzhrdjlfekFJZHUtQ3ZDOWloZXdXWmhLNE5sNzRDTkpoSElZb3M?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "ec22ceee82a4cbd7",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA and SpaceX unveil an AI supercomputer for orbit."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T17:16:22+00:00",
+   "snippet": "",
+   "source": "iPhone in Canada",
+   "title": "Nvidia and SpaceX Unveil an AI Supercomputer for Orbit",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVkhER1ZFcl9WNDJKQ3BlenJJYXpuWHBvekhqS05iUnNzYVkxVE1VanVKNjZ2WEFCUmtzbFVoQmJxWDdkZzBJYjhrLVFuY2h1Mkt6bHBlT3JtVVN1Mm9nNEdFZnFqQ1NsZEE2MUN0dkZVOGhtZEhNb0hQVXBSTmtUNWtZaWs?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "2f3de10cbf7eda0e",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Foxconn will build NVIDIA DSX POD containers in Houston, with availability expected in early 2027."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T16:50:12+00:00",
+   "snippet": "",
+   "source": "Wisevoter",
+   "title": "Foxconn to Build Nvidia DSX POD Containers in Houston",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFpGTTR5NkpycEZZLUxPelpxblh5SWdzYUo4WkpBTVYzREFpOTN3MWtGRmRfTmhJTUZsNnIzWWUtTWhld1RPcHFpYWFRc1VlbzNSdGFNWVV1alBVY0tUb3J6QmFaaDhLRHNpX1lUUHZacVhySzRKLThHZ0Y1OE1Md3pMcmNFRVg2amVwQncxYS14SWpSUjBWSEtR?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "2fb24df41d7d2395",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA and partners expand US manufacturing and job creation initiatives."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T16:46:08+00:00",
+   "snippet": "",
+   "source": "NVIDIA Newsroom",
+   "title": "NVIDIA and Partners Expand US Manufacturing, Create Jobs and Invest in American Workers",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOEVmbUQ3cVh6LXNZQ2hYbGdpODNSdllBN1VnaS10TUQ2MFlJMzFsX3VJSEs4amY2MmEtRU1XLTNsN0VzMXRDZGsxTm9MYTY4emJJMzhKV3E4NVRkUTA1Rk1MQ3doTm5BbXhRdkZ3V3l2aWpvclQyaE1VMXg3TEdtVXB5S0hEOWxLbUlfOGdVUWd0MU1zeUxrMzF5c3FJemtoaEpCWjdDQmpxRE9wZVRKdDVHanFjUDJKWHUxSjZ3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "428c92034ae7f847",
+   "llm": {
+    "category": "partnership",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "dynamo"
+    ],
+    "summary": "Cerebras jumps 26% after Nvidia deal to split AI inference between hardware types."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\"",
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T16:40:45+00:00",
+   "snippet": "",
+   "source": "MLQ.ai",
+   "title": "Cerebras jumps 26% after Nvidia deal to split AI inference",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNjhaZzI4NUFBdHppekhIdEdOZW9jN0J2V0F0bzRfR1BDR001R1YyQ2VkQWlVUXZqT1JhSVpCX08yR3ZiZzlpeU13ZjV2dUpCQnZ2aExEQ1JhbTVXdHBBb3psYWJRekJLRmpjMFlObmdCaEJfTm9FN0lZV2JEeHAxZE15Wl9lWUkzdGpYTkh1QUMwcE5qSFdhRQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "90d9f1314be0f1b3",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Cerebras jumps 20% on a multiyear Nvidia partnership; stock-focused coverage."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T16:35:49+00:00",
+   "snippet": "",
+   "source": "TradingView",
+   "title": "Cerebras Jumps 20% on a Multiyear Nvidia Partnership",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLXFuTkRuWVVlSDZkcC1FU0tRaVVScWRCb0U2MTkxSktjV0EtXy11RHMwV1dhMGo3ZVlMNXFiNUZPVkU5bll1dUlBeUN6cHJJUEtlRWsyb1RyWDU2SnN6UTBoa25OcHl1MzdCNVlIWUpfRFJueURNWE9ndGt3dUJ4bjM5Nkl4WVFmRUhVdGtOcUhXMUE4bGVGZ0UwTXNVR2FvWURfY050N1VPOFN6b25sUw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "ac452504cd3c324f",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "General overview of where enterprise AI models run, with no specific tracked project focus."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T16:26:55+00:00",
+   "snippet": "",
+   "source": "CIO Africa",
+   "title": "Where Enterprise AI Models Actually Run",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNUGF1VXdGZ2hFUjRDNEk1WnlEREpwMU9JUlctUy1sUGlpeFRJQ1M5OVRZdWlLeFg2U29mQjdHa1c4Yk9vUzhGQlhDMlNUdWFaamJOR3NGYXo1UlF2YkpwMmRpeVlCVWpfS213WmJn?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "504b6405bd4add24",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Foxconn to build NVIDIA DSX POD containers in Houston, with early 2027 availability expected."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T15:55:39+00:00",
+   "snippet": "",
+   "source": "Crypto Briefing",
+   "title": "Foxconn to build Nvidia DSX POD containers in Houston, with availability expected in early 2027",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ScnJqQkJGdVByVTNqNlRHNFZRS2NzVmF0aE9lQnFYR3Zmalp0UlEyUVhOQXNqU2VjMVNsMEVlUmZoamc4S2x4N25jalJLcDAzaTgxWWpsWGRWcXFrNURLNVJFMmdCazdyd0w5TXU3UHQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "7cd8f42662f1f2cb",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA and SpaceX unveil Kyber Galaxy to bring AI computing into space."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T15:17:19+00:00",
+   "snippet": "",
+   "source": "Windows Report",
+   "title": "Nvidia and SpaceX Unveil Kyber Galaxy to Bring AI Computing Into Space",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYnlUbFVJZ0VTMzJ4UmwxRDZfRVVWY1JPQU9EYlNZa0ZzQ0FGQXNDRVBRN25vb2ZUOFY1V0FVU2lUcnh2V1lFWE1QRDJJMFM4WmQ2QUdwano2eE5lVXRTUkdHSVZ2VkxrbU0xYkRiSWRxQXduRWZockVPdTc4OHZZWTdHdjJtZldzNHY0VGE0V051R0w2MF90aXFMNFA3Zw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "4cb615415dc90b5a",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA expands US manufacturing with partners and new training programs."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T14:18:32+00:00",
+   "snippet": "",
+   "source": "StreetInsider",
+   "title": "Nvidia expands U.S. manufacturing with partners and new training programs",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMTV0MDBKc1AtZ2t3V2tWbHVmdFl0a2N1QnN4elRHNFk4enBjTjNNZm5ka0tYQkF5cWN0eHV1ci1rd1BWMzhjeDNQNFlLRlhRa0h3SllvQnI4QlRwVFhiUHkzcHkwZkwzWXhpLUZuT1BHc0xYRnFpR3MyNjljVTZQMzFsWjJLWVR6YzdUdE9iSWtuUHAwczgzVTh0cnBLVEhlLUk0QmEtVXMzb1hHS0F5MUNlZWw1TmRqT1dtOEt3ZDNYaEtGRHFGWFdjY3RNZXZRTlFMY2pKb01ENkY5MVE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "95d6765973c42358",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Commentary on Kyber Galaxy as a blueprint for orbital AI amid supply concerns."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T14:15:42+00:00",
+   "snippet": "",
+   "source": "Cryptopolitan",
+   "title": "Nvidia and SpaceX pitch Kyber Galaxy as the blueprint for orbital AI as supply fight heats up",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9CejdaMV9rSzd1SWtoV25sYjlfTHNTSE5sREs5bDlmYXp6NVZjV2RKaTJDZmFmckdyUkFNYXlZRFlhaEVsZEJFTjFyUllBd3JfOHZUOWNVT1VDOHVrcWZIVzFTOHE2aFZ5T1JLN1BkTHJqZDk0S1I4?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "33fbacb65abdbd74",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA and SpaceX unveil Kyber Galaxy for AI in orbit."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T14:02:37+00:00",
+   "snippet": "",
+   "source": "TeslaNorth.com",
+   "title": "Nvidia and SpaceX Unveil Kyber Galaxy for AI in Orbit",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1yNzRXU19FeTFJTVZWNm1ib2xucm1xb2R0eGpyNC1QUEhaenFIcFVqRUVSaXhmazFLLTN4Ny1YcGhxbWFHRVdCdWU1bkFoT2JSaTRCWU9FU253OGFQVGJzUm84d3pwRC1Hd0x6VE02MEVuUzFxRWNyTFMtUlA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "57eb42dcb61b1c37",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Cerebras rallies nearly 20% pre-market on Nvidia agentic inference deal; stock-focused."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T14:01:05+00:00",
+   "snippet": "",
+   "source": "Cryptopolitan",
+   "title": "Cerebras rallies nearly 20% pre-market on Nvidia agentic inference deal",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBabmg4djdQX0FsOC1VLVdySjI3cTZiYnJ1ZFQ1cFFXSS1DSnhmcXVIMXZzWmVsVC16LUVvM0w4dWdPNzJDckhLZnp3QWRWSUtPUGtzbFEzY0NldXE2Q3FtU1lKZHY5OFpCTnVmZ0dQSzBvZmRTbU15aw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "1fd4ec0d1ea2ac61",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Cerebras stock jumps 21% on Nvidia deal; stock-focused analysis."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T13:53:31+00:00",
+   "snippet": "",
+   "source": "TradingView",
+   "title": "Cerebras stock jumps 21% on Nvidia deal: could it keep shares rising?",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVDQxNmdBTWkxNTVLR2xTd0JId1dCR0hOWERJV3RTc19JanJJUlRBSC1LZW1TSVpZQlI1bGEzUm81dVA2bGJPbi13dGxLY2w1bTFRVjV1OFV0eXBOSUdCYkpjRE5GSm4wLWhpU3RsY2gzd19zTnZ1WW9Xc2RGWjdoVkVzWURwOTdTcVVpUDc0Tl84X2hmdzBGZUtoTG03eGhXd1ZIaUgtOU9kVTNULUdDZFdWV3NpTElTMWRPaVZsV04?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "ae5cd527012bae68",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Cerebras (CBRS) stock jumps 22% after Nvidia partnership announcement."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T13:52:58+00:00",
+   "snippet": "",
+   "source": "Blockonomi",
+   "title": "Cerebras (CBRS) Stock Jumps 22% After Nvidia Partnership Announcement",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVFNLNjVYRTBDNjZwaFUyTzVSdXdVYXlQQUNGTm1iY19pZmRvRW1tU0htUk5GdUppeERjWC1wX1NTSnVUVEpITXl5MHdNR2hDREZRSVJPYy1YdlV4aTctYWtQc1FCNG8tQXo4bDg5RW5jWDNaVE1xcW5odlE2YmVUSmdSRnBnVDBjd2tHRXQyeDRCQ1BU?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "9878973dad96842a",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Verse reports an NVIDIA grid signal triggered a physical battery discharge."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX Exchange\" NVIDIA"
+   ],
+   "published": "2026-12-01T13:47:15+00:00",
+   "snippet": "",
+   "source": "Superpower Daily",
+   "title": "Verse says NVIDIA grid signal triggered a physical battery discharge",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPampHSXI5US1reVVMd1kzMnpRTmw5MFBCQ3h6eEZNa0NCdnF0Wkl5WGhrenQ5NkswVWZTcHVKZlRJR3hNZnBWd1NEUVBSV3lVQ2k4QWU0b2VYOHFWUDZJeElqckZtZGR1UVlpZlBTRENhMWVLd1RvWjM4b0k2dVNqakJodEc1a0NnTmQ5R05KUHlQNm1CaXJpc2sySThXMmkwbkRkLQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "2fc713a5c5f522ab",
+   "llm": {
+    "category": "technical_deep_dive",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "dynamo"
+    ],
+    "summary": "Cerebras and NVIDIA split inference workloads to speed up AI agents."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T13:46:33+00:00",
+   "snippet": "",
+   "source": "TestingCatalog AI News",
+   "title": "Cerebras and NVIDIA split inference to speed up AI agents",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWWU0ZkdCc2RGLVBxdkc4Ny13MEt5dno3cjBQSE1DRUlwZnNtcFN3LV9CcW1nX1ZSMG94VGZmbnVqNHByaUdjQmZSYUMzanY0UlRvZkI3dnpnanNiV25fZXJlb19ZUzJqX3dmWHl1c3lTYW4zelhmX2M5bFBRWWFxM1loWmFZUmNIWjdqcDJWUUR1MTQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "8f4b2598214762f6",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nokia, NVIDIA and T-Mobile validate AI-RAN for physical AI."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T13:19:45+00:00",
+   "snippet": "",
+   "source": "Telco Magazine",
+   "title": "Nokia, NVIDIA and T-Mobile Validate AI-RAN for Physical AI",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRE9GMkp0eDhubUtfSUdaS211LVVPNWpjTGlPT2xIc1dDbUZLdk8wUVlXa0NKME5BZ1U4VnR6MUZwQ3dXZ2JxZTMwVXV6RkNidkY1aE1IakhCdXlJSEV3aEYxTmgyRmhoZ2tEajRFdXlaVXh3c0VXOHNsTG1kZUdmWmMtWjlJRnRFNDJuWXF0aWFDUQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "1f7f94f1ea333b53",
+   "llm": {
+    "category": "partnership",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "dynamo"
+    ],
+    "summary": "Nvidia and Cerebras partner to accelerate AI inference, with inference split between systems."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T13:13:00+00:00",
+   "snippet": "",
+   "source": "Times Of AI",
+   "title": "Nvidia and Cerebras Partner to Accelerate AI Inference",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vZnRSUGpIcTl3ZHFqSkpnOWVJRDRCM0xjYnlVbm1FQXNfNnYzcTBDUTRyU0xUckZjSnZVanB2UzgyN1FlOGVSaldCcUpKQmxuY1B3MTExdGNwUE5KWXVBQTFGVEFRaWJreUJhd2xMYUNMZS1RemZv?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "12456647979a308c",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA requires overseas AI cloud firms to use chip-tracking software."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T13:01:11+00:00",
+   "snippet": "",
+   "source": "Quartz",
+   "title": "Nvidia is requiring overseas AI cloud firms to use chip-tracking software",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaWIyU0hCTU9qa2xkemtxYk5iVXp5cFJYTmw2OC1NeXVGcV9sbWZXaE54NW9RS2RsM3NVdi1uNzNlcWVWSDNsOWFJSm93U3FMQTZVN25KRkFlNFhaSnYtUGU5OFJINVdxNjdGWkE4ZTdjVzhzV01wVFNSUGNTOVYxTkhn?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "9ad5b5b6919c8583",
+   "llm": {
+    "category": "technical_deep_dive",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "dynamo"
+    ],
+    "summary": "Cerebras and NVIDIA pair GB300 GPUs with CS-3 systems to speed up AI agent inference."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T12:55:15+00:00",
+   "snippet": "",
+   "source": "The Next Web",
+   "title": "Cerebras and Nvidia pair GB300 GPUs with CS-3 to speed up AI agents",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd3JNYV9wUEJpZXZ4OHRZWGQ2aHdtOFhLOFVkOTAxcGZRdTlleGFtU1U5RHBRc29reU9sSmRxNlNpU21VcFZpTlowUUpGXzJIeVdSUXFQRGgySl85Wlc2SUdZaVhiVEg4eWltdjAtVU9iQ19IY1lvYV9uMVBCWDNHTFZLM2Q?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "0c8e9f28e591afd0",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA partners to deploy 200,000 AI chips in Israel."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T12:46:43+00:00",
+   "snippet": "",
+   "source": "Daily Times",
+   "title": "Nvidia partners to deploy 200,000 AI chips in Israel",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV1FSVi1hYXpFWkVFM09QSFlHZmY4X29NLWJtdnpHdmtfZ05Qd0gxYmtnMnRyZE9fYlY1dEtxQl96ajF1bGhtdG5UNU91OTZJb0JzMzdGenhZa0pUZzRfT3c2eV9haV9MM3g1QVo0WGlaU3BrUzEzb3MtV1dHSVUzbGtrSHRJTEdPRWlwbFR4dw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "01a430fb244eac7f",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA adds a compliance chief, a chip-tracking mandate and a congressional hearing."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T12:23:17+00:00",
+   "snippet": "",
+   "source": "ad-hoc-news.de",
+   "title": "Nvidia Tightens the Reins: A Compliance Chief, a Tracking Mandate and a Date With Congress",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObGNKenk5ZWVqNm00VURQSHg0WC0zQ0xlWUVXSDU4cnFlMmk0cnVEVkpqTkQzeDd3b2lHVkFHQ1paYWpYY2hlZk5zc2hJUlQtS0dwbWZoU3lzSkVXSW9VMUpFMUpmTGJnUUZ5ZVFhbnk0cDR6eXBlTG5IUHh2LXdZTktUbExVUlFMZ0lpM1l1aXJtU2t0eXo5a1JZRHNBZl9Qb1NVTl9CQ0RNYVNQbDBKNk1MV2lOUUoyVVd6SUNFNkdFZERPYjhnQnljTUhPVldteVp4SktudzJ5NHRldk1CdzYwQ21Td0Q3MUFSQlFucWVNUQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "c2717168303de377",
+   "llm": {
+    "category": "partnership",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "dynamo"
+    ],
+    "summary": "Nvidia and Cerebras sign multiyear inference pact linking GB300 racks to wafer-scale chips."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T11:55:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "Nvidia, Cerebras Sign Multiyear Inference Pact Tying GB300 Racks to Wafer-Scale Chips",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxZTFXRk51Rl83ZVF4VFN5aWw1ZG1lU0pDOEZwN252aUxueDNBdTBhTzZKUTBEMnNSVllfSDc5bmp3Q01JXzhYTVkzQkJJZ1hxY01ldnpSNTNmNVJiTGN3dEd6bE94RE5kaUhJZm9lSjBqRDItS0E?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "051ec55f333d8d7c",
+   "llm": {
+    "category": "partnership",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "dynamo"
+    ],
+    "summary": "Cerebras pairs wafer-scale engines with NVIDIA for agentic inference."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T11:50:03+00:00",
+   "snippet": "",
+   "source": "Unite.AI",
+   "title": "Cerebras Pairs Wafer-Scale Engines with NVIDIA for Agentic Inference",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUHFfbHFRaHpfLS1xNGtCWmtDaFo3UE0wT1A2U3hyRVVvbGdmWE1MTkZwOXNaLUlrcnZZX3l4cUF5QUdtZzQyRVozQWxLblVFUU1MVXB2cmFYdzlDZ2ttcncyVHZsNDJaOE10TjFKRU5ETEdhOWtHR1hYYUwxaXFBZHBDRmFJcXNscmtUZHlzdDExdUlH?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "f9f5ce8b545196fc",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA expands US technology initiatives across energy, robotics and quantum computing."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T11:31:40+00:00",
+   "snippet": "",
+   "source": "The Quantum Insider",
+   "title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDNfOVRuUFdhODU3aWl5SUF4ZmRVZmZzdjFkVGoxaUdFN2RwQV9fZHdUcFFLN0hSZnBuYzMzcmx6b1BVbFgtV09LLWNfSmZhZHI0ZTN6WnZLMkR6YnM4alV1TnBGdnEwc3JnQk9LQ2tpVm1aSGsyUUlzdTRTcnRKYkFJdUFUZmU1QXhqdGFaajgwampFZ3p5WlRKbU0?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "6c4a61ae71c355b5",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA GTC DC highlights five robotics partners and a 2028 quantum goal."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T11:30:28+00:00",
+   "snippet": "",
+   "source": "shattered.io",
+   "title": "NVIDIA GTC DC: 5 Robotics Partners, 2028 Quantum Goal",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaGpxWHhIM20wTml5Z01HT25Kb09QekcxQVVCMTBQeXhTR1NVbE8ycFVQY2dEVUdTa1NzVHprVEw0b0h3YnNKSldTV1l4VG9HNkFqRzNvVVRZVEkxQzAwQmVGUko3UjlCWkdXeFlwNDNVVkc2MlVhSHg1c3RWR1R3MXgzWW9VbUVCelpydXZqU0NNd3VIUk9RM3hDRXQ0UWxsWWtj?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "2aac88c76de8fef9",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "AWS begins renting out NVIDIA Vera Rubin AI chips."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T11:23:23+00:00",
+   "snippet": "",
+   "source": "The Defiant",
+   "title": "AWS Starts Renting Out Nvidia\u2019s Vera Rubin AI Chips",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQblA1dXJLaFFxNHhoendrSmgycU5lenBtYVZmUDJEWjUtLVQtbW9tSW9NZkdBY1VzUTBwWW5Cb1BCQzQxUUdEVnhWSmt1SzV0VGRld1FDUDhzN19ZZjVYZWhNU2RoQ3B5NzNHQ2U5eFBSZFhkUUNQV2RQdTd2cVlCQ1lkS1ZWX3B5dmpteC1n?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "2ebf361b878928c8",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA and SpaceX unveil a Rubin AI system for orbit."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T11:23:10+00:00",
+   "snippet": "",
+   "source": "The Defiant",
+   "title": "NVIDIA Unveils Rubin AI System for Orbit With SpaceX",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYlNld204aDJMNUlacEJxd2VhN2FQQVZUdzVTMlpTSTNtd19qbzJEMzl3R1M2aDI4Q2JyRWVYMWlOeDQ0SW1POVhZTTdFUzhoSklhOFRGdmVtZmdWWHBvR2FtYnNLUDlDaFVGSE9DUzJlTEFqSk56RGRNYVJxdzdRZkQ5WHhGd0xRVVBTcXVKaEx1eFB1QkxmSVFn?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "4ae95d4116c5e787",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports Cerebras and NVIDIA partnering on agentic AI inference; no tracked DSX project is named."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T11:18:29+00:00",
+   "snippet": "",
+   "source": "Analytics India Magazine",
+   "title": "Cerebras, NVIDIA Partner to Accelerate Agentic AI Inference",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORHlpajdwLUx3M1EwRlgxWGVuUXpfRVZQRFMzdi1LYXI2dFplQnh4T0luRWE4elVMeVh4dF9qOG1TbGpVcWthNUwwREw3NGQtMjNOSkRmYmQyUk1kN1hKOENPTy1RMHFod1U2SmJxTjZtaUV2QlY0SFk4Ui1oRWIySmpsalpzNWFfbm81bDVPaXFIMHE3Yi13S2NhZG4?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "edd543b1e22ae9c9",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports Cerebras and NVIDIA splitting AI inference across their chips; no tracked DSX project is named."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T11:16:24+00:00",
+   "snippet": "",
+   "source": "Superpower Daily",
+   "title": "Cerebras and NVIDIA team up to split AI inference across their chips",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSGdQOHhGX29BQ0hqN2ZHaUozUFpMLTNOOE5sMGk5RWpDT0dscTNfT2c4SWo2RHcwME83RGNVRkpGOXE0aU1RV0g4VHU5U2Fic0RPcTY1OFA4ek8wZk5LaUhaNEtlN1EzMzNyYzRjNXJuZnhXZzdpd2drd0RuNXllMk8wU1NVN3JTcnBvbmpyTnFQVDBOQjN5dkNiVUdXRkxQcVU5Vw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "e75ef81c2c49fd68",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Brief coverage of the Cerebras and NVIDIA inference partnership; no tracked DSX project is named."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T11:09:44+00:00",
+   "snippet": "",
+   "source": "Wisevoter",
+   "title": "Cerebras and NVIDIA Team on AI Inference",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHV6ZFZMeHZyYl9lS195cnJkRmVQaFFxbXc3SFI1TWNXUHBTdEVTbTdNbWdmckI3R3ZSamtLbXlmeFV4NUpFMGloSXI5djg0WVdSZVRZTEVraXBQdDNEVTFuU2J5UnZsMG5HX0xzTHNqYlRaZFowOVNxWFZfSkpGVjlFbG5SaXktQmV6Z0tVVE1jZmRBNlE3QTZJNA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "f3587ace309d0b3a",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Covers Cerebras and NVIDIA splitting inference between GB300 racks and wafer-scale chips; no tracked project named."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T11:07:27+00:00",
+   "snippet": "",
+   "source": "TalkEsport",
+   "title": "Nvidia and Cerebras Team Up to Split AI Inference Between GB300 Racks and Wafer-Scale Chips",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUDVoRTFJOWlSQ1I0YS1qNnJQT0JrMW8wTjd2UUJ4dnNMNS1aZHJyZkVsaGZLUVVrenZ0Z29PWTAtUFFPSy1nb1d6X0c3bXNDLUQ0TzhzQ2pqS1ByN244b25vd2xwT3F0RWNiX3lhdWpTMVNfMEZVNVJWb3AybUVHVnFDV1I2RndPTmZ3Z0hyS0hERGlRQ2hJUmtB?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "342a3601828c1830",
+   "llm": {
+    "category": "customer_adoption",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Hon Hai is first to land an NVIDIA DSX POD deal, shipping a Houston line in early 2027."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T11:05:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "Hon Hai First to Land Nvidia DSX POD Deal; Houston Line to Ship in Early 2027, Deploy in 14 Days",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qQ0ZMbFhySjBoWDg4LVQ4eFZkMnVkOGNUNzVMakExRDROb1NGa2ZENEZFZlRoZEdpbHdzVVJXclgxTnUwNlRJdDFKQWpLdXdPZFNwc2JwaVZJY204eXdabWdOVlQ1bEIxR2RCRUU0MVFCOGxFbGc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "708a66df886b90d3",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Covers NVIDIA expanding chip tracking and creating security chief roles; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T11:00:02+00:00",
+   "snippet": "",
+   "source": "UrduPoint",
+   "title": "Nvidia Expands Chip Tracking and Creates Security Chief Roles",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRWFDc2tkQVdSaXZldFZyOV9ZRHBhd1BoM2NHUDNnSUpINXcwek9GMGZrYWl3RU5UVEdJMm03SGJuYnR5bUx6U01jNmZUWFdlMVhsN000WGFFYW1SVURVUXd5eHRKb2t6R1NJc29JS1VQT19nOWRIZ1ZMemlhY2RhaV8zVDhycFBtNk9Bd2JuNWdjVmJZWGVzYThaX1pLN21nb1hoSWRXZzhSOUNDa2I5TUhZVDdFYXpTRDBabFV5SUgwSjJTMUE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "798908d95aa41ee9",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports NVIDIA and partners deploying 200,000+ AI chips in Israel by 2030; no DSX project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T10:58:54+00:00",
+   "snippet": "",
+   "source": "The Nation (Pakistan )",
+   "title": "Nvidia, partners to deploy more than 200,000 AI chips in Israel by 2030",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVZFUndoV0thVnNGd2JqaDRCMWdhdFk1UkhZRGNKaVVTeUJKWXRjU3ZJV3ZvSm9KRVJmVlBhUmd1MC1PN0cyT0FpOWJ1a21ueDVmVko2aEZIU1ZTbEpUb3ZaSlB0cWN2Y3JILWI3WnNIQm80SlZmdWlSaVBvWFJ4UFpGODZIVExWZk9TWFRqSUp0UkU?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "79a178448e746e5e",
+   "llm": {
+    "category": "customer_adoption",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Foxconn will build NVIDIA AI factory containers in Houston from early 2027 as part of DSX deployments."
+   },
+   "origin": "google:\"DSX AI Factory\"",
+   "origins": [
+    "google:\"DSX AI Factory\"",
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T10:47:22+00:00",
+   "snippet": "",
+   "source": "MLQ.ai",
+   "title": "Foxconn to build Nvidia AI factory containers in Houston from early 2027",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWI2WVNmMUxfd0dDbUs0X3JXc1pXX2dfQTVHYTFVX3NKY0doXzBnWUlmSUx6ZVdjRUNadFV0SUJETm15cEgzS1pDWjNnUHVXZmlTUWlsdGpaZUkwaDRndm0wZHFZbGY3NkxRV3d3Q0VTTEpTMmcwM1kzV3VXRXk5SDgtcFdKWk4td1R4aU04SnZ5Q2dmRlJHeQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "305d7354d050f2a3",
+   "llm": {
+    "category": "partnership",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Verse demonstrates AI factories responding to grid needs using NVIDIA DSX."
+   },
+   "origin": "google:\"DSX Exchange\" NVIDIA",
+   "origins": [
+    "google:\"DSX Exchange\" NVIDIA"
+   ],
+   "published": "2026-12-01T10:20:28+00:00",
+   "snippet": "",
+   "source": "The Manila Times",
+   "title": "Verse Shows AI Factories Can Answer the Grid Using NVIDIA DSX",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTWFSVlVCVzZraG95Y2E4aUl0aHFRaFlISjFfQ3B3bjZDWTVpZFFPaV81cHZSVVY2ZGdPOG1hQlBxaWJHY3hjc1I2MFBlN05KN3lYYlRkVXA5NFRiQXJaNnVqX2RRUEhPNTF0R2E5aXJ1aUdxQVdvenJmSUJjcnhvbktKYlNDc1JFcmo1azhyYkk2TnM5MmhOclZIQ01pdk5JQmhBdTQ2dWRyVDRUQlJueWVLMGFqOVZPejJ1blNNb0VjNkphR3lfT2dod1pUN3M0cjFiV21B0gHWAUFVX3lxTE1NYVJWVUJXNmtob3ljYThpSXRocVFoWUhKMV9DcHduNkNZNWlkUU9pXzVwdlJVVjZkZ084bWFCUHFpYkdjeGNzUjYwUGU3Tko3eVhiVGRVcDk0VGJBclo2dWpfZFFQSE81MXRHYTlpcnVpR3FBV296cmZJQmNyeG9uS0piU0NzUkVyajVrOHJiSTZOczkyaE5yVkhDTWl2TklCaEF1NDZ1ZHJUNFRCUm55ZUswYWo5Vk96MnVuU01vRWM2SmFHeV9PZ2h3WlQ3czRyMWJXbUE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "3e4e28dde9685342",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Describes a Verse physical battery demonstration; no tracked DSX project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX Exchange\" NVIDIA"
+   ],
+   "published": "2026-12-01T10:19:50+00:00",
+   "snippet": "",
+   "source": "Pluang",
+   "title": "Verse demonstrated a physical battery respondin...",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONkhMWFpnaVNsbWNISjByOTMyREhLdXNjTWE4NUs4V190OTNtQy1JcVJjMHdJWjUxRTIwMXFGSkJlMlRMZ3lQNDRXZDBuQzJ5aTg3ZEVsdE5WUWpUTW1XdG9TYU9kZ2ROeURyVTlNRFFXeTNjU0tnYnd3clk0ZkFINVR3RElpUUpmVlcwVzJ6UktYcHlkaXVhZmp1OE4?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "01f742ea9235fbba",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA newsroom post on Israel AI infrastructure buildout; no tracked DSX project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\"",
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T10:15:21+00:00",
+   "snippet": "",
+   "source": "NVIDIA Newsroom",
+   "title": "NVIDIA and Partners Power Israel\u2019s AI Infrastructure Buildout",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHlfNk5aYkYzV0JEMkF5WGRSdmpFWUhxVVRROGJhRmRoUmp2Nmtiano5TW9DeW95NVBVS21vSVJtZUN5aHB4ZENuREN1NGh3aUlKZGMzLVNFa1NHMzF2SHpCU3Fic195LVh3d0NvYU1jeG1wQmtEMzRPcVUyaGw0SGlEWExXTU1BRm5BQTRnUjJCTUZManNRMGJmcw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "ca426f63f80af345",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Cerebras announces collaboration with NVIDIA on agentic inference; no tracked project named."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T10:06:42+00:00",
+   "snippet": "",
+   "source": "Cerebras",
+   "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWRjb3F6SlFybnhLcERBV3pUSHdSSmpRYmRLc2d6eGF3SE1kM2VGdFFxQ3JnaW90TDhmdk1kUjJqRFNuS1BMOVJraktDQWw0cnRQcWkyTUNiX05RMVpBVzRrdkpkR05UeUkxQjdjcVp3MElRcnZNY0pXZ1hJaENLd2VjSWdjWmg5RVNqVkpXYnRidlRYNW9ac0VnWERRTVg5TVpZ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "1765f3feda8e2222",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Roundup of NVIDIA platforms for grid, robotics and quantum; no tracked project named in summary."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T10:00:30+00:00",
+   "snippet": "",
+   "source": "Stockhouse",
+   "title": "NVIDIA outlines new platforms for grid, robotics and quantum research | 2026-12-01 | Investing News",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVA2VXl4emNMZ3N6eFppQW9Qam4yUUE1TzRVeldndHdQX19BdUd6S0kxQmVoNHBHajJNWktZMUJaNFg3Q1FSRHZ5aWhCSGVyZnlBV1lRanlsQktlM21MQkU4aF93TXRXZjVWWVVreFpBdWQydVd5aGprMHpKbGQtQWl3cnVrQ1ZTNjM3bmtfQ0NUMXRPVlVNcFVEeFNwUUE0VnhkenVRZkllT1djQnd4QWd6VjlmVjA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "53da403bf97564bf",
+   "llm": {
+    "category": "partnership",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Phaidra expands its support across the NVIDIA DSX AI Factory platform for end-to-end optimization."
+   },
+   "origin": "google:\"DSX AI Factory\"",
+   "origins": [
+    "google:\"DSX AI Factory\"",
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX Exchange\" NVIDIA"
+   ],
+   "published": "2026-12-01T10:00:00+00:00",
+   "snippet": "",
+   "source": "PR Newswire",
+   "title": "Phaidra Expands Support Across the NVIDIA DSX AI Factory Platform to Enable End-to-End AI Factory Optimization",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVWNrTGNwaUdxcGV1ZzgzdG44VHJUUnlaQVU4Q0dBQkc0TjFSYzNyS29SNkppZUZ3djFrTEdqdEFyc2QzZWhtQ3J6SDEzZEhwdmFjVG9rTVZqZmREQWF6XzBMN3AtcEpuN3Y5MlhYTkRrLXBqdXFCQWxWRFRwd0FBUFZVVEs3VGtpUVI0bEMxV3I2UGlIS2NCWjJSVGNTZFktZEFtODB6RWNKZDhmQnZQVGczU2JobXVNSzNKUHMycXZQMmNuRXRzenhMcjhGZGc5am5acmNKMWY5VExybl9JX2FfSVl2NVZJRkFfRE54VnNRMDdRRk5iQjd3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "44fd33129a131a7c",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Repost of the Verse report on AI factories answering the grid using NVIDIA DSX."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T10:00:00+00:00",
+   "snippet": "",
+   "source": "mykxlg.com",
+   "title": "Verse Shows AI Factories Can Answer the Grid Using NVIDIA DSX",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOd1J6NlRuYk5OVWVqYm5SaWcxOGJUR0hjZncxU3BsQlJvVi12OENtQTZFajFFZk5ySmpzV2Z0N0pCcTd4T0N5ZjEtcGtOTTRGckFrM2VGSjE4Um1ZdzdRWjdoUEpjeUtoZ1J3alIzb0F1S2pUUWNlcWZEdlpnWm94ZFdfQ3BqbElqQzdsSFMxSnN5UXgyRFBfcVlwQkU2dXFleG51Y3FOYUJDMk9tSEhNX196cnZlZFZYVHFlWnpRb1YweEdNMFZQY1hkZHFjRnhEM1E3M2RkSm9OTXUxZXc1V1FtTzJkcU9QcDIzT09Qc0o1NjlCcDYtNw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "1d820308dbc395df",
+   "llm": {
+    "category": "technical_deep_dive",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA research claims quantum computers need about 20% fewer building blocks; unrelated to tracked projects."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T10:00:00+00:00",
+   "snippet": "",
+   "source": "Stock Titan",
+   "title": "NVIDIA says quantum computers could run useful applications with roughly 20% fewer building blocks.",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRkxzTzFObDJUTGc4TzZwak1PS05XblhhcDFVRjZ2bHNrNjlTc2swQUI5U05yQXloOEh1SV9oREFKZXY3T3lRTGJfX2lMS2t0RlRhUFYzOG5mcEFmSzBVQzY0eDRoOUM3TUJBeTd0UmFuS1o5dFZ4ODlBc2ZWOUhPNHlDX1BRbmdnUWRuX3poRXFuRE5feXB2OW9mZmtFY2NITUVUeW1Sd0NrRnpnck9GbUdkODd2SlFBenZONnN3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "e9870608afec8e0c",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia makes GPU location verification mandatory for certain foreign cloud providers; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T09:14:43+00:00",
+   "snippet": "",
+   "source": "Windows Report",
+   "title": "Nvidia Makes GPU Location Verification Mandatory for Affected Foreign Cloud Providers",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQTVFbGhJNmpLckFzRXZ2ZkpGMjJRdHlmNlNPSDhZVk9QTHFuMUxkbGV6a01pdm0zYUszT0diYWI0OXRuU3RaTjVQODRpZVBRQWVDYUNsLUNETzBjbkpFQkpLS09nY3E3Y3Z2ZGhZNG9STldfMHNzX2h2aU9CaE81dVlpTDlSOEJhRFR5UnFHUnJQOG9aRmItaElVdFVsUmJiNHJJS0RqMU0xSFFnUTBOQzdB?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "0bf9bd80a270c621",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Covers new cloud checks under NVIDIA China chip export controls; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T09:01:40+00:00",
+   "snippet": "",
+   "source": "NeoTeo",
+   "title": "Nvidia China chip export controls: new cloud checks",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORkhyck9hb1RZT0hHbUpjTEVoNGF2cDRYcDJtRE9hQzA4eS00NzUxWllqRTc1ZEJpV2tDM0N2Z25fYVhhOXl6SEJOeHNTdkNwVFZKQVhKNU5jZ2VYeVRqV3RuNUJLTmlSSmZ5TWZwbHhsVG8zUFdfeXF0YWFlX1RyYnJCUWs?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "bc1634e50ca06a00",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA to set up 200,000+ GPUs for Israel AI infrastructure by 2030; no tracked project named."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T08:18:57+00:00",
+   "snippet": "",
+   "source": "Zee Business",
+   "title": "NVIDIA to set up over 200,000 GPUs to power Israel's AI Infrastructure by 2030",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRGxwRXFFVUUwZWh6TmVMTERPYjhWY2hpeFJyTThwOUJVWmZrUnFZQlBmbjUyNEpnbXBraW84ZVpQNUNEQnVNV0M4Wk9rYUgwM1BsajZucDZ6cG1WYVFvY01WdHNQcTJ6cUN3cEhHZWFDNGFENW1qLTJBclJKUnJ1T1VWZG1kT0JRYmllT3FVUnB5eVUwem9NMWhxd3NMdU4tSEp0Qk5LSEE3bGlNSkkzWHJPN2xOdw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "b7c99546d5215f75",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA adds new roles and monitoring software to tighten chip controls; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T08:08:10+00:00",
+   "snippet": "",
+   "source": "NewsBytes",
+   "title": "NVIDIA tightens chip controls with new roles and monitoring software",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYV9OajE5WmRmMUliU3BZYVlSZlg4SC1hZS10RWlKaUoxNmZUcllqRXBYQmRCQW5WXzgwODltWHgyVmVMaHJBUE56azZvd09pVXJVazBmUUVKbGtqS3pCaGdvVkJiR0taSjhRSHRZcnp1dC1rczZHLWhjUFdyaHExX1d1MTQyVk1LbmljeDJHRFZFcFZQeGZMdUlTalpoVEk?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "956ae60a5bad44a7",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia adds GPU tracking to tighten export controls; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "IDNFinancials",
+   "title": "Nvidia adds GPU tracking to tighten export controls",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDFVREtEOTJLUUxyNVpXanZVNEhlSXB6S0lTZWxuNzdDaFBCdWhaVHA3ZEF6UDkwTmQ4SFNzaFlnNlM1cFZnYXJWNkc4VlV0ckN2V2VGck4zcDV2eHRnMVNjZjB2YVFnY2c3R3RUS2tfdWNNRXVlWXRyUkNzTG9zRkpjTGl3U0M5d3ZYQXJtYmFQTU9xSnpF?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "d5a4b38229890102",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA expands export controls and national security compliance; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T07:46:51+00:00",
+   "snippet": "",
+   "source": "ET Datacenters",
+   "title": "NVIDIA expands export controls, national security compliance",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNek5lb0hyOHpPMnBZbUFPTmtTQm80Qlhfa182bmJmdzhlSWc5cGpzMVMyZ01rMGt2SGUwc3F3WUd1czBLUDF5WGhDSDMwNXJyVm1tR1Q1Ylp6V0h4cGYwT2hob2JmdDE5ckx4SUMzdHpjWE1hZ01jeENuVUlHWG9vZzk3MTNkMEhmT0FRem0wN0lsUWNldVhLbjVYNUZfVVV4REVpQlU3RFFaSnVkVmo2MkJEd2ZqR3drY25EOEEyWk1SRU9WOTNlWl9mbWhtVVNDYWE0V1NpOFZ4WURLRUxPbFB6R3EyMzAxdHFVTnFITzNTUUVLbjVRMUJmOE5NdGc2dWY0M3hfbDFDSzBwR3hLb2FlQ1NVNzRB0gHoAUFVX3lxTE83aTNCMEFvVklySGhSUjRrd1JtaVU4WFJJWW4wWVp1RzJSZE9DT1hGZG5LQ2FyWXNKNWlHazZwaUxSR0FSZzd1UTQwcG54WkNTLV9PeVpMem5iNm9URmNjNURUUWlYdEoyUG4wZ1RSUHRET1lORnBYSUwyUGY1b1hWNTg4QS1vUmI5b3NfOExrSWN3RXc3cllZdGFqS0VYTXJDYXBCYjBvb1VJWk9ST2hpOFhUalg4WS1WOHUwYmhhOXhkZk81bnllVURuRGJUZUpsX1hzbllzbUgzUDJHQWFfdGhTY3hNdGw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "e2dd4796028746c5",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "LG and GS Neotek target AI data centers with NVIDIA-approved liquid cooling; no tracked project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T06:26:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "South Korea's LG Electronics, GS Neotek Target AI Data Centers With Nvidia-Approved Liquid Cooling",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UUTN5SVRIT3BPcXQtUFJfSnlLUGV0UndHMmNUZVVfZlM0d2thMXpRSlZUTEttaV9fQVduT2lnMzJWa0xtZGZtVEdvek5NTFJtWmJHM055V0JKX19MTkNLMFNxNk9Ic01FWENXZjkyTGQ1d2dQV2c?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "36bb20339ba97738",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA expands export-control program requiring GPU tracking for overseas neocloud providers; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T05:56:52+00:00",
+   "snippet": "",
+   "source": "CXO Digitalpulse",
+   "title": "NVIDIA Expands Export-Control Programme and Requires GPU Tracking for Overseas Neocloud Providers",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVpVUmU1MnRYeU5YUy1WcUVmd1JHWE4ydWR3QVp2MTZ2b1IxRkZuTVZ2SkpOOXVjR3hjYjBmXzhFZDNXNnZQNDltODlrLTZoQzFZcFhDY0lUT21rUDdpQ2tpNnhoTko0Rk1lY1F0cmlXYnNZeW1ReVlfUnVPMndRSVpIZkVYTGZxWGU4YVNpaF9EdXI0eUhxVGtDWnl6OGsybm10ODZ1alllXzRQQ05VWnFNQVdvUzU1MjZtVDVVc2tMNVc2d2VhWUd3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "e2b36049ce8305f7",
+   "llm": {
+    "category": "business",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent"
+    ],
+    "summary": "Non-US neoclouds must use NVIDIA's Fleet Intelligence chip-tracking tool, and NVIDIA creates a chief compliance officer role."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T05:38:37+00:00",
+   "snippet": "",
+   "source": "Dealroom",
+   "title": "Nvidia will require non-US neoclouds to use its Fleet Intelligence chip-tracking tool and creates a chief compliance officer role",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWE55Q0RXcVh5WDY0RWJRSGRjRHlpb21HaHBGS1llR2FEV25KNnpOd08zQkZUWThIZkdKNVE2QmJYOUVFcWxVQ2NBNEswUVRJV0pKSF9vSXRvMWhuUGtVcUR4NlJJT3g3Tk5zdTZfUUdsYnNMVFRzbWk4Qk5Tcm5XMHNXOXhhaW9wTFp1NG1Tbll2d3hfZlltQVpSSXJLWTBjYUIyWnh4b0hiZnNnTWs5YlVDTnJ5VGQzM24tcXhob2hFNWNIR0lleHp4cjZoTlA0Y1R0d1Ruc1NreEpPQzNaVW56aThFUVliU2pMSVdjUngySWdUMkE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "f047cb177e3d1f7f",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Covers NVIDIA compliance measures and congressional scrutiny; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T05:16:30+00:00",
+   "snippet": "",
+   "source": "NeoTeo",
+   "title": "NVIDIA compliance measures and congressional scrutiny",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRXRnV1IwVk9FLTM0ZjlOdG1zYTZpOWttX2t5WWtMRGhLbHQyYTE4ZEViLUxHRmpmX2NVUDdDWlF0VUViZTlJM3FIcUh0S0xTdnFSajBYNlY4NExfTlNrQTgxOXlDOFpHdmk0czFiUHlxM0NDRjhHbDNLLW1PZE1WdVdKSUw2TDBnSUF0Y0FkYw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "b6773f1bea1840b1",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Covers NVIDIA tightening AI chip tracking and executive reshuffle; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T05:07:31+00:00",
+   "snippet": "",
+   "source": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
+   "title": "Return of Jensen Huang, Nvidia tightens AI chip tracking and reshuffles executives",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWkNnUUlRR0hSSXdSbmZEZkFOdTFMOEFCS0poNnFjOFVITmdHY0JRd2pTeGFHRnJIdnpRaktNUk5KVEhmc085OFo4UlNtcVEtaE9DaHhqSlhFQThKSi02TGRoeUx6N0wwem0xSExhbFFFUG1SNUxCWldwTE9jVi12clVtRjNzaGxrYm1CaG5qb29IUUhJMDVHVnZkdDB4dVh4d0FVcHlYT2V5VkplVEgzLWVhS0ZXZTBDM2t4QkhPSzItRkloYXc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "a65bf45d1dcf677e",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Covers NVIDIA expanding AI chip controls before CEO congressional appearance; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T04:09:19+00:00",
+   "snippet": "",
+   "source": "The SOFX Report",
+   "title": "Nvidia Expands AI Chip Controls as CEO Prepares to Face Congress",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeXNHSXRJMkF5aVZDSDlvNlRIaC1KdUp4UDFlRC12dVNaOVVQZ0pNYU9mLUtVWTI1R1ktWnhDd1VyVElpNDFrZzFXcnVWaGtIVDRFS3JQVzVIMWhGZWlPc1U3U2tBQkhWZ3J0NUVxR2dKbkNnSFBiVzJtRDVTT0dReEdNTmQ4anVOdTlWbmt1RQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "4d4f1c0af7cd176c",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Anthropic stock rises as NVIDIA's Israel AI factory deal lifts partners; no tracked project named."
+   },
+   "origin": "google:\"DSX AI Factory\"",
+   "origins": [
+    "google:\"DSX AI Factory\""
+   ],
+   "published": "2026-12-01T04:06:18+00:00",
+   "snippet": "",
+   "source": "24/7 Wall St.",
+   "title": "Anthropic Gains 5.9% as NVIDIA's Israel AI Factory Deal Lifts Partners",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNVc3OWU5T0lnNkE1NzlEOVowdEg2bE1fQXRQOE11blpNOFlSUHFoYnNLOVVvdUxFZjdKcDNZTTFHTk40al9reVhwWUlpQ29FdVhvNG4tZ2ROazBHeVlMdUJFbE90ME42UXR4VE4xMnE2MXAwd1JKNWFUQVBORWd1YlRJcFREYjRUVm1Pa281d0lQdw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "7510d82781463b20",
+   "llm": {
+    "category": "business",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent"
+    ],
+    "summary": "NVIDIA overhauls export compliance and mandates Fleet Intelligence tracking for overseas cloud providers."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T04:05:35+00:00",
+   "snippet": "",
+   "source": "CASRAI",
+   "title": "Nvidia Overhauls Export Control Compliance, Mandates Fleet Intelligence Tracking Ahead of Hearings",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcXdVSnRDODFTME5rMG1YaXBSN2NfV1dJUHJ4SU5uOGNTdHRRajhjbmNncHRXLXZOaV9xSFlVYkJ0Y080b2kwcEE1TlVvakhlMTBxeHplbjd5dTNQd29jcUdxNUNkYlFwOTlKZFVIOUk0QnRFN2dnLWV2ZDMwcjZ1dzRQd19Fd1U0TFVGZG5ha3ZEajdLdlVCbDlrOTZJUV9jcFhSdVlwTQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "40144b614cd66648",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia requires overseas cloud providers to track GPUs under export controls; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T04:04:00+00:00",
+   "snippet": "",
+   "source": "www.tokenpost.com",
+   "title": "Nvidia Requires Emerging Overseas Cloud Providers to Track GPUs Under Export Controls",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWanlnSFhjSWEyOVJpZXRTd2lfQnNQTmVqMFdlOTB2b2lWSFhubkVGVDl4d0pXWmt0MXNTZHhucjF3QVNGS2tyOERNbzI4Q2czZ213UDFqMmxVS0k?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "61eae3cb61dbde9d",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia makes AI GPU location tracking mandatory for foreign buyers; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T03:57:22+00:00",
+   "snippet": "",
+   "source": "PCMag Middle East",
+   "title": "Nvidia Makes AI GPU Location Tracking Mandatory for Foreign Buyers",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXzZkemo1RmUyWlk2NFhldTBJc1ZiNUg3b2J6UDAwSks1eFl0aWUyWUtPTkxobUR4UjYxcnJqYjYwUVd4VFpTanFHZUlPcmdZQnFzVUpDU2NqazJOQ0hDT2JqTVRldkdjQ0RyV214LVVvTVVYYU9TX0F1bXlUVG5HaW1jZlUwNGo5bDF1bkZUMi1VQ2dzLVNJd0NlSVpQaEUydEZkX3VOOGVsdUFXcHJaVg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "232029922e70c2c1",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia tightens export controls ahead of Huang's Congress appearance; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T02:57:27+00:00",
+   "snippet": "",
+   "source": "Daijiworld",
+   "title": "Nvidia tightens export controls ahead of Huang's Congress appearance",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94MG1mRUJWc0tWeTYzQnRIcW0xTGNOWEU1a09hcHFJQXRFaG9jZlg5MFNKZGdjTE1VU2VQd1Z5aXJMR0poZGZpckRFU01fazFkSUtBcGZuc1c3bkczY3RXNDdrM3hLNnp2eUE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "82d6fc7ed0b0256c",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia tightens checks on overseas AI chips; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T02:29:30+00:00",
+   "snippet": "",
+   "source": "The Siasat Daily",
+   "title": "Nvidia tightens checks on overseas AI chips",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZTVOZ3RYZy04OTZYSlNfd05MdWt6T0NmcXVJVkFzVF9pV1N4NmtCNlBXb3dtN3lDN3dVeDRNRkFxOVpUdlBJM2l0Qy03ZUJXaHN2Vmw2RS1NUlEzY2lkdFVhbHh6WkMxTWQ1NENpNlJvb0V4ZnFKeTRDanBJQ0VBbNIBhgFBVV95cUxOVXJYTGxMa1JBTldDVHdCVjI3N1NfcTdwMzdQYzZYeDFQMFJsY3lwQ0FiTGE1WW1uV2lOQ1lVdUJvMVNycGFlQ0FVUzJ3SEJOSVVsYklJVzlLQlB4ZHhtVUtlV3FBMzFxdTJIZnIzdzFISUZKSThBVmRFVlVtai1XV0w3SWdXUQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "8dcf90bda19a6157",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Covers Huang's congressional testimony and witness list changes; unrelated to tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T02:25:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "Nvidia CEO Jensen Huang's Congressional Testimony Reshuffled on Eve of Hearing as House Intelligence Committee Leaders Cut From Witness List, Parties Trade Cover-Up Accusations",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KWkpSMVlkZUtHYmZ4Z2x1aFdMUFp5N2NJQUM5bDZnRDU5Um5KSlBic3FtOExZUV9OS0JTSXFtejFBdkpBMW5tYTNuazVNbHpmd3AyUC1CcTMtUXN4S294eGk5eTZpLVdLS3drdTFVMk1oVFFBdGc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "fd45060bbddf9e66",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA announces expanded national security and export compliance programs; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T02:22:26+00:00",
+   "snippet": "",
+   "source": "Livemint",
+   "title": "Nvidia announces expanded national security, export control compliance programs: What did AI chipmaker say",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRTBwWDM0QXlnZlNKRUFvQmViRTc1WFpnWkdXbVVGNEttMTJldW4wdE94ZjlCNFNUc2xidzAxSDRsd2dKR2pHN3FkLUxQT2xlWGUtODhmRFk4OFpMVlJWRWdIZVpkU0tjU3ZRbkNvbUNEd2dFRGVCdy1wYzhxS0w1QWtQcmdPeG10aThTZ01QMzlJVWx2eFJ6bEYzOHlxcmlFZ3IxZEJ6OWJSVUcyakFUZWRtZVJrNFBWOTNMR3RSTHZTbWdjZ2FLMEJxdnYyV0Q1TVd4Rnp3N2E1d3JtUkZiRWhaVVd0OE4tREZWOU5HU0vSAfYBQVVfeXFMTk83TVVQZEVZc3dMRUZlR0xOR1Z3NEdGejhHR2RLcWkxS1JfaVpLOTVucEs5TDNmbDZvVmlYV3JfbmlHWWxhVFVKRGxxUnZwNGgwWjU3cnBMT2FNa08xMEFCYWNlcm5BVFZfYUlDY0twbHE2RmRlMTY0U0E1X1Z2Wk9iLTBxekMzS3RRUmU2cUZ5QlBFVldXdUg4X1RiN0lxdmlMSEp4Zk1MUGpZNERsY0NJWWlCVFBQY0xSU3ZrcUpOaGlvRmlYUV9BWDIzRXk3akdDQTBxbXJPUlR5TUI1QVY2ZW9VYXJJRUQtOVBmTHlpdnRCcFVn?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "107372406f325fdb",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia tightens AI chip export controls a day before Huang's testimony; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T02:18:10+00:00",
+   "snippet": "",
+   "source": "Republic World",
+   "title": "Nvidia Tightens AI Chip Export Controls a Day Before Huang's Congress Testimony",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX1BsV1BYbE1kMlRzUUQ1QVRqeXpDcXNHOUxsVF9Ic3JOX1N2Y2tOSDB4ZExZZWlOcVc2WXNmZ0s2TVlMdGl2TkVCV2loYlV3a1huU2M3bEVLTUQ1U2ExN1EyeVBLeWtvZnVFME1yUHJkS09ZSEVOXzduRkREMEtCSVhUZDM1LThweFpHTmF3MlFhdkUwYUxNbFNtRWUzWGpmNFBmWG5ZNl9SYjhqVjMydEJBSVplZ053U1FYcDA4Nnl3UXhoSUVHeVpfZ2dvNnZYM2NYa2Zwc9IB1wFBVV95cUxOX1BsV1BYbE1kMlRzUUQ1QVRqeXpDcXNHOUxsVF9Ic3JOX1N2Y2tOSDB4ZExZZWlOcVc2WXNmZ0s2TVlMdGl2TkVCV2loYlV3a1huU2M3bEVLTUQ1U2ExN1EyeVBLeWtvZnVFME1yUHJkS09ZSEVOXzduRkREMEtCSVhUZDM1LThweFpHTmF3MlFhdkUwYUxNbFNtRWUzWGpmNFBmWG5ZNl9SYjhqVjMydEJBSVplZ053U1FYcDA4Nnl3UXhoSUVHeVpfZ2dvNnZYM2NYa2Zwcw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "4710f48dc7db4e5a",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA makes GPU location checks mandatory for non-US AI cloud providers; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T01:31:43+00:00",
+   "snippet": "",
+   "source": "TechPowerUp",
+   "title": "NVIDIA Makes GPU Location Checks Mandatory for Non-US AI Cloud Providers",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ0wxTVpzaHVXTHpyU1F3UGtBQy1HX3h5NHgzQ0Eyb3JQYnloZ0E1Q250cjl1d1RaYnpvcURhOUhOQld6c2JpOTJqdHB4aDl5U3d3dzVBdDQ3WGFJUVZzOXZneXdoa2RkT19iNnI3OWFDWVlwOWtvdi1sQ3VnU2ZtM2VkYndyNGUxMmk4LUw3eFA5M0pRSC02MTlVWDJ2TVc3U045dFNnbTI0bnk0NnROedIBsAFBVV95cUxOZ0wxTVpzaHVXTHpyU1F3UGtBQy1HX3h5NHgzQ0Eyb3JQYnloZ0E1Q250cjl1d1RaYnpvcURhOUhOQld6c2JpOTJqdHB4aDl5U3d3dzVBdDQ3WGFJUVZzOXZneXdoa2RkT19iNnI3OWFDWVlwOWtvdi1sQ3VnU2ZtM2VkYndyNGUxMmk4LUw3eFA5M0pRSC02MTlVWDJ2TVc3U045dFNnbTI0bnk0NnROeQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "b2ff7e38b03129ef",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia establishes a strict monitoring mechanism for AI chips; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T00:32:02+00:00",
+   "snippet": "",
+   "source": "Laodong.vn",
+   "title": "Nvidia establishes a strict monitoring mechanism for AI chips",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNakZzWk5pNUtjQW1MZ2JFV2JobXlYMmRFWC1nVDJMS1djblo5MHRXUE9zWnNZdm1HaXQyNlhDYkFBRlphUlgzQ1J0Rm5odUE1bklsVlNNSlBIN3ZETGFCWWdHY2FWTi1YcGxtNVpwVDB1WjdTSlEyQ2xpQ0xHSVBmT0lwSTVCcHB1MzdReUFBak80MzRUMnktbjZQaw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "a8baea5a7deb18d6",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Explainer on disaggregated inference in the Cerebras and NVIDIA deal; no tracked project named."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T00:00:00+00:00",
+   "snippet": "",
+   "source": "explainx.ai",
+   "title": "Cerebras Nvidia Deal: Disaggregated Inference Explained",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjZLTkJEZ1dhOThpdXJMUWNCU3NURUpnOGVXaS1Bc040MjNUVHdNVjRYNktiTnhUMXVPbjRJZTk1VUZ0T0dRQ25iWXdxMGpReUdMZTVDVVhIR0djVGtHRlgxQU9Ra3NWczhwd203eU0yckY5aEh3MnljR2Q3WlBUeTJ1QlVMNjROdDJ2U2ln?oc=5"
+  },
+  {
+   "discussion_url": "https://news.ycombinator.com/item?id=50708106",
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "51232e1520bd5492",
+   "llm": {
+    "category": "technical_deep_dive",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "remediation-orchestrator"
+    ],
+    "summary": "Hacker News post links to the remediation-orchestrator repository under the DSX AI Factory GitHub organization."
+   },
+   "origin": "hn:\"DSX AI Factory\"",
+   "origins": [
+    "hn:\"DSX AI Factory\"",
+    "hn:\"dsx-ai-factory\""
+   ],
+   "points": 1,
+   "published": "2026-11-30T23:17:57+00:00",
+   "snippet": "",
+   "source": "Hacker News",
+   "title": "Nvidia Remediation Orchestrator",
+   "url": "https://github.com/dsx-ai-factory/remediation-orchestrator"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "5a36e6a5bac7bf2a",
+   "llm": {
+    "category": "business",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent",
+     "fleet-intelligence-oob-collector"
+    ],
+    "summary": "CRN reports NVIDIA will use Fleet Intelligence telemetry tooling to combat GPU smuggling under a new compliance push."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T22:43:00+00:00",
+   "snippet": "",
+   "source": "CRN",
+   "title": "Nvidia To Use Fleet Intelligence Tool To Combat GPU Smuggling In New Compliance Push",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVdMbUJxUTR5djhtbHo1MHo5MjVITUpiWkRMbDd0QjhWZEI1cE1XU0IyYS1pMzJybkdHU24xU3BuM3Z3bXNDWHFSM2dpVDhPZEtLWVhOSkVGQWdVdE1VVldUSjVobmpqNjFZaklKREZjY3IzaFF0YkhqVVZGTDNEbVJMdWxkdjNKSVpHVk1JZFNOS3B2SklrYy1KNmwwVDB4ZlZXejJ2aGFZRUI0VkhiR3Q1dzI0NFE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "5a18fec3360fcaf9",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Korean outlet reports NVIDIA added compliance and security roles to tighten chip tracking; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T22:05:02+00:00",
+   "snippet": "",
+   "source": "\ud30c\uc774\ub0b8\uc15c\ub274\uc2a4",
+   "title": "U.S. Chipmaker NVIDIA Tightens Chip Tracking, Adds Three Compliance and Security Roles",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PMjY0VTFaTlFFUWk0akRMM0ExNDBVU2Q3czBQTkpSa1FEcFl0cnF1aDk5ZkNRNnBFVzR4Q3FoZUJKUERyVkx6ZmVCMW5lNXpmbkFrcjcxZW0?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "ba703cb20358a8ec",
+   "llm": {
+    "category": "business",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent",
+     "fleet-intelligence-oob-collector"
+    ],
+    "summary": "BigGo reports NVIDIA mandates overseas GPU tracking and creates a compliance chief ahead of Huang's Congress appearance."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T21:35:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "Nvidia Mandates Overseas GPU Tracking, Creates Compliance Chief as Huang Heads to Capitol Hill",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96aUNxdEVRVDZxNnljQnp1QngyS0VCbjd5elF5aDdONnJhdDE4VElsYURMZVJpWTRnTTYwRE9oTzN1S1dsMExQWGUzSnQweUNaZjlKcEkwRERTS3ZSS0Y1SkpQNzJ5bVlJWVpCajk4RFZVRFdQUkE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "e5959a38bebd2f36",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA newsroom announces expanded national security and export controls compliance programs; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T21:30:21+00:00",
+   "snippet": "",
+   "source": "NVIDIA Newsroom",
+   "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaUxTdnl2TEVGMFNzU3hTQjg5YXl3X182aGpYUE1lMVg5WUJxZUw5cGdEM1R5ckFjaUJlc3ItaWVsbjN4VWg3UnRTVUZLWnVfaDh2dkF2Z2ZtRFZKQUJhQkR2Z0FBUzlwOFdKX252NXJEVjBjSGF2cTNBcTVXY1lHdFFwTXlZa01xZkE4WTJyMTBwdjNhZHlKWk91U1FDb2paTXdTbmY2SjRZbVpySy1YdzE4dkJjUFdBc0E?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "0e794baa86b033fb",
+   "llm": {
+    "category": "business",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent",
+     "fleet-intelligence-oob-collector"
+    ],
+    "summary": "Report says NVIDIA requires Fleet Intelligence tracking for non-US neoclouds as part of export oversight."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T21:07:48+00:00",
+   "snippet": "",
+   "source": "news.lavx.hu",
+   "title": "Nvidia requires Fleet Intelligence tracking for non-US neoclouds",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHA0cTA3T2gwMktCenBxM1dvTDRRSEZBRVlFSlU5dTFDUjh4ZVczb19jU0RPV21DQmlFb0FVdE8zbzJZMWxMRGZWUHVETlg4TXU1dVRNem1aMUlVYjEtQTNTWkZjcnEzd2VNSVhiNmJldW5hUFVhd2V5dE5hQ2VESGNvd3ZlandGTVNNLU14WkNuUXhpQjNDSw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "b8e6251c0baca284",
+   "llm": {
+    "category": "business",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent",
+     "fleet-intelligence-oob-collector"
+    ],
+    "summary": "PCMag reports NVIDIA makes AI GPU location tracking mandatory for foreign buyers via Fleet Intelligence."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T21:03:00+00:00",
+   "snippet": "",
+   "source": "PCMag Australia",
+   "title": "Nvidia Makes AI GPU Location Tracking Mandatory for Foreign Buyers",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObElaMThlMXB5YXVQcHIyNjN5VFRQQm1BckxlQTNlM0RuZWxudEVQWkJfYV95bHJHR1JUSjg1NWw0ZEFqaERXSGhodDI3OW5ma1FySmJveV9mZS1OTDg4M1A5MnlRZlo0cFdVUmdoUU9vbEtabkd1SWdvS09OTFV3cHVBMklHREU1dUVldDBPYzd6d3FkaDJDYjJLQnV4dw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "0c4bc45323ceb6ec",
+   "llm": {
+    "category": "customer_adoption",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "HPCwire reports NVIDIA partners power Israel's AI infrastructure buildout; no tracked project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-11-30T20:21:49+00:00",
+   "snippet": "",
+   "source": "HPCwire",
+   "title": "NVIDIA and Partners Power Israel\u2019s AI Infrastructure Buildout",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTHVleHYzQk5fZ1J3TmlfQWhaSmJZdnkxZ3lnbFhUcDlyNU1ieFcwODRJc1k1OWhPZzZLMHdsN3V2cUQ3WXNzWUptbzVsZFBOOWdMVTUyU2YtMVJwTGNQa3JOQmh1SnFSTzA4QnpoWmdCUVJOVDJoUzFVaE1rR2JLeGVMUXhVelV3R3NHQUp1bjBhcFdCQkFxX0szU2MyTVBuV09TZTV3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "1f5802fc4d94d91e",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent",
+     "fleet-intelligence-oob-collector"
+    ],
+    "summary": "Rolling Out explains the implications of NVIDIA's new chip tracking system, which relies on Fleet Intelligence."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T19:59:17+00:00",
+   "snippet": "",
+   "source": "Rolling Out",
+   "title": "What Nvidia\u2019s new AI chip tracking system means",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xT3lfTkRlSk1idW5sbThpNlZMSmdsQkI0SmlmaERrbkZ4dGNpcW90c0hIWE13cERDZndfd2FqVjBaZkFLTzN3dUFiVW1vQlB6N3UtbFFvMnlpUDEwejBDZUVYOW1lZnRBcWozSVV5MmlhSDNwdi1pTm94dm8?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "402a0fb086a9d69f",
+   "llm": {
+    "category": "business",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent",
+     "fleet-intelligence-oob-collector"
+    ],
+    "summary": "The Register reports NVIDIA's GPU tracking mandate aimed at curbing Chinese chip smuggling."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T19:58:00+00:00",
+   "snippet": "",
+   "source": "The Register",
+   "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSUtoT0VXTmwxTDBoamFMTEktUlBqNGVRWlRNOFJ2Wkd4bFkxS1dHQ1lJaVZaYVh4bDlMVEVoY0pxbC1RTDlpWUpWampMX19mbVlQVExZcXRZNTFOb0RON2t3T0hESXNzRXJMVjgycHkwUFY0aGpHWEZ4a1hzaWxTX09pM01uUW93T3VmaUNQZ0swc3EwazFINUpqdGtJX0V5S3RLUklGcjA2LU9FNTFIMjNKS3M4UWV5eWtDNXV4d2pUSGJhSDZVVDFMRWNPcFYt?oc=5"
+  },
   {
    "first_seen": "2026-11-30T19:35:44.677339+00:00",
    "id": "e979c1c0639fcc91",
@@ -42,6 +1982,69 @@
    "source": "Pasquale Pillitteri",
    "title": "Nvidia announces GPU location checks for cloud providers outside the US",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHBMcThfdFVQR1Z2cnFobkdrb2pvRW5LaXlUc0cxeXZQel9kd2hGSkdZeEhjTmMtY1BXYVJFal9JVDk3Y3VsT2NBVllaVFB5ekp3aVRZalI2Rjgyd0FIZngzX3BpTFpIQzlKaTQtaHpNN2NscldmUkU0ODlFbGJ1b1pxdHdkS0E?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "fde022f3778e74ae",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "ANI reports NVIDIA tightened AI chip export controls before Huang's Congress testimony; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T19:19:00+00:00",
+   "snippet": "",
+   "source": "ANI News",
+   "title": "NVIDIA tightens AI chip export controls a day before Huang's Congress testimony",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX2NuamU4dmgtQXNUNDMxSFYtaWZGQVpHSnFyYTUtVXpmYlZVeERNWlhxUHhIQ2pBYlI2MWRxaEdhZVYyUk9CLU9wLXFHa3loYkpTRUFIUHRRdWxCOUlXV1pyWTJnZGlLSjdhTjUyWU00RlkyNHgzRl83SzB1bUhMYkYtU3RSLXNXWlE1VjZrZkhtbXhsY05PWXYxUUhWS3dYNEZTcjZ0c2RBYm5VN216QWlkUnhTVXZGZjNlVFlvcTk2OU1yR3JScg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "47d854fa34bb5076",
+   "llm": {
+    "category": "customer_adoption",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Times of Israel reports NVIDIA and partners will deploy over 200,000 AI chips in Israel by 2030; no tracked project named."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-11-30T19:03:00+00:00",
+   "snippet": "",
+   "source": "The Times of Israel",
+   "title": "Nvidia and partners to deploy over 200,000 AI chips at data centers in Israel by 2030",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTjZqaTNXV1ljd2pvLUlBNnFfRXcxdVI4Qm8wQ2xjbERsd0xaUDl0eHNzMjRmaDNyNzhNNmtjMG1KbFAyVkxXdnlMZ1k5RTF1TV9VT1h5QU5mcktmMF8xZXBVVlNXUnBfV0dHSlVpRlZLZHBPNjhIMkxmNXdfVlRXVVFlUHNiWU5iemZZV0ZnZ1dwOUl6Z3BxSHA5eWM0LTdkc0xpMnZQclhSNXR4dnNUbVJtNGpUd9IBuwFBVV95cUxPMFphWDBTZ3hTdTJ2ZHZBUnVzaE55QjFkM1RrazlsbHpSRVUyVFl1RnlYZTdsSzhLWkhLcjNRQWRiZ2wzeGNSMFVEQzFpcVlzN2tONHQ3RUlYdERHTHEtYUI2OHl1azFIZmxDMG9pV0JSVEZWQWt1bnExXzdUcG85UENScWR5UW94RE9iXzJuSF9meWhjUEduT0E0TXA1TGRuVnpFSXl6TVpkX3JJQW4wVkVma1RLRF9hMG40?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "bdc3a1d15f8e2528",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Bloomberg reports NVIDIA enhanced national security and export control compliance; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T19:01:10+00:00",
+   "snippet": "",
+   "source": "Bloomberg.com",
+   "title": "Nvidia Enhances National Security, Export Control Compliance",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcG1iOWh5YVFLZEVqNk0tcGE0MWduTWxma3hXMDFsVVROME5MQ0xYc3c0VVhkNlhLNnUwZlVSMVhtUjYzaHFOMFdlRWtUa2JNdU13UXl5eHBSbmY4ZHBNcDItUE1fdExZRUZFSjFYZnZMZXRXTG90eGY4NEtNVUE2b29RZlAtcmtOTlZnal83WEtOSEd6bDhkdkhaX0k2M1VOZzQxMER6b3dmai0xY3o5Ng?oc=5"
   },
   {
    "first_seen": "2026-11-30T19:35:44.677339+00:00",
@@ -150,6 +2153,30 @@
    "source": "Technobezz",
    "title": "NVIDIA to Require Fleet Intelligence for Non-US Neocloud Providers",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNl9ick5oWmJfWDc1R2hwZC1BRzh2dkl5Y0hheGp0TnhrRVRYdVFMekE2YzhJcUI0RlZRY0Z5MUpCYndVQUR5bW5hNHFMYVQ2YkhuaEluOERteFAtRjhySnA4bV8talZ0MllSbkZJTU5VSjllbmtGQTg3bFhEZW1ZSEVZejFWU3FROUE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "39dc8a7192a9f855",
+   "llm": {
+    "category": "business",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent",
+     "fleet-intelligence-oob-collector"
+    ],
+    "summary": "KarloBag reports NVIDIA mandates Fleet Intelligence for non-US neoclouds and tightens AI chip export oversight."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T17:28:01+00:00",
+   "snippet": "",
+   "source": "KarloBag.eu",
+   "title": "Nvidia mandates Fleet Intelligence for non-U.S. neoclouds and tightens oversight of AI chip exports worldwide",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYW16Y1RpbWpfX3JPRWZVQ1hYcTJ0NDRNRjdxb0l2bU9DX0FMb3VzZF9YQ0cwd01FazNpcTZ5SU1ZcEhpYzZOeXQxbEhNaE52MTBnbDVlb2tIN3VxT19udjlDYlNKaHJRZVFaVGk1dWhCbU1zLXhyT3gxaVJyU1VxdlFyWHNGcnlidng4a1BtOXk1N1liMGJNRmlwcDVmc2Z1SnlTakNhMDdrWS1OazBzUTRUOUtjYllWTEwwSg?oc=5"
   },
   {
    "first_seen": "2026-11-30T19:35:44.677339+00:00",
@@ -386,6 +2413,27 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVBSY0E4bzUwc2k5aWZKWXZuSWVPbVBHUmloaURmSEtDUlp2YXNHZmhyeFNWZmxRN2c5cnRwTWY3VGwyN3MwNUhRTnlDa0FERzU3a3dhd0JGMDZDR043WWxhT3p0dE8wZzdIaEx6M1pPSGphZktWSWlJVUx1MDBqVFBKRF9WaGfSAYwBQVVfeXFMT3cxUDJoQ1pQVUJ3di1QME95SEF0dTRBdjVCZDRnb1VFN2laUmI5ZUI1LWtKQXVJZ2NVT2VFV0pkMnFkNHhNMk1WSEtyWWZBNDdQMktralFsb25LOWloRkZVbVpRUlA4RU1SYUdCZEhmMEJmUm9yaU44RW1jUWZoSlNiUDBLUmVoMFRaOUQ?oc=5"
   },
   {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "bdaf96d4a8a90cf4",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Free Malaysia Today reports NVIDIA tightened export controls ahead of Huang's Congress hearing; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T15:40:00+00:00",
+   "snippet": "",
+   "source": "Free Malaysia Today",
+   "title": "Nvidia tightens export controls ahead of Huang\u2019s Congress grilling",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNckptU0ZZR1pPZDR3UkR2bHE0UV9wS1VQZ1ByUUtMMUlacFJTbEZEQlE5QTYydVl5NDNCby00czN1bUxwRkd1cS1zUXVfb0VOdHNtZ0pTSXhham5KZ1NCNGpUcmtxa0xDX1JNLXQ4eHBhb0pHaXhRTkVmSGdVbWwtTF9yMVBoeUlmd05HbUtEUVRDWHJXM0h4X1kxdEpUNDVKVHZnNEY3dkZ6MnROVWVHdDdIRG5ZN1FhenU2cU1hZTNsUHVtendscQ?oc=5"
+  },
+  {
    "first_seen": "2026-11-30T19:35:44.677339+00:00",
    "id": "65adec4bcaeeb7ec",
    "llm": {
@@ -405,6 +2453,27 @@
    "source": "Howl.Link",
    "title": "Nvidia tightens export controls ahead of Huang\u2019s Congress grilling",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1QbFlGRkQ5UmRmZVF0a1RFMnliMU5zSmZqanY0UFRZWHVlbUpWSnFfY0MydGo3SnB0U1U0?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "1e230243cbe2088f",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Insider Paper reports NVIDIA tightened export controls ahead of Huang's Congress hearing; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T15:36:35+00:00",
+   "snippet": "",
+   "source": "Insider Paper",
+   "title": "Nvidia tightens export controls ahead of Huang\u2019s Congress grilling",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNFg0Q0ZKT2FUVmNGX2FiMzlVMVpxMF9hTlJfb0dTaERWVk1pVmVfTXhvMFBuRncza0dvSTZBN3Jwa2pIUjY5QWM4S2stN2NEbi1WS2tWTHcyeFJxUlRMU3MzVnJ1TmdnSl9ybzlGem4zanJXQ0pOWnpZMEs0eVZuWENGbExPTUhENWZiOVZOSGlFY09vTGc?oc=5"
   },
   {
    "first_seen": "2026-11-30T19:35:44.677339+00:00",
@@ -600,6 +2669,30 @@
    "source": "Wisevoter",
    "title": "NVIDIA Expands Export Compliance and Security Programs",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORmZmNGZ0Zmo3VlFvZDFkQ3RKT196SXRBZVlpWTgtSGV0a3dkTy02b09pNlpfelhrNWlkb0VBWkluRjUxOWEwRTZ6MHctQ1RnTC1XVF95bHlvZ1VjekFacDdtckhDTGJkUHVvZEh5T2Y4VDNSVm5Fam56ZlQzN0ZIal81NjNYOF9BOGJpcjc3SXN0ajg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "af1b01550b0259f5",
+   "llm": {
+    "category": "business",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent",
+     "fleet-intelligence-oob-collector"
+    ],
+    "summary": "PrimeXBT reports NVIDIA requires Fleet Intelligence for non-US neocloud providers to curb chip smuggling."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T15:02:51+00:00",
+   "snippet": "",
+   "source": "PrimeXBT",
+   "title": "Nvidia Requires Fleet Intelligence for Non-US Neocloud Providers to Curb Chip Smuggling",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHQtcHJRMVc1alJaSFJSSmVDUG56bDdDdVc1SFZDQUEzM1ZVRGVZTnJZTkZQcTAzaGVzZ0syd09KWUI4RkEyUlo1WWh6dDR1Y2E0QXROZEVUbjFOZHFrZFJHbFFTeFhSTlA5SkVPQmZQQklTZml5X2E3VXRRRDNzdW4tbThwQThlbkFTN0loNDJGOXh2ek1ubzR5SkItM1V6WnpMVkZDOE5lSzQ?oc=5"
   },
   {
    "first_seen": "2026-11-30T19:35:44.677339+00:00",
@@ -905,6 +2998,27 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xTWFUWEYxcXppYkt1X2FsQkhjekZxT1ZMSjdGMTFXRmN2Ti1wd1lIQktIWi0xWm4tYklmcl9nTUVOQTZNc1lpSlNoblA2dmJXWHpBYkhHM1l4MDdHWEVxY2xIMWpvSm8ybHpSbnBoWE1NSE9mSHZlVDg4SQ?oc=5"
   },
   {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "04c2b61f0c35c992",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Inquirer explains the NVIDIA scandal and China's access to US AI chips; no tracked project named."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-11-30T10:35:00+00:00",
+   "snippet": "",
+   "source": "INQUIRER.net USA",
+   "title": "Nvidia scandal and China\u2019s access to US AI chips: What to know",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUzFCRTdUdVBHRVNpS1cxWEhhVDY1alY0WWV6LWp3XzhZMHAweGJjYnIxMzk5dzZfcmRNRmM1aEkta2xEWGx6dmlGbWFDTE1lcjBNWUJLWENaQkcyVm9SN0dFeHlZUnlncXlvYXhVVnZtS24tOXhHQWxBTmpDSGxCM0dkdTFnX19HclY5U1IwNzFnR1MyUFNB?oc=5"
+  },
+  {
    "first_seen": "2026-11-30T19:35:44.677339+00:00",
    "id": "e470e03b66d79306",
    "llm": {
@@ -968,6 +3082,27 @@
    "source": "explainx.ai",
    "title": "Nvidia Compliance Overhaul: CCO Role and Fleet Intelligence",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT0I4LVRwdl8wYnRSdzZWcnpjLTZMTEpQVlFiV3VLaDhvc0NLeUJhZWpyTklQb0N0V1h2c3lPNTNyZmpQaWNhSGFFeVB0Tks1V0pDenVMT1g0VzRNaFFwTDF6MjFRSXNsdTJYRENYYUdxNHhycDVsbERFUC1WQ1FiektWZURWTldjOGEzN2VVTQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "afc437b571318220",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Latin Times reports Amazon's acquisition of Decart AI technology; no NVIDIA or tracked project named."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-11-28T21:29:16+00:00",
+   "snippet": "",
+   "source": "Latin Times",
+   "title": "Amazon Agrees to Acquire Decart AI Technology in Deal Reportedly Valued at $7.5 Billion",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2Z6MmZxRjlzNk5FM2NQeUtHTGxYZ2wtaks1VnRBM1YybWZkY2h3RGtMTU5WV1U4UVVucmRVeFIwZmsxcW5pVHlCTnVRRFlMa0lCUnhrazd2b251UWFFMHhCU21CdnF3OHpVYUhBWVhkWG8yQWJBQnpRbzF6MTgtVXhGTQ?oc=5"
   },
   {
    "first_seen": "2026-11-28T15:47:09.841595+00:00",
@@ -1695,6 +3830,27 @@
    "source": "Data Centre Magazine",
    "title": "Vertiv ATLAS Lab Tests AI Power and Cooling for NVIDIA",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOelVZcmN6VGs5ZzJEVE5MMWN3clhsSDM1NUNlaTdTVFdBckFTczZzOTVha1FFQXVOWjJzTTVScmVaYTFBZElfZkRhVzhZbkl0N0lmUWhVSl9XOU9SU0hLUFVka016ZWJWVmhDazVHUGNWVTJxNXVHQWJiQ2xtVXZXcmJDNXRoZmZIcnM3QmZHaWRnbFJp?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "a75122b588690a49",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Mezha reports ASUS, Dell and MSI launching RTX Spark PCs for local AI; no tracked project named."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-11-19T08:00:00+00:00",
+   "snippet": "",
+   "source": "Mezha",
+   "title": "ASUS, Dell and MSI Launch Compact NVIDIA RTX Spark PCs for Running AI Locally",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRVpyNFlwOV94NTg3UlNTbVl3ejlBZW1mVXhlek9HRzVtUm15NHFKc09QMDdMSlJNYS1FazFXMWdWcGRXQWRZOFYxRHdtX2thRFpsd2NieU9ZRTQwUVJ2cmxTX29VZUpwb2JOV2RLNUNscWRXcl9pLTUybzBGVEtZU1p30gGHAUFVX3lxTFBxblo1ZzBySUpKUDF0Q251bFV6cFNuaUUzQURyS1l0UDFKb3dWd0oycjBGaEw5a0Y3TU91Ym5hRFFzS1hQWXUySzhjXzFDakZpQzBhdF81eWJoU1BMTENPd1VRTlR6SUxYNVhZSzJQUVluS3NMRlBTZ09pSzFWMlVPUk1yeG5nYw?oc=5"
   },
   {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",
@@ -2932,6 +5088,27 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbzBNRkxwZkgxU0MxRU1hbEpod0sxSk95TFA4WjJETTR1aXhxX0o4djUzN1JaOE1vZS1qSjhkWGxNWXUweGVyZXdIVGxybXl2VnRUZ1E0Y1VOdWVOY0t0UGNZbHFIUm9zOHFKcHdLLWhDZENSVHJ5OTRvOVVsNjU3TkVwNjk2a25MTTRwbDRUUlhTbFlnZkVXSGlUaGNKNWRfNFE?oc=5"
   },
   {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "6886e96914d6df6b",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Report says Commerce Department received a national security warning involving Jensen Huang; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-11T08:00:00+00:00",
+   "snippet": "",
+   "source": "news.lavx.hu",
+   "title": "Commerce Department receives national security warning involving Nvidia CEO Jensen Huang",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkZCZURGcE9ya3BuVHdHc2ZFTWJJZnFXUzZxZ1oxMmZJdUhOekJiWEFoTFZvTWRTS1pMZkRKRm9WalVfcUVwM00tN0JUTnZ3WFBGUE5YVFNtai1xQ01pODRjcWRud0FhcGZnTVJXdWQ3QzhwSHVIWU5Ea1lNSzNwenZ2eEVjbDl1Y3ZROXlJbGx4elI0cmZEcXFPS3hZSC1VcTBlLXJLQUlPTWhXV0xOdlRhekRSQ0tx?oc=5"
+  },
+  {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",
    "id": "a6754cfa860397c6",
    "llm": {
@@ -3461,6 +5638,30 @@
    "source": "explainx.ai",
    "title": "NVIDIA NVKE Explained: Managed GPU Kubernetes, In Preview",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNVFwUmhsVEplVlRIMk0xMG01SmxpQ1NZcHU2bGRRWlFQN2Vfa1R6RHUyZkNocVRBeWdtemxTVEVOMGNMOUg2bjl4Wlpqb2J3UTFDMHFHYWJSV2NPTU93T0FwRlV0MmJLZjIyQmV0eVk5c2VtU1FQYVVsOTJOd0ZDZ0pHb1VrM09MMW5wSHc2Z21fVzBvcU1wbmN5OXRBMGxXWmNtRkNCTXI?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "e400646c1b8eafe1",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent",
+     "fleet-intelligence-oob-collector"
+    ],
+    "summary": "Malaysian Reserve reports NVIDIA expanded chip tracking in Southeast Asia to fight smuggling."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-07T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Malaysian Reserve",
+   "title": "Nvidia boosts chip tracking in Southeast Asia to fight smuggling",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONS1vZ3ZwenZxSW12SzY4RHZXaTV5X0hWdnFNaEM5ZVZaVV9TcktCUDhIckxEbDJnRF84aGMyWFZTOHRJdHBEV3pITUF5WDlEQ09JWVR1SXR1RFdjemd1V1hyRHhZbUNpMVdCNjkteVpsSXRPNTdPdWhRRTQ2eHVPRnFsclFUbFlodzM2NzItMG0tMHMwUy0wRGNsNkZFU1lQc2R3cnZIQUN2Z3JS?oc=5"
   },
   {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",
@@ -4188,6 +6389,49 @@
    "source": "explainx.ai",
    "title": "NVIDIA Attribution: Find Why GPU Jobs Fail (Open Source)",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa2dUX2RUWm9RWE1CcVdzMWxKNHBvVEpWN1RPa1hOVWVmaHNrTEZJRElzMnA3aG9RdGRsa3JIQng0dzE4dWNMTmk1cVJmZHNqaWpUOWZPTzhsQkp1OFdYZGxUWHpVVlJneFpqWmtYYV9CV1RabGtONWdJNzVkQV9vclEwYlhEN3NGWDBzSWNXSHNXSjFCM3BPOVdTdksxR1lST3Q3dkVFdEJ5aHkzbWxfWnVud3N3cHp2dU16RWRJSHhhamc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "27ba4e24281aea15",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Press release says Dynalene PG-25 qualifies as an NVIDIA DSX Ready coolant solution."
+   },
+   "origin": "google:\"DSX AI Factory\"",
+   "origins": [
+    "google:\"DSX AI Factory\"",
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-11-03T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Clarion-Ledger",
+   "title": "Dynalene PG-25 Qualifies as an NVIDIA DSX Ready Coolant Solution",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQellreVZ5UTR2OVdpRm1BN0RqY0RlMFZmQlc0Tk1uekZrd1AxanUySG1pZHRrYXpFLUthTGhGWVhIbUp2UFFMU0hXNUxjOVJxNkwwTjNRY1VZQ09rYTdsYXhPX3J1MExwM0lnZnBUVm9EckoydENya2djQUNqU1FTLXlPYzdPNUtzc3dZVDJKd1I5OWZjZzdDMTFfMGd6R3QwRU9hUHUzampkQkNOU2ZQUF9Ld1JVZFR0Y3JUaURQaw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-02T03:03:18.468165+00:00",
+   "id": "d8c635bd13fddffa",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "E2E Networks launches Blaze pay-per-token inference for India's Sovereign AI Factory; no tracked project named."
+   },
+   "origin": "google:\"Infra Controller\" NVIDIA",
+   "origins": [
+    "google:\"Infra Controller\" NVIDIA"
+   ],
+   "published": "2026-11-03T08:00:00+00:00",
+   "snippet": "",
+   "source": "Electronics Media",
+   "title": "E2E Networks launches Blaze, bringing pay-per-token AI inference to India\u2019s Sovereign AI Factory",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUzhPVTFDcTAzQm9sZnlGOFc2UktGWnVTWmNIVmFJUXpaZUliX0lELW9QWlJ6NEF4M3BaM2ItZkY0WlpRYlIwZklJRmtzMnZkQWNtX0s4VDFmZlhpWURwQWZJUU95cUlBVU1xMTBtZHU0U0t0cXd4YjYteTdDbXZCTHhvRQ?oc=5"
   },
   {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",

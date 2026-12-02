@@ -225,6 +225,11 @@
    "name": "AndreiAvram99",
    "type": "User"
   },
+  "Andrew513": {
+   "blog": "github.com/Andrew513/",
+   "name": "leilei",
+   "type": "User"
+  },
   "Angie-ch": {
    "blog": "",
    "name": "Angie-ch",
@@ -284,6 +289,11 @@
    "blog": "",
    "name": "_artemy",
    "type": "User"
+  },
+  "Ascend": {
+   "blog": "ascend.huawei.com",
+   "name": "Huawei Ascend",
+   "type": "Organization"
   },
   "Asher-Wang": {
    "blog": "",
@@ -640,6 +650,11 @@
    "name": "Eric Mao",
    "type": "User"
   },
+  "DonDrews": {
+   "blog": "https://dondrews.github.io/",
+   "name": "DonDrews",
+   "type": "User"
+  },
   "DonaldKundert": {
    "blog": "",
    "name": "DonaldKundert",
@@ -760,6 +775,11 @@
    "name": "Fernandogsf",
    "type": "User"
   },
+  "Finpause": {
+   "blog": "",
+   "name": "Finpause",
+   "type": "Organization"
+  },
   "FluidInference": {
    "blog": "https://fluidinference.com",
    "name": "Fluid Inference",
@@ -778,6 +798,11 @@
   "France-Travail": {
    "blog": "https://francetravail.io/",
    "name": "France Travail (ex P\u00f4le emploi)",
+   "type": "Organization"
+  },
+  "Frontier-ML-Folks": {
+   "blog": "",
+   "name": "Frontier ML Folks",
    "type": "Organization"
   },
   "Fufito": {
@@ -823,6 +848,11 @@
   "GoogleCloudPlatform": {
    "blog": "https://cloud.google.com",
    "name": "Google Cloud Platform",
+   "type": "Organization"
+  },
+  "GoogleContainerTools": {
+   "blog": "",
+   "name": "GoogleContainerTools",
    "type": "Organization"
   },
   "GoreStarry": {
@@ -1105,6 +1135,11 @@
    "name": "Krish112000",
    "type": "User"
   },
+  "Krozark": {
+   "blog": "http://codemariner.fr",
+   "name": "Maxime Barbier",
+   "type": "User"
+  },
   "Kstan005": {
    "blog": "",
    "name": "Kstan005",
@@ -1173,6 +1208,11 @@
   "MBHuman": {
    "blog": "zenka712@mail.ru",
    "name": "Evgeny",
+   "type": "User"
+  },
+  "MITHRADEVI-K": {
+   "blog": "https://v0-portfolio-design-one-rose.vercel.app/",
+   "name": "Mithradevi K",
    "type": "User"
   },
   "ML-AMD": {
@@ -1440,6 +1480,11 @@
    "name": "Nebulon smartHub",
    "type": "Organization"
   },
+  "Neharor": {
+   "blog": "",
+   "name": "Neharor",
+   "type": "User"
+  },
   "Neilblaze": {
    "blog": "neilblaze.live",
    "name": "Pratyay Banerjee",
@@ -1635,6 +1680,11 @@
    "name": "Reeve Wu",
    "type": "User"
   },
+  "Rishabh0896": {
+   "blog": "",
+   "name": "Rishabh Gupta",
+   "type": "User"
+  },
   "Rohan-Keshavan": {
    "blog": "",
    "name": "Rohan-Keshavan",
@@ -1644,6 +1694,11 @@
    "blog": "",
    "name": "Rose4948",
    "type": "User"
+  },
+  "RusticiSoftware": {
+   "blog": "https://rusticisoftware.com",
+   "name": "Rustici Software",
+   "type": "Organization"
   },
   "SASEUCM": {
    "blog": "",
@@ -2175,6 +2230,11 @@
    "name": "Toufik Boubehziz",
    "type": "User"
   },
+  "Zrn-code": {
+   "blog": "https://zrn-code.github.io",
+   "name": "Zrn Ye",
+   "type": "User"
+  },
   "a-sidorova": {
    "blog": "",
    "name": "Alexandra Sidorova",
@@ -2505,6 +2565,11 @@
    "name": "anastasiia1984",
    "type": "User"
   },
+  "andrelpisoni": {
+   "blog": "",
+   "name": "Andr\u00e9 Luis Pisoni",
+   "type": "User"
+  },
   "andrewsiah": {
    "blog": "https://andrewsiah.com/",
    "name": "Andrew Siah",
@@ -2708,6 +2773,11 @@
   "axiomhq": {
    "blog": "https://axiom.co",
    "name": "Axiom, Inc.",
+   "type": "Organization"
+  },
+  "axonops": {
+   "blog": "https://axonops.com",
+   "name": "AxonOps",
    "type": "Organization"
   },
   "ayan1666668-ops": {
@@ -3100,6 +3170,11 @@
    "name": "Cloud Foundry",
    "type": "Organization"
   },
+  "cloudnativelyhq": {
+   "blog": "https://www.cloudnatively.com",
+   "name": "CloudNatively",
+   "type": "Organization"
+  },
   "cloudomate": {
    "blog": "",
    "name": "yashwant singh",
@@ -3260,6 +3335,11 @@
    "name": "Daniel Hipke",
    "type": "User"
   },
+  "danmarsden": {
+   "blog": "http://danmarsden.com",
+   "name": "Dan Marsden",
+   "type": "User"
+  },
   "data-dot-all": {
    "blog": "",
    "name": "data-dot-all",
@@ -3303,6 +3383,11 @@
   "dawuweijun": {
    "blog": "",
    "name": "David",
+   "type": "User"
+  },
+  "ddebroy": {
+   "blog": "",
+   "name": "Deep Debroy",
    "type": "User"
   },
   "decision-council": {
@@ -3425,6 +3510,11 @@
    "name": "dongikpark",
    "type": "User"
   },
+  "doobidoo": {
+   "blog": "jivs.com",
+   "name": "Henry Krupp",
+   "type": "User"
+  },
   "doubletapp": {
    "blog": "https://doubletapp.ai",
    "name": "Doubletapp",
@@ -3463,6 +3553,11 @@
   "drdileepunni": {
    "blog": "https://scholar.google.com/citations?user=q-XWfu8AAAAJ&hl=en",
    "name": "Dileep C Unnikrishnan",
+   "type": "User"
+  },
+  "droath": {
+   "blog": "https://www.atendesigngroup.com/",
+   "name": "Travis Tomka",
    "type": "User"
   },
   "drpreetyrai": {
@@ -3533,6 +3628,11 @@
   "eewnah1": {
    "blog": "",
    "name": "eewnah1",
+   "type": "User"
+  },
+  "eldondevat": {
+   "blog": "",
+   "name": "eldondevat",
    "type": "User"
   },
   "elefthei": {
@@ -3694,6 +3794,11 @@
    "blog": "https://felladrin.com",
    "name": "Victor Nogueira",
    "type": "User"
+  },
+  "fermyon": {
+   "blog": "https://fermyon.com",
+   "name": "Fermyon",
+   "type": "Organization"
   },
   "fernandinhomartins40": {
    "blog": "",
@@ -4130,6 +4235,11 @@
    "name": "Hiero Ledger",
    "type": "Organization"
   },
+  "himanshu-ckh": {
+   "blog": "http://himanshu-choudhary.com",
+   "name": "HIMANSHU CHOUDHRY",
+   "type": "User"
+  },
   "hiteshhasija-lab": {
    "blog": "",
    "name": "hiteshhasija-lab",
@@ -4184,6 +4294,11 @@
    "blog": "https://huggingface.co/",
    "name": "Hugging Face",
    "type": "Organization"
+  },
+  "hugleMr": {
+   "blog": "",
+   "name": "Black3rry",
+   "type": "User"
   },
   "humzamahmuddev-sketch": {
    "blog": "",
@@ -4375,6 +4490,11 @@
    "name": "itzmerichardjoy",
    "type": "User"
   },
+  "itznrd": {
+   "blog": "",
+   "name": "Nataraj",
+   "type": "User"
+  },
   "iumyx2612": {
    "blog": "",
    "name": "iumyx2612",
@@ -4413,6 +4533,11 @@
   "japaneseuyeh": {
    "blog": "",
    "name": "japaneseuyeh",
+   "type": "User"
+  },
+  "jaswanthpalakuru": {
+   "blog": "",
+   "name": "wThread",
    "type": "User"
   },
   "jatindalvi": {
@@ -4720,6 +4845,11 @@
    "name": "koordinator-sh",
    "type": "Organization"
   },
+  "kostola": {
+   "blog": "",
+   "name": "Alessandro Costa",
+   "type": "User"
+  },
   "krb5": {
    "blog": "",
    "name": "krb5",
@@ -4739,6 +4869,11 @@
    "blog": "",
    "name": "ksqbxm",
    "type": "User"
+  },
+  "kubeflow": {
+   "blog": "https://kubeflow.org",
+   "name": "Kubeflow",
+   "type": "Organization"
   },
   "kubeorbit": {
    "blog": "",
@@ -4763,6 +4898,11 @@
   "kubernetes-sigs": {
    "blog": "",
    "name": "Kubernetes SIGs",
+   "type": "Organization"
+  },
+  "kubesimplify": {
+   "blog": "http://kubesimplify.com/",
+   "name": "kubesimplify",
    "type": "Organization"
   },
   "kubevirt": {
@@ -4818,6 +4958,11 @@
   "langchain-ai": {
    "blog": "https://www.langchain.com",
    "name": "LangChain",
+   "type": "Organization"
+  },
+  "langgenius": {
+   "blog": "https://dify.ai",
+   "name": "LangGenius",
    "type": "Organization"
   },
   "latenttrail": {
@@ -5270,6 +5415,11 @@
    "name": "Mike Waites",
    "type": "User"
   },
+  "ministackorg": {
+   "blog": "https://ministack.org",
+   "name": "Ministack.org",
+   "type": "Organization"
+  },
   "mitjanikolaus": {
    "blog": "",
    "name": "mitja",
@@ -5378,6 +5528,11 @@
   "msulabs": {
    "blog": "msulabs.substack.com",
    "name": "Msulabs",
+   "type": "Organization"
+  },
+  "mtk-zephyr": {
+   "blog": "",
+   "name": "mtk-zephyr",
    "type": "Organization"
   },
   "mtreviso": {
@@ -5555,6 +5710,11 @@
    "name": "Novita AI",
    "type": "Organization"
   },
+  "nrfconnect": {
+   "blog": "https://developer.nordicsemi.com/nRF_Connect_SDK/doc/latest/nrf/index.html",
+   "name": "nRF Connect by Nordic Semiconductor",
+   "type": "Organization"
+  },
   "nttan251290": {
    "blog": "",
    "name": "nttan251290",
@@ -5568,6 +5728,11 @@
   "nukoe-labs": {
    "blog": "https://nukoe.com",
    "name": "Nukoe Labs",
+   "type": "Organization"
+  },
+  "numpy": {
+   "blog": "http://www.numpy.org/",
+   "name": "NumPy",
    "type": "Organization"
   },
   "nutanix": {
@@ -5780,6 +5945,11 @@
    "name": "openwitty",
    "type": "Organization"
   },
+  "operator-framework": {
+   "blog": "https://operatorframework.io/",
+   "name": "Operator Framework",
+   "type": "Organization"
+  },
   "oracle-cne": {
    "blog": "",
    "name": "Oracle Cloud Native Environment",
@@ -5834,6 +6004,11 @@
    "blog": "https://ovn-kubernetes.io/",
    "name": "OVN-Kubernetes",
    "type": "Organization"
+  },
+  "owenanderson12": {
+   "blog": "owenanderson.info",
+   "name": "Owen Anderson",
+   "type": "User"
   },
   "p0letaev": {
    "blog": "",
@@ -6320,6 +6495,11 @@
    "name": "Rama Shah",
    "type": "User"
   },
+  "rtxitson": {
+   "blog": "",
+   "name": "rtxitson",
+   "type": "User"
+  },
   "rubiogarcia465179": {
    "blog": "",
    "name": "rubiogarcia465179",
@@ -6620,6 +6800,11 @@
    "name": "Shivang Saxena",
    "type": "User"
   },
+  "shivaprasadmb": {
+   "blog": "",
+   "name": "Shivaprasad M B",
+   "type": "User"
+  },
   "shy0526": {
    "blog": "",
    "name": "shy0526",
@@ -6770,6 +6955,11 @@
    "name": "ssrq1992",
    "type": "User"
   },
+  "stackrox": {
+   "blog": "https://stackrox.io",
+   "name": "StackRox",
+   "type": "Organization"
+  },
   "statsmodels": {
    "blog": "http://statsmodels.sourceforge.net/",
    "name": "statsmodels",
@@ -6833,6 +7023,16 @@
   "supercontainers": {
    "blog": "supercontainers.org",
    "name": "Supercontainers",
+   "type": "Organization"
+  },
+  "supernovel": {
+   "blog": "",
+   "name": "supernovel",
+   "type": "User"
+  },
+  "suraj-testing2": {
+   "blog": "",
+   "name": "suraj-testing2",
    "type": "Organization"
   },
   "suranchoi": {
@@ -6950,6 +7150,11 @@
    "name": "teaminvestments225-jpg",
    "type": "User"
   },
+  "temporalio": {
+   "blog": "https://temporal.io",
+   "name": "temporal.io",
+   "type": "Organization"
+  },
   "tensorflow": {
    "blog": "http://www.tensorflow.org",
    "name": "tensorflow",
@@ -6968,6 +7173,11 @@
   "terraform-provider-openstack": {
    "blog": "",
    "name": "terraform-provider-openstack",
+   "type": "Organization"
+  },
+  "testcontainers": {
+   "blog": "https://testcontainers.com",
+   "name": "Testcontainers",
    "type": "Organization"
   },
   "thanhdatio": {
@@ -7115,6 +7325,11 @@
    "name": "Triton Inference Server",
    "type": "Organization"
   },
+  "triton-robosub": {
+   "blog": "http://robosub.ucsd.edu/",
+   "name": "Triton Robosub",
+   "type": "Organization"
+  },
   "troytop": {
    "blog": "",
    "name": "Troy Topnik",
@@ -7254,6 +7469,11 @@
    "blog": "",
    "name": "vbui31",
    "type": "User"
+  },
+  "verda-cloud": {
+   "blog": "",
+   "name": "Verda Cloud",
+   "type": "Organization"
   },
   "verl-project": {
    "blog": "",
@@ -7748,13 +7968,14 @@
    "v": 2
   },
   "2ez4bz": {
-   "checked_at": "2026-11-27T03:54:41.535906+00:00",
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
    "confidence": "medium",
-   "domain": "inhere.im",
-   "evidence": "29 commits to Inhere AI repos",
-   "internal": false,
+   "domain": "",
+   "evidence": "135 commits to NVIDIA-owned repos across 3 repos, sustained activity",
+   "internal": true,
    "method": "claude",
-   "org": "Inhere AI"
+   "org": "",
+   "v": 2
   },
   "3154167423g-dev": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -7816,6 +8037,16 @@
    "internal": false,
    "method": "claude",
    "org": "Northeastern University",
+   "v": 2
+  },
+  "AdheipSingh": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "medium",
+   "domain": "cloudnatively.com",
+   "evidence": "94 commits to cloudnativelyhq repos (CloudNatively)",
+   "internal": false,
+   "method": "claude",
+   "org": "CloudNatively",
    "v": 2
   },
   "Adityaakr": {
@@ -7934,6 +8165,16 @@
    "org": "",
    "v": 2
   },
+  "Ankit152": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "redhat.com",
+   "evidence": "explicit profile company @RedHatOfficial and bio says SRE at Red Hat",
+   "internal": false,
+   "method": "claude",
+   "org": "Red Hat",
+   "v": 2
+  },
   "Anshtyagi1729": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -8034,6 +8275,16 @@
    "v": 2,
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
+  },
+  "Beehtrix": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no employer signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
   },
   "BenMeehan": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -8173,6 +8424,16 @@
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
    "domain": "",
+   "evidence": "nvidia.com commit email domain",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "CodyMorrisNvidia": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "nvidia.com",
    "evidence": "nvidia.com commit email domain",
    "internal": true,
    "method": "claude",
@@ -8368,6 +8629,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "EshwarNK": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "cisco.com",
+   "evidence": "explicit profile company Cisco",
+   "internal": false,
+   "method": "claude",
+   "org": "Cisco",
    "v": 2
   },
   "EskilXu": {
@@ -8984,6 +9255,16 @@
    "org": "",
    "v": 2
   },
+  "Nahuel990": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "medium",
+   "domain": "ministack.org",
+   "evidence": "53 commits to ministackorg repos (Ministack.org)",
+   "internal": false,
+   "method": "claude",
+   "org": "Ministack.org",
+   "v": 2
+  },
   "NamsyJay": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -8992,6 +9273,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "Not-Ethan": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "medium",
+   "domain": "",
+   "evidence": "9 commits to Finpause repos (Finpause)",
+   "internal": false,
+   "method": "claude",
+   "org": "Finpause",
    "v": 2
   },
   "OlegKofman": {
@@ -9072,6 +9363,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "Qubitium": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "modelcloud.ai",
+   "evidence": "explicit profile company ModelCloud.ai and modelcloud.ai commit email domain",
+   "internal": false,
+   "method": "claude",
+   "org": "ModelCloud",
    "v": 2
   },
   "Quentinchampenois": {
@@ -9834,6 +10135,16 @@
    "org": "University of Washington",
    "v": 2
   },
+  "ali-khokhar-nvidia": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "nvidia.com",
+   "evidence": "nvidia.com commit email; 14 NVIDIA org commits",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "aliceco01": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -9934,13 +10245,14 @@
    "v": 2
   },
   "andrewpaprotsky": {
-   "checked_at": "2026-11-27T03:54:41.535906+00:00",
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
    "confidence": "medium",
    "domain": "redhat.com",
-   "evidence": "7 commits to red-hat-data-services repos",
+   "evidence": "7 commits to red-hat-data-services repos (Red Hat)",
    "internal": false,
    "method": "claude",
-   "org": "Red Hat"
+   "org": "Red Hat",
+   "v": 2
   },
   "andrewwhitecdw": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -10860,6 +11172,16 @@
    "org": "Tessian",
    "v": 2
   },
+  "chiamingt": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only a handful of commits to one NVIDIA repo, not employment",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "chienfuchen32": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -10897,6 +11219,16 @@
    "confidence": "high",
    "domain": "",
    "evidence": "run.ai commit email domain (NVIDIA-owned)",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "clary-ttn": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "nvidia.com",
+   "evidence": "nvidia.com commit email; 8 NVIDIA org commits",
    "internal": true,
    "method": "claude",
    "org": "",
@@ -11104,6 +11436,16 @@
    "internal": true,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "devanshi-code18": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "meta.com",
+   "evidence": "bio says inference systems at Meta and meta.com commit email domain",
+   "internal": false,
+   "method": "claude",
+   "org": "Meta",
    "v": 2
   },
   "devivasudevan": {
@@ -11401,6 +11743,16 @@
    "internal": false,
    "method": "claude",
    "org": "Red Hat",
+   "v": 2
+  },
+  "egeboy35": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "commits spread across Nordic, AMD, pytorch and other vendors with no clear employer",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "eladb": {
@@ -12292,6 +12644,16 @@
    "org": "",
    "v": 2
   },
+  "jagger-shergill-ntx": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no employer signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "jalajthanakinvidia": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -12635,6 +12997,26 @@
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
   },
+  "joseph-shifflett": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "medium",
+   "domain": "",
+   "evidence": "4 commits to verda-cloud repos (Verda Cloud)",
+   "internal": false,
+   "method": "claude",
+   "org": "Verda Cloud",
+   "v": 2
+  },
+  "josephsunyuding": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "bytedance.com",
+   "evidence": "explicit profile company ByteDance",
+   "internal": false,
+   "method": "claude",
+   "org": "ByteDance",
+   "v": 2
+  },
   "jstar0": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -12895,6 +13277,16 @@
    "confidence": "high",
    "domain": "",
    "evidence": "Profile company @NVIDIA and nvidia.com commit domain",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "knstntnnv": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "nvidia.com",
+   "evidence": "nvidia.com commit email; 3 NVIDIA org commits",
    "internal": true,
    "method": "claude",
    "org": "",
@@ -13388,6 +13780,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "mattlandis": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "getcruise.com",
+   "evidence": "explicit profile company @cruise-automation and getcruise.com commit email domain",
+   "internal": false,
+   "method": "claude",
+   "org": "Cruise",
    "v": 2
   },
   "matty-rose": {
@@ -14025,6 +14427,16 @@
    "org": "",
    "v": 2
   },
+  "nv-eesperanza": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "low",
+   "domain": "",
+   "evidence": "nv- login prefix only",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "nv-kmcgill53": {
    "checked_at": "2026-11-27T03:54:41.535906+00:00",
    "confidence": "medium",
@@ -14258,6 +14670,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "no employer signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "perkz": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "personal domain email only",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -14891,6 +15313,16 @@
    "org": "Clarifai",
    "v": 2
   },
+  "saiyam1814": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "civo.com",
+   "evidence": "civo.com commit email; profile company is his own Kubesimplify org",
+   "internal": false,
+   "method": "claude",
+   "org": "Civo",
+   "v": 2
+  },
   "saketh-bandi": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "medium",
@@ -14941,6 +15373,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "sandoichi": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "medium",
+   "domain": "axonops.com",
+   "evidence": "70 commits to AxonOps repos (cass-operator); datastax.com email is ambiguous",
+   "internal": false,
+   "method": "claude",
+   "org": "AxonOps",
    "v": 2
   },
   "sanjay920": {
@@ -15096,14 +15538,14 @@
    "v": 2
   },
   "shashansingh-sw-gpu": {
-   "checked_at": "2026-11-27T03:54:41.535906+00:00",
-   "confidence": "unknown",
-   "domain": "",
-   "evidence": "no signals",
-   "internal": false,
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "nvidia.com",
+   "evidence": "nvidia.com commit email; 4 NVIDIA org commits",
+   "internal": true,
    "method": "claude",
    "org": "",
-   "web_checked_at": "2026-11-27T04:41:09.187566+00:00"
+   "v": 2
   },
   "shaunakgalvankar": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -15113,6 +15555,16 @@
    "internal": false,
    "method": "claude",
    "org": "Santa Clara University",
+   "v": 2
+  },
+  "shbhmbnsl1": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "nvidia.com",
+   "evidence": "explicit profile company NVIDIA",
+   "internal": true,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "sheatrevor": {
@@ -15136,6 +15588,16 @@
    "v": 2,
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
+  },
+  "shepherd-cheung": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "medium",
+   "domain": "huawei.com",
+   "evidence": "100 commits to Ascend repos (Huawei Ascend)",
+   "internal": false,
+   "method": "claude",
+   "org": "Huawei",
+   "v": 2
   },
   "sheywood-code": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -15347,6 +15809,16 @@
    "domain": "",
    "evidence": "nvidia.com commit domain",
    "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "softmaxxer101": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no employer signals",
+   "internal": false,
    "method": "claude",
    "org": "",
    "v": 2
@@ -15716,6 +16188,16 @@
    "internal": false,
    "method": "claude",
    "org": "National Taiwan University",
+   "v": 2
+  },
+  "tedwards": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "nvidia.com",
+   "evidence": "nvidia.com commit email; 1 NVIDIA org commit, 4 Rustici commits",
+   "internal": true,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "tedzhouhk": {
@@ -16238,6 +16720,16 @@
    "org": "",
    "v": 2
   },
+  "xinnywinne": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "medium",
+   "domain": "google.com",
+   "evidence": "23 commits to GoogleContainerTools repos (Google)",
+   "internal": false,
+   "method": "claude",
+   "org": "Google",
+   "v": 2
+  },
   "xman1979": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -16297,6 +16789,16 @@
    "org": "",
    "v": 2
   },
+  "ybogucharov": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile, email, or org signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "ydaiming": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -16346,6 +16848,16 @@
    "method": "claude",
    "org": "Northwestern University"
   },
+  "yindia": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "high",
+   "domain": "woven.toyota",
+   "evidence": "explicit profile company @woven-by-toyota",
+   "internal": false,
+   "method": "claude",
+   "org": "Woven by Toyota",
+   "v": 2
+  },
   "yinggeh": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "medium",
@@ -16381,6 +16893,16 @@
    "domain": "",
    "evidence": "nvidia.com commit email domain",
    "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "yongxiangb": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no employer signals",
+   "internal": false,
    "method": "claude",
    "org": "",
    "v": 2
@@ -16441,6 +16963,16 @@
    "domain": "",
    "evidence": "nvidia.com commit email domain",
    "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "yuro-py": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no employer signals",
+   "internal": false,
    "method": "claude",
    "org": "",
    "v": 2
@@ -16530,6 +17062,16 @@
    "v": 2,
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
+  },
+  "zlg-codes": {
+   "checked_at": "2026-12-02T02:50:36.759097+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only community project commits (vLLM)",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
   },
   "zmadell523": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
