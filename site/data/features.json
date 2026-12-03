@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:07:12.380941+00:00",
+ "generated_at": "2026-12-03T07:55:21.488881+00:00",
  "repos": {
   "ai-dynamo/dynamo": {
    "classified_at": "2026-11-27T03:31:45.237315+00:00",
@@ -14585,6 +14585,723 @@
    "model": "claude-haiku-5-5",
    "name": "remediation-orchestrator",
    "summary": "The project is moving from scripted repairs toward fact-triggered, spec-driven remediation tied to NVSentinel and Health Validation signals. The largest in-flight work is the screentest pipeline registry, the shared orchestration framework, and health-signal intake, while onboarding and deployment improvements ship alongside them."
+  },
+  "dsx-ai-factory/run-ai": {
+   "classified_at": "2026-12-03T07:55:21.488881+00:00",
+   "features": [
+    {
+     "id": "node-pool-scheduling-capabilities",
+     "last_activity": "2026-12-03",
+     "milestone": "3.1",
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 6491,
+       "state": "open",
+       "title": "feat(e2e): cover per-node-pool scheduling capabilities"
+      },
+      {
+       "kind": "pr",
+       "number": 6387,
+       "state": "open",
+       "title": "Fix node pool wizard tooltips, reset, and load errors"
+      },
+      {
+       "kind": "pr",
+       "number": 6621,
+       "state": "merged",
+       "title": "Align the node pool wizard's step navigation with the department form"
+      },
+      {
+       "kind": "pr",
+       "number": 6001,
+       "state": "open",
+       "title": "Add node pools UI wizard regression tests"
+      },
+      {
+       "kind": "issue",
+       "number": 6499,
+       "state": "open",
+       "title": "Track bugs found in per-node-pool scheduling capabilities e2e tests"
+      },
+      {
+       "kind": "issue",
+       "number": 6505,
+       "state": "open",
+       "title": "[v3.1][per-node-pool scheduling capabilities] Finite CPU and memory limits are saved when CPU quota is disabled"
+      },
+      {
+       "kind": "issue",
+       "number": 4271,
+       "state": "open",
+       "title": "[feature] Node pool flow: migrate scheduling capabilities and turn them on"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-04",
+     "status": "in_progress",
+     "summary": "Lets each node pool enable quota, limits, and weighted scheduling independently, with a guided wizard and API coverage for administrators.",
+     "theme": "Scheduling",
+     "title": "Per-node-pool quota, limits, and weights"
+    },
+    {
+     "id": "org-unit-forms-v3",
+     "last_activity": "2026-12-03",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 6232,
+       "state": "merged",
+       "title": "Add GPU allocation to the V3 department form"
+      },
+      {
+       "kind": "pr",
+       "number": 6519,
+       "state": "open",
+       "title": "Add the Projects step to the V3 department form"
+      },
+      {
+       "kind": "pr",
+       "number": 6520,
+       "state": "open",
+       "title": "Add the CPU allocation step to the V3 department form"
+      },
+      {
+       "kind": "pr",
+       "number": 6386,
+       "state": "merged",
+       "title": "Count scheduler weights in node pool resource sums and sum them by rank"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-30",
+     "status": "in_progress",
+     "summary": "Replaces the department form with steps for GPU, CPU, and project allocation so admins set quotas per node pool in one flow.",
+     "theme": "Resource management",
+     "title": "V3 department form with GPU, CPU, and project allocation"
+    },
+    {
+     "id": "loadaware-routing",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 6240,
+       "state": "open",
+       "title": "feat(inference): loadAwareRouting API for load-aware routing (profiles, weights, model server)"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-30",
+     "status": "in_progress",
+     "summary": "Adds a public routing block that balances inference requests by load and model server state, so serving capacity is used more evenly.",
+     "theme": "Inference",
+     "title": "Load-aware routing for distributed inference"
+    },
+    {
+     "id": "protected-inference-auth",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 6514,
+       "state": "open",
+       "title": "fix(networking): support a protected DistributedInference without external access"
+      },
+      {
+       "kind": "pr",
+       "number": 6230,
+       "state": "open",
+       "title": "fix(anyworkload-controller): schedule the auth proxy of a protected DistributedInference (own PodGroup)"
+      },
+      {
+       "kind": "pr",
+       "number": 6513,
+       "state": "open",
+       "title": "fix(composer): use the standalone auth proxy for DistributedInference only on clusters that support it"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-30",
+     "status": "in_progress",
+     "summary": "Puts a standalone auth proxy in front of protected inference services and schedules it correctly for LeaderWorkerSet workloads.",
+     "theme": "Inference",
+     "title": "Authenticated access to distributed inference endpoints"
+    },
+    {
+     "id": "inference-memory-estimate",
+     "last_activity": "2026-12-02",
+     "milestone": "3.1",
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 6512,
+       "state": "open",
+       "title": "Calculate per-GPU inference memory from Hugging Face model metadata"
+      },
+      {
+       "kind": "issue",
+       "number": 5438,
+       "state": "open",
+       "title": "[feature] GPU recommendations for the selected model in the compute resources drawer (UI)"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-17",
+     "status": "in_progress",
+     "summary": "Estimates minimum memory per device for tensor-parallel sizes before a cluster is chosen, so users pick viable GPU configurations.",
+     "theme": "Inference",
+     "title": "Estimate per-GPU memory from Hugging Face model metadata"
+    },
+    {
+     "id": "gpu-model-selection",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 5754,
+       "state": "merged",
+       "title": "Support GPU model selection in the workload API"
+      },
+      {
+       "kind": "pr",
+       "number": 5764,
+       "state": "merged",
+       "title": "Support GPU model and accelerator selection in the CLI"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-23",
+     "status": "shipped",
+     "summary": "Lets users request a specific GPU model in the workload API and CLI, with shell completion for models reported by nodes.",
+     "theme": "Scheduling",
+     "title": "Select GPU model for workloads in API and CLI"
+    },
+    {
+     "id": "workflow-lifecycle",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 6372,
+       "state": "merged",
+       "title": "Workflows submission storage"
+      },
+      {
+       "kind": "pr",
+       "number": 6182,
+       "state": "merged",
+       "title": "workflows-submission-composer"
+      },
+      {
+       "kind": "pr",
+       "number": 6510,
+       "state": "merged",
+       "title": "Workflows get del by"
+      },
+      {
+       "kind": "issue",
+       "number": 6511,
+       "state": "open",
+       "title": "[feature] Get and delete workflows by ID"
+      },
+      {
+       "kind": "issue",
+       "number": 6517,
+       "state": "open",
+       "title": "[feature] Basic and calculated status of workflows"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-29",
+     "status": "in_progress",
+     "summary": "Adds workflow submission with stored task submissions and details, with retrieval and deletion by ID still in progress.",
+     "theme": "Workloads",
+     "title": "Workflow submission, storage, and status"
+    },
+    {
+     "id": "inference-token-usage",
+     "last_activity": "2026-12-02",
+     "milestone": "3.1",
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 5896,
+       "state": "merged",
+       "title": "feat: vLLM token usage totals per inference workload"
+      },
+      {
+       "kind": "issue",
+       "number": 3756,
+       "state": "open",
+       "title": "[feature] Display input and output token counts for inference models"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-29",
+     "status": "shipped",
+     "summary": "Exposes input and output token totals per inference workload through the metrics API, so teams can attribute usage for chargeback.",
+     "theme": "Observability",
+     "title": "Input and output token totals per inference workload"
+    },
+    {
+     "id": "inference-failure-status",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 6234,
+       "state": "merged",
+       "title": "Show Knative revision container failures in inference status"
+      },
+      {
+       "kind": "pr",
+       "number": 6238,
+       "state": "merged",
+       "title": "[3.0] Show Knative revision container failures in inference status"
+      },
+      {
+       "kind": "pr",
+       "number": 5321,
+       "state": "open",
+       "title": "fix(workload-common): report crash-looping containers in inference status"
+      }
+     ],
+     "size": "S",
+     "started": "2026-11-16",
+     "status": "shipped",
+     "summary": "Reports the real container exit reason instead of a generic readiness timeout, so users can tell crash loops from slow starts.",
+     "theme": "Inference",
+     "title": "Show container crash reasons in inference status"
+    },
+    {
+     "id": "yaml-workload-updates",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 6180,
+       "state": "merged",
+       "title": "Archive the current YAML workload configuration before replacing it"
+      },
+      {
+       "kind": "pr",
+       "number": 6392,
+       "state": "merged",
+       "title": "Validate manifest name and namespace on public YAML workload updates"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-29",
+     "status": "shipped",
+     "summary": "Keeps the previous YAML configuration when a workload is updated and rejects changes to name or namespace, so updates are auditable and safe.",
+     "theme": "Workloads",
+     "title": "Archive and validate YAML workload updates"
+    },
+    {
+     "id": "ipv6-support",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 5428,
+       "state": "open",
+       "title": "fix(ipv6): map and fix IPv6-only address handling"
+      },
+      {
+       "kind": "issue",
+       "number": 6373,
+       "state": "open",
+       "title": "Fix frontend nginx to listen on both IPv4 and IPv6, when kernel has IPv6 enabled"
+      },
+      {
+       "kind": "issue",
+       "number": 6375,
+       "state": "open",
+       "title": "Support listen to IPv6 on Thanos grpc forwarder (OpenShift template)"
+      },
+      {
+       "kind": "issue",
+       "number": 6376,
+       "state": "open",
+       "title": "Fix frontend nginx to listen on IPv4 only"
+      },
+      {
+       "kind": "issue",
+       "number": 6377,
+       "state": "open",
+       "title": "Make UI, API, CLI and workload endpoints reachable over IPv6"
+      },
+      {
+       "kind": "issue",
+       "number": 6378,
+       "state": "open",
+       "title": "Fix Keycloak cannot reach hosts that have both A and AAAA records"
+      },
+      {
+       "kind": "issue",
+       "number": 6382,
+       "state": "open",
+       "title": "Final validation test to check Run:ai successfully works on IPv6"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-17",
+     "status": "in_progress",
+     "summary": "Makes the control plane, endpoints, and identity flows work on IPv6-only clusters, which many on-prem deployments need.",
+     "theme": "Networking",
+     "title": "IPv6-only cluster support"
+    },
+    {
+     "id": "dra-gpu-accounting",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 6048,
+       "state": "open",
+       "title": "feat(metrics-exporter): resolve GPU count from DRA claims"
+      },
+      {
+       "kind": "issue",
+       "number": 2699,
+       "state": "open",
+       "title": "[feature] metrics-exporter: Resolve GPU count from DRA claims"
+      },
+      {
+       "kind": "issue",
+       "number": 2698,
+       "state": "open",
+       "title": "[feature] status-updater: Resolve GPU count from DRA claims"
+      },
+      {
+       "kind": "pr",
+       "number": 6357,
+       "state": "open",
+       "title": "fix(cluster-sync): recognize DRA GPU components in node readiness check"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-15",
+     "status": "in_progress",
+     "summary": "Reads GPU counts from DRA resource claims so metrics and pod annotations show real allocations on DRA clusters.",
+     "theme": "Observability",
+     "title": "Count GPUs allocated through DRA claims"
+    },
+    {
+     "id": "mig-mixed-nodes",
+     "last_activity": "2026-11-30",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 4932,
+       "state": "open",
+       "title": "fix(status-updater): account MIG slices requested via extendedResources on mixed nodes"
+      },
+      {
+       "kind": "issue",
+       "number": 4928,
+       "state": "open",
+       "title": "[bug] MIG slices requested via extendedResources on a mig.strategy=mixed node are not accounted (allocatedResources empty, runningPods 0)"
+      },
+      {
+       "kind": "pr",
+       "number": 5109,
+       "state": "open",
+       "title": "feat(workload-exporter): detect MIG nodes by the GFD mig.capable label"
+      },
+      {
+       "kind": "pr",
+       "number": 4935,
+       "state": "open",
+       "title": "fix(exporters): handle MIG on mixed-strategy nodes in metrics-exporter and workload-exporter"
+      },
+      {
+       "kind": "issue",
+       "number": 5104,
+       "state": "open",
+       "title": "[feature] First-class MIG profile request for native workloads on mig.strategy=mixed nodes"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-11",
+     "status": "in_progress",
+     "summary": "Accounts for MIG slices on mixed-strategy nodes, including slices requested through extended resources, so usage reports stay accurate.",
+     "theme": "Resource management",
+     "title": "MIG accounting on mixed-strategy GPU nodes"
+    },
+    {
+     "id": "amd-gpu-inventory",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3950,
+       "state": "open",
+       "title": "cluster-sync: count AMD GPUs (amd.com/gpu) in the node inventory"
+      },
+      {
+       "kind": "issue",
+       "number": 3939,
+       "state": "open",
+       "title": "[bug] cluster-sync: AMD GPUs missing from the node inventory (type, count) and from the Overview GPU total"
+      },
+      {
+       "kind": "issue",
+       "number": 4274,
+       "state": "open",
+       "title": "[feature] AMD GPU metrics from the AMD GPU Operator's Device Metrics Exporter"
+      }
+     ],
+     "size": "S",
+     "started": "2026-11-01",
+     "status": "in_progress",
+     "summary": "Counts AMD GPUs from amd.com/gpu in the node inventory so AMD capacity appears alongside NVIDIA capacity.",
+     "theme": "Resource management",
+     "title": "Count AMD GPUs in node inventory"
+    },
+    {
+     "id": "git-data-size-limit",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 6509,
+       "state": "open",
+       "title": "Add sizeLimit to git data sources so policies can cap the git-sync emptyDir"
+      },
+      {
+       "kind": "issue",
+       "number": 6508,
+       "state": "open",
+       "title": "[feature] Allow policies to cap the git-sync emptyDir size (storage.git sizeLimit)"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-02",
+     "status": "in_progress",
+     "summary": "Adds an optional size limit to git data sources so one clone cannot fill a node disk and evict other pods.",
+     "theme": "Storage",
+     "title": "Cap git-sync scratch volume size"
+    },
+    {
+     "id": "webhook-ca-rotation",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 6247,
+       "state": "open",
+       "title": "fix: publish the webhook CA bundle before init-ca rolls pods"
+      },
+      {
+       "kind": "issue",
+       "number": 6246,
+       "state": "open",
+       "title": "init-ca reissues webhook certificates before the CA bundle matches"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-30",
+     "status": "in_progress",
+     "summary": "Publishes the new CA bundle before rolling webhook pods, avoiding admission outages during certificate rotation.",
+     "theme": "Security",
+     "title": "Safe webhook certificate rotation"
+    },
+    {
+     "id": "pvc-data-sources-yaml",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 6354,
+       "state": "open",
+       "title": "[feature] Declare PVC data sources in YAML (CRD or PVC label)"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-01",
+     "status": "proposed",
+     "summary": "Lets platform engineers register a PVC as a data source in YAML, so GitOps workflows can manage storage alongside workloads.",
+     "theme": "Storage",
+     "title": "Declare PVC data sources in YAML"
+    },
+    {
+     "id": "log-viewer-reliability",
+     "last_activity": "2026-11-30",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 5324,
+       "state": "open",
+       "title": "fix(frontend): show the final log line when the log stream ends"
+      },
+      {
+       "kind": "pr",
+       "number": 5325,
+       "state": "open",
+       "title": "fix(frontend): keep only the latest 10,000 lines in the log viewer"
+      }
+     ],
+     "size": "S",
+     "started": "2026-11-16",
+     "status": "shipped",
+     "summary": "Shows the final log line when a stream ends without a newline and caps buffered lines so long sessions stay responsive.",
+     "theme": "Observability",
+     "title": "Complete and bounded log viewer output"
+    },
+    {
+     "id": "confidential-computing",
+     "last_activity": "2026-11-17",
+     "milestone": "3.2",
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 3241,
+       "state": "open",
+       "title": "[feature] Confidential Computing support (whole-cluster mode)"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-10-22",
+     "status": "planned",
+     "summary": "Would run Run:ai on confidential computing clusters so workload data stays protected in CPU and GPU memory.",
+     "theme": "Security",
+     "title": "Whole-cluster confidential computing mode"
+    },
+    {
+     "id": "kata-sandboxing",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 6248,
+       "state": "open",
+       "title": "Kata Sandboxing - HL Design"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-30",
+     "status": "proposed",
+     "summary": "Explores running workloads in Kata sandboxes for stronger isolation, currently in high-level design.",
+     "theme": "Security",
+     "title": "Kata sandboxing for workloads"
+    },
+    {
+     "id": "native-agent-workloads",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 4743,
+       "state": "open",
+       "title": "[feature] Native Agent Workloads in Run:ai"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-10",
+     "status": "proposed",
+     "summary": "Proposes a managed place to run AI agents with tool and data access, clear ownership, and resource limits.",
+     "theme": "Workloads",
+     "title": "Native agent workloads"
+    },
+    {
+     "id": "node-type-removal",
+     "last_activity": "2026-12-01",
+     "milestone": "3.1",
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 2948,
+       "state": "open",
+       "title": "[feature] Remove the Node Type feature"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-19",
+     "status": "planned",
+     "summary": "Removes the deprecated Node Type feature so one clear mechanism controls which nodes a workload runs on.",
+     "theme": "Scheduling",
+     "title": "Remove deprecated Node Type setting"
+    },
+    {
+     "id": "postgres-17-18-support",
+     "last_activity": "2026-12-02",
+     "milestone": "3.1",
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 5308,
+       "state": "merged",
+       "title": "docs: add PostgreSQL 17 and 18 support for an external database"
+      },
+      {
+       "kind": "issue",
+       "number": 4139,
+       "state": "open",
+       "title": "[feature] Support PostgreSQL 17 and 18 as an external control-plane database"
+      }
+     ],
+     "size": "S",
+     "started": "2026-11-03",
+     "status": "shipped",
+     "summary": "Supports PostgreSQL 17 and 18 as external control-plane databases so operators can keep databases on current versions.",
+     "theme": "Installation",
+     "title": "PostgreSQL 17 and 18 external database support"
+    },
+    {
+     "id": "install-helm-repo-by-version",
+     "last_activity": "2026-12-03",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 5760,
+       "state": "open",
+       "title": "feat(cluster-service): pick the install Helm repo by cluster version"
+      },
+      {
+       "kind": "issue",
+       "number": 5315,
+       "state": "open",
+       "title": "[feature] Cluster creation: generate the install command from the NGC Helm repository"
+      },
+      {
+       "kind": "pr",
+       "number": 6231,
+       "state": "merged",
+       "title": "feat(cluster-service): add local CA setting to generated install command"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-16",
+     "status": "in_progress",
+     "summary": "Generates the install command from the NGC Helm repository that actually lists the chosen cluster version, and adds a local CA option.",
+     "theme": "Installation",
+     "title": "Pick install Helm repo by cluster version"
+    }
+   ],
+   "input_hash": "375c8755774f87af",
+   "model": "claude-haiku-5-5",
+   "name": "run-ai",
+   "summary": "The project is moving toward finer-grained scheduling, with per-node-pool quota, limits, and weights plus a V3 department form, while inference serving is getting load-aware routing, authenticated endpoints, and memory sizing. Hardware breadth (MIG, DRA, AMD, IPv6) and larger proposed platform changes such as confidential computing and agent workloads are the next areas."
   },
   "dsx-ai-factory/topograph": {
    "classified_at": "2026-11-27T03:31:45.237315+00:00",
