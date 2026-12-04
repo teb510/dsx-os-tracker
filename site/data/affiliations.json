@@ -100,6 +100,11 @@
    "name": "AI Hypercomputer",
    "type": "Organization"
   },
+  "APPNINJAS123": {
+   "blog": "",
+   "name": "San R",
+   "type": "User"
+  },
   "ARC-HXT": {
    "blog": "",
    "name": "ARC-HXT",
@@ -183,6 +188,11 @@
   "AleksandrNull": {
    "blog": "",
    "name": "Alwex",
+   "type": "User"
+  },
+  "AlexDjangoX": {
+   "blog": "",
+   "name": "AlexDjangoX",
    "type": "User"
   },
   "AlexanderMartens": {
@@ -335,6 +345,11 @@
    "name": "Microsoft Azure",
    "type": "Organization"
   },
+  "BaaRai": {
+   "blog": "",
+   "name": "BaaRai",
+   "type": "User"
+  },
   "Balanov": {
    "blog": "https://balanov.pro/",
    "name": "\u0410\u043d\u0442\u043e\u043d \u041d\u0438\u043a\u043e\u043b\u0430\u0435\u0432\u0438\u0447 \u0411\u0430\u043b\u0430\u043d\u043e\u0432",
@@ -454,6 +469,11 @@
    "blog": "http://www.cacti.net",
    "name": "Cacti \u2122",
    "type": "Organization"
+  },
+  "Calvingo": {
+   "blog": "",
+   "name": "Chieh-Wen Chen",
+   "type": "User"
   },
   "CasenChan": {
    "blog": "https://blog.casen.cc/",
@@ -580,6 +600,11 @@
    "name": "CynicDora",
    "type": "User"
   },
+  "DSHIVAAY-23": {
+   "blog": "https://www.linkedin.com/in/divyank-rai-9331b8192/",
+   "name": "Dshivaay-23",
+   "type": "User"
+  },
   "DStorck": {
    "blog": "",
    "name": "Deirdre Storck",
@@ -609,6 +634,11 @@
    "blog": "",
    "name": "DarssiniRamesh",
    "type": "User"
+  },
+  "DataDog": {
+   "blog": "https://datadoghq.com",
+   "name": "Datadog, Inc.",
+   "type": "Organization"
   },
   "DatasunriseOU": {
    "blog": "",
@@ -930,6 +960,11 @@
    "name": "Dominik Huber",
    "type": "User"
   },
+  "HeChangHaoGary": {
+   "blog": "",
+   "name": "Hech",
+   "type": "User"
+  },
   "Holly-94": {
    "blog": "hollio.co.uk",
    "name": "Holly",
@@ -1139,6 +1174,11 @@
    "blog": "",
    "name": "keithqqdo",
    "type": "User"
+  },
+  "Kesci": {
+   "blog": "https://www.heywhale.com",
+   "name": "Heywhale",
+   "type": "Organization"
   },
   "Khanaksahu": {
    "blog": "",
@@ -1505,6 +1545,11 @@
    "name": "AP",
    "type": "User"
   },
+  "NamSee04": {
+   "blog": "",
+   "name": "Nguy\u1ec5n H\u1ea3i Nam",
+   "type": "User"
+  },
   "Nano-Collective": {
    "blog": "https://nanocollective.org",
    "name": "Nano Collective",
@@ -1778,6 +1823,11 @@
   "SWE-Gym-Raw": {
    "blog": "",
    "name": "SWE-Gym-Raw",
+   "type": "Organization"
+  },
+  "SYSTRAN": {
+   "blog": "http://www.systransoft.com",
+   "name": "SYSTRAN",
    "type": "Organization"
   },
   "Sai1234567890123": {
@@ -2150,6 +2200,11 @@
    "name": "Vidisha Gupta",
    "type": "User"
   },
+  "Vandivier": {
+   "blog": "https://ladderly.io/",
+   "name": "John Vandivier",
+   "type": "User"
+  },
   "Vet-Notes": {
    "blog": "",
    "name": "Vet-Notes",
@@ -2309,6 +2364,11 @@
    "blog": "",
    "name": "Alexandra Sidorova",
    "type": "User"
+  },
+  "a16z-cyber": {
+   "blog": "",
+   "name": "a16z-cyber",
+   "type": "Organization"
   },
   "a17t": {
    "blog": "",
@@ -2775,6 +2835,11 @@
    "name": "Arnaldo Sepulveda",
    "type": "User"
   },
+  "arunvinodqmco": {
+   "blog": "",
+   "name": "arunvinodqmco",
+   "type": "User"
+  },
   "aryanbhave": {
    "blog": "",
    "name": "Aryan Bhave",
@@ -2883,6 +2948,11 @@
   "beacon-observability": {
    "blog": "",
    "name": "Beacon Observability",
+   "type": "Organization"
+  },
+  "beloyal-club": {
+   "blog": "",
+   "name": "beloyal.club",
    "type": "Organization"
   },
   "benardprince-m": {
@@ -3003,6 +3073,11 @@
   "bond-ki-tools": {
    "blog": "",
    "name": "bond-ki-tools",
+   "type": "User"
+  },
+  "bookYEA": {
+   "blog": "",
+   "name": "bookYEA",
    "type": "User"
   },
   "boonthanom": {
@@ -3320,6 +3395,11 @@
    "name": "SD-SASE",
    "type": "User"
   },
+  "code-charity": {
+   "blog": "",
+   "name": "Code Charity",
+   "type": "Organization"
+  },
   "code-review-benchmark": {
    "blog": "",
    "name": "code-review-benchmark",
@@ -3450,6 +3530,11 @@
    "name": "Dan Marsden",
    "type": "User"
   },
+  "danmohedano": {
+   "blog": "github.com/daniel-mohedano",
+   "name": "danmohedano",
+   "type": "User"
+  },
   "data-dot-all": {
    "blog": "",
    "name": "data-dot-all",
@@ -3473,6 +3558,11 @@
   "david-nguyen-viact": {
    "blog": "",
    "name": "david-nguyen-viact",
+   "type": "User"
+  },
+  "davidcristianpetrea": {
+   "blog": "davidpetrea.ro",
+   "name": "David-Cristian Petrea",
    "type": "User"
   },
   "davidozog": {
@@ -3605,6 +3695,11 @@
    "name": "dineshrulania",
    "type": "User"
   },
+  "dingodb": {
+   "blog": "https://www.dingodb.com",
+   "name": "Dingo",
+   "type": "Organization"
+  },
   "divelab": {
    "blog": "http://people.tamu.edu/~sji/",
    "name": "DIVE Lab, Texas A&M University",
@@ -3660,6 +3755,11 @@
    "name": "Douglas Yan",
    "type": "User"
   },
+  "dougefresher": {
+   "blog": "",
+   "name": "dougEfresh",
+   "type": "Organization"
+  },
   "dourian": {
    "blog": "dorianchen.com",
    "name": "dourian",
@@ -3683,6 +3783,16 @@
   "drdileepunni": {
    "blog": "https://scholar.google.com/citations?user=q-XWfu8AAAAJ&hl=en",
    "name": "Dileep C Unnikrishnan",
+   "type": "User"
+  },
+  "dreaming12580": {
+   "blog": "",
+   "name": "dreaming12580",
+   "type": "User"
+  },
+  "dreamsoft07": {
+   "blog": "",
+   "name": "modern-technology",
    "type": "User"
   },
   "droath": {
@@ -4410,6 +4520,11 @@
    "name": "Honey Vig",
    "type": "User"
   },
+  "hong-p": {
+   "blog": "",
+   "name": "inyonghong",
+   "type": "User"
+  },
   "honglei24": {
    "blog": "",
    "name": "Lei Hong",
@@ -4573,6 +4688,11 @@
   "inverse-inc": {
    "blog": "https://inverse.ca/",
    "name": "Inverse inc.",
+   "type": "Organization"
+  },
+  "iorchard": {
+   "blog": "http://www.iorchard.net/",
+   "name": "iOrchard, Inc.",
    "type": "Organization"
   },
   "ipe-zhangyz": {
@@ -5115,6 +5235,11 @@
    "name": "Kye Gomez",
    "type": "User"
   },
+  "laksjdf": {
+   "blog": "",
+   "name": "laksjdf",
+   "type": "User"
+  },
   "lamikr": {
    "blog": "",
    "name": "Mika Laitio",
@@ -5440,6 +5565,11 @@
    "name": "Marut",
    "type": "User"
   },
+  "matter-labs": {
+   "blog": "https://matter-labs.io",
+   "name": "Matter Labs",
+   "type": "Organization"
+  },
   "matthewtull": {
    "blog": "",
    "name": "Superstar",
@@ -5568,6 +5698,11 @@
   "microcks": {
    "blog": "https://microcks.io",
    "name": "Microcks",
+   "type": "Organization"
+  },
+  "microsoft": {
+   "blog": "https://opensource.microsoft.com",
+   "name": "Microsoft",
    "type": "Organization"
   },
   "mijan-alt": {
@@ -7450,6 +7585,11 @@
    "name": "Than Zaw Toe",
    "type": "User"
   },
+  "the-crypt-keeper": {
+   "blog": "",
+   "name": "the-crypt-keeper",
+   "type": "User"
+  },
   "thebestkaggle": {
    "blog": "",
    "name": "thebestkaggle",
@@ -7599,6 +7739,11 @@
    "blog": "",
    "name": "Torin",
    "type": "User"
+  },
+  "truera": {
+   "blog": "https://truera.com/",
+   "name": "TruEra",
+   "type": "Organization"
   },
   "trustlyplatform": {
    "blog": "",
@@ -8190,6 +8335,11 @@
    "name": "Yi Chen ",
    "type": "User"
   },
+  "yykejigame": {
+   "blog": "",
+   "name": "yykejigame",
+   "type": "User"
+  },
   "z4mbo": {
    "blog": "https://imbored.fun/",
    "name": "Alessandro Zambon",
@@ -8305,6 +8455,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "62Kinsley": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "high",
+   "domain": "northeastern.edu",
+   "evidence": "northeastern.edu commit email domain; may be a student rather than staff",
+   "internal": false,
+   "method": "claude",
+   "org": "Northeastern University",
    "v": 2
   },
   "9atatimer": {
@@ -8564,6 +8724,16 @@
    "org": "",
    "v": 2
   },
+  "Atishay8192261": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "bio says grad student, which is not an employer; gmail address",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "AviadHayumi": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -8818,6 +8988,16 @@
    "internal": false,
    "method": "claude",
    "org": "ReBiz",
+   "v": 2
+  },
+  "DJSaa": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "medium",
+   "domain": "dingodb.com",
+   "evidence": "10 commits to dingodb org repos (dingo, dingo-store); personal yeah.net email",
+   "internal": false,
+   "method": "claude",
+   "org": "DingoDB",
    "v": 2
   },
   "DanBrima": {
@@ -9534,6 +9714,16 @@
    "v": 2,
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
+  },
+  "Mo-Morris": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only qq.com commit email; no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
   },
   "Mohammad-Maraqa": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -11022,6 +11212,16 @@
    "org": "",
    "v": 2
   },
+  "bashward": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "low",
+   "domain": "truera.com",
+   "evidence": "3 commits to TruEra repos (trulens); gmail address",
+   "internal": false,
+   "method": "claude",
+   "org": "TruEra",
+   "v": 2
+  },
   "bbrk364": {
    "checked_at": "2026-11-27T05:17:22.859005+00:00",
    "confidence": "unknown",
@@ -11354,6 +11554,16 @@
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
   },
+  "buddha-dai": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile, email, or org signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "bzsuni": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -11362,6 +11572,16 @@
    "internal": false,
    "method": "claude",
    "org": "DaoCloud",
+   "v": 2
+  },
+  "calvinx-sys": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no company, email, or org signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "camielRunai": {
@@ -11471,6 +11691,16 @@
    "v": 2,
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
+  },
+  "chaitanya0305": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "high",
+   "domain": "",
+   "evidence": "explicit profile company @TheAgenticAI; commits to a16z-cyber repos are weak and gmail address",
+   "internal": false,
+   "method": "claude",
+   "org": "TheAgenticAI",
+   "v": 2
   },
   "chanchalkislay": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -11746,6 +11976,16 @@
    "internal": true,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "daniel-mohedano": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "high",
+   "domain": "datadoghq.com",
+   "evidence": "profile company @DataDog and datadoghq.com commit email; 14 commits to DataDog repos",
+   "internal": false,
+   "method": "claude",
+   "org": "Datadog",
    "v": 2
   },
   "daniel-noland": {
@@ -12430,6 +12670,16 @@
    "internal": false,
    "method": "claude",
    "org": "Together AI",
+   "v": 2
+  },
+  "fossjunkie": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "high",
+   "domain": "semmle.com",
+   "evidence": "explicit profile company @Semmle; fossjunkie.net is a personal domain",
+   "internal": false,
+   "method": "claude",
+   "org": "Semmle",
    "v": 2
   },
   "four1er": {
@@ -13306,6 +13556,16 @@
    "org": "",
    "v": 2
   },
+  "jenniferamhajduk": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "medium",
+   "domain": "microsoft.com",
+   "evidence": "profile company Microsoft; bio claims Solutions Architect at Nvidia, which conflicts",
+   "internal": false,
+   "method": "claude",
+   "org": "Microsoft",
+   "v": 2
+  },
   "jeremyeder": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -13518,6 +13778,16 @@
    "internal": false,
    "method": "claude",
    "org": "Red Hat",
+   "v": 2
+  },
+  "jtbarrett": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "gmail address only; no org signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "jthomson04": {
@@ -13769,6 +14039,16 @@
    "domain": "",
    "evidence": "Profile company @NVIDIA and nvidia.com commit domain",
    "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "kkeprios-nv": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "login suffix alone is too weak; no activity or email signals",
+   "internal": false,
    "method": "claude",
    "org": "",
    "v": 2
@@ -14503,6 +14783,16 @@
    "org": "Red Hat",
    "v": 2
   },
+  "mkkb473": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "medium",
+   "domain": "heywhale.com",
+   "evidence": "31 commits to Kesci (Heywhale) repos (modelwhaleutils); profile company 'ia' is not meaningful",
+   "internal": false,
+   "method": "claude",
+   "org": "Heywhale",
+   "v": 2
+  },
   "mkliber": {
    "checked_at": "2026-11-27T05:17:22.859005+00:00",
    "confidence": "unknown",
@@ -14621,6 +14911,16 @@
    "internal": false,
    "method": "claude",
    "org": "Canonical",
+   "v": 2
+  },
+  "mrVectorz": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "high",
+   "domain": "redhat.com",
+   "evidence": "profile company Red Hat and redhat.com commit email",
+   "internal": false,
+   "method": "claude",
+   "org": "Red Hat",
    "v": 2
   },
   "mresvanis": {
@@ -14954,6 +15254,16 @@
    "domain": "",
    "evidence": "nv- login prefix only",
    "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "nv-jdewaard": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no company, email, or org signals",
+   "internal": false,
    "method": "claude",
    "org": "",
    "v": 2
@@ -15464,6 +15774,16 @@
    "internal": true,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "rainbay001-dotcom": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "medium",
+   "domain": "amd.com",
+   "evidence": "17 commits to AMD ROCm repos (rocm-systems); bio on GPU/NPU engineering",
+   "internal": false,
+   "method": "claude",
+   "org": "AMD",
    "v": 2
   },
   "ramapandey": {
@@ -16800,6 +17120,16 @@
    "org": "Google",
    "v": 2
   },
+  "tgghzyh": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only university education in bio; commits are to community and third-party repos with no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "th3architect": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -16899,6 +17229,16 @@
    "internal": false,
    "method": "claude",
    "org": "Simbian",
+   "v": 2
+  },
+  "trishalapatne-hub": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile, email, or org signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "ttxbox": {
@@ -17526,6 +17866,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "yorik": {
+   "checked_at": "2026-12-04T14:58:03.163456+00:00",
+   "confidence": "high",
+   "domain": "matter-labs.io",
+   "evidence": "matterlabs.dev commit email and 6 commits to matter-labs repos (zksync)",
+   "internal": false,
+   "method": "claude",
+   "org": "Matter Labs",
    "v": 2
   },
   "youssef-lyceum": {
