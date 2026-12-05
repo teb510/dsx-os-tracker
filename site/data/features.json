@@ -1,51 +1,124 @@
 {
- "generated_at": "2026-12-04T15:16:08.028941+00:00",
+ "generated_at": "2026-12-05T15:57:07.139318+00:00",
  "repos": {
   "ai-dynamo/dynamo": {
-   "classified_at": "2026-11-27T03:31:45.237315+00:00",
+   "classified_at": "2026-12-05T15:57:07.139318+00:00",
    "features": [
     {
-     "id": "lpx-operator-engines",
-     "last_activity": "2026-11-27",
+     "id": "global-frontend-delta-forwarding",
+     "last_activity": "2026-12-05",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 19243,
+       "number": 17997,
        "state": "open",
-       "title": "feat(operator): serve LPU-only LPX engines without a conductor"
+       "title": "feat(global-frontend): send continuing requests to pools as deltas"
       },
       {
        "kind": "pr",
-       "number": 19633,
+       "number": 17669,
        "state": "open",
-       "title": "feat(operator): place hybrid Cyborg Pods in each LPU fabric pod"
-      },
-      {
-       "kind": "issue",
-       "number": 14473,
-       "state": "open",
-       "title": "DEP: LPX Component Type Integration"
+       "title": "feat(global-frontend): replica sync between Global Frontends"
       },
       {
        "kind": "pr",
-       "number": 19432,
+       "number": 17886,
+       "state": "open",
+       "title": "feat(global-frontend): keep sessionless conversations on one pool"
+      },
+      {
+       "kind": "pr",
+       "number": 17665,
+       "state": "open",
+       "title": "feat(global-common): replica sync gRPC contract"
+      },
+      {
+       "kind": "pr",
+       "number": 18071,
+       "state": "open",
+       "title": "feat(pool-relay): add opt-in recent session hints"
+      }
+     ],
+     "size": "XXL",
+     "started": "2026-10-30",
+     "status": "in_progress",
+     "summary": "Global Frontend replicas share session bindings and send continuing turns as deltas, cutting cross-region bytes and egress cost for long agent conversations.",
+     "theme": "Global Routing",
+     "title": "Send continuing requests to pools as deltas"
+    },
+    {
+     "id": "multi-cluster-services-global-router",
+     "last_activity": "2026-12-05",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 17636,
+       "state": "open",
+       "title": "test(global-router): add the kind end-to-end test for global-discovery-mcs"
+      },
+      {
+       "kind": "pr",
+       "number": 17635,
+       "state": "open",
+       "title": "docs(global-router): document Multi-Cluster Services for the Global Router"
+      },
+      {
+       "kind": "pr",
+       "number": 17634,
+       "state": "open",
+       "title": "feat(global-router): add the global-discovery-mcs Helm chart"
+      },
+      {
+       "kind": "pr",
+       "number": 19237,
        "state": "merged",
-       "title": "fix(lpx): count the finishing stop token in completion_tokens"
+       "title": "feat(global-router): take pool models from state streams; do not use the  registrations API with MCS"
+      },
+      {
+       "kind": "pr",
+       "number": 19197,
+       "state": "merged",
+       "title": "feat(global-router): drop unused registration fields; default the PoolRelay cluster ID per cluster"
+      },
+      {
+       "kind": "pr",
+       "number": 17412,
+       "state": "merged",
+       "title": "feat(operator): export Global Router pools through the Multi-Cluster Services API"
+      },
+      {
+       "kind": "pr",
+       "number": 17629,
+       "state": "merged",
+       "title": "feat(global-router): scaffold the global-discovery-mcs module and its CI"
+      },
+      {
+       "kind": "pr",
+       "number": 17630,
+       "state": "merged",
+       "title": "feat(global-router): add the Multi-Cluster Services registry API contract"
       }
      ],
      "size": "XL",
-     "started": "2026-09-08",
+     "started": "2026-10-27",
      "status": "in_progress",
-     "summary": "Lets the operator serve LPU-only LPX engines without a conductor and place hybrid GPU pods inside the LPU fabric pods.",
-     "theme": "Kubernetes",
-     "title": "Deploy LPU-backed LPX engines through the operator"
+     "summary": "Global Router pools are exported and imported via the Kubernetes Multi-Cluster Services API, so routers learn pool models and capacity without manual registration.",
+     "theme": "Global Routing",
+     "title": "Global Router discovers pools through Multi-Cluster Services"
     },
     {
-     "id": "direct-to-engine-frontend",
-     "last_activity": "2026-11-26",
+     "id": "frontend-direct-engine-serving",
+     "last_activity": "2026-12-03",
      "milestone": null,
      "refs": [
+      {
+       "kind": "pr",
+       "number": 19568,
+       "state": "merged",
+       "title": "feat(frontend): serve SGLang engines directly with --direct"
+      },
       {
        "kind": "pr",
        "number": 18789,
@@ -54,420 +127,82 @@
       },
       {
        "kind": "pr",
-       "number": 19568,
-       "state": "open",
-       "title": "feat(frontend): serve SGLang engines directly with --direct"
+       "number": 19728,
+       "state": "merged",
+       "title": "refactor(backends): dynamo-sglang and dynamo-vllm crates, and shared backend helpers"
       },
       {
        "kind": "pr",
-       "number": 18804,
+       "number": 19753,
        "state": "merged",
-       "title": "feat(runtime): reach direct workers through a registered dispatch"
-      },
-      {
-       "kind": "issue",
-       "number": 18792,
-       "state": "open",
-       "title": "DEP (light): Direct-to-engine frontend"
+       "title": "refactor(backends): dynamo-trtllm, dynamo-lpx and dynamo-triton crates"
       }
      ],
      "size": "XL",
      "started": "2026-11-15",
-     "status": "in_progress",
-     "summary": "The frontend hosts engine adapters in-process and dials stock SGLang/vLLM servers, removing the need for a Dynamo sidecar or runtime on engine hosts.",
-     "theme": "Frontend",
+     "status": "shipped",
+     "summary": "The frontend hosts supported engines in-process, so SGLang and other engines can serve without a sidecar next to each engine.",
+     "theme": "Serving",
      "title": "Serve stock engines directly from the frontend"
     },
     {
-     "id": "held-worker-routing",
-     "last_activity": "2026-11-26",
+     "id": "vllm-runtime-lora",
+     "last_activity": "2026-12-05",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 19598,
-       "state": "open",
-       "title": "feat(runtime): keep held instances out of automatic routing"
+       "number": 17890,
+       "state": "merged",
+       "title": "feat(lora): activate runtime adapter requests"
       },
       {
        "kind": "pr",
-       "number": 19602,
+       "number": 15842,
        "state": "open",
-       "title": "feat(runtime): let a worker start held and release it through its own admin API"
+       "title": "feat(vllm): coordinate runtime LoRA resolution and residency"
       },
       {
        "kind": "pr",
-       "number": 19391,
+       "number": 15839,
        "state": "open",
-       "title": "feat(router): hold workers out of automatic KV routing until released"
+       "title": "fix(vllm): make administrative LoRA mutations cancellation safe"
       },
       {
        "kind": "pr",
-       "number": 19600,
+       "number": 15032,
        "state": "open",
-       "title": "feat(router): keep held workers out of KV selection unless the request pins them"
+       "title": "feat(vllm): wire runtime LoRA into worker requests"
       },
       {
        "kind": "pr",
-       "number": 19599,
+       "number": 15841,
        "state": "open",
-       "title": "feat(frontend): route a request that names a worker to the worker set that owns it"
+       "title": "feat(vllm): define runtime LoRA worker protocol"
       },
       {
        "kind": "pr",
-       "number": 19601,
+       "number": 15840,
        "state": "open",
-       "title": "feat(discovery): discover a readiness-gated worker Pod as a held instance"
+       "title": "feat(vllm): validate immutable LoRA snapshots"
       },
       {
-       "kind": "issue",
-       "number": 19574,
-       "state": "open",
-       "title": "DEP (light): Controller-released worker routing hold for etcd discovery"
-      },
-      {
-       "kind": "issue",
-       "number": 19256,
-       "state": "open",
-       "title": "DEP (light): Operator-controlled Pod readiness gate for Kubernetes discovery"
+       "kind": "pr",
+       "number": 19474,
+       "state": "merged",
+       "title": "feat(vllm): reload hot-swapped LoRA in place with load_inplace"
       }
      ],
      "size": "XL",
-     "started": "2026-11-20",
+     "started": "2026-09-18",
      "status": "in_progress",
-     "summary": "Workers can register as held and stay out of automatic routing until a controller or Pod readiness gate releases them, so rollouts avoid 404/503 errors.",
-     "theme": "Fault Tolerance",
-     "title": "Hold new workers out of routing until released"
-    },
-    {
-     "id": "sglang-rust-server-sidecar",
-     "last_activity": "2026-11-23",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 17219,
-       "state": "merged",
-       "title": "feat(sglang-sidecar): replace runtime.v1 with sglang.api.v1"
-      },
-      {
-       "kind": "pr",
-       "number": 17610,
-       "state": "merged",
-       "title": "feat(sglang-sidecar): serve a node's Rust listeners from one sidecar"
-      },
-      {
-       "kind": "pr",
-       "number": 17612,
-       "state": "merged",
-       "title": "feat(sglang-sidecar): launch and document one sidecar per node"
-      },
-      {
-       "kind": "pr",
-       "number": 17431,
-       "state": "merged",
-       "title": "feat(sglang-sidecar): run the launch scripts and deploys on SGLang's Rust server"
-      },
-      {
-       "kind": "pr",
-       "number": 17368,
-       "state": "merged",
-       "title": "feat(mocker): move the SGLang mocker and sidecar testkit to sglang.api.v1"
-      },
-      {
-       "kind": "pr",
-       "number": 19156,
-       "state": "merged",
-       "title": "build(sglang-sidecar): use the published sglang-api-types crate"
-      }
-     ],
-     "size": "L",
-     "started": "2026-10-23",
-     "status": "shipped",
-     "summary": "Moves the SGLang sidecar to the sglang.api.v1 gRPC contract and has one sidecar per node serve all DP-rank listeners, which enables attention DP.",
-     "theme": "Backends",
-     "title": "Run the SGLang sidecar on SGLang's Rust server"
-    },
-    {
-     "id": "hybrid-recurrent-kv-routing",
-     "last_activity": "2026-11-26",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 16875,
-       "state": "open",
-       "title": "feat(kv-router): cut hybrid matches and hint chains at recurrent state checkpoints"
-      },
-      {
-       "kind": "pr",
-       "number": 16876,
-       "state": "open",
-       "title": "feat(kv-router): publish one event per recurrent state checkpoint and record its presence"
-      },
-      {
-       "kind": "issue",
-       "number": 19624,
-       "state": "open",
-       "title": "[CONTRIBUTION]: Cut KV-router overlap where an SGLang SWA window is missing (#19023)"
-      }
-     ],
-     "size": "L",
-     "started": "2026-10-20",
-     "status": "in_progress",
-     "summary": "The router tracks complete recurrent-state checkpoints and credits prefix reuse only up to them, so hybrid-model scoring stays accurate.",
-     "theme": "Routing",
-     "title": "KV routing aware of hybrid-model recurrent state checkpoints"
-    },
-    {
-     "id": "duru-fair-agent-scheduling",
-     "last_activity": "2026-11-26",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 19526,
-       "state": "open",
-       "title": "feat(duru): order router admission by normalized slowdown"
-      },
-      {
-       "kind": "pr",
-       "number": 19525,
-       "state": "open",
-       "title": "feat(duru): calculate normalized slowdown and order engine waiting requests"
-      },
-      {
-       "kind": "pr",
-       "number": 19527,
-       "state": "open",
-       "title": "feat(duru): add alpha admission exceptions"
-      },
-      {
-       "kind": "pr",
-       "number": 19523,
-       "state": "open",
-       "title": "feat(duru): add standalone execution cost calibration"
-      },
-      {
-       "kind": "pr",
-       "number": 19528,
-       "state": "open",
-       "title": "docs(duru): document setup, calibration, and evaluation"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-25",
-     "status": "in_progress",
-     "summary": "Orders router admission and engine queues by each agent group's normalized slowdown, with cost calibration and alpha exceptions, to improve fairness.",
-     "theme": "Scheduling",
-     "title": "Duru normalized-slowdown scheduling for agent workloads"
-    },
-    {
-     "id": "thunderagent-dispatch-gate",
-     "last_activity": "2026-11-26",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 18443,
-       "state": "merged",
-       "title": "feat(router): dispatch gate and session lanes; ThunderAgent on the gate"
-      },
-      {
-       "kind": "pr",
-       "number": 19325,
-       "state": "merged",
-       "title": "refactor(router): clean up admission, add an admission bench, stop rechecking gate-held lanes"
-      },
-      {
-       "kind": "pr",
-       "number": 16885,
-       "state": "open",
-       "title": "fix(router): reclaim idle ThunderAgent reservations on demand"
-      },
-      {
-       "kind": "issue",
-       "number": 15105,
-       "state": "open",
-       "title": "[FEATURE]: ThunderAgent shared-prefix accounting: GPU A/B/C results with explicit headroom"
-      }
-     ],
-     "size": "L",
-     "started": "2026-09-19",
-     "status": "shipped",
-     "summary": "Adds an experimental dispatch gate and session lanes to the router's policy queue and builds ThunderAgent agent-aware admission on top of it.",
-     "theme": "Scheduling",
-     "title": "Router dispatch gate and session lanes for ThunderAgent"
-    },
-    {
-     "id": "output-length-prediction",
-     "last_activity": "2026-11-26",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 18940,
-       "state": "merged",
-       "title": "feat(router): predict reply length online and admit short replies first"
-      },
-      {
-       "kind": "pr",
-       "number": 19571,
-       "state": "merged",
-       "title": "refactor(router): share the caller's output length and priorities between plugin kinds through RequestInfo"
-      },
-      {
-       "kind": "pr",
-       "number": 19231,
-       "state": "merged",
-       "title": "feat(router): tell request classifiers whether a reply ended in a tool call"
-      },
-      {
-       "kind": "pr",
-       "number": 19621,
-       "state": "open",
-       "title": "feat(generate): honor x-dynamo-request-priority on native /generate"
-      },
-      {
-       "kind": "pr",
-       "number": 16758,
-       "state": "merged",
-       "title": "feat(router): expose lazy experimental decode progress"
-      }
-     ],
-     "size": "M",
-     "started": "2026-10-19",
-     "status": "shipped",
-     "summary": "An opt-in request classifier learns reply lengths at runtime and forwards predicted length as backend priority to lower typical queue wait.",
-     "theme": "Scheduling",
-     "title": "Predict reply length online to admit short requests first"
-    },
-    {
-     "id": "rust-parser-plugins",
-     "last_activity": "2026-11-26",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 19542,
-       "state": "open",
-       "title": "feat(llm): load native Rust parser plugins (DIS-3562)"
-      },
-      {
-       "kind": "pr",
-       "number": 19620,
-       "state": "open",
-       "title": "feat(llm): register parser families with a static catalog (DIS-3562)"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-25",
-     "status": "in_progress",
-     "summary": "Takes parser names and capabilities from a shared registry and loads separately built Rust parser libraries without rebuilding Dynamo.",
-     "theme": "Frontend",
-     "title": "Load native Rust parser plugins at startup"
-    },
-    {
-     "id": "planner-live-retune",
-     "last_activity": "2026-11-26",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 19493,
-       "state": "open",
-       "title": "feat(planner): wire Retune without environment reconstruction"
-      },
-      {
-       "kind": "pr",
-       "number": 19552,
-       "state": "open",
-       "title": "feat(frontend): validate effective Retune configuration"
-      },
-      {
-       "kind": "pr",
-       "number": 19424,
-       "state": "merged",
-       "title": "feat(helm): remove the Planner live retune RBAC gate"
-      },
-      {
-       "kind": "pr",
-       "number": 18484,
-       "state": "merged",
-       "title": "docs(blog): add Planner Retune post"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-09",
-     "status": "in_progress",
-     "summary": "Replaces Retune's reconstruction of environment and mounts with operator-owned wiring, and has the frontend validate the effective Retune configuration.",
-     "theme": "Planner",
-     "title": "Planner Live Retune with operator-owned wiring"
-    },
-    {
-     "id": "aisimulate-perf-model-integration",
-     "last_activity": "2026-11-27",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 18680,
-       "state": "merged",
-       "title": "feat: add a unified --ais-perf-model input for AIS perf model consumers"
-      },
-      {
-       "kind": "pr",
-       "number": 19225,
-       "state": "merged",
-       "title": "feat(mocker): load profiler results through AIS and remove scikit-learn"
-      },
-      {
-       "kind": "pr",
-       "number": 18662,
-       "state": "merged",
-       "title": "feat(mocker): match AISimulate's pricing of fitted timing models in offline replay"
-      },
-      {
-       "kind": "pr",
-       "number": 18663,
-       "state": "merged",
-       "title": "feat(replay): forward AISimulate's Weka client and chat-template options"
-      },
-      {
-       "kind": "pr",
-       "number": 18660,
-       "state": "merged",
-       "title": "feat(replay): forward live agentic warmup and the state cache to AISimulate"
-      },
-      {
-       "kind": "pr",
-       "number": 19522,
-       "state": "merged",
-       "title": "feat(mocker): replay KVCR disk tier and cache owners behind the KV router"
-      },
-      {
-       "kind": "pr",
-       "number": 18335,
-       "state": "merged",
-       "title": "feat(vllm): add an NVML power window to the FPM self-benchmark"
-      },
-      {
-       "kind": "pr",
-       "number": 19050,
-       "state": "open",
-       "title": "test(aisimulate): add automatic DGD corpus coverage"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-06",
-     "status": "shipped",
-     "summary": "One --ais-perf-model input now feeds the frontend, routers, mocker, Planner and replay; the mocker uses AIS instead of scikit-learn fits.",
-     "theme": "Planner",
-     "title": "Unify AISimulate perf models across Planner, mocker and replay"
+     "summary": "Runtime LoRA adapters resolve, validate, load and unload under admission leases, so adapter requests run without restarting vLLM workers.",
+     "theme": "Serving",
+     "title": "Coordinate runtime LoRA loading and residency in vLLM"
     },
     {
      "id": "vllm-rank-loss-recovery",
-     "last_activity": "2026-11-25",
+     "last_activity": "2026-12-05",
      "milestone": null,
      "refs": [
       {
@@ -484,101 +219,413 @@
       },
       {
        "kind": "issue",
-       "number": 13121,
+       "number": 19941,
        "state": "open",
-       "title": "DEP: Dynamo-managed Elastic EP on Kubernetes"
-      },
-      {
-       "kind": "issue",
-       "number": 15379,
-       "state": "open",
-       "title": "DEP: Common Recovery Contract and Policy for Dynamo Workloads"
+       "title": "Compact JSON encoding for KV normalizer recovery snapshots"
       }
      ],
      "size": "XL",
-     "started": "2026-08-12",
+     "started": "2026-11-25",
      "status": "in_progress",
-     "summary": "A per-world controller watches vLLM ranks and directs surviving ranks to keep serving after one dies, avoiding a full restart.",
+     "summary": "An external controller drives vLLM recovery after one data-parallel rank dies, so surviving ranks keep serving instead of forcing a full restart.",
      "theme": "Fault Tolerance",
      "title": "Recover vLLM wide-EP deployments after a rank failure"
     },
     {
-     "id": "global-router-multi-dc",
-     "last_activity": "2026-11-26",
+     "id": "hybrid-recurrent-kv-routing",
+     "last_activity": "2026-12-05",
      "milestone": null,
      "refs": [
       {
-       "kind": "issue",
-       "number": 19233,
+       "kind": "pr",
+       "number": 16876,
        "state": "open",
-       "title": "DEP: Global Router high-level design: nested pool routing, event plane and global discovery"
-      },
-      {
-       "kind": "issue",
-       "number": 11225,
-       "state": "open",
-       "title": "DEP: Multi-DC KV-Aware Request Routing"
+       "title": "feat(kv-router): publish one event per recurrent state checkpoint and record its presence"
       },
       {
        "kind": "pr",
-       "number": 19387,
+       "number": 16875,
        "state": "open",
-       "title": "fix(operator): decouple PoolRelay from DGD workload interpretation"
-      },
-      {
-       "kind": "issue",
-       "number": 19570,
-       "state": "open",
-       "title": "operator/poolrelay: consume explicit runtime bindings without interpreting DGD workloads"
-      },
-      {
-       "kind": "pr",
-       "number": 17681,
-       "state": "merged",
-       "title": "fix(global-router): preserve MCS import fields and add conformance suite"
+       "title": "feat(kv-router): cut hybrid matches and hint chains at recurrent state checkpoints"
       }
      ],
      "size": "XL",
-     "started": "2026-07-05",
+     "started": "2026-10-20",
      "status": "in_progress",
-     "summary": "Lets one deployment serve from pools across data centers, regions or clouds, using nested pool routing, PoolRelay and global discovery.",
+     "summary": "The KV router credits workers only where recurrent state checkpoints match, so hybrid attention models reuse prefixes correctly.",
      "theme": "Routing",
-     "title": "Global Router for multi-datacenter pool routing"
+     "title": "KV routing aware of hybrid-model recurrent state checkpoints"
     },
     {
-     "id": "decision-apis",
-     "last_activity": "2026-11-25",
+     "id": "multimodal-kv-routing",
+     "last_activity": "2026-12-05",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 18381,
-       "state": "merged",
-       "title": "feat(decisions): enable vLLM causal scoring for decision APIs"
+       "number": 17082,
+       "state": "open",
+       "title": "feat(mm-routing): restore SGLang multimodal KV routing with routing-label spans"
       },
       {
        "kind": "pr",
-       "number": 19583,
-       "state": "open",
-       "title": "feat(decisions): add vLLM pooling classifier backend for decision APIs"
+       "number": 19774,
+       "state": "merged",
+       "title": "fix(mm-routing): count image tokens with dynamo-multimodal"
       },
       {
        "kind": "issue",
-       "number": 15274,
+       "number": 19866,
        "state": "open",
-       "title": "DEP: Native decision endpoints (`/v1/systemone`, `/v1/decisions`)"
+       "title": "Multimodal KV routing: gaps found in end-to-end tests"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-10-22",
+     "status": "in_progress",
+     "summary": "Image and video requests route by content-aware KV hashes, so repeated media reuses cache on the worker that already holds it.",
+     "theme": "Routing",
+     "title": "Restore image and video aware KV routing for SGLang"
+    },
+    {
+     "id": "engine-kv-events-grpc",
+     "last_activity": "2026-12-05",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 20091,
+       "state": "open",
+       "title": "feat(vllm): receive and translate KV events from the engine's gRPC stream"
+      },
+      {
+       "kind": "pr",
+       "number": 20134,
+       "state": "open",
+       "title": "feat(kv-events): opt-in compact base64 JSON encoding for recovery snapshots"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-04",
+     "status": "in_progress",
+     "summary": "vLLM KV events arrive on the inference gRPC connection, so KV routing no longer needs a reachable ZMQ endpoint on newer engines.",
+     "theme": "Routing",
+     "title": "Receive KV events from the engine over gRPC"
+    },
+    {
+     "id": "shadow-traffic-tap",
+     "last_activity": "2026-12-05",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 14987,
+       "state": "open",
+       "title": "feat(llm): add shadow tap for mirrored request and response streams"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-09-17",
+     "status": "in_progress",
+     "summary": "A shadow tap copies production request streams to separate workers, letting teams test routing and engine changes on real traffic.",
+     "theme": "Observability",
+     "title": "Mirror live requests to a shadow deployment"
+    },
+    {
+     "id": "pod-readiness-gate",
+     "last_activity": "2026-12-05",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 19256,
+       "state": "open",
+       "title": "DEP (light): Operator-controlled Pod readiness gate for Kubernetes discovery"
+      },
+      {
+       "kind": "pr",
+       "number": 20061,
+       "state": "merged",
+       "title": "feat(discovery): let the frontend see model cards of not-ready Pods"
+      },
+      {
+       "kind": "pr",
+       "number": 20135,
+       "state": "open",
+       "title": "fix(discovery): replace model cards on lagged kube watches"
       }
      ],
      "size": "L",
-     "started": "2026-09-25",
+     "started": "2026-11-20",
      "status": "in_progress",
-     "summary": "Serves /v1/decisions and /v1/systemone with vLLM causal scoring, and adds a pooling-classifier backend for classification-style decisions.",
-     "theme": "API",
-     "title": "Native decision scoring endpoints backed by vLLM"
+     "summary": "Rollouts count a new worker Pod as available only after every required frontend can route to it, reducing errors during updates.",
+     "theme": "Kubernetes",
+     "title": "Gate worker Pod readiness on frontend admission"
     },
     {
-     "id": "triton-sidecar",
-     "last_activity": "2026-11-26",
+     "id": "global-discovery-validation",
+     "last_activity": "2026-12-05",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19034,
+       "state": "open",
+       "title": "feat(operator): validate checkpoint restore launches at DGD admission"
+      },
+      {
+       "kind": "pr",
+       "number": 17801,
+       "state": "open",
+       "title": "fix(operator): reject backendFramework resolution failures at admission"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-02",
+     "status": "in_progress",
+     "summary": "Admission checks reject checkpoint restore launches and unresolvable backend frameworks before workers fail at runtime.",
+     "theme": "Kubernetes",
+     "title": "Reject invalid DynamoGraphDeployments at admission"
+    },
+    {
+     "id": "lpx-operator-engines",
+     "last_activity": "2026-12-03",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19243,
+       "state": "merged",
+       "title": "feat(operator): serve LPU-only LPX engines without a conductor"
+      },
+      {
+       "kind": "pr",
+       "number": 19633,
+       "state": "merged",
+       "title": "feat(operator): place hybrid Cyborg Pods in each LPU fabric pod"
+      },
+      {
+       "kind": "issue",
+       "number": 14473,
+       "state": "open",
+       "title": "DEP: LPX Component Type Integration"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-09-08",
+     "status": "in_progress",
+     "summary": "LPX components run as independent engines through the operator, with hybrid Cyborg Pods placed on each LPU fabric pod.",
+     "theme": "Kubernetes",
+     "title": "Deploy LPU-backed LPX engines through the operator"
+    },
+    {
+     "id": "live-worker-power-cap",
+     "last_activity": "2026-12-05",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 17955,
+       "state": "open",
+       "title": "feat(operator): allow live worker GPU power cap updates"
+      },
+      {
+       "kind": "issue",
+       "number": 15218,
+       "state": "open",
+       "title": "DEP: Change worker TGP without restarting workers"
+      }
+     ],
+     "size": "L",
+     "started": "2026-09-23",
+     "status": "in_progress",
+     "summary": "Operators can change GPU power limits on running workers, keeping warm engine state while meeting power budgets.",
+     "theme": "Operations",
+     "title": "Change worker GPU power limits without restarting workers"
+    },
+    {
+     "id": "planner-live-retune",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19493,
+       "state": "merged",
+       "title": "feat(planner): wire Retune without environment reconstruction"
+      },
+      {
+       "kind": "pr",
+       "number": 19700,
+       "state": "merged",
+       "title": "feat(planner): add opt-in scaling gates, throughput sizing fields and feedforward mode"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-24",
+     "status": "in_progress",
+     "summary": "Planner retunes running deployments using operator-owned component wiring instead of reconstructing environments.",
+     "theme": "Planning",
+     "title": "Planner Live Retune with operator-owned wiring"
+    },
+    {
+     "id": "weight-version-spans",
+     "last_activity": "2026-12-05",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19965,
+       "state": "open",
+       "title": "feat(frontend): expose per-choice weight version spans"
+      },
+      {
+       "kind": "issue",
+       "number": 20130,
+       "state": "open",
+       "title": "DEP: Report model weight versions per generated token"
+      },
+      {
+       "kind": "pr",
+       "number": 19966,
+       "state": "open",
+       "title": "feat(vllm): report per-choice weight version spans"
+      },
+      {
+       "kind": "pr",
+       "number": 19967,
+       "state": "open",
+       "title": "feat(sglang): report per-choice weight version spans"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-03",
+     "status": "in_progress",
+     "summary": "Rollout clients get per-choice weight version spans, so they can attribute each completion to the weights that produced it.",
+     "theme": "Serving",
+     "title": "Report model weight versions per generated token"
+    },
+    {
+     "id": "router-plugin-api",
+     "last_activity": "2026-11-30",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19353,
+       "state": "merged",
+       "title": "refactor(router): stabilize request_classification and worker_selection APIs and add experimental namespace "
+      },
+      {
+       "kind": "pr",
+       "number": 17084,
+       "state": "merged",
+       "title": "feat(router): add adaptive-imbalance worker-selection policy example"
+      },
+      {
+       "kind": "pr",
+       "number": 15724,
+       "state": "merged",
+       "title": "docs(router): explain experimental admission control plugins"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-06",
+     "status": "shipped",
+     "summary": "Plugin authors get stable request classification and worker selection interfaces, enabling custom admission and scheduling policies.",
+     "theme": "Routing",
+     "title": "Stabilize router plugin APIs for request and worker selection"
+    },
+    {
+     "id": "duru-fair-agent-scheduling",
+     "last_activity": "2026-12-05",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 20121,
+       "state": "open",
+       "title": "feat(router): add minimal Rust duru fairness admission plugin"
+      },
+      {
+       "kind": "issue",
+       "number": 15105,
+       "state": "open",
+       "title": "[FEATURE]: ThunderAgent shared-prefix accounting: GPU A/B/C results with explicit headroom"
+      }
+     ],
+     "size": "L",
+     "started": "2026-09-19",
+     "status": "in_progress",
+     "summary": "A fairness admission plugin prototype applies normalized-slowdown ordering to agent workloads on the Rust router.",
+     "theme": "Scheduling",
+     "title": "Duru normalized-slowdown scheduling for agent workloads"
+    },
+    {
+     "id": "responses-anthropic-compat",
+     "last_activity": "2026-12-03",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 18307,
+       "state": "merged",
+       "title": "feat(frontend): align Responses agent compatibility (DIS-3533)"
+      },
+      {
+       "kind": "pr",
+       "number": 20025,
+       "state": "merged",
+       "title": "feat(frontend): enable Anthropic Messages API by default"
+      },
+      {
+       "kind": "pr",
+       "number": 18719,
+       "state": "merged",
+       "title": "fix(frontend): reject conflicting tool schemas in one request"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-06",
+     "status": "shipped",
+     "summary": "Agent clients can continue conversations and replay tool calls on the Responses and Messages APIs, which now default on.",
+     "theme": "Frontend",
+     "title": "Responses and Anthropic API compatibility for agent clients"
+    },
+    {
+     "id": "ergo-model-support",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19817,
+       "state": "merged",
+       "title": "feat: add Ergo model support"
+      },
+      {
+       "kind": "pr",
+       "number": 20060,
+       "state": "merged",
+       "title": "feat(recipes): cherry-pick Ergo SGLang recipes for GB300 and B200 (#19830)"
+      },
+      {
+       "kind": "pr",
+       "number": 19830,
+       "state": "merged",
+       "title": "feat(recipes): add Ergo SGLang recipes for GB300 and B200 (aggregated and 1P1D disaggregated)"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-01",
+     "status": "shipped",
+     "summary": "Ergo runs through both chat processors with tool and reasoning parsing, with GB300 and B200 SGLang recipes.",
+     "theme": "Models",
+     "title": "Add Ergo model support on SGLang and vLLM"
+    },
+    {
+     "id": "triton-sidecar-support",
+     "last_activity": "2026-12-02",
      "milestone": null,
      "refs": [
       {
@@ -589,27 +636,21 @@
       },
       {
        "kind": "pr",
-       "number": 18968,
+       "number": 19288,
        "state": "merged",
-       "title": "chore(dynamo-triton-runtime): Update Base Version"
-      },
-      {
-       "kind": "pr",
-       "number": 19622,
-       "state": "open",
-       "title": "feat(observability): export Triton and live Planner metrics over OTLP"
+       "title": "test(sidecar): move TRT-LLM media checks into the standard runtime suite"
       }
      ],
      "size": "L",
      "started": "2026-11-03",
      "status": "shipped",
-     "summary": "Adds Triton support to the sidecar over HTTP and gRPC, so Triton models can be served behind the Dynamo frontend.",
+     "summary": "The sidecar adds Triton support over HTTP and gRPC, so Triton models join Dynamo routing without a separate frontend.",
      "theme": "Backends",
      "title": "Serve Triton Inference Server through the Dynamo sidecar"
     },
     {
      "id": "tilert-sidecar",
-     "last_activity": "2026-11-26",
+     "last_activity": "2026-12-05",
      "milestone": null,
      "refs": [
       {
@@ -617,181 +658,26 @@
        "number": 18966,
        "state": "open",
        "title": "feat(sidecar): add an experimental TileRT sidecar"
-      },
-      {
-       "kind": "pr",
-       "number": 19623,
-       "state": "open",
-       "title": "feat(sidecar): support the TileRT 0.2 decode server"
       }
      ],
      "size": "M",
      "started": "2026-11-17",
      "status": "in_progress",
-     "summary": "Pairs stock vLLM prefill with TileRT's decode server as one Dynamo worker, with follow-up support for TileRT 0.2.",
+     "summary": "An experimental sidecar pairs vLLM prefill with TileRT decode behind one Dynamo worker, without router changes.",
      "theme": "Backends",
      "title": "Experimental TileRT sidecar with vLLM prefill"
     },
     {
-     "id": "sglang-multimodal-encoder-routing",
-     "last_activity": "2026-11-26",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 19246,
-       "state": "open",
-       "title": "feat(sglang): route multimodal requests to standalone encoder sidecars"
-      },
-      {
-       "kind": "pr",
-       "number": 17082,
-       "state": "open",
-       "title": "feat(mm-routing): restore SGLang multimodal KV routing with routing-label spans"
-      },
-      {
-       "kind": "pr",
-       "number": 19631,
-       "state": "open",
-       "title": "feat(llm): support Inkling 2 checkpoints in MM-aware KV routing"
-      },
-      {
-       "kind": "issue",
-       "number": 19628,
-       "state": "open",
-       "title": "[BUG]: MM-aware KV routing fails to load Inkling 2 processor_config.json and placeholder token"
-      }
-     ],
-     "size": "L",
-     "started": "2026-10-22",
-     "status": "in_progress",
-     "summary": "Schedules standalone SGLang encoder sidecars and restores image/video-aware KV routing for SGLang, including Inkling 2 checkpoints.",
-     "theme": "Multimodal",
-     "title": "Route multimodal requests to SGLang encoders with MM-aware KV"
-    },
-    {
-     "id": "video-streaming-generation",
-     "last_activity": "2026-11-25",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 15171,
-       "state": "open",
-       "title": "feat(video): add CMAF fragmented-MP4 video streaming route"
-      },
-      {
-       "kind": "pr",
-       "number": 19439,
-       "state": "open",
-       "title": "feat(video): add optional Intel AV1 hardware encoding"
-      }
-     ],
-     "size": "M",
-     "started": "2026-09-22",
-     "status": "in_progress",
-     "summary": "Adds a CMAF fragmented-MP4 streaming route so playback starts after the first segment, plus optional Intel AV1 hardware encoding.",
-     "theme": "Multimodal",
-     "title": "Stream generated video as CMAF with hardware encoding"
-    },
-    {
-     "id": "tokenspeed-backend",
-     "last_activity": "2026-11-26",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 18328,
-       "state": "merged",
-       "title": "feat(tokenspeed): support TokenSpeed's headless engine and msgpack wire"
-      },
-      {
-       "kind": "pr",
-       "number": 19587,
-       "state": "open",
-       "title": "feat(tokenspeed): KV events with attention data parallelism"
-      },
-      {
-       "kind": "pr",
-       "number": 19589,
-       "state": "open",
-       "title": "feat(tokenspeed): publish per-rank KV load to the router"
-      },
-      {
-       "kind": "pr",
-       "number": 19588,
-       "state": "open",
-       "title": "feat(tokenspeed): export engine metrics on the worker's /metrics"
-      },
-      {
-       "kind": "pr",
-       "number": 19205,
-       "state": "merged",
-       "title": "feat(tokenspeed): add opt-in --freeze-gc-after-init for the worker process"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-06",
-     "status": "in_progress",
-     "summary": "Moves the TokenSpeed worker to the headless engine and adds KV events, per-rank load and engine metrics for KV-aware routing.",
-     "theme": "Backends",
-     "title": "TokenSpeed headless engine backend with routing signals"
-    },
-    {
-     "id": "remove-kvbm",
-     "last_activity": "2026-11-20",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 18651,
-       "state": "merged",
-       "title": "refactor(kvbm): remove the KV block manager"
-      },
-      {
-       "kind": "pr",
-       "number": 18963,
-       "state": "merged",
-       "title": "chore(examples): remove legacy vLLM KVBM launch and deploy examples (\u2026"
-      },
-      {
-       "kind": "issue",
-       "number": 11673,
-       "state": "open",
-       "title": "DEP: KV Cache Controller"
-      }
-     ],
-     "size": "L",
-     "started": "2026-07-14",
-     "status": "shipped",
-     "summary": "Deletes KVBM, deprecated since v1.5.0, which removes about 154k lines and seven dependencies from dynamo-llm.",
-     "theme": "KV Cache",
-     "title": "Remove the deprecated KV block manager"
-    },
-    {
-     "id": "rl-hidden-states-capture",
-     "last_activity": "2026-11-25",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 19504,
-       "state": "open",
-       "title": "feat(vllm): capture target hidden states in generation artifacts"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-24",
-     "status": "in_progress",
-     "summary": "Adds hidden-state content to generation artifacts so RL rollouts can collect activations for training EAGLE-3-style drafters.",
-     "theme": "RL",
-     "title": "Capture target hidden states for speculative drafter training"
-    },
-    {
      "id": "otlp-observability",
-     "last_activity": "2026-11-26",
+     "last_activity": "2026-12-03",
      "milestone": null,
      "refs": [
+      {
+       "kind": "pr",
+       "number": 19622,
+       "state": "merged",
+       "title": "feat(observability): export Triton and live Planner metrics over OTLP DD_9INHXA"
+      },
       {
        "kind": "pr",
        "number": 18957,
@@ -800,164 +686,80 @@
       },
       {
        "kind": "pr",
-       "number": 19622,
-       "state": "open",
-       "title": "feat(observability): export Triton and live Planner metrics over OTLP"
-      },
-      {
-       "kind": "pr",
        "number": 18274,
-       "state": "open",
+       "state": "merged",
        "title": "feat(dynamo): Allow OpenTelemetry logs/traces to be enabled independently"
-      },
-      {
-       "kind": "pr",
-       "number": 16890,
-       "state": "open",
-       "title": "feat(runtime): support TLS/mTLS for OTLP exporters via OTEL_EXPORTER_OTLP_* env vars"
-      },
-      {
-       "kind": "pr",
-       "number": 18552,
-       "state": "merged",
-       "title": "feat(runtime): NVTX payloads via nvtx-sys 2.1 with request-keyed ranges"
-      },
-      {
-       "kind": "pr",
-       "number": 19458,
-       "state": "merged",
-       "title": "refactor(runtime): move shared OTLP settings into an otlp module"
-      },
-      {
-       "kind": "pr",
-       "number": 18012,
-       "state": "merged",
-       "title": "feat(operator): bump controller-runtime to v0.25.2 and enable client-go REST client metrics"
       }
      ],
      "size": "M",
-     "started": "2026-10-20",
-     "status": "in_progress",
-     "summary": "Exports frontend, Triton and Planner metrics over OTLP, with independent log/trace toggles, TLS/mTLS support and NVTX request ranges.",
+     "started": "2026-11-05",
+     "status": "shipped",
+     "summary": "Frontend, Triton and Planner metrics export over OTLP, and logs and traces can be enabled independently.",
      "theme": "Observability",
      "title": "Export metrics, logs and traces over OTLP"
     },
     {
-     "id": "dgd-admission-validation",
-     "last_activity": "2026-11-26",
+     "id": "runtime-free-router",
+     "last_activity": "2026-07-06",
      "milestone": null,
      "refs": [
       {
-       "kind": "pr",
-       "number": 19143,
+       "kind": "issue",
+       "number": 10321,
        "state": "open",
-       "title": "fix(operator): reject invalid rendered resource identities at admission"
-      },
-      {
-       "kind": "pr",
-       "number": 19487,
-       "state": "open",
-       "title": "refactor(operator): unify DGD update validation"
-      },
-      {
-       "kind": "pr",
-       "number": 19034,
-       "state": "open",
-       "title": "feat(operator): validate checkpoint restore launches at DGD admission"
-      },
-      {
-       "kind": "pr",
-       "number": 19465,
-       "state": "open",
-       "title": "fix(operator): reject compilationCache without mountPath when the engine has no default"
-      },
-      {
-       "kind": "pr",
-       "number": 19562,
-       "state": "open",
-       "title": "fix(operator): reject cold-start failover on non-vLLM engines at admission"
-      },
-      {
-       "kind": "pr",
-       "number": 19138,
-       "state": "merged",
-       "title": "refactor(operator): extract pure resource renderers for admission"
+       "title": "DEP: Runtime-Free Router and Gateway On-Ramp"
       }
      ],
-     "size": "M",
-     "started": "2026-11-18",
+     "size": "XL",
+     "started": "2026-06-04",
      "status": "in_progress",
-     "summary": "Unifies DGD update validation and rejects invalid names, checkpoint launches and cache specs before reconcile, instead of failing later.",
-     "theme": "Kubernetes",
-     "title": "Reject invalid DynamoGraphDeployments at admission"
+     "summary": "A router and gateway that run without the Dynamo runtime lets Dynamo routing slot into existing inference gateways.",
+     "theme": "Routing",
+     "title": "Runtime-free router and gateway on-ramp"
     },
     {
-     "id": "responses-agent-compat",
-     "last_activity": "2026-11-26",
+     "id": "elastic-ep-kubernetes",
+     "last_activity": "2026-11-13",
      "milestone": null,
      "refs": [
       {
-       "kind": "pr",
-       "number": 18307,
+       "kind": "issue",
+       "number": 13121,
        "state": "open",
-       "title": "feat(frontend): align Responses agent compatibility (DIS-3533)"
-      },
-      {
-       "kind": "pr",
-       "number": 18496,
-       "state": "merged",
-       "title": "feat(frontend): support allowed_tools in Chat Completions"
-      },
-      {
-       "kind": "pr",
-       "number": 18888,
-       "state": "open",
-       "title": "fix(frontend): reject Responses conversation history with 400"
+       "title": "DEP: Dynamo-managed Elastic EP on Kubernetes"
       }
      ],
-     "size": "M",
-     "started": "2026-11-06",
-     "status": "in_progress",
-     "summary": "Keeps custom and namespaced tools and tool history in Responses requests, and supports allowed_tools in Chat Completions for agent clients.",
-     "theme": "API",
-     "title": "Responses API and tool compatibility for agent clients"
+     "size": "XL",
+     "started": "2026-08-12",
+     "status": "proposed",
+     "summary": "A proposed engine-group resource would let wide expert-parallel worlds resize independently on Kubernetes.",
+     "theme": "Scaling",
+     "title": "Dynamo-managed elastic expert parallelism on Kubernetes"
     },
     {
-     "id": "native-generate-migration",
-     "last_activity": "2026-11-26",
+     "id": "jwt-revocation-auth",
+     "last_activity": "2026-12-05",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 17802,
+       "number": 17806,
        "state": "open",
-       "title": "feat(generate): add format-owned migration hooks for native generate"
-      },
-      {
-       "kind": "pr",
-       "number": 16977,
-       "state": "open",
-       "title": "feat(sglang): support format-owned native generate migration"
-      },
-      {
-       "kind": "pr",
-       "number": 16997,
-       "state": "open",
-       "title": "feat(frontend): trace requests across generate format plugins"
+       "title": "Feat/pn 5102 jwt playground tokens revocation"
       }
      ],
-     "size": "M",
-     "started": "2026-10-21",
+     "size": "L",
+     "started": "2026-11-02",
      "status": "in_progress",
-     "summary": "Adds format-owned migration hooks so native SGLang /generate requests can continue on another worker after a failure.",
-     "theme": "Fault Tolerance",
-     "title": "Request migration for native /generate formats"
+     "summary": "Revoked tokens are rejected through a cache with a fallback authorization check, so compromised credentials stop working quickly.",
+     "theme": "Security",
+     "title": "JWT token revocation with cached authorization checks"
     }
    ],
-   "input_hash": "c83771a48e57ea86",
-   "model": "claude-opus-5-5",
+   "input_hash": "dc0933a23bb7528e",
+   "model": "claude-haiku-5-5",
    "name": "dynamo",
-   "summary": "Dynamo is moving toward lighter, more flexible serving: frontends that talk to stock engines directly, new hardware and engine backends (LPX, TileRT, Triton, TokenSpeed), and safer rollouts through held workers and readiness gates. Router work centers on agent-aware admission scheduling, hybrid-model KV routing and multi-datacenter routing, while the Planner is integrating more deeply with AISimulate."
+   "summary": "Dynamo is moving toward multi-datacenter and multi-cluster serving, with Global Frontend and Global Router pool routing, delta forwarding, and Multi-Cluster Services as the largest open work. It is also widening engine support (vLLM runtime LoRA, direct-to-engine serving, Ergo, Triton) and hardening fault recovery and KV-aware routing for hybrid and multimodal models."
   },
   "dsx-ai-factory/NVIDIA-Recovery": {
    "classified_at": "2026-12-04T15:16:08.028941+00:00",
@@ -14967,6 +14769,508 @@
    "model": "claude-haiku-5-5",
    "name": "run-ai",
    "summary": "The project is moving toward finer-grained scheduling, with per-node-pool quota, limits, and weights plus a V3 department form, while inference serving is getting load-aware routing, authenticated endpoints, and memory sizing. Hardware breadth (MIG, DRA, AMD, IPv6) and larger proposed platform changes such as confidential computing and agent workloads are the next areas."
+  },
+  "dsx-ai-factory/topograph": {
+   "classified_at": "2026-12-05T15:57:07.139318+00:00",
+   "features": [
+    {
+     "id": "generic-http-provider",
+     "last_activity": "2026-12-05",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 706,
+       "state": "open",
+       "title": "feat(providers): add generic HTTP API provider"
+      },
+      {
+       "kind": "issue",
+       "number": 697,
+       "state": "open",
+       "title": "[FEA]: Generic HTTP API topology provider with configurable authentication and parsing"
+      },
+      {
+       "kind": "pr",
+       "number": 698,
+       "state": "merged",
+       "title": "docs: add design proposal for generic HTTP API provider"
+      },
+      {
+       "kind": "pr",
+       "number": 700,
+       "state": "merged",
+       "title": "feat(auth): add shared HTTP authentication helpers"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-17",
+     "status": "in_progress",
+     "summary": "Lets any cloud expose one HTTPS JSON topology endpoint instead of a dedicated Topograph provider, with shared auth helpers.",
+     "theme": "Providers",
+     "title": "Generic HTTP API topology provider"
+    },
+    {
+     "id": "gpu-nic-locality",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 676,
+       "state": "open",
+       "title": "feat(gpunic): publish GPU/NIC locality and switch names per node"
+      },
+      {
+       "kind": "issue",
+       "number": 442,
+       "state": "open",
+       "title": "[FEA] Provider-independent GPU/NIC locality and switch discovery"
+      },
+      {
+       "kind": "pr",
+       "number": 443,
+       "state": "open",
+       "title": "docs(design): specify provider-independent GPU-to-NIC rail mapping"
+      },
+      {
+       "kind": "issue",
+       "number": 677,
+       "state": "open",
+       "title": "[FEA]: Support plugin-only operation with provider none"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-08-02",
+     "status": "in_progress",
+     "summary": "Optional addon publishes each NIC's closest GPUs and LLDP switch name so DRA drivers can expose NIC attributes.",
+     "theme": "Networking",
+     "title": "Publish GPU and NIC locality per node"
+    },
+    {
+     "id": "dsx-provider",
+     "last_activity": "2026-11-13",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 452,
+       "state": "open",
+       "title": "feat(dsx): provider implementation"
+      },
+      {
+       "kind": "issue",
+       "number": 689,
+       "state": "open",
+       "title": "[FEA]: Add a DSX provider that discovers topology from the DSX Topology API"
+      }
+     ],
+     "size": "L",
+     "started": "2026-08-07",
+     "status": "in_progress",
+     "summary": "Reads topology from the DSX Topology API and returns it as the canonical graph for Slurm and Kubernetes engines.",
+     "theme": "Providers",
+     "title": "DSX Topology API provider"
+    },
+    {
+     "id": "akamai-provider",
+     "last_activity": "2026-11-24",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 654,
+       "state": "open",
+       "title": "feat(provider/akamai): add topology provider and simulator"
+      },
+      {
+       "kind": "issue",
+       "number": 653,
+       "state": "open",
+       "title": "[FEA]: Add Akamai Cloud topology provider and simulator"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-29",
+     "status": "in_progress",
+     "summary": "Discovers region-scoped switch topology from the Akamai external API and includes a simulator for testing without cloud access.",
+     "theme": "Providers",
+     "title": "Akamai Cloud topology provider and simulator"
+    },
+    {
+     "id": "ib-compute-fabric-selection",
+     "last_activity": "2026-11-30",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 560,
+       "state": "open",
+       "title": "feat(infiniband): select compute fabric with switch name filters"
+      },
+      {
+       "kind": "issue",
+       "number": 488,
+       "state": "open",
+       "title": "[FEA] Support Separate Topology Groups for Compute and Storage IB Interfaces"
+      }
+     ],
+     "size": "M",
+     "started": "2026-08-28",
+     "status": "in_progress",
+     "summary": "Include and exclude regex filters pick the compute fabric so storage subnets on default ports do not hide it.",
+     "theme": "Networking",
+     "title": "Select compute InfiniBand fabric with name filters"
+    },
+    {
+     "id": "ethernet-roce-discovery",
+     "last_activity": "2026-12-03",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 567,
+       "state": "open",
+       "title": "[FEA]: Ethernet/RoCE fabric discovery from LLDP for on-premises Kubernetes clusters"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-03",
+     "status": "proposed",
+     "summary": "Would build switch trees for non-InfiniBand on-premises fabrics from LLDP neighbor data, which current providers do not cover.",
+     "theme": "Networking",
+     "title": "Ethernet and RoCE fabric discovery from LLDP"
+    },
+    {
+     "id": "vsphere-provider",
+     "last_activity": "2026-11-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 696,
+       "state": "open",
+       "title": "[FEA]: Add a vSphere / VMware provider"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-16",
+     "status": "proposed",
+     "summary": "Would discover topology for Kubernetes or Slurm clusters on vSphere and return the canonical topology graph.",
+     "theme": "Providers",
+     "title": "VMware vSphere topology provider"
+    },
+    {
+     "id": "k8s-node-label-discovery",
+     "last_activity": "2026-11-05",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 558,
+       "state": "merged",
+       "title": "feat(k8s-node-labels): discover topology from node labels"
+      }
+     ],
+     "size": "L",
+     "started": "2026-09-29",
+     "status": "shipped",
+     "summary": "Reads operator-chosen node labels to build fabric tiers, letting clusters without vendor APIs supply topology.",
+     "theme": "Providers",
+     "title": "Discover topology from Kubernetes node labels"
+    },
+    {
+     "id": "nautobot-provider",
+     "last_activity": "2026-10-27",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 587,
+       "state": "merged",
+       "title": "feat(provider/nautobot): add nautobot topology provider"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-21",
+     "status": "shipped",
+     "summary": "Discovers switch connections from Nautobot and infers fabric tiers from cabling, grouping redundant paths.",
+     "theme": "Providers",
+     "title": "Nautobot topology provider"
+    },
+    {
+     "id": "firebird-provider",
+     "last_activity": "2026-10-23",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 579,
+       "state": "merged",
+       "title": "feat(providers): add Firebird topology provider and simulation"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-14",
+     "status": "shipped",
+     "summary": "Discovers fabric topology from Firebird's paginated nodes API, with bearer auth, retries and a model-based simulator.",
+     "theme": "Providers",
+     "title": "Firebird topology provider with simulation"
+    },
+    {
+     "id": "minerva-provider",
+     "last_activity": "2026-11-19",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 502,
+       "state": "merged",
+       "title": "feat(minerva): Initial provider implementation"
+      }
+     ],
+     "size": "M",
+     "started": "2026-09-02",
+     "status": "shipped",
+     "summary": "Initial Minerva provider discovers fabric topology for clusters running on that platform.",
+     "theme": "Providers",
+     "title": "Minerva topology provider"
+    },
+    {
+     "id": "configurable-node-metadata",
+     "last_activity": "2026-10-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 589,
+       "state": "merged",
+       "title": "feat: support configurable node identity metadata sources"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-21",
+     "status": "shipped",
+     "summary": "Reads instance ID and region from chosen node labels or annotations, so clusters can skip the metadata broker.",
+     "theme": "Configuration",
+     "title": "Configurable node identity metadata sources"
+    },
+    {
+     "id": "config-source-selection",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 727,
+       "state": "merged",
+       "title": "fix: select topology configuration entirely from request or server config"
+      },
+      {
+       "kind": "pr",
+       "number": 730,
+       "state": "merged",
+       "title": "feat: align config provider and engine structure with topology requests"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-03",
+     "status": "shipped",
+     "summary": "Requests use either full request settings or server configuration, preventing mixed provider and credential sources.",
+     "theme": "Configuration",
+     "title": "Single source for topology configuration"
+    },
+    {
+     "id": "supply-chain-security",
+     "last_activity": "2026-10-28",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 614,
+       "state": "open",
+       "title": "ci(release): sign the NGC image and attest SBOM and OpenVEX with cosign"
+      },
+      {
+       "kind": "issue",
+       "number": 595,
+       "state": "open",
+       "title": "[FEA]: Sign the container image with cosign and attest SBOM and OpenVEX"
+      },
+      {
+       "kind": "issue",
+       "number": 596,
+       "state": "open",
+       "title": "[FEA]: Publish the Helm chart to GHCR as an OCI artifact and sign it with cosign"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-22",
+     "status": "in_progress",
+     "summary": "Signs release images with cosign and attaches SBOM and OpenVEX attestations, so users can verify what they deploy.",
+     "theme": "Security",
+     "title": "Signed release images with SBOM attestations"
+    },
+    {
+     "id": "image-and-chart-scanning",
+     "last_activity": "2026-10-23",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 608,
+       "state": "merged",
+       "title": "ci(security): scan the container image with Grype and OpenVEX"
+      },
+      {
+       "kind": "pr",
+       "number": 610,
+       "state": "merged",
+       "title": "ci(chart): scan the rendered Helm chart with Checkov"
+      },
+      {
+       "kind": "pr",
+       "number": 602,
+       "state": "merged",
+       "title": "ci(codeql): add CodeQL analysis for Go"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-22",
+     "status": "shipped",
+     "summary": "Grype scans the image, Checkov scans the rendered chart, and CodeQL analyzes Go code, reporting to code scanning.",
+     "theme": "Security",
+     "title": "Container image, chart and CodeQL scanning"
+    },
+    {
+     "id": "ngc-publishing",
+     "last_activity": "2026-10-26",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 572,
+       "state": "merged",
+       "title": "ci: publish artifacts to NGC"
+      },
+      {
+       "kind": "pr",
+       "number": 624,
+       "state": "merged",
+       "title": "chore(release): cut v1.1.0 release"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-08",
+     "status": "shipped",
+     "summary": "Release images and charts publish to NGC through a staged, promotable workflow.",
+     "theme": "Release",
+     "title": "Publish release images and charts to NGC"
+    },
+    {
+     "id": "contributor-automation",
+     "last_activity": "2026-12-05",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 626,
+       "state": "open",
+       "title": "GitHub governance: PR template and check, reviewer routing, triage and lifecycle automation"
+      },
+      {
+       "kind": "pr",
+       "number": 643,
+       "state": "open",
+       "title": "ci(workflows): nudge idle pull requests and close idle questions"
+      },
+      {
+       "kind": "pr",
+       "number": 642,
+       "state": "open",
+       "title": "ci(workflows): welcome first-time issue and pull request authors"
+      },
+      {
+       "kind": "pr",
+       "number": 641,
+       "state": "open",
+       "title": "ci(workflows): label pull requests by area and size"
+      },
+      {
+       "kind": "pr",
+       "number": 671,
+       "state": "open",
+       "title": "ci(workflows): check that pull request descriptions follow the template"
+      },
+      {
+       "kind": "pr",
+       "number": 670,
+       "state": "open",
+       "title": "docs(github): restructure the pull request template"
+      },
+      {
+       "kind": "pr",
+       "number": 672,
+       "state": "open",
+       "title": "fix(workflows): check only main PRs and retry null mergeability and failed comments in conflict-check"
+      },
+      {
+       "kind": "pr",
+       "number": 603,
+       "state": "merged",
+       "title": "ci(workflows): let contributors self-assign issues with /assign"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-22",
+     "status": "in_progress",
+     "summary": "Labels, stale nudges, welcome messages and PR checks reduce manual triage and make review ownership visible.",
+     "theme": "Governance",
+     "title": "Automate pull request and issue triage"
+    },
+    {
+     "id": "node-observer-health",
+     "last_activity": "2026-10-29",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 649,
+       "state": "merged",
+       "title": "feat(node-observer): serve /healthz for liveness and readiness probes"
+      }
+     ],
+     "size": "S",
+     "started": "2026-10-28",
+     "status": "shipped",
+     "summary": "Adds liveness and readiness probes so Kubernetes detects a stalled node observer instead of only a crashed one.",
+     "theme": "Observability",
+     "title": "Health endpoints for node observer"
+    },
+    {
+     "id": "tas-demo",
+     "last_activity": "2026-10-16",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 580,
+       "state": "merged",
+       "title": "feat(demos): Topology Aware Scheduling (TAS) lab"
+      }
+     ],
+     "size": "S",
+     "started": "2026-10-15",
+     "status": "shipped",
+     "summary": "Demo lab shows Topograph feeding topology to Kube Scheduler and Kueue for topology-aware placement.",
+     "theme": "Demos",
+     "title": "Topology Aware Scheduling demo lab"
+    }
+   ],
+   "input_hash": "492a5c6f3744cbe9",
+   "model": "claude-haiku-5-5",
+   "name": "topograph",
+   "summary": "Topograph is broadening provider coverage across clouds and fabrics while hardening its release supply chain and contributor workflow. The largest in-flight work is a generic HTTP topology provider and GPU-to-NIC locality metadata."
   },
   "dsx-ai-factory/vmctl": {
    "classified_at": "2026-12-02T03:07:12.380941+00:00",
