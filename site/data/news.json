@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-05T15:54:30.925272+00:00",
+ "generated_at": "2026-12-06T15:53:36.937414+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-06T15:53:36.937414+00:00",
+   "id": "8098bf23c70c2daf",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Stock commentary on Cerebras and Nvidia partnership and OpenAI spending concerns; not about tracked open source projects."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-05T20:33:00+00:00",
+   "snippet": "",
+   "source": "Foreign Policy Journal",
+   "title": "OpenAI Spending Worries Overshadow Cerebras (NASDAQ: CBRS) And Nvidia (NASDAQ: NVDA) Partnership Boost",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWXFZd21zQmRCc3lZU0drQVdVUGthOEtETHkwWkFFemxpdXdreGpFY3VGV1dwZWlnSGVQV0U0WnZTNkdRR3k1RW1RNkxzNGk5QWtUUXNQbXRpZFNTTmxNaTJvanZEMGJ3cjFleWJOVlRBQVRuLWdEOUxOQkt2dDJpdGlWMm40UERiaW5GdE9CSlF6cThEOERyZEkzeVVDeUFHRU1OaWs0cHBnR3JISi16M25tVENDeElDTHVBVFFNZEJVTEhQdGFsSU5IOUFCNHl5Z2N6ajVjSGFSYWdsbVE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-06T15:53:36.937414+00:00",
+   "id": "a25d12c7fe3bcb96",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Consumer GeForce RTX laptop AI coverage; not about tracked DSX projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-05T07:13:36+00:00",
+   "snippet": "",
+   "source": "Back End News",
+   "title": "NVIDIA GeForce RTX laptops run AI locally for work and gaming",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd0ZLelQ5Nk9SU3Ezc2U4amU4OUJUemd5WUtoTGFRb1pKald4alBibDk5VkZqXzJyQkhESk1ULW84RlZIVkZzY1dsbkkyQ0Rrdzhod0pINHFwVnNVN3I5anVDa25ETndFeTVVbW5DWXBSQW9Lcll2aWt4QlRMLU56WUEyM1RGQ3VlSnNXR2tBQdIBlAFBVV95cUxON1Nyek1rX0ZpZHBFNmF3R0kxaXpFNVRLVEZrd0l0YnFpVTZ2Nno2Vk13VzdCOUpwdk91b0tGZ1ExWXpvWFhVRUY0SjRJYzlqSWZGUDZJM3F1OUVrX3RpOFF6a01IZDZpdTJCbmZsX0RIcUtVTUE4eWotMGN1OWpBdHJYTFlwNXdjLXQyWEdSOGt5M01C?oc=5"
+  },
   {
    "first_seen": "2026-12-05T15:54:30.925272+00:00",
    "id": "a579e3757db2d9d6",
@@ -88,6 +130,27 @@
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTldEM0tLOUNmUG9mQUtaVnZlVlRGUmp5U2lENDgtTWs3akljUm1RM3U1aHc4YW4yZDZaS0lGa0pmZ3RZR2dBRjBjakdrZGdISmJkU2tjeXdYREhQQTNYYmd5RzdBb2dPTFNINVJ5ODZ6WktVaVRtbUtXMDhJN3ZJRnUwSEp1YzNaUE9oTk9IcTg2X1ZpMFZQb0poclljNExqQ0pTcnR4MFZqcHpEaHVQTDF5ZzdOd2Jkc25SUFFiZUNRSFNCS3pfRENXZVFuU01TblNMLU9YTGtGaEdOLXB2bjJmY2x0cUlKWEd2cVF3?oc=5"
   },
   {
+   "first_seen": "2026-12-06T15:53:36.937414+00:00",
+   "id": "8c5e532891416332",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Bitcoin miner GoMining launches AI compute service on Nvidia B200 GPUs; no tracked project involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-04T17:42:32+00:00",
+   "snippet": "",
+   "source": "TradingView",
+   "title": "Bitcoin mining firm GoMining launches AI computing service using Nvidia B200 GPUs",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYld5cXpFTHVOazN4MzktbkFGYnNpSzMyZl9SblE3Q0N3cE15dUZjY1EwYmNRMl9hZXQ4UDBIWURNcFh0NG1nS2l2MkRRNExlUW9jb2hHZnlHMEFHWmNPNk9teVp2UFFXZHZnVTNNeWJORzFsaFNxdUZLa2xsVXc4OUpndjlVZkotcFUzdmF6WHd4M0pjSjB6Ump2c3FNNVVLa25ZVnhKYUtNMXRYbHYxdUdCaHZ1a1dNV0ZSaTByN3VENzNBdnJHdm4tTDZCY0VsWFhLSA?oc=5"
+  },
+  {
    "first_seen": "2026-12-05T15:54:30.925272+00:00",
    "id": "08aafac4b4fa1ad3",
    "llm": {
@@ -129,6 +192,27 @@
    "source": "Data Centre Magazine",
    "title": "NVIDIA DSX: Smarter Cooling, Power and Grid Use",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYjNhUzVUdFpnQllVZ2NNQWdCenJ6VnFTTDBBcWtTVmg5bXBER2Y4Z2pRQUFwajRrazNabUhCSzdFSFJGb2VjaEpOME1MWjlib21KLWl6QWtzVkVoc19UaHV1MWMwSndDYmJhajgzMFJleVN3Z1NkTUczWDQ2dUtjNlowLWtZMFNm?oc=5"
+  },
+  {
+   "first_seen": "2026-12-06T15:53:36.937414+00:00",
+   "id": "ecb9ba7ca22ea2a7",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Reports Nvidia claims its DSX POD cuts data center deployment time from six months to 14 days, with IREN implications."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-04T16:52:23+00:00",
+   "snippet": "",
+   "source": "TIKR.com",
+   "title": "Nvidia Says Its DSX POD Cuts Data Center Deployment From 6 Months to 14 Days. Good News for IREN",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQW02emxLZWowbW1qdnFHeFZib1dBdjZCeUVMMTJzS1k3a0J0ZFVUWVJybG1MaWs3am9BR094bmx2X3I1T01CNHpPMkd5T1FveEZUNGFIbTg2R1FjSklUb1pkSmlVeWpUWWRiVGszM0l1RkpaejRwMmhyNld6OG5FT2JKVm5QTk5vTFZyVmdsSUtSUFl4dDZWN1JfRC15d09KcGwxdEtJM2s0djJWaW10SkhfT3ZCVjJ4ek43OUVB?oc=5"
   },
   {
    "first_seen": "2026-12-05T15:54:30.925272+00:00",
@@ -255,6 +339,48 @@
    "source": "BigGo Finance",
    "title": "Nvidia Pitches Data Centers as 'Grid Citizens' With Power-Sipping AI Platform",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YQVAyS3FiX21aQ1pjM1FhRG5FR1hBR3BZanE0aW9VYndvNHN6N2RlbDN6VG85UzFrTVNpektDMjRlTTJXWklvSmlrVWlZekg3S2YtTDFzV3ZhMFA2c3ZJcHo4WndBQ3lEZ0c1ZEhNa3AxanhDSmc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-06T15:53:36.937414+00:00",
+   "id": "c96d46e331bd5cfc",
+   "llm": {
+    "category": "launch",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Reports Nvidia unveiled a grid-responsive DSX data center platform."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-04T00:21:00+00:00",
+   "snippet": "",
+   "source": "Wisevoter",
+   "title": "Nvidia Unveils Grid-Responsive DSX Data Center Platform",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUTg3THJCM0YzN0ZnbjA0V1c0WElvX3pLWDk4WGJwMDk2YWJZLXZvVUV1MHhSNlN0Znp3UlpyNmkwTFg3UmhUQUNyWi1tVmdoTlA0RzdaLU8yMWREUlpIdG9tVTRXR0g1Z21WYi11dXJFMFV3X3BkeWRzb0QtV1RncWd3YU91bnlF?oc=5"
+  },
+  {
+   "first_seen": "2026-12-06T15:53:36.937414+00:00",
+   "id": "af94f2b5fe493663",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia plans to enforce chip tracking outside the U.S.; general export policy, not tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-04T00:15:09+00:00",
+   "snippet": "",
+   "source": "Brief IA",
+   "title": "Nvidia Plans to Enforce Chip Tracking Outside the U.S.",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc2l3SlFZQTNJVDA3V2hjRDQybjNtLVlfUm1OWkJtbXUteWY2aTVXMnhGS3lkMUlCNVQtNVFmSS00TzlxRmZVWEJCaFcwbG0tc3B5RmR6NnczMUt3Qjhob2Q4ZEdKand2NmFiWktkeGtwV2NZTkZMb2FIclNoMHlJSTNOVC1ZRjM2bUM0R1E1YWwxOTlQYXFzLWFqaWxDUQ?oc=5"
   },
   {
    "first_seen": "2026-12-04T15:12:07.919302+00:00",
@@ -474,6 +600,27 @@
    "source": "ET Datacenters",
    "title": "Synopsys, NVIDIA and Vertiv advance physics-based digital twins for AI data centers",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOYnpTY1g0TkxIRFRNS00zVnpvUXdqVE55YlhweHAtYWdSV2cyTGtfYU96elR6Q29qVFJQTnBCclY4Z2VqbnJqVnFPNmtjZW8tbVFnY054VG5KZ1otcHI1Wk1odjNwdGJQQnA0akZTNkUxc2doaXNRYTktUElsTFpqYkZGSzlMWEVDVm10OEJqT3pwUnZJTXQzQS16LTFUY0QwNUVvcWZLYTU5aENnSkxGZVdpOVpmQmZuc0tOZ1Voa1pBVE1aZlB0MllQTnhaMDV2NmRVUUx3ZzRiVGttdnFYRWVVckpueUx0X3FPcEY1NU1EUi1OSmVnYzlvNDRsTnpERzFzdDdyWdIBjAJBVV95cUxOU3hzXy1MNFpYMW5ONFlfUk5PRkdEMHBMMmFoX3ZzOGg1ZERLR0dPODZZTkZ1WTRTRjhUSGpfZWF3V05Uc2NUNVBCYUpFWkM3UG9MWXlKU3NRT21oVFVNalk2WHVfRU1YbDBxdzBsMlhJb045N3B4eEpFVHR0N2kyVkRtNElJV214ZExLRHp3Q0Z5bkplSmFXRGRCTXFKRXJsUG9NUWlCRDdNZVhpVDczUGVCVl95OEdFLVRYcWpGdWZtbW5aZHFhNTk4WS1uNGZLOHJ3NWlpRVJER2pnc0pHc3lGZDlsZmVfMW1za3pUNU9kb1dYT1ZLdDFQTXRNYm1fNTNnYUJJVndwbE1x?oc=5"
+  },
+  {
+   "first_seen": "2026-12-06T15:53:36.937414+00:00",
+   "id": "9df7db5103487f1b",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Huang says Nvidia's GPU tracking of over 100K GPUs is incomplete; general coverage, not tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-03T15:16:42+00:00",
+   "snippet": "",
+   "source": "shattered.io",
+   "title": "Nvidia Tracks 100K+ GPUs, but Huang Calls It Incomplete",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDRHSEhRd3JyUXNqbzBRWmd1ZW1tMDBPOVc0Q1ktV3BreHZQN1hHV0hMck96RVhQUy1EZ21mVjZOYVZaMklIUWxQZkFsUWhZODJPeVNXRWNrYm9rbEZVSnN6aXY1NVQ3MXpiT00tZDVmUUFKSW5FZDVzUWxUa0RRYS1fRm5GZ3B2Um8xcUNxSjJxT1hnQThJ?oc=5"
   },
   {
    "first_seen": "2026-12-04T15:12:07.919302+00:00",
@@ -1814,6 +1961,27 @@
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBabmg4djdQX0FsOC1VLVdySjI3cTZiYnJ1ZFQ1cFFXSS1DSnhmcXVIMXZzWmVsVC16LUVvM0w4dWdPNzJDckhLZnp3QWRWSUtPUGtzbFEzY0NldXE2Q3FtU1lKZHY5OFpCTnVmZ0dQSzBvZmRTbU15aw?oc=5"
   },
   {
+   "first_seen": "2026-12-06T15:53:36.937414+00:00",
+   "id": "255c86879f10401b",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Cerebras stock rises on Nvidia deal; financial coverage not about tracked projects."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T13:56:00+00:00",
+   "snippet": "",
+   "source": "Invezz",
+   "title": "Cerebras stock jumps 21% on Nvidia deal: could it keep shares rising?",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSjZGalJ4LUN3LWhtaGRXTGRoODFIQW0xMFRNbnQtQWtFZVFtYnhHaWJ5THQwcXl3aEFrcllDeHlheHVEcmFrdGVtWWEtLU1oS0ducE5PWTZCVWQwamFycEMtRGRCazJ2d1Y5ZkhUbHZ5bXVDUlppMHhkMW9NbmZ1cVpSWW44bFFra2dPSjZ5Q0F6SzdzNXBRVzFYNW1CSlpLcHdlOEVvbUp6WmZwRFN4OE5B?oc=5"
+  },
+  {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
    "id": "1fd4ec0d1ea2ac61",
    "llm": {
@@ -2498,6 +2666,27 @@
    "source": "Pluang",
    "title": "Verse demonstrated a physical battery respondin...",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONkhMWFpnaVNsbWNISjByOTMyREhLdXNjTWE4NUs4V190OTNtQy1JcVJjMHdJWjUxRTIwMXFGSkJlMlRMZ3lQNDRXZDBuQzJ5aTg3ZEVsdE5WUWpUTW1XdG9TYU9kZ2ROeURyVTlNRFFXeTNjU0tnYnd3clk0ZkFINVR3RElpUUpmVlcwVzJ6UktYcHlkaXVhZmp1OE4?oc=5"
+  },
+  {
+   "first_seen": "2026-12-06T15:53:36.937414+00:00",
+   "id": "ca12c05bc68c0e32",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Cerebras and Nvidia to combine systems; hardware partnership not tied to tracked repositories."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T10:15:51+00:00",
+   "snippet": "",
+   "source": "Pluang",
+   "title": "Cerebras and NVIDIA will combine their systems ...",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ1FXcnY4SmJSRmVsNjM5ZnBndVlxVi0tVHBhSkhpSnN2MDhoVHVGWUMzZnlTdllwcDQ3X3cweXZQODlFQ1FoS1pKYWNFVFZhb09UYUVaZkpGYUR6SkhMeGJpbjBqbXZSQVcxaTV0YkxteW0xbjBVc2I3TEVQMkdMS0tlb1lzYURhaERRRkV3?oc=5"
   },
   {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
@@ -3794,6 +3983,27 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT05TZ1BFa1VkeTVZcU5Fekh3Z1ZkRHhOVnJFZ3RsOE9uVnlwT0tqU194Z0NPMjJzRzllbF9HNWxDU1Q2T3RlNl9jSlJIdGstcGR5UzhlclhpSUxGZkgtYVRNaVF3ajBHYkNocURfVFZaa01EdmFrRkhkcGVRdVVQU0VUdjk5bXM?oc=5"
   },
   {
+   "first_seen": "2026-12-06T15:53:36.937414+00:00",
+   "id": "711321ea82903851",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Market commentary on Nvidia stock movement; not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T18:11:36+00:00",
+   "snippet": "",
+   "source": "TradingView",
+   "title": "Why is Nvidia stock not joining the broader chip rally on Monday?",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOW9yVGdlQWFfRG9yVWttRHZkRVZQZDg5dV9OelJGYVJZeU1OS09HOS1DUEd5c0JoekwwVHI0V3BFbWhxLXhISG5TOTZWbDJ3OVhHemQzcm5QN1dRazhFQWJPX3ZoRDUtQUhuaF9mRVZKN3lLZGtEenYxM3ZXczl2UUYzbzZtWl9OUHBrX285SVRXUnV0MU1aVllOTkhGTERCUXgtX0txSWpjNkpPSENRQnl0bVlBNEJlRUFUR0dn?oc=5"
+  },
+  {
    "first_seen": "2026-11-30T19:35:44.677339+00:00",
    "id": "a893a422de177693",
    "llm": {
@@ -4374,6 +4584,27 @@
    "source": "TradingView",
    "title": "Nvidia Overhauls Export Compliance Ahead Of Jensen Huang's Congressional Scrutiny In Washington",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSUV1OU90NUpta25vWDJwU19ad3k5aFhTeTZDMmNieTZRS1FQc2hCOS1qMDlsVnZ4dk1veFpGNi1RYTI1aER5cWFaSUFaY2c0SXFYMk9hVlRUYUZuU3RXTHZMQ2RvT2JiWmdoVzl5NU1rSWkyRGtRQW9XbE9oc1FycHNjRGN4NWFBU1A2TVFjaDgwTkZZUmpUdjF5TFRzcm9QcFcyck9yOW5YVDI1WC15el9hejFfdm94MTRFU1RxZnI4cW12WDVoNzltUHFva1czVUI1b0RmeUQzWWhaWUF0eW9GYVJzMGZRN2lEVVprT190eXpTYjZqWUJIX1VIenRRZXQwN1B3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-06T15:53:36.937414+00:00",
+   "id": "f8a154d036fd837f",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia overhauls export compliance ahead of congressional scrutiny; policy coverage, not tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T15:06:27+00:00",
+   "snippet": "",
+   "source": "TradingView",
+   "title": "Nvidia Overhauls Export Compliance Ahead Of Jensen Huang's Congressional Scrutiny In Washington",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPb0xSQzJFT3NQa2lWS3RmOWNXSEZ1WmszRjFSVWdNbVFUdHpYOUtkWG5rTVJDckJfMWI4cVR0WmNDRmZWYzBaV1U3cW43RTNWZXBiY280dTktMGNWNnl4TDh3b2tTX0pLOWpmTWhWX0V2RGF1MmNETFVGdVpEb2lHcF9ONjZRSXpqM0MyQzFtXzhOdTdxZVFhMVlrZ1FaVE4tc0JVT1JSTUI5OU9oZmlNd2Jva1JBTmtLSjZtbG03dDdzYk1jRnhqY2tmb2J2VGhfSHJiMnkteG4tcV9ITFlxak9mUjRaS0lCLUI4Rg?oc=5"
   },
   {
    "first_seen": "2026-11-30T19:35:44.677339+00:00",
@@ -6370,6 +6601,27 @@
    "source": "Yahoo Finance",
    "title": "ASUS Ramps Up NVIDIA Vera Rubin NVL72 Shipments in Q4 Amid Strong Demand, Showcasing AI Factory Reference Architecture at SC26",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjNOZFk5X0cya1BrLU5CZXk1SXQyajFIbzF4VVltQ1BrYjA4ay1tMjA5OVhsTmZOalFORzlvRllYR0tvNjBwS3lvSUJJVDBxRTVCd1ppMlBHRkJqRWhqU0ZkQmtzd192RGpJbC1DT0lPaDFZckxwVnlJRmdFOHZzanFLdURNTFNuVXU1UVhnNDU0QUlBb0NV?oc=5"
+  },
+  {
+   "first_seen": "2026-12-06T15:53:36.937414+00:00",
+   "id": "1c53d63a4194c8e0",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "ASUS ramps Vera Rubin NVL72 shipments and showcases AI Factory reference architecture at SC26."
+   },
+   "origin": "google:\"DSX AI Factory\"",
+   "origins": [
+    "google:\"DSX AI Factory\""
+   ],
+   "published": "2026-11-16T08:00:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "ASUS Ramps Up NVIDIA Vera Rubin NVL72 Shipments in Q4 Amid Strong Demand, Showcasing AI Factory Reference Architecture at SC26",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNanpIQ2ZkUE5RSmpNR1RSdGlwT19JajNSbXVNMTk2SmVBS0F0ZFdaZzZRYnQtZjU5enRUVElrNEVfOWtiT0g0SjVYVk56c3JNdHBLamo2TEZqWnBtdDdZcEVWRGpKX3pENXVMdTZlbWVrSDFFUzQ4N09pczZaenh4enhqMGd3QVFpQWpxdUlxNXU0c1JQd0lj?oc=5"
   },
   {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",
