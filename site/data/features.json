@@ -1,6 +1,770 @@
 {
- "generated_at": "2026-12-06T15:55:51.471160+00:00",
+ "generated_at": "2026-12-07T20:02:16.187919+00:00",
  "repos": {
+  "ai-dynamo/dynamo": {
+   "classified_at": "2026-12-07T20:02:16.187919+00:00",
+   "features": [
+    {
+     "id": "engine-groups-elastic-ep",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 14816,
+       "state": "open",
+       "title": "feat(operator): add Engine Group reconciliation foundation"
+      },
+      {
+       "kind": "pr",
+       "number": 14896,
+       "state": "open",
+       "title": "feat(operator): add Engine Group API"
+      },
+      {
+       "kind": "pr",
+       "number": 14819,
+       "state": "open",
+       "title": "feat(operator): resolve Engine Group profile geometry"
+      },
+      {
+       "kind": "pr",
+       "number": 14939,
+       "state": "open",
+       "title": "feat(operator): add Engine Group controller"
+      },
+      {
+       "kind": "pr",
+       "number": 16929,
+       "state": "open",
+       "title": "feat(operator): bootstrap native vLLM Engine Groups on Grove"
+      },
+      {
+       "kind": "pr",
+       "number": 16901,
+       "state": "open",
+       "title": "feat(operator): add Grove Engine Group lifecycle integration"
+      },
+      {
+       "kind": "pr",
+       "number": 17018,
+       "state": "open",
+       "title": "feat(vllm): integrate Engine Group serving and healthy resizing"
+      },
+      {
+       "kind": "pr",
+       "number": 17352,
+       "state": "open",
+       "title": "feat(vllm): support packed Engine Group resizing"
+      }
+     ],
+     "size": "XXL",
+     "started": "2026-09-14",
+     "status": "in_progress",
+     "summary": "Lets operators grow and shrink a distributed inference engine as one unit on Kubernetes without restarting it.",
+     "theme": "Deployment",
+     "title": "Elastic engine groups for resizable distributed engines on Kubernetes"
+    },
+    {
+     "id": "agent-load-decode-regulation",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 17616,
+       "state": "open",
+       "title": "feat(vllm): opt-in decode regulation for interactive deadlines under agent load"
+      },
+      {
+       "kind": "issue",
+       "number": 17137,
+       "state": "open",
+       "title": "DEP: Deadline-aware decode regulation for interactive requests under agent load"
+      },
+      {
+       "kind": "pr",
+       "number": 19525,
+       "state": "open",
+       "title": "feat(duru): calculate normalized slowdown and order engine waiting requests"
+      },
+      {
+       "kind": "pr",
+       "number": 19526,
+       "state": "open",
+       "title": "feat(duru): order router admission by normalized slowdown"
+      },
+      {
+       "kind": "pr",
+       "number": 19527,
+       "state": "open",
+       "title": "feat(duru): add alpha admission exceptions"
+      },
+      {
+       "kind": "pr",
+       "number": 19521,
+       "state": "open",
+       "title": "feat(duru): transport events and normalized slowdown between processes"
+      },
+      {
+       "kind": "pr",
+       "number": 19519,
+       "state": "open",
+       "title": "feat(duru): collect lifecycle and accepted engine work events"
+      },
+      {
+       "kind": "pr",
+       "number": 19523,
+       "state": "open",
+       "title": "feat(duru): add standalone execution cost calibration"
+      }
+     ],
+     "size": "XXL",
+     "started": "2026-10-22",
+     "status": "in_progress",
+     "summary": "Keeps interactive requests within latency targets when coding and research agents share vLLM workers, by regulating agent decodes.",
+     "theme": "Scheduling",
+     "title": "Deadline-aware scheduling for interactive requests under agent load"
+    },
+    {
+     "id": "global-multi-cluster-routing",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 17629,
+       "state": "merged",
+       "title": "feat(global-router): scaffold the global-discovery-mcs module and its CI"
+      },
+      {
+       "kind": "pr",
+       "number": 17630,
+       "state": "merged",
+       "title": "feat(global-router): add the Multi-Cluster Services registry API contract"
+      },
+      {
+       "kind": "pr",
+       "number": 19237,
+       "state": "merged",
+       "title": "feat(global-router): take pool models from state streams; do not use the  registrations API with MCS"
+      },
+      {
+       "kind": "pr",
+       "number": 20205,
+       "state": "open",
+       "title": "feat(global-router): take pool models from state streams; do not use the registrations API with MCS"
+      },
+      {
+       "kind": "pr",
+       "number": 19996,
+       "state": "open",
+       "title": "feat(global-frontend): add pluggable pre-routing model selector interface"
+      },
+      {
+       "kind": "pr",
+       "number": 17412,
+       "state": "merged",
+       "title": "feat(operator): export Global Router pools through the Multi-Cluster Services API"
+      },
+      {
+       "kind": "pr",
+       "number": 19197,
+       "state": "merged",
+       "title": "feat(global-router): drop unused registration fields; default the PoolRelay cluster ID per cluster"
+      },
+      {
+       "kind": "issue",
+       "number": 11225,
+       "state": "open",
+       "title": "DEP: Multi-DC KV-Aware Request Routing"
+      }
+     ],
+     "size": "XXL",
+     "started": "2026-07-05",
+     "status": "in_progress",
+     "summary": "Routes requests across GPU pools in several clusters, with pool models read from state streams and Multi-Cluster Services discovery.",
+     "theme": "Multi-cluster routing",
+     "title": "Multi-cluster global frontend and router across pools"
+    },
+    {
+     "id": "direct-engine-serving",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19568,
+       "state": "merged",
+       "title": "feat(frontend): serve SGLang engines directly with --direct"
+      },
+      {
+       "kind": "pr",
+       "number": 20141,
+       "state": "merged",
+       "title": "feat(backend-common): host experimental action engines in direct mode"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-25",
+     "status": "in_progress",
+     "summary": "Lets the frontend run SGLang engines in-process with a direct mode, removing a sidecar hop for supported deployments.",
+     "theme": "Frontend",
+     "title": "Serve SGLang engines directly from the frontend"
+    },
+    {
+     "id": "ergo-model-support",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19817,
+       "state": "merged",
+       "title": "feat: add Ergo model support"
+      },
+      {
+       "kind": "pr",
+       "number": 19830,
+       "state": "merged",
+       "title": "feat(recipes): add Ergo SGLang recipes for GB300 and B200 (aggregated and 1P1D disaggregated)"
+      },
+      {
+       "kind": "pr",
+       "number": 20060,
+       "state": "merged",
+       "title": "feat(recipes): cherry-pick Ergo SGLang recipes for GB300 and B200 (#19830)"
+      },
+      {
+       "kind": "pr",
+       "number": 20017,
+       "state": "merged",
+       "title": "fix(llm): preserve Ergo streaming and Responses tools"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-01",
+     "status": "shipped",
+     "summary": "Adds Ergo model support with native tokenization, prompt rendering, and tool and reasoning parsing, plus SGLang recipes for GB300 and B200.",
+     "theme": "Models",
+     "title": "Ergo model support on vLLM and SGLang"
+    },
+    {
+     "id": "backend-crate-split",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19828,
+       "state": "merged",
+       "title": "refactor(llm): split telemetry, preprocessor, router-host, discovery, pool-relay, and worker side out of dynamo-llm"
+      },
+      {
+       "kind": "pr",
+       "number": 19728,
+       "state": "merged",
+       "title": "refactor(backends): dynamo-sglang and dynamo-vllm crates, and shared backend helpers"
+      },
+      {
+       "kind": "pr",
+       "number": 19753,
+       "state": "merged",
+       "title": "refactor(backends): dynamo-trtllm, dynamo-lpx and dynamo-triton crates"
+      },
+      {
+       "kind": "pr",
+       "number": 19851,
+       "state": "merged",
+       "title": "refactor(llm): split dynamo-mocker-engine, dynamo-generate-format, and dynamo-fpm; remove remaining re-exports and sidecar deps"
+      },
+      {
+       "kind": "pr",
+       "number": 19689,
+       "state": "merged",
+       "title": "refactor(llm): split dynamo-model-card and dynamo-frontend-protocols out of dynamo-llm"
+      },
+      {
+       "kind": "pr",
+       "number": 20042,
+       "state": "merged",
+       "title": "refactor(frontend-protocols): massive code reorganization to decouple the protocols from dynamo-runtime"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-29",
+     "status": "shipped",
+     "summary": "Moves each engine into its own crate with typed constructors, which shrinks dynamo-llm and simplifies the sidecars.",
+     "theme": "Architecture",
+     "title": "Split backends and LLM code into separate crates"
+    },
+    {
+     "id": "chat-processor-rust-response",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19427,
+       "state": "open",
+       "title": "feat(frontend): build chat-processor response chunks in Rust from parsed steps"
+      },
+      {
+       "kind": "pr",
+       "number": 19419,
+       "state": "merged",
+       "title": "feat(frontend): complete chat-processor requests in Rust from the client's request"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-23",
+     "status": "in_progress",
+     "summary": "Moves response assembly from Python chat processors into Rust so every backend shares one OpenAI-compatible output path.",
+     "theme": "Frontend",
+     "title": "Build chat responses in Rust from parsed engine steps"
+    },
+    {
+     "id": "runtime-lora-requests",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 17890,
+       "state": "merged",
+       "title": "feat(lora): activate runtime adapter requests"
+      },
+      {
+       "kind": "pr",
+       "number": 19474,
+       "state": "merged",
+       "title": "feat(vllm): reload hot-swapped LoRA in place with load_inplace"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-03",
+     "status": "shipped",
+     "summary": "Accepts requests for hot-swapped LoRA adapters on supported Rust frontend paths and resolves them to their base model.",
+     "theme": "Models",
+     "title": "Route requests to runtime-loaded LoRA adapters"
+    },
+    {
+     "id": "multimodal-kv-routing",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 17082,
+       "state": "open",
+       "title": "feat(mm-routing): restore SGLang multimodal KV routing with routing-label spans"
+      },
+      {
+       "kind": "pr",
+       "number": 20056,
+       "state": "open",
+       "title": "feat(vllm): image-aware KV routing for Generate content_parts"
+      },
+      {
+       "kind": "pr",
+       "number": 19774,
+       "state": "merged",
+       "title": "fix(mm-routing): count image tokens with dynamo-multimodal"
+      },
+      {
+       "kind": "pr",
+       "number": 19289,
+       "state": "merged",
+       "title": "feat(router): preserve required encoder stages and handoff ownership"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-10-22",
+     "status": "in_progress",
+     "summary": "Routes multimodal requests by image identity and expanded token counts so repeated images keep prefix cache affinity.",
+     "theme": "Routing",
+     "title": "Image-aware KV routing across vLLM and SGLang"
+    },
+    {
+     "id": "encoder-disaggregation",
+     "last_activity": "2026-12-03",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19290,
+       "state": "merged",
+       "title": "feat(sidecar): add TRT-LLM image EPD through native OpenEngine APIs"
+      },
+      {
+       "kind": "pr",
+       "number": 19289,
+       "state": "merged",
+       "title": "feat(router): preserve required encoder stages and handoff ownership"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-20",
+     "status": "shipped",
+     "summary": "Runs image encoding as a separate stage in E+PD and E/P/D topologies, with TensorRT-LLM owning tensor transfer.",
+     "theme": "Multimodal",
+     "title": "Disaggregate image encoding for TensorRT-LLM"
+    },
+    {
+     "id": "lpx-engines-without-conductor",
+     "last_activity": "2026-12-03",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19243,
+       "state": "merged",
+       "title": "feat(operator): serve LPU-only LPX engines without a conductor"
+      },
+      {
+       "kind": "pr",
+       "number": 19633,
+       "state": "merged",
+       "title": "feat(operator): place hybrid Cyborg Pods in each LPU fabric pod"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-20",
+     "status": "shipped",
+     "summary": "Runs LPU-only LPX engines as independent engines and places hybrid Cyborg pods in each LPU fabric pod.",
+     "theme": "Deployment",
+     "title": "Serve LPU-only LPX engines from Agent Pods"
+    },
+    {
+     "id": "responses-agent-compat",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 18307,
+       "state": "merged",
+       "title": "feat(frontend): align Responses agent compatibility (DIS-3533)"
+      },
+      {
+       "kind": "pr",
+       "number": 20157,
+       "state": "open",
+       "title": "feat(anthropic): opt-in mode to drop server tools and degrade unknown content blocks"
+      },
+      {
+       "kind": "pr",
+       "number": 19135,
+       "state": "merged",
+       "title": "feat(frontend): omit images for text-only deployments"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-06",
+     "status": "in_progress",
+     "summary": "Accepts custom and namespaced tools and replays tool history in the Responses API, and can omit images for text-only deployments.",
+     "theme": "Frontend",
+     "title": "Responses API compatibility for coding agents"
+    },
+    {
+     "id": "planner-scaling-controls",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19700,
+       "state": "merged",
+       "title": "feat(planner): add opt-in scaling gates, throughput sizing fields and feedforward mode"
+      },
+      {
+       "kind": "pr",
+       "number": 19493,
+       "state": "merged",
+       "title": "feat(planner): wire Retune without environment reconstruction"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-24",
+     "status": "shipped",
+     "summary": "Adds opt-in scale-down gates and throughput sizing headroom, and wires Retune without reconstructing environments.",
+     "theme": "Planner",
+     "title": "Planner scaling gates and Retune wiring"
+    },
+    {
+     "id": "thunderagent-dispatch",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19677,
+       "state": "open",
+       "title": "feat(router): opt-in class-aware mode for the ThunderAgent dispatch gate"
+      },
+      {
+       "kind": "pr",
+       "number": 20005,
+       "state": "merged",
+       "title": "feat(router): shorten ThunderAgent retention after non-tool replies"
+      },
+      {
+       "kind": "pr",
+       "number": 19768,
+       "state": "merged",
+       "title": "fix(router): settle ThunderAgent usage against booked charges"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-29",
+     "status": "in_progress",
+     "summary": "Adds opt-in class-aware dispatch gating and shorter retention after non-tool replies to free capacity sooner for agent workloads.",
+     "theme": "Scheduling",
+     "title": "Class-aware ThunderAgent dispatch and retention"
+    },
+    {
+     "id": "dgd-admission-validation",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19143,
+       "state": "open",
+       "title": "fix(operator): reject invalid rendered resource identities at admission"
+      },
+      {
+       "kind": "pr",
+       "number": 19034,
+       "state": "open",
+       "title": "feat(operator): validate checkpoint restore launches at DGD admission"
+      },
+      {
+       "kind": "pr",
+       "number": 19487,
+       "state": "merged",
+       "title": "refactor(operator): unify DGD update validation"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-18",
+     "status": "in_progress",
+     "summary": "Catches invalid generated resource names and checkpoint restore launches when a graph is submitted, not after reconciliation.",
+     "theme": "Operator",
+     "title": "Reject invalid DGD resource names and restore launches at admission"
+    },
+    {
+     "id": "wide-ep-fault-recovery",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 18892,
+       "state": "open",
+       "title": "DEP: Rebuild wide-EP engines at a smaller width in seconds after a rank or node failure, and grow them back"
+      },
+      {
+       "kind": "issue",
+       "number": 19575,
+       "state": "open",
+       "title": "DEP: A world controller that drives vLLM fault-tolerant recovery from outside the GPU pods"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-17",
+     "status": "proposed",
+     "summary": "Proposes shrinking a wide expert-parallel engine around a failed rank and regrowing it, instead of restarting the whole engine.",
+     "theme": "Fault tolerance",
+     "title": "Rebuild wide-EP engines after rank failure in seconds"
+    },
+    {
+     "id": "replay-and-fleet-sim",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 20181,
+       "state": "open",
+       "title": "feat(global-fleet-sim): add fleet-sim crate and run the gym's virtual replay on AISim pools"
+      },
+      {
+       "kind": "pr",
+       "number": 20107,
+       "state": "open",
+       "title": "refactor(replay): bump the AISim pin and build replay workloads with its traffic builder"
+      },
+      {
+       "kind": "pr",
+       "number": 19683,
+       "state": "merged",
+       "title": "feat(mocker): log when offline replay keeps callback pricing for a fitted AIS model"
+      },
+      {
+       "kind": "pr",
+       "number": 19522,
+       "state": "merged",
+       "title": "feat(mocker): replay KVCR disk tier and cache owners behind the KV router"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-25",
+     "status": "in_progress",
+     "summary": "Builds replay workloads with the same AISim code path as the Dynamo stack, so one configuration replays identical prompts on both.",
+     "theme": "Simulation",
+     "title": "Replay workloads and fleet simulation on AISim pools"
+    },
+    {
+     "id": "mocker-engine-parity",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19099,
+       "state": "open",
+       "title": "fix(mocker): align mockers with pinned engines and check parity in CI"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-18",
+     "status": "in_progress",
+     "summary": "Runs the same requests through sidecars to live engines and their mockers, so mock behavior stays aligned with pinned engine versions.",
+     "theme": "Testing",
+     "title": "Check mock engines against pinned real engines in CI"
+    },
+    {
+     "id": "kvcr-sidecar-hints",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 20220,
+       "state": "open",
+       "title": "feat(sidecar): KVCR router hints and state-agent inventory for vLLM/SGLang sidecars"
+      },
+      {
+       "kind": "pr",
+       "number": 20048,
+       "state": "merged",
+       "title": "feat(sidecar): forward KV hints to vLLM over gRPC"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-04",
+     "status": "in_progress",
+     "summary": "Gives native sidecars the router hints they need for KV peer fetch, which otherwise silently falls back to recompute.",
+     "theme": "KV cache",
+     "title": "KV peer-fetch hints for native vLLM and SGLang sidecars"
+    },
+    {
+     "id": "request-inspection-hook",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 19417,
+       "state": "open",
+       "title": "DEP: Pluggable request inspection hook in the HTTP frontend (content-safety callouts)"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-23",
+     "status": "proposed",
+     "summary": "Proposes an opt-in hook that sends request inputs, including media bytes, to an external inspection service before inference.",
+     "theme": "Safety",
+     "title": "Pluggable request inspection hook in the HTTP frontend"
+    },
+    {
+     "id": "pool-readiness-gate",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 19256,
+       "state": "open",
+       "title": "DEP (light): Operator-controlled Pod readiness gate for Kubernetes discovery"
+      },
+      {
+       "kind": "issue",
+       "number": 15897,
+       "state": "open",
+       "title": "DEP (light): Worker validation gates"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-08",
+     "status": "planned",
+     "summary": "Proposes a readiness gate so a rolling update counts a new worker only after every frontend can route to it.",
+     "theme": "Deployment",
+     "title": "Pod readiness gate for Kubernetes worker discovery"
+    },
+    {
+     "id": "nvtx-request-profiling",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19277,
+       "state": "merged",
+       "title": "feat(runtime): mirror request spans into NVTX and join them to OpenTelemetry"
+      },
+      {
+       "kind": "pr",
+       "number": 19833,
+       "state": "merged",
+       "title": "feat(vllm): keyed NVTX request ranges in the vLLM handler"
+      },
+      {
+       "kind": "pr",
+       "number": 19834,
+       "state": "open",
+       "title": "feat(sglang): keyed NVTX request ranges in the SGLang prefill and decode handlers"
+      },
+      {
+       "kind": "pr",
+       "number": 19832,
+       "state": "merged",
+       "title": "feat(frontend): key the HTTP, preprocess and first-token NVTX ranges"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-20",
+     "status": "shipped",
+     "summary": "Joins OpenTelemetry request traces to Nsight Systems timelines by request ID across frontend, router and engine handlers.",
+     "theme": "Observability",
+     "title": "Request-keyed NVTX ranges for Nsight Systems profiles"
+    },
+    {
+     "id": "power-fenced-replicas",
+     "last_activity": "2026-08-24",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 13255,
+       "state": "open",
+       "title": "DEP: Transactional replica fencing for power-aware planning"
+      }
+     ],
+     "size": "L",
+     "started": "2026-08-14",
+     "status": "proposed",
+     "summary": "Proposes committing complete replica sets through one status object so power-aware planning changes are applied atomically.",
+     "theme": "Planner",
+     "title": "Transactional replica fencing for power-aware planning"
+    }
+   ],
+   "input_hash": "7b35c01ed938754a",
+   "model": "claude-haiku-5-5",
+   "name": "dynamo",
+   "summary": "Dynamo is moving toward elastic, multi-cluster serving: engine groups that resize on Kubernetes, global routing across pools, and agent-aware scheduling. Recent merges focus on splitting the codebase into smaller crates and adding model and multimodal support, while several XXL initiatives are still in review."
+  },
   "dsx-ai-factory/NVIDIA-Recovery": {
    "classified_at": "2026-12-04T15:16:08.028941+00:00",
    "features": [
@@ -8881,828 +9645,6 @@
    "name": "nv-telemetry",
    "summary": "The project is building out gNMI and Redfish telemetry collection into typed readings, with recent work focused on configured subscriptions, polling, stream lifecycle, and fleet reliability. The next major step is an OTLP exporter, which is in progress after a proposal and a first mapping PR."
   },
-  "dsx-ai-factory/nvcf": {
-   "classified_at": "2026-12-04T15:16:08.028941+00:00",
-   "features": [
-    {
-     "id": "nvsnap-checkpoint-restore",
-     "last_activity": "2026-12-04",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3929,
-       "state": "open",
-       "title": "fix(nvsnap): harden restore scoping, peer registration and file handling"
-      },
-      {
-       "kind": "pr",
-       "number": 3936,
-       "state": "open",
-       "title": "fix(nvsnap): restore an explicit restore-from hash only within its tenant"
-      },
-      {
-       "kind": "pr",
-       "number": 3902,
-       "state": "open",
-       "title": "fix(nvsnap): refuse a checkpoint that will not fit before any process releases"
-      },
-      {
-       "kind": "pr",
-       "number": 3903,
-       "state": "open",
-       "title": "fix(nvsnap): free a deleted checkpoint's L2 storage, not just its claims"
-      },
-      {
-       "kind": "pr",
-       "number": 3844,
-       "state": "open",
-       "title": "feat(nvsnap): capture a disaggregated NVCF instance as one namespace group (flag, default off)"
-      },
-      {
-       "kind": "pr",
-       "number": 3690,
-       "state": "open",
-       "title": "feat(nvsnap): restore a Dynamo worker into a shared namespace as its own etcd identity (opt-in)"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-11-25",
-     "status": "in_progress",
-     "summary": "Captures running GPU function instances and restores them into new pods, so cold starts are skipped. Restores are now scoped to tenant, namespace and function version.",
-     "theme": "Checkpointing",
-     "title": "Checkpoint and restore warm GPU function instances"
-    },
-    {
-     "id": "nvsnap-rdma-capture",
-     "last_activity": "2026-12-04",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3593,
-       "state": "merged",
-       "title": "feat(nvsnap): release and re-create NCCL's RDMA state around a GPU suspend"
-      },
-      {
-       "kind": "pr",
-       "number": 3785,
-       "state": "open",
-       "title": "feat(nvsnap): release UCX's RDMA at quiesce and rebuild it after, under any engine"
-      },
-      {
-       "kind": "pr",
-       "number": 3552,
-       "state": "merged",
-       "title": "feat(nvsnap): nixl pause/resume, so disaggregated vLLM drops its NIXL KV RDMA state around a capture"
-      },
-      {
-       "kind": "pr",
-       "number": 3524,
-       "state": "merged",
-       "title": "feat(nvsnap): mx pause/resume, so ModelExpress drops its RDMA state around a capture"
-      },
-      {
-       "kind": "pr",
-       "number": 3522,
-       "state": "merged",
-       "title": "feat(nvsnap): gpushare quiesce catch-up and RDMA release (NCCL ibv, ModelExpress, NIXL) around a GPU suspend"
-      },
-      {
-       "kind": "pr",
-       "number": 3580,
-       "state": "merged",
-       "title": "feat(nvsnap): capture disaggregated vLLM with NIXL KV over RDMA (opt-in)"
-      },
-      {
-       "kind": "pr",
-       "number": 3768,
-       "state": "open",
-       "title": "feat(nvsnap): pause NIXL in engines that span nodes"
-      },
-      {
-       "kind": "issue",
-       "number": 3684,
-       "state": "open",
-       "title": "nvsnap: fix the RDMA library findings left open on #3522 before enabling gpushareIBV"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-16",
-     "status": "in_progress",
-     "summary": "Releases NCCL, NIXL and ModelExpress RDMA state around a GPU suspend so workloads that use RDMA can be captured. Opt-in per engine, with restore re-creating connections.",
-     "theme": "Checkpointing",
-     "title": "Capture RDMA-holding workloads via NCCL, NIXL and ModelExpress"
-    },
-    {
-     "id": "nvsnap-node-model-cache",
-     "last_activity": "2026-11-25",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3641,
-       "state": "merged",
-       "title": "feat(nvsnap): single-flight model downloads: one pod downloads, the others stream it"
-      },
-      {
-       "kind": "pr",
-       "number": 3637,
-       "state": "merged",
-       "title": "feat(nvsnap): node-local model cache with single-flight downloads"
-      },
-      {
-       "kind": "pr",
-       "number": 3703,
-       "state": "merged",
-       "title": "fix(nvsnap): restore placeholders seed their model download from the node cache"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-22",
-     "status": "shipped",
-     "summary": "Keeps a model copy on each node and lets one pod download while others stream from it. Cuts repeated multi-terabyte downloads when an instance starts on cold nodes.",
-     "theme": "Model Loading",
-     "title": "Node-local model cache with single-flight downloads"
-    },
-    {
-     "id": "nvsnap-dynamo-restore",
-     "last_activity": "2026-12-04",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3844,
-       "state": "open",
-       "title": "feat(nvsnap): capture a disaggregated NVCF instance as one namespace group (flag, default off)"
-      },
-      {
-       "kind": "pr",
-       "number": 3690,
-       "state": "open",
-       "title": "feat(nvsnap): restore a Dynamo worker into a shared namespace as its own etcd identity (opt-in)"
-      },
-      {
-       "kind": "pr",
-       "number": 3769,
-       "state": "open",
-       "title": "feat(nvsnap): names follow the new pods in a group restore (multi-pod decode gangs)"
-      },
-      {
-       "kind": "pr",
-       "number": 3770,
-       "state": "open",
-       "title": "fix(nvsnap): see Dynamo workers that set no DYN_NAMESPACE"
-      },
-      {
-       "kind": "pr",
-       "number": 3730,
-       "state": "merged",
-       "title": "feat(nvsnap): restore Kubernetes-discovery Dynamo workers across instances (shared Dynamo namespace)"
-      },
-      {
-       "kind": "pr",
-       "number": 3722,
-       "state": "merged",
-       "title": "feat(nvsnap): identity pool: restore several replicas of a Dynamo worker in one namespace"
-      },
-      {
-       "kind": "pr",
-       "number": 3716,
-       "state": "merged",
-       "title": "fix(nvsnap): capture and restore Dynamo disaggregated workers that register through Kubernetes"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-25",
-     "status": "in_progress",
-     "summary": "Supports Dynamo workers that share an etcd namespace or run as disaggregated multi-pod gangs. Each worker keeps its own identity so it can restore cleanly beside its peers.",
-     "theme": "Checkpointing",
-     "title": "Capture and restore Dynamo workers across namespaces and pods"
-    },
-    {
-     "id": "nvsnap-observability",
-     "last_activity": "2026-11-30",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3431,
-       "state": "merged",
-       "title": "feat(nvsnap): count every capture and restore event; scale-up, teardown and cache metrics; alerts and runbook"
-      },
-      {
-       "kind": "pr",
-       "number": 3766,
-       "state": "merged",
-       "title": "docs(nvsnap): a runbook an on-call engineer can act from: means, check, fix"
-      },
-      {
-       "kind": "pr",
-       "number": 3767,
-       "state": "merged",
-       "title": "docs(nvsnap): METRICS.md leads with the queries, then one table of series"
-      },
-      {
-       "kind": "pr",
-       "number": 3695,
-       "state": "merged",
-       "title": "docs(nvsnap): one support matrix and one benchmarks page, every claim with its evidence"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-12",
-     "status": "shipped",
-     "summary": "Counts every capture and restore event and adds alerts and a runbook. Operators can see why a capture or restore failed without reading raw logs.",
-     "theme": "Observability",
-     "title": "nvsnap capture and restore metrics, alerts and runbook"
-    },
-    {
-     "id": "request-trace-uploader",
-     "last_activity": "2026-12-04",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3943,
-       "state": "open",
-       "title": "feat(request-trace-uploader): keep inline media that an outside check has cleared"
-      },
-      {
-       "kind": "pr",
-       "number": 3898,
-       "state": "open",
-       "title": "fix(request-trace-uploader): keep draining while the frontend still writes"
-      },
-      {
-       "kind": "pr",
-       "number": 3893,
-       "state": "open",
-       "title": "fix(request-trace-uploader): recover jobs stuck pending and release stranded batches"
-      },
-      {
-       "kind": "issue",
-       "number": 3942,
-       "state": "open",
-       "title": "request-trace-uploader: keep inline media that an outside check has cleared"
-      },
-      {
-       "kind": "pr",
-       "number": 3848,
-       "state": "merged",
-       "title": "fix(request-trace-uploader): hold a failing destination apart from the others"
-      },
-      {
-       "kind": "pr",
-       "number": 2964,
-       "state": "merged",
-       "title": "feat(request-trace-uploader): run the export pipeline on the durable journal"
-      },
-      {
-       "kind": "pr",
-       "number": 2957,
-       "state": "merged",
-       "title": "feat(request-trace-uploader): suppress and redact records before export"
-      },
-      {
-       "kind": "pr",
-       "number": 3371,
-       "state": "merged",
-       "title": "perf(request-trace-uploader): prepare in parallel and upload during a backlog"
-      }
-     ],
-     "size": "L",
-     "started": "2026-10-27",
-     "status": "in_progress",
-     "summary": "Exports request traces through a crash-safe journal, with payload redaction and batched uploads. Open work fixes shutdown loss and stuck upload jobs.",
-     "theme": "Observability",
-     "title": "Durable request-trace uploader with redaction and batching"
-    },
-    {
-     "id": "control-plane-ha-validator",
-     "last_activity": "2026-12-02",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 2548,
-       "state": "open",
-       "title": "feat(nvca): pass the stack HA mode to the control-plane validator from the nvca-operator chart and nvcf-cli check"
-      },
-      {
-       "kind": "pr",
-       "number": 2547,
-       "state": "open",
-       "title": "feat(nvca): add the HA Topology row to the control-plane cluster validator"
-      },
-      {
-       "kind": "pr",
-       "number": 2546,
-       "state": "open",
-       "title": "feat(nvca): add the HA mode and HA Guarantee row to the control-plane cluster validator"
-      },
-      {
-       "kind": "pr",
-       "number": 2545,
-       "state": "open",
-       "title": "fix(nvca): judge Tier-1 Services and Tier-2 quorum members from the pods that serve"
-      },
-      {
-       "kind": "pr",
-       "number": 2544,
-       "state": "open",
-       "title": "fix(nvcf-cli): probe the ACME solver repository, skip loopback registries, and require a readable stack environment file in self-hosted check"
-      }
-     ],
-     "size": "M",
-     "started": "2026-10-14",
-     "status": "in_progress",
-     "summary": "Adds an HA mode setting and checks that stack workloads match it, so weakened installs are caught. Also fixes quorum and Service checks to use serving pods.",
-     "theme": "Reliability",
-     "title": "HA mode checks in the control-plane cluster validator"
-    },
-    {
-     "id": "miniservice-utils-ha",
-     "last_activity": "2026-11-30",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3658,
-       "state": "open",
-       "title": "chore(nvca): add HA utils replicas for MiniService functions behind a disabled switch"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-24",
-     "status": "in_progress",
-     "summary": "Lets a MiniService function run several utils pods so losing one does not stop the instance. The switch stays off until per-pod worker authentication lands.",
-     "theme": "Reliability",
-     "title": "HA utils replicas for MiniService Helm functions"
-    },
-    {
-     "id": "api-keys-v2-multitenancy",
-     "last_activity": "2026-12-04",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3846,
-       "state": "open",
-       "title": "feat(api-keys)!: add account-aware storage and canonical service IDs (multi-tenant API keys M0)"
-      },
-      {
-       "kind": "pr",
-       "number": 3705,
-       "state": "merged",
-       "title": "test(api-keys): add upgrade BDD scenarios and an upgrade guide for the account ID change"
-      },
-      {
-       "kind": "pr",
-       "number": 3537,
-       "state": "merged",
-       "title": "feat(api-keys): migrate legacy keys into the account index"
-      },
-      {
-       "kind": "pr",
-       "number": 3528,
-       "state": "merged",
-       "title": "feat(api-keys): write all key tables with shared timestamps"
-      },
-      {
-       "kind": "pr",
-       "number": 3631,
-       "state": "merged",
-       "title": "feat(api-keys): gate management reads on account index completion"
-      },
-      {
-       "kind": "pr",
-       "number": 3445,
-       "state": "merged",
-       "title": "feat(api-keys): accept legacy and canonical service IDs"
-      },
-      {
-       "kind": "pr",
-       "number": 3484,
-       "state": "merged",
-       "title": "feat(icms): support self-managed API keys"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-13",
-     "status": "in_progress",
-     "summary": "Adds account IDs to API keys and migrates legacy keys into an account index. Required upgrade step is a major-version change for API Keys.",
-     "theme": "Security",
-     "title": "Multi-tenant API keys with legacy key migration"
-    },
-    {
-     "id": "upgrade-path-tool",
-     "last_activity": "2026-11-26",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "issue",
-       "number": 3558,
-       "state": "open",
-       "title": "Define release inputs and upgrade prerequisites"
-      },
-      {
-       "kind": "pr",
-       "number": 3536,
-       "state": "merged",
-       "title": "docs(upgrade): add the NVCF 1.0.4 to 1.1.1 and 1.1.0 to 1.1.1 upgrade guides"
-      },
-      {
-       "kind": "pr",
-       "number": 3668,
-       "state": "merged",
-       "title": "release(nvcf): add the qualified NVCF 1.1.1 manifest and release notes"
-      },
-      {
-       "kind": "pr",
-       "number": 3662,
-       "state": "open",
-       "title": "chore(upgrade-lab): target umbrella 1.1.1"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-17",
-     "status": "planned",
-     "summary": "Plans self-hosted upgrade paths and gates workloads during upgrades. Upgrade guides for 1.0.4 and 1.1.1 are merged, while the planner work is still defined.",
-     "theme": "Operations",
-     "title": "Guided self-hosted upgrades with planner and WorkloadGate"
-    },
-    {
-     "id": "list-invocable-functions",
-     "last_activity": "2026-12-02",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3447,
-       "state": "merged",
-       "title": "feat(nvcf-core): add List Invocable Functions endpoints"
-      },
-      {
-       "kind": "pr",
-       "number": 3590,
-       "state": "merged",
-       "title": "fix(nvcf-core): hide cross-account List Invocable Functions from the account OpenAPI spec"
-      },
-      {
-       "kind": "pr",
-       "number": 3782,
-       "state": "merged",
-       "title": "feat(vanity-gateway): add a minimal model discovery format"
-      },
-      {
-       "kind": "pr",
-       "number": 3295,
-       "state": "merged",
-       "title": "feat(vanity-gateway): look up private models with List Invocable Functions"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-07",
-     "status": "shipped",
-     "summary": "Adds endpoints that list the functions a caller can invoke, plus a minimal model discovery format. Clients can find private models without guessing names.",
-     "theme": "API",
-     "title": "List Invocable Functions and private model discovery"
-    },
-    {
-     "id": "vanity-llm-overload-and-privacy",
-     "last_activity": "2026-12-04",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3757,
-       "state": "open",
-       "title": "feat(vanity-gateway): return 429 for LLM overload on routes that opt in"
-      },
-      {
-       "kind": "pr",
-       "number": 3955,
-       "state": "open",
-       "title": "feat(vanity-gateway): hide function IDs in LLM route responses"
-      },
-      {
-       "kind": "issue",
-       "number": 3754,
-       "state": "open",
-       "title": "LLM routes: return overload as a retryable 429 on opt-in vanity routes"
-      },
-      {
-       "kind": "issue",
-       "number": 3954,
-       "state": "open",
-       "title": "feat(vanity-gateway): option to hide function IDs in LLM route responses"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-30",
-     "status": "in_progress",
-     "summary": "Lets opt-in routes return a retryable 429 on overload so routers can try another provider. Also hides internal function IDs in LLM responses.",
-     "theme": "LLM Gateway",
-     "title": "Overload signalling and function ID hiding for LLM routes"
-    },
-    {
-     "id": "vanity-streamed-requests",
-     "last_activity": "2026-11-25",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3681,
-       "state": "merged",
-       "title": "feat(vanity-gateway): allow a larger body limit on the streamed path"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-24",
-     "status": "shipped",
-     "summary": "Adds a separate, larger body limit for streamed model requests and counts rejections. Requests above the default limit no longer fail silently.",
-     "theme": "LLM Gateway",
-     "title": "Stream large model requests through Vanity Gateway"
-    },
-    {
-     "id": "pylon-readiness-and-drain",
-     "last_activity": "2026-12-04",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3826,
-       "state": "open",
-       "title": "feat(nvca): default the Pylon readiness gate on"
-      },
-      {
-       "kind": "issue",
-       "number": 3950,
-       "state": "open",
-       "title": "feat(nvca): default the Pylon readiness gate on"
-      },
-      {
-       "kind": "pr",
-       "number": 3820,
-       "state": "merged",
-       "title": "feat(pylon): warm up engines before calibration"
-      },
-      {
-       "kind": "pr",
-       "number": 3583,
-       "state": "merged",
-       "title": "feat(pylon): gate worker readiness on the declared health check"
-      },
-      {
-       "kind": "pr",
-       "number": 3538,
-       "state": "merged",
-       "title": "feat(pylon): log one summary line when a shutdown drain ends"
-      },
-      {
-       "kind": "issue",
-       "number": 3476,
-       "state": "open",
-       "title": "NVCA: let Pylon drain before a Helm LLM function stops"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-13",
-     "status": "in_progress",
-     "summary": "Holds workers out of service until their health check passes and warms engines before calibration. Pylon also drains in-flight requests before an LLM function stops.",
-     "theme": "LLM Serving",
-     "title": "Pylon readiness gate, warmup and graceful drain"
-    },
-    {
-     "id": "security-hardening",
-     "last_activity": "2026-12-03",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3929,
-       "state": "open",
-       "title": "fix(nvsnap): harden restore scoping, peer registration and file handling"
-      },
-      {
-       "kind": "pr",
-       "number": 3923,
-       "state": "open",
-       "title": "fix(nvcf): harden invocation token minting, worker credentials and JWT validation"
-      },
-      {
-       "kind": "pr",
-       "number": 3873,
-       "state": "open",
-       "title": "fix(nvcf-cli): bind saved credentials to endpoints and guard redirects"
-      },
-      {
-       "kind": "pr",
-       "number": 3867,
-       "state": "open",
-       "title": "fix(nvca): harden NATS token transport, token automount and policy checks"
-      },
-      {
-       "kind": "pr",
-       "number": 3879,
-       "state": "open",
-       "title": "fix(nats-auth-callout): bind OAuth sessions to token expiry and permitted accounts"
-      },
-      {
-       "kind": "pr",
-       "number": 3877,
-       "state": "open",
-       "title": "fix(ess-agent): harden file sandbox, redirects and de-duplication"
-      },
-      {
-       "kind": "pr",
-       "number": 3869,
-       "state": "open",
-       "title": "fix(nvkit): require client certificates with a client CA and protect JWE key files"
-      },
-      {
-       "kind": "pr",
-       "number": 3859,
-       "state": "open",
-       "title": "fix(ess): validate authorization issuers and JWKS destinations"
-      }
-     ],
-     "size": "L",
-     "started": "2026-12-03",
-     "status": "in_progress",
-     "summary": "Tightens token minting, credential scope, TLS verification and file handling across NVCF services. Many fixes are open and under review together.",
-     "theme": "Security",
-     "title": "Security hardening across control-plane services"
-    },
-    {
-     "id": "openbao-jwt-lifecycle",
-     "last_activity": "2026-12-03",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3381,
-       "state": "open",
-       "title": "fix(openbao): safely retire the legacy JWT plugin"
-      },
-      {
-       "kind": "pr",
-       "number": 3854,
-       "state": "merged",
-       "title": "fix(openbao): release JWT plugin v1.4.2 with rollback to v1.4.1"
-      },
-      {
-       "kind": "pr",
-       "number": 3564,
-       "state": "open",
-       "title": "fix(openbao): bootstrap members before strict readiness"
-      },
-      {
-       "kind": "pr",
-       "number": 3565,
-       "state": "open",
-       "title": "ci(openbao): validate UI migration JWT target-version wiring"
-      },
-      {
-       "kind": "issue",
-       "number": 3241,
-       "state": "open",
-       "title": "Qualify OpenBao bridge upgrade with deferred JWT mount migration"
-      },
-      {
-       "kind": "pr",
-       "number": 3566,
-       "state": "open",
-       "title": "fix(auth): retry JWKS fetches and distinguish key-service outages"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-05",
-     "status": "in_progress",
-     "summary": "Bootstraps OpenBao members before readiness and manages the JWT plugin version lifecycle. This keeps credential signing available through upgrades.",
-     "theme": "Security",
-     "title": "OpenBao bootstrap and versioned JWT plugin lifecycle"
-    },
-    {
-     "id": "worker-restart-threshold",
-     "last_activity": "2026-11-26",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3568,
-       "state": "merged",
-       "title": "feat(nvca): replace the worker after its restart score reaches the threshold"
-      },
-      {
-       "kind": "pr",
-       "number": 3540,
-       "state": "merged",
-       "title": "feat(nvca): make the worker container restart threshold configurable"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-17",
-     "status": "shipped",
-     "summary": "Makes the container restart count that triggers worker replacement configurable. Operators can tune how quickly unhealthy workers are swapped out.",
-     "theme": "Scheduling",
-     "title": "Configurable worker restart threshold before replacement"
-    },
-    {
-     "id": "nvca-registration-dry-run",
-     "last_activity": "2026-11-30",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3267,
-       "state": "open",
-       "title": "feat(nvca): Add registration dry-run for ICMS before applying"
-      }
-     ],
-     "size": "S",
-     "started": "2026-11-06",
-     "status": "in_progress",
-     "summary": "Adds a command that checks an NVCA registration with ICMS before the agent is applied. Operators can catch config errors without changing the cluster.",
-     "theme": "Cluster Registration",
-     "title": "NVCA registration dry-run against ICMS"
-    },
-    {
-     "id": "multi-control-plane-isolation",
-     "last_activity": "2026-11-03",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "issue",
-       "number": 1481,
-       "state": "open",
-       "title": "Support isolated NVCF control planes in one Kubernetes cluster"
-      }
-     ],
-     "size": "L",
-     "started": "2026-09-02",
-     "status": "proposed",
-     "summary": "Proposes separate control planes in one Kubernetes cluster by isolating names, routes, migrations and operator watches. Would let teams share infrastructure safely.",
-     "theme": "Architecture",
-     "title": "Run isolated NVCF control planes in one cluster"
-    },
-    {
-     "id": "pylon-calibration-per-function",
-     "last_activity": "2026-12-04",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "issue",
-       "number": 3949,
-       "state": "open",
-       "title": "feat(nvcf-api): configure Pylon calibration per LLM function"
-      }
-     ],
-     "size": "S",
-     "started": "2026-12-04",
-     "status": "proposed",
-     "summary": "Proposes turning Pylon calibration on or off per LLM function instead of cluster-wide. Would stop a fixed seed rate from applying to every function.",
-     "theme": "LLM Serving",
-     "title": "Per-function Pylon calibration for LLM workers"
-    },
-    {
-     "id": "ui-cluster-views",
-     "last_activity": "2026-11-25",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3628,
-       "state": "merged",
-       "title": "feat(ui): update table ux for clusters and update 502 error handling"
-      },
-      {
-       "kind": "pr",
-       "number": 3673,
-       "state": "merged",
-       "title": "feat(cluster): add cluster health banner to cluster detail view"
-      },
-      {
-       "kind": "pr",
-       "number": 3205,
-       "state": "merged",
-       "title": "refactor(nvcf-ui): adopt file-based routing and standardize agent too\u2026"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-05",
-     "status": "shipped",
-     "summary": "Adds a cluster health banner and a reworked cluster table, with clearer 502 error handling. Operators see cluster state on the first screen.",
-     "theme": "UI",
-     "title": "Cluster table and health banner in NVCF UI"
-    }
-   ],
-   "input_hash": "2c295db2a5fc3d2c",
-   "model": "claude-haiku-5-5",
-   "name": "nvcf",
-   "summary": "Work is concentrated on nvsnap checkpoint and restore for GPU workloads, now extending to RDMA-holding engines and Dynamo workers, plus hardening across the control plane. Multi-tenant API keys, HA validation for self-managed installs, and LLM gateway overload handling are the next major areas."
-  },
   "dsx-ai-factory/nvidia-workload-identity": {
    "classified_at": "2026-12-04T15:16:08.028941+00:00",
    "features": [
@@ -12596,18 +12538,24 @@
    "summary": "NVKR is moving from individual node-image builds toward composite, release-verified delivery: one composite release for the NVKE GPU site, signed S3 publication, and validators bound to completed Runs. Work in flight also covers management-cluster bundles and building toolchains inside each Run, so builds depend less on pre-built tools."
   },
   "dsx-ai-factory/remediation-orchestrator": {
-   "classified_at": "2026-11-30T19:41:07.127859+00:00",
+   "classified_at": "2026-12-07T20:02:16.187919+00:00",
    "features": [
     {
      "id": "screentest-spec-pipelines",
-     "last_activity": "2026-11-25",
+     "last_activity": "2026-12-07",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 132,
+       "number": 250,
        "state": "open",
-       "title": "feat(screentest): read pipeline phases and scope from the registered spec"
+       "title": "feat(screentest): render the touchless pipeline page from the spec"
+      },
+      {
+       "kind": "pr",
+       "number": 221,
+       "state": "open",
+       "title": "refactor(screentest): place runs by the registered spec and drop the hard-coded phase tables"
       },
       {
        "kind": "pr",
@@ -12617,9 +12565,27 @@
       },
       {
        "kind": "pr",
-       "number": 178,
+       "number": 208,
        "state": "open",
+       "title": "feat(screentest): reset selected hosts to a pipeline phase"
+      },
+      {
+       "kind": "pr",
+       "number": 199,
+       "state": "merged",
        "title": "feat(screentest): select results views from the pipeline registry"
+      },
+      {
+       "kind": "pr",
+       "number": 261,
+       "state": "merged",
+       "title": "feat(screentest): look up registered pipelines from Starlark"
+      },
+      {
+       "kind": "pr",
+       "number": 132,
+       "state": "merged",
+       "title": "feat(screentest): read pipeline phases and scope from the registered spec"
       },
       {
        "kind": "pr",
@@ -12629,89 +12595,27 @@
       },
       {
        "kind": "pr",
-       "number": 73,
+       "number": 225,
        "state": "merged",
-       "title": "feat(screentest): add the screentest pipeline registry tables"
+       "title": "feat(touchless): launch a phase's tests through one batch call"
       },
       {
        "kind": "pr",
-       "number": 188,
-       "state": "open",
-       "title": "feat(screentest): reset selected hosts to a pipeline phase"
-      },
-      {
-       "kind": "pr",
-       "number": 171,
-       "state": "open",
-       "title": "feat(screentest): launch saved requests through on_fact"
+       "number": 201,
+       "state": "merged",
+       "title": "feat(screentest): launch a phase's screen tests from one activity"
       }
      ],
      "size": "XL",
      "started": "2026-11-16",
      "status": "in_progress",
-     "summary": "Pipelines, phases and topology views read from a registered spec instead of a hard-coded catalog, so new pipelines need no code change.",
-     "theme": "Screen testing",
+     "summary": "Pipeline phases, views, and launches come from each tenant's registered spec instead of hard-coded tables, so operators see the pipeline they actually run.",
+     "theme": "Screentest",
      "title": "Drive screentest pipelines from registered specs"
     },
     {
-     "id": "orchestration-on-fact",
-     "last_activity": "2026-11-26",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 93,
-       "state": "merged",
-       "title": "feat(orchestration): orchestration module interface and controller"
-      },
-      {
-       "kind": "pr",
-       "number": 192,
-       "state": "open",
-       "title": "feat(breakfix): breakfix module"
-      },
-      {
-       "kind": "pr",
-       "number": 171,
-       "state": "open",
-       "title": "feat(screentest): launch saved requests through on_fact"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-11-17",
-     "status": "in_progress",
-     "summary": "Modules register on_fact triggers that a shared controller polls, matches and deduplicates, so break-fix and screen tests launch from provider facts.",
-     "theme": "Orchestration",
-     "title": "Fact-triggered workflows through a shared controller"
-    },
-    {
-     "id": "breakfix-module",
-     "last_activity": "2026-11-26",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 192,
-       "state": "open",
-       "title": "feat(breakfix): breakfix module"
-      },
-      {
-       "kind": "pr",
-       "number": 72,
-       "state": "merged",
-       "title": "feat(screentest): hand kubernetes failures to breakfix by maintenance request"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-16",
-     "status": "in_progress",
-     "summary": "An experimental Break-Fix module lets workflows accept or skip repair for each provider observation, with configurable polling and timeouts.",
-     "theme": "Remediation",
-     "title": "Break-fix workflows for provider observations"
-    },
-    {
      "id": "nvsentinel-validation-handoff",
-     "last_activity": "2026-11-20",
+     "last_activity": "2026-12-07",
      "milestone": null,
      "refs": [
       {
@@ -12731,68 +12635,111 @@
        "number": 79,
        "state": "merged",
        "title": "fix(kubernetes): harden NVSentinel remediation dispatch"
+      },
+      {
+       "kind": "pr",
+       "number": 270,
+       "state": "open",
+       "title": "fix(kubernetes): report the bound node for native MaintenanceRequests"
       }
      ],
      "size": "XL",
      "started": "2026-11-14",
      "status": "in_progress",
-     "summary": "NRO reads NVSentinel remediation requests and can complete suspended validation Jobs, so health verdicts can gate return to service.",
-     "theme": "Health signals",
+     "summary": "NRO starts repairs from NVSentinel health events and uses validation verdicts to decide whether a repaired node returns to service.",
+     "theme": "Remediation",
      "title": "Connect NVSentinel events and validation verdicts to repairs"
     },
     {
-     "id": "escalation-with-evidence",
-     "last_activity": null,
-     "milestone": null,
-     "refs": [],
-     "size": "M",
-     "started": null,
-     "status": "proposed",
-     "summary": "When automation cannot finish a repair, the node goes to an owner or provider ticket with diagnostics and history attached.",
-     "theme": "Escalation",
-     "title": "Escalate failed repairs with diagnostics attached"
-    },
-    {
-     "id": "kubernetes-diagnostic-exports",
-     "last_activity": "2026-11-20",
+     "id": "orchestration-on-fact",
+     "last_activity": "2026-12-05",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 148,
+       "number": 93,
        "state": "merged",
-       "title": "feat(kubernetes): add diagnostic resource and container log reads"
+       "title": "feat(orchestration): orchestration module interface and controller"
       },
       {
        "kind": "pr",
-       "number": 94,
-       "state": "merged",
-       "title": "feat(kubernetes): report pod readiness and deletion in list_pods"
+       "number": 171,
+       "state": "open",
+       "title": "feat(screentest): launch saved requests through on_fact"
       },
       {
        "kind": "pr",
-       "number": 70,
-       "state": "merged",
-       "title": "feat(kubernetes): DCA-10965 close exec_in_pod's parity gaps with ssh.bash"
+       "number": 192,
+       "state": "open",
+       "title": "feat(breakfix): breakfix module"
       }
      ],
-     "size": "M",
-     "started": "2026-11-15",
-     "status": "shipped",
-     "summary": "Workflows export pods, nodes, events and container logs as lazy files, keeping large diagnostic payloads out of workflow history.",
-     "theme": "Observability",
-     "title": "Export Kubernetes diagnostics outside Temporal history"
+     "size": "XL",
+     "started": "2026-11-17",
+     "status": "in_progress",
+     "summary": "A shared controller matches provider facts to workflows with deterministic identity and deduplication, giving break-fix and screen tests one launch model.",
+     "theme": "Orchestration",
+     "title": "Fact-triggered workflows through a shared controller"
+    },
+    {
+     "id": "breakfix-module",
+     "last_activity": "2026-12-05",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 192,
+       "state": "open",
+       "title": "feat(breakfix): breakfix module"
+      },
+      {
+       "kind": "pr",
+       "number": 72,
+       "state": "merged",
+       "title": "feat(screentest): hand kubernetes failures to breakfix by maintenance request"
+      },
+      {
+       "kind": "pr",
+       "number": 253,
+       "state": "open",
+       "title": "fix(history): retire resolved episodes by exact entry"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-16",
+     "status": "in_progress",
+     "summary": "An experimental module lets workflows accept or skip repair processing for each provider observation, so repair starts only when intended.",
+     "theme": "Remediation",
+     "title": "Break-fix workflows for provider observations"
     },
     {
      "id": "generated-onboarding-forms",
-     "last_activity": "2026-11-23",
+     "last_activity": "2026-11-30",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 102,
+       "number": 111,
        "state": "merged",
-       "title": "feat(modules): read the onboarding form from a ConfigDescriptor method"
+       "title": "feat(onboarding): generate the touchless form"
+      },
+      {
+       "kind": "pr",
+       "number": 110,
+       "state": "merged",
+       "title": "feat(onboarding): generate the datainsight form"
+      },
+      {
+       "kind": "pr",
+       "number": 109,
+       "state": "merged",
+       "title": "refactor(modules): move the public hand-written forms onto their configs"
+      },
+      {
+       "kind": "pr",
+       "number": 108,
+       "state": "merged",
+       "title": "feat(onboarding): generate the bcm, llm, objectstore and claim forms"
       },
       {
        "kind": "pr",
@@ -12808,58 +12755,40 @@
       },
       {
        "kind": "pr",
-       "number": 108,
+       "number": 102,
        "state": "merged",
-       "title": "feat(onboarding): generate the bcm, llm, objectstore and claim forms"
-      },
-      {
-       "kind": "pr",
-       "number": 111,
-       "state": "open",
-       "title": "feat(onboarding): generate the touchless form"
-      },
-      {
-       "kind": "pr",
-       "number": 110,
-       "state": "open",
-       "title": "feat(onboarding): generate the datainsight form"
-      },
-      {
-       "kind": "pr",
-       "number": 109,
-       "state": "open",
-       "title": "refactor(modules): move the public hand-written forms onto their configs"
+       "title": "feat(modules): read the onboarding form from a ConfigDescriptor method"
       }
      ],
      "size": "L",
      "started": "2026-11-17",
-     "status": "in_progress",
-     "summary": "Module configs describe their own onboarding forms, so tenants can set up most modules without writing raw TOML.",
+     "status": "shipped",
+     "summary": "Module onboarding forms are generated from config structs, reducing hand-written drift and making raw TOML setup less necessary for tenants.",
      "theme": "Onboarding",
      "title": "Generate tenant onboarding forms from module configs"
     },
     {
      "id": "site-wide-rbac",
-     "last_activity": "2026-11-24",
+     "last_activity": "2026-12-07",
      "milestone": null,
      "refs": [
+      {
+       "kind": "pr",
+       "number": 222,
+       "state": "open",
+       "title": "fix(onboarding): preserve tenant RBAC during configuration edits"
+      },
+      {
+       "kind": "pr",
+       "number": 150,
+       "state": "merged",
+       "title": "feat(helm): render site-wide RBAC role mappings from chart values"
+      },
       {
        "kind": "pr",
        "number": 98,
        "state": "merged",
        "title": "feat(authz): site-wide rbac role mappings"
-      },
-      {
-       "kind": "pr",
-       "number": 150,
-       "state": "open",
-       "title": "feat(helm): render site-wide RBAC role mappings from chart values"
-      },
-      {
-       "kind": "pr",
-       "number": 96,
-       "state": "merged",
-       "title": "fix(auth): reject unknown authorization providers at startup"
       },
       {
        "kind": "pr",
@@ -12871,40 +12800,46 @@
      "size": "M",
      "started": "2026-11-17",
      "status": "in_progress",
-     "summary": "A deployment-wide config file maps groups and clients to roles across all tenants, removing repeated per-tenant mappings.",
+     "summary": "Site configuration can map roles for all tenants, with tenant mappings taking precedence and existing access preserved during edits.",
      "theme": "Security",
      "title": "Site-wide RBAC role mappings"
     },
     {
-     "id": "relay-agent-helm",
-     "last_activity": "2026-11-21",
+     "id": "lakehouse-agent-operations",
+     "last_activity": "2026-12-03",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 157,
-       "state": "merged",
-       "title": "feat(helm): add the relay Agent chart"
-      },
-      {
-       "kind": "pr",
-       "number": 19,
-       "state": "merged",
-       "title": "feat(helm): backport multi-replica agent call-home to 0.12"
-      },
-      {
-       "kind": "pr",
-       "number": 165,
+       "number": 236,
        "state": "open",
-       "title": "feat(helm): expose optional relay SSH tunnels"
+       "title": "feat(lakehouse): operate the CDC pipeline with agent programs under approval and policy"
+      },
+      {
+       "kind": "pr",
+       "number": 92,
+       "state": "open",
+       "title": "feat(lakehouse): operate the CDC pipeline with agent programs under approval and policy"
+      },
+      {
+       "kind": "pr",
+       "number": 85,
+       "state": "open",
+       "title": "fix(lakehouse): check Delta columns per record and reopen the stream after a column is added"
+      },
+      {
+       "kind": "pr",
+       "number": 78,
+       "state": "merged",
+       "title": "fix(agent): bind approvals to individual calls"
       }
      ],
-     "size": "M",
-     "started": "2026-10-28",
+     "size": "L",
+     "started": "2026-11-16",
      "status": "in_progress",
-     "summary": "A dedicated chart deploys the relay Agent with NICo credentials, mTLS and optional multi-replica call-home.",
-     "theme": "Deployment",
-     "title": "Helm charts for the relay agent"
+     "summary": "Agent programs can read and act on the lakehouse CDC pipeline only with a recorded human approval and a policy decision.",
+     "theme": "Agents",
+     "title": "Agent-operated lakehouse CDC under approval"
     },
     {
      "id": "nexus-service-calls",
@@ -12921,7 +12856,7 @@
      "size": "L",
      "started": "2026-11-16",
      "status": "shipped",
-     "summary": "Tenants opt in to calling satellite services over Temporal Nexus, with caller identity, timeouts, cancellation and bounded concurrency.",
+     "summary": "Workflows can call satellite services outside NRO through Nexus, with timeouts, cancellation, and bounded concurrency; disabled tenants are unaffected.",
      "theme": "Integration",
      "title": "Call external services through Temporal Nexus"
     },
@@ -12935,57 +12870,39 @@
        "number": 64,
        "state": "open",
        "title": "feat(mcs): load external Starlark renderers"
-      },
-      {
-       "kind": "pr",
-       "number": 121,
-       "state": "open",
-       "title": "refactor(rocs)!: rename the cluster simulator from MCS to ROCS"
       }
      ],
      "size": "L",
      "started": "2026-11-14",
-     "status": "in_progress",
-     "summary": "MCS services can load trusted local Starlark renderers for application protocols over the SSH bridge while MCS keeps control of shell execution.",
-     "theme": "Operations UI",
+     "status": "shipped",
+     "summary": "Trusted local Starlark renderers can supply application protocols over the existing SSH bridge while MCS keeps shell execution and state.",
+     "theme": "Operations",
      "title": "Load external Starlark renderers in MCS"
     },
     {
-     "id": "enroot-container-runs",
-     "last_activity": "2026-11-18",
+     "id": "screentest-launch-scale",
+     "last_activity": "2026-12-01",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 125,
-       "state": "open",
-       "title": "feat(runbooks): route SNST and NVSSVT through Enroot"
-      },
-      {
-       "kind": "pr",
-       "number": 107,
-       "state": "open",
-       "title": "feat(enroot): add single-node execution harness"
+       "number": 201,
+       "state": "merged",
+       "title": "feat(screentest): launch a phase's screen tests from one activity"
       }
      ],
      "size": "L",
-     "started": "2026-11-17",
-     "status": "in_progress",
-     "summary": "A single-node Enroot harness runs SNST and NVSSVT as containers behind opt-in flags, with secret references and preserved retry behavior.",
-     "theme": "Test execution",
-     "title": "Run screen tests in Enroot containers"
+     "started": "2026-11-30",
+     "status": "shipped",
+     "summary": "A phase's screen tests start from one activity instead of one child workflow each, cutting history growth on large fleet runs.",
+     "theme": "Screentest",
+     "title": "Launch screentest phases at scale"
     },
     {
      "id": "screentest-report-v2",
-     "last_activity": "2026-11-30",
+     "last_activity": "2026-12-03",
      "milestone": null,
      "refs": [
-      {
-       "kind": "pr",
-       "number": 193,
-       "state": "open",
-       "title": "feat(screentest): \u2728 load report summaries and show effective counts"
-      },
       {
        "kind": "pr",
        "number": 117,
@@ -12994,185 +12911,23 @@
       },
       {
        "kind": "pr",
-       "number": 178,
-       "state": "open",
-       "title": "feat(screentest): select results views from the pipeline registry"
+       "number": 206,
+       "state": "merged",
+       "title": "feat(screentest): \u2728 load report summaries and show effective counts"
+      },
+      {
+       "kind": "pr",
+       "number": 215,
+       "state": "merged",
+       "title": "fix(screentest): compact payloads and allow larger publication envelopes"
       }
      ],
      "size": "L",
      "started": "2026-11-18",
-     "status": "in_progress",
-     "summary": "A new report page loads per-run summaries and effective result counts, and shows stored outcome verdicts for one execution.",
-     "theme": "Reporting",
+     "status": "shipped",
+     "summary": "The screentest report shows a stored outcome header and summaries with effective counts, giving operators clearer results per run.",
+     "theme": "Screentest",
      "title": "Rewrite the screentest report"
-    },
-    {
-     "id": "screentest-launch-scale",
-     "last_activity": "2026-11-30",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 77,
-       "state": "open",
-       "title": "feat(screentest): launch a phase's screen tests from one activity"
-      },
-      {
-       "kind": "pr",
-       "number": 189,
-       "state": "open",
-       "title": "perf: Build Starlark built-ins once per Runtime and share them across sessions"
-      },
-      {
-       "kind": "pr",
-       "number": 190,
-       "state": "open",
-       "title": "perf: Share the Runtime of a tenant config between script workflow runs"
-      },
-      {
-       "kind": "pr",
-       "number": 76,
-       "state": "open",
-       "title": "perf(touchless): (DO NOT REVIEW/MERGE, MAY CLOSE THIS) cap the launches one tick starts"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-16",
-     "status": "in_progress",
-     "summary": "A phase launches its screen tests from one activity with shared runtimes, cutting Temporal history cost on very large node counts.",
-     "theme": "Scheduling",
-     "title": "Launch screentest phases at scale"
-    },
-    {
-     "id": "lakehouse-agent-operations",
-     "last_activity": "2026-11-24",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 92,
-       "state": "open",
-       "title": "feat(lakehouse): operate the CDC pipeline with agent programs under approval and policy"
-      },
-      {
-       "kind": "pr",
-       "number": 78,
-       "state": "merged",
-       "title": "fix(agent): bind approvals to individual calls"
-      },
-      {
-       "kind": "pr",
-       "number": 85,
-       "state": "open",
-       "title": "fix(lakehouse): check Delta columns per record and reopen the stream after a column is added"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-16",
-     "status": "in_progress",
-     "summary": "Agent programs can propose lakehouse CDC pipeline actions that run only after per-call human approval and a policy decision.",
-     "theme": "Data operations",
-     "title": "Agent-operated lakehouse CDC under approval"
-    },
-    {
-     "id": "recidivism-metric-snapshots",
-     "last_activity": "2026-11-23",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 141,
-       "state": "open",
-       "title": "feat(metrics): add expiring gauge snapshot harness"
-      },
-      {
-       "kind": "pr",
-       "number": 95,
-       "state": "open",
-       "title": "fix(insights): expire recidivist metric snapshots"
-      },
-      {
-       "kind": "pr",
-       "number": 135,
-       "state": "open",
-       "title": "fix(insights): publish current recidivist identity count"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-17",
-     "status": "in_progress",
-     "summary": "Recidivism gauges publish complete current membership and expire removed hosts, so dashboards count only qualifying nodes.",
-     "theme": "Observability",
-     "title": "Expire stale recidivism metric series"
-    },
-    {
-     "id": "signed-source-releases",
-     "last_activity": "2026-11-24",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 181,
-       "state": "open",
-       "title": "fix(release): sign and verify source releases"
-      },
-      {
-       "kind": "pr",
-       "number": 182,
-       "state": "open",
-       "title": "feat(release): sign automatic release candidate tags"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-24",
-     "status": "in_progress",
-     "summary": "Release tags and source archives get SSH and Cosign signatures that are verified before promotion, so users can trust built sources.",
-     "theme": "Release",
-     "title": "Sign source releases and release candidate tags"
-    },
-    {
-     "id": "frontend-extensions",
-     "last_activity": "2026-11-24",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 184,
-       "state": "open",
-       "title": "feat(frontend): support shared application extensions"
-      },
-      {
-       "kind": "pr",
-       "number": 183,
-       "state": "open",
-       "title": "feat(frontend): expose reusable component source package"
-      }
-     ],
-     "size": "S",
-     "started": "2026-11-24",
-     "status": "in_progress",
-     "summary": "Consumers can extend the shared web application with extra entry points and reuse its component source package.",
-     "theme": "Frontend",
-     "title": "Reusable frontend extension package"
-    },
-    {
-     "id": "nicoadmin-grpc-module",
-     "last_activity": "2026-11-23",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 65,
-       "state": "open",
-       "title": "feat(nicoadmin): add opt-in generated admin gRPC module"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-14",
-     "status": "in_progress",
-     "summary": "An opt-in module exposes NICo's administrative gRPC catalog for sites whose NICo version lacks the REST endpoints.",
-     "theme": "Integration",
-     "title": "Admin gRPC access for older NICo sites"
     },
     {
      "id": "launchlayer-resources",
@@ -13195,32 +12950,220 @@
      "size": "L",
      "started": "2026-11-17",
      "status": "in_progress",
-     "summary": "A module lets workflows create VPCs and asynchronous compute requests through the platform allocation authority, which assigns IDs and VNIs.",
+     "summary": "Workflows can create VPCs and asynchronous compute requests through the platform allocation authority instead of calling infrastructure directly.",
      "theme": "Infrastructure",
      "title": "Provision VPCs through LaunchLayer"
     },
     {
-     "id": "streaming-multipart-http",
-     "last_activity": "2026-11-26",
+     "id": "sidebar-navigation",
+     "last_activity": "2026-12-02",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 69,
+       "number": 219,
+       "state": "open",
+       "title": "feat(navigation): add configurable sidebar with persistent pins"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-01",
+     "status": "in_progress",
+     "summary": "A resizable sidebar lets users pin pages and keep navigation in step with enabled modules, with settings saved per user.",
+     "theme": "Frontend",
+     "title": "Configurable sidebar with persistent pins"
+    },
+    {
+     "id": "claim-nico-machines",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 263,
+       "state": "open",
+       "title": "feat(screentest): claim NICo machines for screening from the REPL"
+      },
+      {
+       "kind": "pr",
+       "number": 264,
+       "state": "open",
+       "title": "refactor(screentest): resolve claimed-node identity from the node registry by NICo machine ID"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-04",
+     "status": "in_progress",
+     "summary": "Operators can claim a batch of NICo machines from the REPL, and each machine boots the screening OS inside the break-fix network.",
+     "theme": "Screentest",
+     "title": "Claim NICo machines for screening from the REPL"
+    },
+    {
+     "id": "reset-screentest-hosts",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 208,
+       "state": "open",
+       "title": "feat(screentest): reset selected hosts to a pipeline phase"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-01",
+     "status": "in_progress",
+     "summary": "Operators can rerun a phase and its successors for chosen hosts while keeping credit from earlier phases, avoiding full pipeline reruns.",
+     "theme": "Screentest",
+     "title": "Reset selected hosts to a pipeline phase"
+    },
+    {
+     "id": "streaming-multipart-http",
+     "last_activity": "2026-12-03",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 231,
        "state": "open",
        "title": "feat(http): add streaming multipart request bodies"
+      },
+      {
+       "kind": "issue",
+       "number": 238,
+       "state": "open",
+       "title": "Support structured multipart HTTP request bodies"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-02",
+     "status": "in_progress",
+     "summary": "Large file uploads can stream inside the activity instead of buffering the whole multipart body, reducing memory use for firmware-style APIs.",
+     "theme": "Integration",
+     "title": "Stream multipart request bodies in HTTP"
+    },
+    {
+     "id": "reusable-frontend-packages",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 214,
+       "state": "open",
+       "title": "feat(frontend): expose independently reusable component package"
+      },
+      {
+       "kind": "pr",
+       "number": 220,
+       "state": "open",
+       "title": "feat(frontend): support shared application extensions"
+      },
+      {
+       "kind": "pr",
+       "number": 183,
+       "state": "open",
+       "title": "feat(frontend): expose reusable component source package"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-24",
+     "status": "in_progress",
+     "summary": "Consumers can reuse shared UI components and extend the application without copying the upstream source layout.",
+     "theme": "Frontend",
+     "title": "Reusable frontend component and extension packages"
+    },
+    {
+     "id": "objectstore-results-and-identity",
+     "last_activity": "2026-12-03",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 249,
+       "state": "open",
+       "title": "feat(screentest): publish results through objectstore"
+      },
+      {
+       "kind": "pr",
+       "number": 234,
+       "state": "open",
+       "title": "feat(objectstore): support web identity credentials"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-02",
+     "status": "in_progress",
+     "summary": "Screen results can publish to object storage, and object store access can use web identity tokens instead of static keys.",
+     "theme": "Storage",
+     "title": "Publish results to object storage with web identity"
+    },
+    {
+     "id": "nicoadmin-grpc-module",
+     "last_activity": "2026-11-23",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 65,
+       "state": "open",
+       "title": "feat(nicoadmin): add opt-in generated admin gRPC module"
       }
      ],
      "size": "M",
      "started": "2026-11-14",
      "status": "in_progress",
-     "summary": "Scripts can stream file parts into multipart requests inside the activity, avoiding full buffering of large uploads.",
-     "theme": "Scripting",
-     "title": "Stream multipart request bodies in HTTP"
+     "summary": "An opt-in module exposes NICo's admin gRPC catalog for sites whose NICo version lacks the REST endpoints Maestro normally uses.",
+     "theme": "Integration",
+     "title": "Admin gRPC access for older NICo sites"
+    },
+    {
+     "id": "firmware-dispatch-snapshots",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 260,
+       "state": "merged",
+       "title": "feat(schemas): add firmware and metadata snapshots to 3.0.0"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-04",
+     "status": "shipped",
+     "summary": "Requesters can state each node's firmware in the 3.0.0 target definition, so test results can be matched to the firmware that ran.",
+     "theme": "Schemas",
+     "title": "Firmware and metadata snapshots in test dispatch"
+    },
+    {
+     "id": "relay-agent-helm",
+     "last_activity": "2026-11-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 157,
+       "state": "merged",
+       "title": "feat(helm): add the relay Agent chart"
+      },
+      {
+       "kind": "pr",
+       "number": 19,
+       "state": "merged",
+       "title": "feat(helm): backport multi-replica agent call-home to 0.12"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-28",
+     "status": "shipped",
+     "summary": "A dedicated chart deploys the relay agent with NICo credentials and mTLS, so the agent image can be installed from the same checkout.",
+     "theme": "Deployment",
+     "title": "Helm chart for the relay agent"
     },
     {
      "id": "simulator-end-to-end",
-     "last_activity": "2026-11-19",
+     "last_activity": "2026-12-03",
      "milestone": null,
      "refs": [
       {
@@ -13231,17 +13174,29 @@
       },
       {
        "kind": "pr",
-       "number": 101,
-       "state": "open",
-       "title": "test: cover public remediation outcomes"
+       "number": 232,
+       "state": "merged",
+       "title": "test: Add the integration tests"
+      },
+      {
+       "kind": "pr",
+       "number": 224,
+       "state": "merged",
+       "title": "test: Restore the integration test helpers and simulators"
+      },
+      {
+       "kind": "pr",
+       "number": 134,
+       "state": "merged",
+       "title": "test: Add the integration test helpers and simulators"
       }
      ],
      "size": "M",
-     "started": "2026-11-17",
-     "status": "in_progress",
-     "summary": "The renamed ROCS simulator and public remediation tests let operators try the full repair workflow before deploying on a production cluster.",
-     "theme": "Developer experience",
-     "title": "Cluster simulator for end-to-end remediation tests"
+     "started": "2026-11-18",
+     "status": "shipped",
+     "summary": "A renamed cluster simulator and integration helpers let operators try a full remediation workflow before deploying on a production cluster.",
+     "theme": "Testing",
+     "title": "Built-in cluster simulator for end-to-end tests"
     },
     {
      "id": "module-lifecycle-catalog",
@@ -13256,42 +13211,23 @@
       },
       {
        "kind": "pr",
-       "number": 86,
+       "number": 136,
        "state": "merged",
-       "title": "docs: document module prerequisites and minimal setup"
+       "title": "docs: add v0.12.0 release notes and module catalog"
       }
      ],
      "size": "S",
-     "started": "2026-11-16",
+     "started": "2026-11-18",
      "status": "shipped",
-     "summary": "Every module now carries an Experimental, Stable or Deprecated designation in a published catalog.",
-     "theme": "Governance",
+     "summary": "Every module now shows whether it is Experimental, Stable, or Deprecated, so operators can tell which capabilities are safe to rely on.",
+     "theme": "Documentation",
      "title": "Module lifecycle designations and catalog"
-    },
-    {
-     "id": "script-try-fn",
-     "last_activity": "2026-11-15",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 67,
-       "state": "open",
-       "title": "feat(scriptrt): add try_fn for Go-backed API results"
-      }
-     ],
-     "size": "S",
-     "started": "2026-11-14",
-     "status": "in_progress",
-     "summary": "The try_fn helper lets scripts handle API failures as Result values without passing an option to each call.",
-     "theme": "Scripting",
-     "title": "Handle Go-backed API failures as results"
     }
    ],
-   "input_hash": "363f925b6a2dc749",
+   "input_hash": "93026533685e3f64",
    "model": "claude-haiku-5-5",
    "name": "remediation-orchestrator",
-   "summary": "The project is moving from scripted repairs toward fact-triggered, spec-driven remediation tied to NVSentinel and Health Validation signals. The largest in-flight work is the screentest pipeline registry, the shared orchestration framework, and health-signal intake, while onboarding and deployment improvements ship alongside them."
+   "summary": "NRO is moving from fixed screen-test and remediation templates toward workflows driven by registered specs and health signals, with NVSentinel and Health Validation connected to repair decisions. Operator-facing work is focused on fact-triggered orchestration, break-fix handling, and safer agent-assisted operations."
   },
   "dsx-ai-factory/run-ai": {
    "classified_at": "2026-12-03T07:55:21.488881+00:00",

@@ -1,6 +1,93 @@
 {
- "generated_at": "2026-12-06T15:53:36.937414+00:00",
+ "generated_at": "2026-12-07T19:59:02.611875+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-07T19:59:02.611875+00:00",
+   "id": "20b10dc89b7ffcfe",
+   "llm": {
+    "category": "partnership",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "infra-controller"
+    ],
+    "summary": "Aviz announces an integration of its ONES platform with NVIDIA Infra Controller (NICo) to automate AI factory networking."
+   },
+   "origin": "google:\"Infra Controller\" NVIDIA",
+   "origins": [
+    "google:\"Infra Controller\" NVIDIA"
+   ],
+   "published": "2026-12-07T13:07:00+00:00",
+   "snippet": "",
+   "source": "FinancialContent",
+   "title": "Aviz Integrates ONES with NVIDIA Infra Controller (NICo) to Automate AI Factory Networking",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOV0R5V1NHdmYwWk1BU0Z1ODZWbVVPNWxSWkt6QXJTcDlCYk9RVHJuWlVvU19YYVhUWGhIQnBWanVuOHNPLVZRQW9vcy1uOFZFY28yOHd4YWpETnV5MXlrWVZzWTZYZWpRVmxSUEdrLXYwMmZvRDRVOWx4SWNWaElTWlVFakpTRFhXblJzX2FVZFlWUG5RQ3FvSXRHQzUyTlJobXJqck92YTR3dHM1Mkoyb0FGVVBxOWdzZDVEYUZyWkxFU2lsa0NzVEVEUjZiOUFENFBPOUU5cFZmbnZPbEc4Y3N4LXhXeEYtZzduYw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-07T19:59:02.611875+00:00",
+   "id": "d55e7f6a6effe864",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Hoid raises funding to automate AI model optimization for non-Nvidia chips, with no tracked project involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-07T13:00:00+00:00",
+   "snippet": "",
+   "source": "SiliconANGLE",
+   "title": "No more manual tuning: Hoid raises $7.8M to automate AI model optimization for non-Nvidia chips",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS3NqM045TlNGRm5NVE1DejItTHRMemlZNEZHX0IwUFJFM1UyODV6eXdfajVUOVBkZzQtdWZyMzBPWnYzZktxUUNKdFNVS1huNFdCajh6cWt3VU8xdWdoeUVjajZocmRjSTFZa0lxbERBQlc5OUdnamNPMXVGeW1Dc015X1RoRldBSWFVbE5reHUwQTloZ1JORVlOZU5SOXhaVXdmXzlaQ0JTb2dkNllfSHk1NzNKOE9wUjFRa1kzenliZ1dkV1F4LWN3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-07T19:59:02.611875+00:00",
+   "id": "eba8fd30aac0de60",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Cerebras and NVIDIA announce a general partnership on AI inference, with no tracked project named."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-07T11:47:13+00:00",
+   "snippet": "",
+   "source": "Engineering.com",
+   "title": "Cerebras and NVIDIA partner to accelerate AI inference",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQazlKbFQxMEtzYzNmdEQtQlc2V21JZDhsZG5laWwwSEJLYnh3VlNGOUg1Vjh3Q0x1RE5ERzlHV3E2dXYyWWpBdTJEN3lXN1dOQUNLVkhaUi02Y0FCOHV2MW5fLXUzM3V1ME5qdm4xd3hpMmlkZzlXdEotVDZFMm1USWZDbDVqQWUyeEJZ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-07T19:59:02.611875+00:00",
+   "id": "e302f04adeb6f0ea",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Verse battery responds to an NVIDIA DSX Flex grid signal in a US test, showing DSX ecosystem energy integration."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX Exchange\" NVIDIA"
+   ],
+   "published": "2026-12-07T00:18:37+00:00",
+   "snippet": "",
+   "source": "Solarbytes",
+   "title": "Verse battery responds to NVIDIA DSX Flex grid signal in US test",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMFU0Y2MxTDdLenoyMGMxYjk1VURSM2hWOVV4OU9MQjFxS2xaaG95UTV4anV4dWZNMTNOVDJZRXhtTnU5bDMwUUprbnBuTU02OE8tanp1T3puMWN6bkNxZk16WWRpVXhSVjdtM2dSNzFTUjRDRF9TcFJ5dGNKMzVaMi1VdmdVWVVKeEN1TFlpaWY4c2VFREpzVThLX1ZTcjZMd0hPM0M5cE5iTURpdkE5aTBidE54QV9qcWZFU3E0c2FDSFYxWDBXNFU5ajB1THc?oc=5"
+  },
   {
    "first_seen": "2026-12-06T15:53:36.937414+00:00",
    "id": "8098bf23c70c2daf",
@@ -86,6 +173,48 @@
    "source": "TradingView",
    "title": "Jensen Huang Reveals Nvidia\u2019s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxONkt0dE9TbXVMdXcza0ZwVTNxT0JuNjlVOFFIUDBzUFNPdXV1ZHVtRlQxeHVyLUtOU3JjRWxGNFVzcm00M0x3WTd3NG5VQkZ0UkhtQjBROUNvSnV0LWNpTU1xNFM1N0R0QThzUHZBaUVkOTFQM3B0al9ZMXpiSVRONXNqQ1ZWelhJdFlOS0o5SmVyM181OWhFZVI1NnJ3R05tS2dRY3pCQVNoNFg5MlpLNGllY3AxZllCTUN6WmU3eERFSE9HU0dVUnBuOWhXaFNqbTFDYUNONG81MGJ5YlIwdThOckNnT09WMHNFUXNBbXNpcU5kN25LSTZVWENxTjlkejFZ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-07T19:59:02.611875+00:00",
+   "id": "8e89bf83c959de4a",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Jensen Huang discusses NVIDIA chip-tracking technology amid smuggling concerns, unrelated to tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-05T04:55:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang Reveals Nvidia\u2019s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdFNldVY2OWdNdVFZNTRvTnB1Ry12S2F1UllSWWZoY2xXOXlaX0IzUGd3UWZsOUJFd2U2R0EwRHJlWWEydW9vdWhXQUtsMWlXcG9uTlVfeGFnaXNxbWxHQ01aclAzYmJ5ZDV0ZUx6SkktcGxOdXFMbmpXRjZjWkpiLTBzbWtXaXdoZTgtVnJDcktHTGRvdVVldg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-07T19:59:02.611875+00:00",
+   "id": "71ad0fc7cc989987",
+   "llm": {
+    "category": "partnership",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Lancium and NVIDIA partner on gigawatt-scale AI factory campuses, with NVIDIA making a strategic investment."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-05T01:22:55+00:00",
+   "snippet": "",
+   "source": "Daily Energy Insider",
+   "title": "Lancium, NVIDIA partner on gigawatt-scale AI factory campuses with NVIDIA making strategic investment",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSVc1dWY3VzU0ck5XTlp1Q1RFU0lVREFPdGRlSkd0c21ZSmEtN0I4ZGxZeVBpYVgxX1IwTWMxWVlNZS1LX3NsNWl6Wm9WUFNnVXo4T2l1c2hwaE1vU2xiOHMyQzA2SXYtdHd1YkRDTktETFE4eHFDRlVKMkp4XzV3OU9EZFZiNGltNHptX2tZdS1aZjhxWTRSSTB2MV9pemRLRVk0NWxPU3piU2YtRFptRExSU2pDMUw0UWxwT1B3ZWdNX2ZTVGMzQkU2MGt0Um8wejBwTVBvRjdvbWROVlpMYw?oc=5"
   },
   {
    "first_seen": "2026-12-05T15:54:30.925272+00:00",
@@ -299,6 +428,27 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcF9UTzJ1Z2NLeDNHQ3YyY08zQ2NRWElIcExPclQybmF3RGpjUUVfd0lUTWlCT19DX2tReWx4YnJ4LWwwTXZ2NVJ5VUZwSkNfR09FdXd3aFE3SkZzblEtZmtUV2pVSWFJNFhVSFJsWkg2eEZ3ZmNhOFRBZDRkb081M0N2b29aR3pxalRqeUh1Z1g?oc=5"
   },
   {
+   "first_seen": "2026-12-07T19:59:02.611875+00:00",
+   "id": "f7e687da516c0045",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA outlines chip security safeguards after Senate testimony, with no tracked project involved."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-04T03:12:04+00:00",
+   "snippet": "",
+   "source": "Unite.AI",
+   "title": "NVIDIA Outlines Four-Pillar Chip Safeguards After Senate Testimony",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeHFOam10VkotanpsTmZqYkhYd1VGTmhUcjRVcm5sbDZUbkVlSHp5TGZjb0lPenlzU0o2OE5KbVZUd3Y4TXh2Q3lLZmZuQkdYZFVfSFAyME9HYmFGeGIydG44YnkxeWZ0WGVpYlEyVDJlR1d5MHlEZTZDRGJCTmlFX01Lci16blRQUmJPZ1RscUlxdw?oc=5"
+  },
+  {
    "first_seen": "2026-12-04T15:12:07.919302+00:00",
    "id": "b990ce09bd0dd9aa",
    "llm": {
@@ -438,7 +588,8 @@
    },
    "origin": "google:\"NVIDIA DSX\"",
    "origins": [
-    "google:\"NVIDIA DSX\""
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX Exchange\" NVIDIA"
    ],
    "published": "2026-12-03T23:50:20+00:00",
    "snippet": "",
@@ -719,7 +870,8 @@
    },
    "origin": "google:\"NVIDIA DSX\"",
    "origins": [
-    "google:\"NVIDIA DSX\""
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX Exchange\" NVIDIA"
    ],
    "published": "2026-12-03T13:09:30+00:00",
    "snippet": "",
@@ -1515,6 +1667,27 @@
    "source": "Technobezz",
    "title": "Cerebras and NVIDIA Plan Dynamo Inference for Cerebras Cloud",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RdWQzSDJjMVJkZEFVRGtCblIwUlRKT192NEhhanZEYkl1OU9pREd6U1RYRGFrVFpmcnU1bHd1VGRYVHFwc2V2YVBybm9YQzRwQUpDQlJwZnk2OUhwbXlUX1Q1clhnRWhrM0pjVVR2cTdnMl96ajBqSTl3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-07T19:59:02.611875+00:00",
+   "id": "b5fce1b41d167c55",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA moves to track AI chips worldwide amid national security scrutiny of Jensen Huang."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T19:30:11+00:00",
+   "snippet": "",
+   "source": "CryptoSlate",
+   "title": "Nvidia moves to track its AI chips worldwide as Jensen Huang faces national security scrutiny",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzJ0X0N1aEV0REMtQ2JBNnZpLTJIbDlDWHJMWDRIeDhHc1R2UXpwbnlVb0IwYU9ZalptV3JpVlZ5VG1ROGIxWllvZ2JpSTVLUGNCWVRocWVhNUhwUjFjRTdPMThhRXRoaGszZzVjdjV2Ti0ya2g0S2t0X2daUlBwSXhZTUhlejVvTXVZUjhVUzJYeTBmQk5ibDlxVndLb0FZV01kZ29LNFJ2RTJDdEdtMFRhVVgwaXh1WkE?oc=5"
   },
   {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
@@ -2711,6 +2884,27 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHlfNk5aYkYzV0JEMkF5WGRSdmpFWUhxVVRROGJhRmRoUmp2Nmtiano5TW9DeW95NVBVS21vSVJtZUN5aHB4ZENuREN1NGh3aUlKZGMzLVNFa1NHMzF2SHpCU3Fic195LVh3d0NvYU1jeG1wQmtEMzRPcVUyaGw0SGlEWExXTU1BRm5BQTRnUjJCTUZManNRMGJmcw?oc=5"
   },
   {
+   "first_seen": "2026-12-07T19:59:02.611875+00:00",
+   "id": "ed3f75566d143a73",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA announces US infrastructure investments across energy, robotics, healthcare and quantum, with no tracked project named."
+   },
+   "origin": "google:\"DSX AI Factory\"",
+   "origins": [
+    "google:\"DSX AI Factory\""
+   ],
+   "published": "2026-12-01T10:07:45+00:00",
+   "snippet": "",
+   "source": "NVIDIA Newsroom",
+   "title": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb182Z3ZoSTk5WnFWeGc3ak9hT2NDaHhiRm9hUXhaNTZTOTB5Y0JYZ3hha2cwOXN4NTkxSXNXc1JZUGVVT1VCR0pzczBOT1hhdGd2ZHhNQVNodTl5a2JpVjZkSWVwTlAybG90NWdBRURxeEUycjNLQkE5UzlKTUxOcWZsT1FMa1ZuMVUzQUpNQ2hfZ3lXV0laOG1mZkVTbjJ2d2xxUFdSbm1DamdWeHpPSmZndXBTMFlzUVF2dUtWM1g0XzJYbjc4R0NsSDJhMXBWdHB3MG1RM1FRUQ?oc=5"
+  },
+  {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
    "id": "ca426f63f80af345",
    "llm": {
@@ -3412,6 +3606,27 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ0wxTVpzaHVXTHpyU1F3UGtBQy1HX3h5NHgzQ0Eyb3JQYnloZ0E1Q250cjl1d1RaYnpvcURhOUhOQld6c2JpOTJqdHB4aDl5U3d3dzVBdDQ3WGFJUVZzOXZneXdoa2RkT19iNnI3OWFDWVlwOWtvdi1sQ3VnU2ZtM2VkYndyNGUxMmk4LUw3eFA5M0pRSC02MTlVWDJ2TVc3U045dFNnbTI0bnk0NnROedIBsAFBVV95cUxOZ0wxTVpzaHVXTHpyU1F3UGtBQy1HX3h5NHgzQ0Eyb3JQYnloZ0E1Q250cjl1d1RaYnpvcURhOUhOQld6c2JpOTJqdHB4aDl5U3d3dzVBdDQ3WGFJUVZzOXZneXdoa2RkT19iNnI3OWFDWVlwOWtvdi1sQ3VnU2ZtM2VkYndyNGUxMmk4LUw3eFA5M0pRSC02MTlVWDJ2TVc3U045dFNnbTI0bnk0NnROeQ?oc=5"
   },
   {
+   "first_seen": "2026-12-07T19:59:02.611875+00:00",
+   "id": "a076bf54f7121c66",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA requires GPU location checks for non-US AI cloud providers, with no tracked project involved."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T01:31:43+00:00",
+   "snippet": "",
+   "source": "TechPowerUp",
+   "title": "NVIDIA Makes GPU Location Checks Mandatory for Non-US AI Cloud Providers",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaFliV1RLc1dEMjJZSnVxNm05X0dFOGtCYXlvTjJEdWZoNHNiZUtyUzZheHJzUUJzWmlaY3ZjWEdLanlLc1I5SEhmSFNBWVQ3TE1kZndHVXJJRnE1R1ZqTjF0M0o5dk5kNmhXLVo5MHF3MjhQbGRSZEdBeUVMSWhFMGNMcHI5aEJaYzJlVjVDeFpESHFtd2NLcl9GTGQ5cy1XNmRZZW1yODl3MWvSAbABQVVfeXFMTmdMMU1ac2h1V0x6clNRd1BrQUMtR194eTR4M0NBMm9yUGJ5aGdBNUNudHI5dXdUWmJ6b3FEYTlITkJXenNiaTkyanRweGg5eVN3d3c1QXQ0N1hhSVFWczl2Z3l3aGtkZE9fYjZyNzlhQ1lZcDlrb3YtbEN1Z1NmbTNlZGJ3cjRlMTJpOC1MN3hQOTNKUUgtNjE5VVgydk1XN1NOOXRTZ20yNG55NDZ0Tnk?oc=5"
+  },
+  {
    "first_seen": "2026-12-04T15:12:07.919302+00:00",
    "id": "2bc32977d41a8d4f",
    "llm": {
@@ -3897,6 +4112,27 @@
    "source": "The Times of Israel",
    "title": "Nvidia and partners to deploy over 200,000 AI chips at data centers in Israel by 2030",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTjZqaTNXV1ljd2pvLUlBNnFfRXcxdVI4Qm8wQ2xjbERsd0xaUDl0eHNzMjRmaDNyNzhNNmtjMG1KbFAyVkxXdnlMZ1k5RTF1TV9VT1h5QU5mcktmMF8xZXBVVlNXUnBfV0dHSlVpRlZLZHBPNjhIMkxmNXdfVlRXVVFlUHNiWU5iemZZV0ZnZ1dwOUl6Z3BxSHA5eWM0LTdkc0xpMnZQclhSNXR4dnNUbVJtNGpUd9IBuwFBVV95cUxPMFphWDBTZ3hTdTJ2ZHZBUnVzaE55QjFkM1RrazlsbHpSRVUyVFl1RnlYZTdsSzhLWkhLcjNRQWRiZ2wzeGNSMFVEQzFpcVlzN2tONHQ3RUlYdERHTHEtYUI2OHl1azFIZmxDMG9pV0JSVEZWQWt1bnExXzdUcG85UENScWR5UW94RE9iXzJuSF9meWhjUEduT0E0TXA1TGRuVnpFSXl6TVpkX3JJQW4wVkVma1RLRF9hMG40?oc=5"
+  },
+  {
+   "first_seen": "2026-12-07T19:59:02.611875+00:00",
+   "id": "b31c11f4ecb97da0",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA and partners plan to deploy 200,000 AI chips in Israeli data centers by 2030, a general infrastructure deal."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-11-30T19:03:00+00:00",
+   "snippet": "",
+   "source": "The Times of Israel",
+   "title": "Nvidia and partners to deploy over 200,000 AI chips at data centers in Israel by 2030",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTjZqaTNXV1ljd2pvLUlBNnFfRXcxdVI4Qm8wQ2xjbERsd0xaUDl0eHNzMjRmaDNyNzhNNmtjMG1KbFAyVkxXdnlMZ1k5RTF1TV9VT1h5QU5mcktmMF8xZXBVVlNXUnBfV0dHSlVpRlZLZHBPNjhIMkxmNXdfVlRXVVFlUHNiWU5iemZZV0ZnZ1dwOUl6Z3BxSHA5eWM0LTdkc0xpMnZQclhSNXR4dnNUbVJtNGpUdw?oc=5"
   },
   {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
@@ -5795,7 +6031,8 @@
    },
    "origin": "google:\"Run:ai\" NVIDIA",
    "origins": [
-    "google:\"Run:ai\" NVIDIA"
+    "google:\"Run:ai\" NVIDIA",
+    "google:\"DSX OS\" NVIDIA"
    ],
    "published": "2026-11-20T11:47:07+00:00",
    "snippet": "",
@@ -6685,6 +6922,27 @@
    "source": "explainx.ai",
    "title": "Nvidia SE Asia Data Centers: WSJ Report Checked (2026)",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOS3hVQThablh2dzNDVlJlR3ZDQmRZNXBBOGlXaU5nUUNpamVxMm1LNmEwNEEyaU14NmJXLWttZC1qdHFmYUlsWXpQc09HTDNRSmdZTXYxWndFVUdSQ1BFOFBPSV9jMHFCaFRVamQ2R0VqVnpGblhHVTJ0VDZSRUUtMlkyaTVtbUVNRkJINzJnQlF5Q2ZkbHVtY3ZybzVkSG8xZWtfTy1R?oc=5"
+  },
+  {
+   "first_seen": "2026-12-07T19:59:02.611875+00:00",
+   "id": "75a09aaf70355a10",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "A cooling reference architecture for a 60MW AI factory, with no clear tie to tracked NVIDIA projects."
+   },
+   "origin": "google:\"DSX AI Factory\"",
+   "origins": [
+    "google:\"DSX AI Factory\""
+   ],
+   "published": "2026-11-14T16:21:40+00:00",
+   "snippet": "",
+   "source": "Cooling Post",
+   "title": "60MW AI factory cooling reference architecture",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYWdpMTYxWDVsZm1LZlpCakJPSEtSYU9VUGZ5V0s0VHBRdzMtZnNDdnBENHhPVkFXckdhdG5sRTNEd2JBaWthenE3VHBPRzdid1c4SFlaVk1wWjZyOXc0eWQyUEF1czA1Yzh5VnV6Zm9LdG5OUjc4cGFSSDJsRlpsZzhRSXIxUVg0Y2RHLQ?oc=5"
   },
   {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",
