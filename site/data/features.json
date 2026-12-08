@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T20:02:16.187919+00:00",
+ "generated_at": "2026-12-08T18:54:54.747149+00:00",
  "repos": {
   "ai-dynamo/dynamo": {
    "classified_at": "2026-12-07T20:02:16.187919+00:00",
@@ -9644,6 +9644,933 @@
    "model": "claude-haiku-5-5",
    "name": "nv-telemetry",
    "summary": "The project is building out gNMI and Redfish telemetry collection into typed readings, with recent work focused on configured subscriptions, polling, stream lifecycle, and fleet reliability. The next major step is an OTLP exporter, which is in progress after a proposal and a first mapping PR."
+  },
+  "dsx-ai-factory/nvcf": {
+   "classified_at": "2026-12-08T18:54:54.747149+00:00",
+   "features": [
+    {
+     "id": "gpu-checkpoint-restore",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3522,
+       "state": "merged",
+       "title": "feat(nvsnap): gpushare quiesce catch-up and RDMA release (NCCL ibv, ModelExpress, NIXL) around a GPU suspend"
+      },
+      {
+       "kind": "pr",
+       "number": 3580,
+       "state": "merged",
+       "title": "feat(nvsnap): capture disaggregated vLLM with NIXL KV over RDMA (opt-in)"
+      },
+      {
+       "kind": "pr",
+       "number": 3552,
+       "state": "merged",
+       "title": "feat(nvsnap): nixl pause/resume, so disaggregated vLLM drops its NIXL KV RDMA state around a capture"
+      },
+      {
+       "kind": "pr",
+       "number": 3524,
+       "state": "merged",
+       "title": "feat(nvsnap): mx pause/resume, so ModelExpress drops its RDMA state around a capture"
+      },
+      {
+       "kind": "pr",
+       "number": 3431,
+       "state": "merged",
+       "title": "feat(nvsnap): count every capture and restore event; scale-up, teardown and cache metrics; alerts and runbook"
+      },
+      {
+       "kind": "pr",
+       "number": 3989,
+       "state": "open",
+       "title": "feat(nvsnap): namespace capture v2 \u2014 a namespace's pods captured and restored as one unit, no controller or engine branches"
+      },
+      {
+       "kind": "pr",
+       "number": 3844,
+       "state": "open",
+       "title": "feat(nvsnap): capture a disaggregated NVCF instance as one namespace group (flag, default off)"
+      }
+     ],
+     "size": "XXL",
+     "started": "2026-11-12",
+     "status": "in_progress",
+     "summary": "Suspends and restores GPU inference workloads from checkpoints so they start warm instead of cold, cutting recovery time for functions.",
+     "theme": "Checkpointing",
+     "title": "GPU workload checkpoint and restore"
+    },
+    {
+     "id": "namespace-group-restore",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3989,
+       "state": "open",
+       "title": "feat(nvsnap): namespace capture v2 \u2014 a namespace's pods captured and restored as one unit, no controller or engine branches"
+      },
+      {
+       "kind": "pr",
+       "number": 3981,
+       "state": "open",
+       "title": "feat(nvsnap): restore a namespace group capture into a new instance as one group"
+      },
+      {
+       "kind": "pr",
+       "number": 3984,
+       "state": "open",
+       "title": "feat(nvsnap): make namespace group capture and restore generic across controllers"
+      },
+      {
+       "kind": "pr",
+       "number": 3844,
+       "state": "open",
+       "title": "feat(nvsnap): capture a disaggregated NVCF instance as one namespace group (flag, default off)"
+      },
+      {
+       "kind": "pr",
+       "number": 3769,
+       "state": "open",
+       "title": "feat(nvsnap): names follow the new pods in a group restore (multi-pod decode gangs)"
+      },
+      {
+       "kind": "pr",
+       "number": 3743,
+       "state": "merged",
+       "title": "fix(nvsnap): a StatefulSet of independent Dynamo workers is not one instance; guard lone replicas' shared companions"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-30",
+     "status": "in_progress",
+     "summary": "Captures and restores all pods of a namespace together, so disaggregated prefill and decode instances resume as a single consistent unit.",
+     "theme": "Checkpointing",
+     "title": "Capture and restore disaggregated instances as one group"
+    },
+    {
+     "id": "rdma-state-release",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3785,
+       "state": "open",
+       "title": "feat(nvsnap): release UCX's RDMA at quiesce and rebuild it after, under any engine"
+      },
+      {
+       "kind": "pr",
+       "number": 3593,
+       "state": "merged",
+       "title": "feat(nvsnap): release and re-create NCCL's RDMA state around a GPU suspend"
+      },
+      {
+       "kind": "pr",
+       "number": 3580,
+       "state": "merged",
+       "title": "feat(nvsnap): capture disaggregated vLLM with NIXL KV over RDMA (opt-in)"
+      },
+      {
+       "kind": "pr",
+       "number": 3552,
+       "state": "merged",
+       "title": "feat(nvsnap): nixl pause/resume, so disaggregated vLLM drops its NIXL KV RDMA state around a capture"
+      },
+      {
+       "kind": "pr",
+       "number": 3524,
+       "state": "merged",
+       "title": "feat(nvsnap): mx pause/resume, so ModelExpress drops its RDMA state around a capture"
+      },
+      {
+       "kind": "pr",
+       "number": 3522,
+       "state": "merged",
+       "title": "feat(nvsnap): gpushare quiesce catch-up and RDMA release (NCCL ibv, ModelExpress, NIXL) around a GPU suspend"
+      },
+      {
+       "kind": "pr",
+       "number": 3843,
+       "state": "open",
+       "title": "fix(nvsnap): translate connections NCCL makes after a restore; new numbers never collide"
+      },
+      {
+       "kind": "pr",
+       "number": 3833,
+       "state": "open",
+       "title": "fix(nvsnap): refresh UCX 1.23's routes after a restore into another pod"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-16",
+     "status": "in_progress",
+     "summary": "Releases NCCL, UCX, NIXL and ModelExpress RDMA state before a checkpoint and rebuilds it after, so RDMA-using workloads can be captured.",
+     "theme": "Checkpointing",
+     "title": "Release RDMA state around GPU suspend"
+    },
+    {
+     "id": "rdma-checkpoint-rails",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3973,
+       "state": "merged",
+       "title": "feat(nvsnap): rails over the RDMA VFs tenant pods already hold"
+      },
+      {
+       "kind": "pr",
+       "number": 3645,
+       "state": "merged",
+       "title": "feat(nvsnap): rails on host NICs, beside workers that take the device-plugin NICs"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-22",
+     "status": "shipped",
+     "summary": "Copies checkpoint data between nodes over RDMA NICs already held by tenant pods, speeding restores onto new nodes.",
+     "theme": "Checkpointing",
+     "title": "Copy checkpoints between nodes over RDMA rails"
+    },
+    {
+     "id": "node-model-cache",
+     "last_activity": "2026-11-24",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3637,
+       "state": "merged",
+       "title": "feat(nvsnap): node-local model cache with single-flight downloads"
+      },
+      {
+       "kind": "pr",
+       "number": 3641,
+       "state": "merged",
+       "title": "feat(nvsnap): single-flight model downloads: one pod downloads, the others stream it"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-22",
+     "status": "shipped",
+     "summary": "Shares model weights through a node-local cache and lets one pod download while others stream it, avoiding repeated multi-terabyte pulls.",
+     "theme": "Model loading",
+     "title": "Node-local model cache with single-flight downloads"
+    },
+    {
+     "id": "dynamo-etcd-identity",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3690,
+       "state": "merged",
+       "title": "feat(nvsnap): restore a Dynamo worker into a shared namespace as its own etcd identity (opt-in)"
+      },
+      {
+       "kind": "pr",
+       "number": 3761,
+       "state": "merged",
+       "title": "feat(nvsnap): an identity pool for Dynamo workers that share an etcd"
+      },
+      {
+       "kind": "pr",
+       "number": 3722,
+       "state": "merged",
+       "title": "feat(nvsnap): identity pool: restore several replicas of a Dynamo worker in one namespace"
+      },
+      {
+       "kind": "pr",
+       "number": 3730,
+       "state": "merged",
+       "title": "feat(nvsnap): restore Kubernetes-discovery Dynamo workers across instances (shared Dynamo namespace)"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-25",
+     "status": "shipped",
+     "summary": "Lets Dynamo workers that share an etcd namespace be captured and restored with their own identity, so they no longer start cold.",
+     "theme": "Checkpointing",
+     "title": "Restore Dynamo workers under their own etcd identity"
+    },
+    {
+     "id": "containersnap-layer-sharing",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 4020,
+       "state": "open",
+       "title": "feat(containersnap): add containersnap and build it with Bazel"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-07",
+     "status": "in_progress",
+     "summary": "Fetches image layers from peer nodes instead of the registry, reducing pull time and registry load for large GPU images.",
+     "theme": "Compute plane",
+     "title": "Share container image layers between nodes"
+    },
+    {
+     "id": "delegated-worker-tokens",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 846,
+       "state": "open",
+       "title": "feat(nvca): provision worker identity for container function pods"
+      },
+      {
+       "kind": "pr",
+       "number": 847,
+       "state": "open",
+       "title": "feat(worker): prefer mounted projected ServiceAccount token for NVCF/NVCT auth"
+      },
+      {
+       "kind": "pr",
+       "number": 848,
+       "state": "open",
+       "title": "feat(nvcf): accept delegated projected ServiceAccount tokens for worker auth"
+      },
+      {
+       "kind": "pr",
+       "number": 850,
+       "state": "open",
+       "title": "feat(deploy): enable delegated worker token auth in self-managed stack"
+      },
+      {
+       "kind": "pr",
+       "number": 839,
+       "state": "open",
+       "title": "feat(icms): delegated worker token introspection"
+      },
+      {
+       "kind": "pr",
+       "number": 3971,
+       "state": "open",
+       "title": "feat(nvcf-compute-plane): set the utils HA mode from the compute-plane stack and turn on delegated worker tokens with it"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-08-13",
+     "status": "in_progress",
+     "summary": "Lets self-hosted workers authenticate with short-lived Kubernetes tokens instead of a static bootstrap secret, removing persisted credentials.",
+     "theme": "Security",
+     "title": "Delegated worker identity via projected service account tokens"
+    },
+    {
+     "id": "utils-ha-helm-functions",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3658,
+       "state": "open",
+       "title": "feat(nvca): add HA utils replicas for MiniService functions behind a disabled switch"
+      },
+      {
+       "kind": "pr",
+       "number": 3972,
+       "state": "open",
+       "title": "feat(nvca): turn on utils HA for MiniService functions when the HA mode is set"
+      },
+      {
+       "kind": "pr",
+       "number": 3970,
+       "state": "open",
+       "title": "feat(nvca): register and authenticate HA utils replicas with delegated worker tokens"
+      },
+      {
+       "kind": "issue",
+       "number": 3710,
+       "state": "open",
+       "title": "High availability for the utils pod of MiniService (Helm) functions"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-24",
+     "status": "in_progress",
+     "summary": "Runs two active utils pods per Helm function instance so losing one pod no longer takes the instance out of service.",
+     "theme": "Reliability",
+     "title": "High availability utils replicas for Helm functions"
+    },
+    {
+     "id": "multi-tenant-api-keys",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3846,
+       "state": "merged",
+       "title": "feat(api-keys)!: add account-aware storage and canonical service IDs (multi-tenant API keys M0)"
+      },
+      {
+       "kind": "pr",
+       "number": 4022,
+       "state": "open",
+       "title": "feat(api-keys)!: bump api-keys chart and image to 2.0.0"
+      },
+      {
+       "kind": "pr",
+       "number": 3997,
+       "state": "open",
+       "title": "feat(nvcf-cli)!: default api-key commands to canonical service IDs"
+      },
+      {
+       "kind": "issue",
+       "number": 2048,
+       "state": "open",
+       "title": "Multi-tenancy support in API Keys service"
+      },
+      {
+       "kind": "pr",
+       "number": 3537,
+       "state": "merged",
+       "title": "feat(api-keys): migrate legacy keys into the account index"
+      },
+      {
+       "kind": "pr",
+       "number": 3528,
+       "state": "merged",
+       "title": "feat(api-keys): write all key tables with shared timestamps"
+      },
+      {
+       "kind": "pr",
+       "number": 3631,
+       "state": "merged",
+       "title": "feat(api-keys): gate management reads on account index completion"
+      },
+      {
+       "kind": "pr",
+       "number": 3484,
+       "state": "merged",
+       "title": "feat(icms): support self-managed API keys"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-09-22",
+     "status": "in_progress",
+     "summary": "Stores an account ID on every API key and uses canonical service IDs, so one deployment can serve several tenants safely.",
+     "theme": "Security",
+     "title": "Multi-tenant API keys with account IDs"
+    },
+    {
+     "id": "credential-endpoint-binding",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 4026,
+       "state": "open",
+       "title": "fix(nvcf-core): enforce API key resource scope on invocation tokens"
+      },
+      {
+       "kind": "pr",
+       "number": 4039,
+       "state": "open",
+       "title": "fix(nats-auth-callout): bind OAuth credentials to permitted accounts"
+      },
+      {
+       "kind": "pr",
+       "number": 4040,
+       "state": "open",
+       "title": "fix(nats-auth-callout): enforce OAuth expiry on fresh authentication"
+      },
+      {
+       "kind": "pr",
+       "number": 3873,
+       "state": "open",
+       "title": "fix(nvcf-cli): bind saved credentials to endpoints and guard redirects"
+      },
+      {
+       "kind": "pr",
+       "number": 3867,
+       "state": "open",
+       "title": "fix(nvca): harden NATS token transport, token automount and policy checks"
+      },
+      {
+       "kind": "pr",
+       "number": 3923,
+       "state": "open",
+       "title": "fix(nvcf): harden invocation token minting, worker credentials and JWT validation"
+      },
+      {
+       "kind": "pr",
+       "number": 3859,
+       "state": "open",
+       "title": "fix(ess): validate authorization issuers and JWKS destinations"
+      },
+      {
+       "kind": "pr",
+       "number": 3879,
+       "state": "open",
+       "title": "fix(nats-auth-callout): bind OAuth sessions to token expiry and permitted accounts"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-03",
+     "status": "in_progress",
+     "summary": "Limits saved keys, tokens and invocation assertions to the endpoints, accounts and functions they were issued for.",
+     "theme": "Security",
+     "title": "Bind credentials to endpoints, accounts and scopes"
+    },
+    {
+     "id": "control-plane-ha-validation",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2546,
+       "state": "open",
+       "title": "feat(nvca): add the HA mode and HA Guarantee row to the control-plane cluster validator"
+      },
+      {
+       "kind": "pr",
+       "number": 2547,
+       "state": "open",
+       "title": "feat(nvca): add the HA Topology row to the control-plane cluster validator"
+      },
+      {
+       "kind": "pr",
+       "number": 2548,
+       "state": "open",
+       "title": "feat(nvca): pass the stack HA mode to the control-plane validator from the nvca-operator chart and nvcf-cli check"
+      },
+      {
+       "kind": "pr",
+       "number": 2545,
+       "state": "open",
+       "title": "fix(nvca): judge Tier-1 Services and Tier-2 quorum members from the pods that serve"
+      },
+      {
+       "kind": "pr",
+       "number": 2544,
+       "state": "open",
+       "title": "fix(nvcf-cli): probe the ACME solver repository, skip loopback registries, and require a readable stack environment file in self-hosted check"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-14",
+     "status": "in_progress",
+     "summary": "Adds validator rows that check the stack HA mode against rendered workloads, nodes and storage, catching weakened installs.",
+     "theme": "Reliability",
+     "title": "Validate HA placement in the control-plane cluster validator"
+    },
+    {
+     "id": "pylon-input-calibration",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3962,
+       "state": "open",
+       "title": "feat(nvcf-api): add per-function Pylon input rate calibration"
+      },
+      {
+       "kind": "issue",
+       "number": 3949,
+       "state": "open",
+       "title": "feat(nvcf-api): configure Pylon calibration per LLM function"
+      },
+      {
+       "kind": "pr",
+       "number": 3820,
+       "state": "merged",
+       "title": "feat(pylon): warm up engines before calibration"
+      },
+      {
+       "kind": "pr",
+       "number": 3583,
+       "state": "merged",
+       "title": "feat(pylon): gate worker readiness on the declared health check"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-19",
+     "status": "in_progress",
+     "summary": "Lets operators enable Pylon rate calibration per LLM function so routing uses measured capacity instead of a fixed seed rate.",
+     "theme": "LLM serving",
+     "title": "Per-function Pylon input rate calibration"
+    },
+    {
+     "id": "long-lived-llm-streams",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 4006,
+       "state": "open",
+       "title": "fix(gateway-routes): disable the request timeout on the invocation and llm-invocation routes"
+      },
+      {
+       "kind": "pr",
+       "number": 3725,
+       "state": "open",
+       "title": "fix(gateway-routes): disable the request timeout on the vanity route"
+      },
+      {
+       "kind": "pr",
+       "number": 3753,
+       "state": "open",
+       "title": "fix(llm-api-gateway): flush headers and send SSE keep-alives on chat streams"
+      },
+      {
+       "kind": "pr",
+       "number": 3681,
+       "state": "merged",
+       "title": "feat(vanity-gateway): allow a larger body limit on the streamed path"
+      },
+      {
+       "kind": "pr",
+       "number": 3479,
+       "state": "merged",
+       "title": "fix(stargate): bound reverse tunnel liveness with QUIC keep-alive and idle timeout"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-13",
+     "status": "in_progress",
+     "summary": "Removes default request timeouts on invocation routes and keeps streams alive with flushed headers and keep-alives for long responses.",
+     "theme": "LLM serving",
+     "title": "Long-lived LLM streams without gateway timeouts"
+    },
+    {
+     "id": "worker-drain-and-retain",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 4029,
+       "state": "open",
+       "title": "fix(nvca): drain a Helm function's worker before its chart stops"
+      },
+      {
+       "kind": "pr",
+       "number": 4032,
+       "state": "open",
+       "title": "feat(nvca): add RetainFailedInstances workload flag to keep instances after worker failure"
+      },
+      {
+       "kind": "pr",
+       "number": 3568,
+       "state": "merged",
+       "title": "feat(nvca): replace the worker after its restart score reaches the threshold"
+      },
+      {
+       "kind": "pr",
+       "number": 3654,
+       "state": "open",
+       "title": "fix(nvca): stop the instance status loop dropping instances it did not post"
+      },
+      {
+       "kind": "issue",
+       "number": 3476,
+       "state": "open",
+       "title": "NVCA: let Pylon drain before a Helm LLM function stops"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-13",
+     "status": "in_progress",
+     "summary": "Drains a Helm function worker before its chart stops and keeps failed instances for inspection instead of deleting them.",
+     "theme": "Scheduling",
+     "title": "Drain workers before stop and retain failed instances"
+    },
+    {
+     "id": "request-trace-uploader",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 1004,
+       "state": "open",
+       "title": "feat(compute-plane): add request-trace-uploader image"
+      },
+      {
+       "kind": "pr",
+       "number": 3943,
+       "state": "merged",
+       "title": "feat(request-trace-uploader): keep inline media that an outside check has cleared"
+      },
+      {
+       "kind": "pr",
+       "number": 4031,
+       "state": "merged",
+       "title": "feat(request-trace-uploader): serve declared extension paths outside the startup and drain gate"
+      },
+      {
+       "kind": "pr",
+       "number": 2964,
+       "state": "merged",
+       "title": "feat(request-trace-uploader): run the export pipeline on the durable journal"
+      },
+      {
+       "kind": "pr",
+       "number": 3371,
+       "state": "merged",
+       "title": "perf(request-trace-uploader): prepare in parallel and upload during a backlog"
+      },
+      {
+       "kind": "pr",
+       "number": 3442,
+       "state": "merged",
+       "title": "feat(request-trace-uploader): measure the spool against a byte budget"
+      }
+     ],
+     "size": "L",
+     "started": "2026-08-19",
+     "status": "shipped",
+     "summary": "Uploads closed Dynamo request trace segments from a shared volume through a durable journal, with redaction and retries.",
+     "theme": "Observability",
+     "title": "Dynamo request trace upload pipeline"
+    },
+    {
+     "id": "checkpoint-observability",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3983,
+       "state": "open",
+       "title": "feat(nvsnap): health metrics and missing-data alerts"
+      },
+      {
+       "kind": "pr",
+       "number": 3982,
+       "state": "open",
+       "title": "fix(nvsnap): keep bounded, redacted failure evidence on every capture and restore failure"
+      },
+      {
+       "kind": "pr",
+       "number": 3985,
+       "state": "open",
+       "title": "feat(nvsnap): machine-readable result line and outcome exit codes for nvsnap-gpu-suspend"
+      },
+      {
+       "kind": "pr",
+       "number": 3431,
+       "state": "merged",
+       "title": "feat(nvsnap): count every capture and restore event; scale-up, teardown and cache metrics; alerts and runbook"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-12",
+     "status": "in_progress",
+     "summary": "Exports capture and restore health series with alerts, and keeps bounded failure logs so checkpoint failures can be diagnosed.",
+     "theme": "Observability",
+     "title": "Checkpoint health metrics and failure evidence"
+    },
+    {
+     "id": "rust-control-plane-port",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 4011,
+       "state": "open",
+       "title": "Port Java based framework and applications to Rust"
+      },
+      {
+       "kind": "issue",
+       "number": 4012,
+       "state": "open",
+       "title": "Port nv-boot framework to Rust"
+      },
+      {
+       "kind": "issue",
+       "number": 4013,
+       "state": "open",
+       "title": "Port Notary Service to Rust"
+      },
+      {
+       "kind": "issue",
+       "number": 4014,
+       "state": "open",
+       "title": "Port NVCT API to Rust"
+      },
+      {
+       "kind": "issue",
+       "number": 4015,
+       "state": "open",
+       "title": "Port Encrypted Secret Store(ESS) to Rust"
+      },
+      {
+       "kind": "issue",
+       "number": 4016,
+       "state": "open",
+       "title": "Port NVCF API to Rust"
+      },
+      {
+       "kind": "issue",
+       "number": 4017,
+       "state": "open",
+       "title": "Port ICMS to Rust"
+      },
+      {
+       "kind": "issue",
+       "number": 4018,
+       "state": "open",
+       "title": "Port API Keys to Rust"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-07",
+     "status": "planned",
+     "summary": "Rewrites the Java control plane framework and services in Rust to cut memory use, speed startup and remove GC pauses.",
+     "theme": "Architecture",
+     "title": "Port control plane services to Rust"
+    },
+    {
+     "id": "isolated-control-planes",
+     "last_activity": "2026-11-03",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 1481,
+       "state": "open",
+       "title": "Support isolated NVCF control planes in one Kubernetes cluster"
+      }
+     ],
+     "size": "L",
+     "started": "2026-09-02",
+     "status": "proposed",
+     "summary": "Allows several NVCF control planes in one Kubernetes cluster without name, route or migration collisions.",
+     "theme": "Deployment",
+     "title": "Run isolated NVCF control planes in one cluster"
+    },
+    {
+     "id": "shared-storage-self-managed",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 69,
+       "state": "open",
+       "title": "Support high-performance shared storage in self-managed NVCF"
+      }
+     ],
+     "size": "L",
+     "started": "2026-07-15",
+     "status": "proposed",
+     "summary": "Replaces SMB-backed shared storage for Helm functions with options that scale better on distributed storage systems.",
+     "theme": "Storage",
+     "title": "High-performance shared storage for self-managed NVCF"
+    },
+    {
+     "id": "pylon-ingress-ha",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 3255,
+       "state": "open",
+       "title": "Support highly available Pylon ingress for Helm-based LLM and Dynamo instances"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-05",
+     "status": "proposed",
+     "summary": "Removes the single Pylon ingress path so a Pylon failure does not make a healthy LLM instance unreachable.",
+     "theme": "LLM serving",
+     "title": "Highly available Pylon ingress for Helm LLM instances"
+    },
+    {
+     "id": "container-cache-isolation",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3865,
+       "state": "open",
+       "title": "fix(container-cache): separate cache entries by registry, credential and zone"
+      }
+     ],
+     "size": "S",
+     "started": "2026-12-03",
+     "status": "shipped",
+     "summary": "Keys container cache entries by registry, credential and zone so cached images are not shared across trust boundaries.",
+     "theme": "Compute plane",
+     "title": "Separate container cache entries by registry and zone"
+    },
+    {
+     "id": "cluster-groups-from-icms",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 4033,
+       "state": "open",
+       "title": "feat(nvcf-cli): list cluster groups from ICMS"
+      },
+      {
+       "kind": "issue",
+       "number": 4008,
+       "state": "open",
+       "title": "Update nvcf-cli to use ICMS exposed endpoints to retrieve cluster-groups / clusters"
+      }
+     ],
+     "size": "S",
+     "started": "2026-12-07",
+     "status": "in_progress",
+     "summary": "Reads cluster groups from ICMS instead of a deprecated endpoint, so the CLI works with API keys and the old endpoint can be removed.",
+     "theme": "CLI",
+     "title": "List cluster groups from ICMS in nvcf-cli"
+    },
+    {
+     "id": "instance-storage-sizing",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3918,
+       "state": "open",
+       "title": "fix(nvca): subtract DaemonSet ephemeral-storage requests in instance sizing"
+      },
+      {
+       "kind": "issue",
+       "number": 3404,
+       "state": "open",
+       "title": "fix(nvca): account for DaemonSet ephemeral-storage overhead in instance sizing"
+      }
+     ],
+     "size": "S",
+     "started": "2026-11-11",
+     "status": "in_progress",
+     "summary": "Subtracts DaemonSet ephemeral-storage requests from GPU node storage so advertised instance sizes match what is usable.",
+     "theme": "Scheduling",
+     "title": "Account for DaemonSet storage in instance sizing"
+    }
+   ],
+   "input_hash": "2dffe65665a36a76",
+   "model": "claude-haiku-5-5",
+   "name": "nvcf",
+   "summary": "The project is moving toward live GPU workload checkpoint and restore, with disaggregated instances and RDMA state handled as one unit. It is also building stronger workload identity (delegated worker tokens), high availability for Helm functions, and multi-tenant API keys."
   },
   "dsx-ai-factory/nvidia-workload-identity": {
    "classified_at": "2026-12-04T15:16:08.028941+00:00",
