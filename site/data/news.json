@@ -1,6 +1,137 @@
 {
- "generated_at": "2026-12-08T18:51:37.914032+00:00",
+ "generated_at": "2026-12-09T21:24:45.950447+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "31d8541eea43b231",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "General overview of NVIDIA's U.S. innovation and computing efforts; no specific tracked project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-09T11:57:29+00:00",
+   "snippet": "",
+   "source": "Engineering.com",
+   "title": "NVIDIA advances U.S. innovation across AI and computing",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVE84QkJYdlJRTVlibmVsM29xcmxiUm0tSk9sQW03aGxob2tnMUdMR2tWMEJxM2plU1M2dVBRVFhGaHVLd0gzc1VGM0p1NkwwR2hUNGJhT1VycnQ3X3lwcHlELW53bjljT3ZZS2NQTjNXOTQ4TTlLaXY3LTJ4d2YtSHdrOUpfS2RuNlI0?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "3798e0b8e60a9a64",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Intel stock coverage discussing Nvidia competition in AI server CPUs; not about tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-09T04:21:00+00:00",
+   "snippet": "",
+   "source": "TradingView",
+   "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share \u2014 But Bets AI Agents Could Double Its Opportunity",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMU5tQmxNajRHNFNjTjQxQk90YkM5QTU0Szg2ZjkwZGNOVmd4U2t2SW5nT1FUVzhTSmJBVXMxZHhjejdOMUdTRWpkSDlIcTcwNFdhWWk2X2tON3ZUWE5lLTN4a3pfWnJ1TFpMQXR3VjB0S000S1VmV2VoSF9pbTVWYzZGeWxsM1BPMGQwOUJEX1NBM29aYkludk0zcjdOYVFvdmYxbzJWSHFUMkJwYUVQZThMbnRyUlFKb0NzQk1JLWxLbVY2VUhTT2lJWC1yYXF0ai1xVnJ4MHROS0FaMzFBVkFmNjJncHAzUmI5NGh6U25MR1BVeTVVMl9tMEY3emVEdllwS1A4d2FxZjVwUmc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "cd0fd9f54f80f051",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Hardware review of Dell workstation with GB10 for developers; no tracked project involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-08T23:15:13+00:00",
+   "snippet": "",
+   "source": "PCMag",
+   "title": "What the Dell Pro Precision With GB10 Can Run for Developers and Small AI Teams",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZzdHalVFQUNDWUFGM2o0aV9KcXNNbzk3Yk1qWC16elktOXN0UlBka2lkR3hjSUdud05xM3B6ck1ORHI3VFZ4eks2b2lQczR5VU83cFJyeVlZazFUWFlxa0dPQTJESVhBTm84d01jVUk5VFRuNVpza3d4WkVuYkF5ZDFzejRJaVp5MGRUVnBNY1JKWndwaUVsMlVhYnhLSy1KVkVv?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "14664ab5a064ba76",
+   "llm": {
+    "category": "tutorial",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA technical blog on scaling coding agents with Amazon Ergo on Vera Rubin and Blackwell; no tracked repo named."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-08T19:56:45+00:00",
+   "snippet": "",
+   "source": "NVIDIA Developer",
+   "title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell | NVIDIA Technical Blog",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZG90b2lGb25JZnhNcE1pTTVScXBQeW1zU05ERkdxVUkzT1RYUXFSNVpxeWdYNWFvN0ZJd3h5ZmlGd05VVEY2NDZmSzBvOXJEMnV3TGp2NmlTVGVTOFlUUGlpcFFSMV9JMkdqYjB1T2FpdjdYbzc2NjhwakVyMDJ1YUpHTmZHdmh5R1RQZGRBc1FrM1pBZU5GWml5ZWpldUV3bF8xdk9RbjN3TVlSMTlCZ2pwWQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "c5c46142c84ef83c",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Bill Gates urges Congress for a single AI policy agency; unrelated to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-08T19:41:32+00:00",
+   "snippet": "",
+   "source": "JournalArta",
+   "title": "Bill Gates Asks Congress for One Agency to Run AI Policy",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV3NHdVdnT194R3VaSUYzQWV4MUhSSktqZ2xpNlppUWhCQ2Fxd1U4UlBqb1djWlZxYmVlTEFzR0VLOVBDN3k3T09RdnB3bGlHdm1JUGZwUlNGQkJSSWFfcW53VVhLTjhtcFA2dTJoS0VxSzFWd2lnNFdpYm9XUnBrRXRhS3pfX1R4c3FhejBiTm96a0JM?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "de6217a613347100",
+   "llm": {
+    "category": "tutorial",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "health-validation"
+    ],
+    "summary": "NVIDIA technical blog explaining how to evaluate GPU node health in AI factories with NVIDIA Health Validation."
+   },
+   "origin": "google:\"DSX OS\" NVIDIA",
+   "origins": [
+    "google:\"DSX OS\" NVIDIA",
+    "google:\"DSX AI Factory\"",
+    "google:\"NVIDIA DSX\"",
+    "google:\"NVIDIA Kubernetes Engine\" OR NVKE"
+   ],
+   "published": "2026-12-08T18:44:48+00:00",
+   "snippet": "",
+   "source": "NVIDIA Developer",
+   "title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation | NVIDIA Technical Blog",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTUdxd2NCeGdzTTNTODlVYUF0blJXNGNwNGdpdnBRWkhQaE1UY1JRWHNlTUVSMFNxQkxaVy10RTNXeldpYXlxRkFzZk1NemdmeFdGQlM0VFdFbVpFQlY2S1Vub3ZvN3NnaWczMjBocmc3OVIwQlpqcTRjdzZ3Tkg3SWxKWW90dThERG1XZ2RpczJ4Q1g0YmFhM0JETDZPNUdaNmxOaHpodkk0YWc?oc=5"
+  },
   {
    "first_seen": "2026-12-08T18:51:37.914032+00:00",
    "id": "751f574e1a2897d9",
@@ -195,6 +326,27 @@
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAyTDdfYWQ3VGEtSndQNWZxVkVBclFBSElLNVNrdFdTQmNHQm92WHhZY1JDOFppU3FNZ3V2a3JMZXg2QQ?oc=5"
   },
   {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "b9c94050066fee2a",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia general counsel House interview takeaways; not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-07T21:14:00+00:00",
+   "snippet": "",
+   "source": "CBS News",
+   "title": "Takeaways from Nvidia general counsel Tim Teter's House interview",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWhmUlhVekxSdU5uUzAtUFZEaWhQdFdPNVc1YVZIS084cDctVUxhWjAxVGR0eU1CcVlmaF93TkhvWWhaajVuaWMwRWVwaU5DS0RxYXpxSFhWUzJmUDRBZzlqREl4LTlWX0NQUGxUY0tJelJCTE9CRXpiREdPRWtNbGxXQUtkTjJSS3RmWWRjWDFDLUpJSnNYMHpkQThQaTA?oc=5"
+  },
+  {
    "first_seen": "2026-12-08T18:51:37.914032+00:00",
    "id": "65fb9bfc8ee323b7",
    "llm": {
@@ -260,6 +412,27 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS3NqM045TlNGRm5NVE1DejItTHRMemlZNEZHX0IwUFJFM1UyODV6eXdfajVUOVBkZzQtdWZyMzBPWnYzZktxUUNKdFNVS1huNFdCajh6cWt3VU8xdWdoeUVjajZocmRjSTFZa0lxbERBQlc5OUdnamNPMXVGeW1Dc015X1RoRldBSWFVbE5reHUwQTloZ1JORVlOZU5SOXhaVXdmXzlaQ0JTb2dkNllfSHk1NzNKOE9wUjFRa1kzenliZ1dkV1F4LWN3?oc=5"
   },
   {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "1d2e5631bc175c56",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Article on running large AI models locally on mini-desktops; no tracked project involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-07T12:49:54+00:00",
+   "snippet": "",
+   "source": "Computerworld",
+   "title": "To run large AI models locally, look to the mini-desktop",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZUhQNUpVXzBuc2oza3l0NnRUUHN0cHpqY0w5NGZheHdjQ0JOTTFBTjVwZzF5VGVaMS0weEtPNHo4aWx6eDg4WnJXTTlCZnFiT3Y3cWZHdWV0U1R2SVQwMldLZXVnLU9NYkxkcDRBSFdXYzZmQkNzOUhHZjJfbzZrM0R6S2RELVBHZnhXbXlMcUZfUjUzZXpoTmJUQ1EtanlXa3NIdE1TVXhQZw?oc=5"
+  },
+  {
    "first_seen": "2026-12-07T19:59:02.611875+00:00",
    "id": "eba8fd30aac0de60",
    "llm": {
@@ -279,6 +452,27 @@
    "source": "Engineering.com",
    "title": "Cerebras and NVIDIA partner to accelerate AI inference",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQazlKbFQxMEtzYzNmdEQtQlc2V21JZDhsZG5laWwwSEJLYnh3VlNGOUg1Vjh3Q0x1RE5ERzlHV3E2dXYyWWpBdTJEN3lXN1dOQUNLVkhaUi02Y0FCOHV2MW5fLXUzM3V1ME5qdm4xd3hpMmlkZzlXdEotVDZFMm1USWZDbDVqQWUyeEJZ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "328c55430e5463be",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "AIEnergy Bridge selects Rafay Platform for AI factory sites; Rafay is not a tracked NVIDIA project."
+   },
+   "origin": "google:\"DSX OS\" NVIDIA",
+   "origins": [
+    "google:\"DSX OS\" NVIDIA"
+   ],
+   "published": "2026-12-07T11:26:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "AIEnergy Bridge Selects the Rafay Platform to Turn Independent Power Sites into AI Factories",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVHJoR2dsOHJ1UkxoVVF3dHlKeHZPUEVZelAzR0RiMFZkMU9FSXhNT1NQYzJZWXYyMGtQTzBXSDd5anZPcE5yZ2w5aV9mWU5zOVJnRjdFc3FEeXFjbVllZ3A5OFZ2TWNRbXR2eFdiUEFweXNNaS1LeU8zOEV2c3R5ZW9wN1J2UWx2MUNCbEVpaHJqazg2bGdhVkZpR0ZrV3NLVG9mNA?oc=5"
   },
   {
    "first_seen": "2026-12-07T19:59:02.611875+00:00",
@@ -1278,7 +1472,8 @@
    },
    "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
    "origins": [
-    "google:\"AI factory\" NVIDIA open source Kubernetes"
+    "google:\"AI factory\" NVIDIA open source Kubernetes",
+    "google:\"Run:ai\" NVIDIA"
    ],
    "published": "2026-12-03T00:00:00+00:00",
    "snippet": "",
@@ -1518,6 +1713,48 @@
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lczBNS2ZLZzdQS0Q1MlVSUTVETzI5UWlKX05HQ29aVkt2NnVTLUxwT2p3dW1uRVRXLWxRVVNvdjRDUQ?oc=5"
   },
   {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "fe4896fcede90c3e",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Press release on AI agent viability with NVIDIA, Dell and HPE; no tracked repo named."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-02T13:00:00+00:00",
+   "snippet": "",
+   "source": "ACCESS Newswire",
+   "title": "AI AGENT MINIMUM VIABLE AGENCY AIBLE, NVIDIA, DELL & HPE",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObzUwM2lNVnVZald1VS1vMTU3eDVCN0RVZzR3RGY2TUNSZ2F6bUg0UlNiN0VZNmtVLWJQRmk0RkdzVm5VWU9vWW52UHYzZjMzZEswMlpLUzRRUEotZjJNdGRmMjlfa2w4VHVkTGprejJza0lUZmNZdHhiR09zaWFRc2lUSkJyY2JGN1oxdWNodmo5cDZCbnhQWDQ1dlpMZ0lET1pUR0k0cFYyblhST0ljb2tJS2dFdTZUWkxBaHk2cDNtY1VVSUlNVGlnZjdSWThsbGJlc1FEWGEwekpyV0pMeVkwMFE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "8897782d8386151e",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Midea promotes containerized AI factory architecture at GTC; not about tracked projects."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-02T12:48:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "Midea Invited to NVIDIA GTC 2026, Empowering AI Factories with Innovative Containerized Architecture",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ1pSMXhwTERTM0FMT2JPU3dSVno3MGhxQWJkbWsyT3BiOVRhZkJQemJyNGhXZVRvSUtnRVhZWlBmay1pbGhSdGJNRVBrMUlrWmFMMjRuVk10NDA2UmxRb0JXMnhrZFB0b3dMbzJUdVVMNkx5V3dsVlVZMzRXVEdpS3Z5NGd3cGpsRUQzTlYybUpkREpHcnRhMA?oc=5"
+  },
+  {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
    "id": "01ebb8cb35eb66bf",
    "llm": {
@@ -1705,6 +1942,27 @@
    "source": "\ub514\uc9c0\ud138\ud22c\ub370\uc774",
    "title": "Nvidia containerised modular AI data centre can be installed and run in 14 days",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZG1UY2s0b0tINkJTaVhkVEZGZkd1X21kZG1QTEpIc19FRnNfOFZSVFVWYzNuem8tME1RZThEZTNNMXZqRWNTT3ZZWTA5Z3NZaDhtVFFRQXZ2b0JmZmdrLWxlV1ltZ1pWV1h4S3lod0tfdGt1Z2ZlbEJadGxxbHg0OE94bTBBUXo2ZXBxNWhCalgyWGlFVlY5dVVOMTR5S1dQU2U1SFB3NzNYYWtrNVpfZUkza2h3QldLeExDNUwwdw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "86bd9ecea372bcde",
+   "llm": {
+    "category": "launch",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Roundup of 15 NVIDIA announcements at Washington GTC, including AI factory supply chain; general DSX-adjacent coverage."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-02T04:35:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "Nvidia Unveils 15 Announcements at Washington GTC in One Day; TSMC and Foxconn U.S. AI Factory Supply Chain Takes Shape",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Lc0hpc21WYm5RRTFFWVVrM05Qa1lYVUY2b3ZSR1pTV1BheXc0aC1NVFFFLWkzSWlRQmI4S1R4UUdXZUxjQS13TG1pZUVETkEtTXVMa1poMnB6Yl9NVmJDWGs1VkJEU28wd2JPUFVZQWdYNmVUTlE?oc=5"
   },
   {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
@@ -2049,6 +2307,27 @@
    "source": "TechRepublic",
    "title": "Nvidia and SpaceX Unveil Kyber Galaxy for Orbital Data Centers",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMm15dm9DZ2l5cGNHZUFTOHVDeUNkc0lQaDhkS29vcTJRb2JVenRHOVMxNnRrS1VqdFlfNUtKaEpEWElHV0JvaWp1WEdqT2lUS0ZNOU0yMnZFVi1iaTVSNURVS3QwdDFqQzBBWlc0dGFFSGIxN0hZQzFzNGJqNUhuRkV6LTR5Z0U?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "fb5d9c5118b2d208",
+   "llm": {
+    "category": "partnership",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Siemens, NVIDIA and STULZ announce a 100MW AI data center blueprint, relevant to AI Factory reference designs."
+   },
+   "origin": "google:\"DSX Exchange\" NVIDIA",
+   "origins": [
+    "google:\"DSX Exchange\" NVIDIA"
+   ],
+   "published": "2026-12-01T18:17:06+00:00",
+   "snippet": "",
+   "source": "Unite.AI",
+   "title": "Siemens Announces 100MW AI Data Center Blueprint With NVIDIA, STULZ",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORDZjMXVnLTBKZkY0akNUVlh6SF83VmRUaml1eDNZdm82UFJpRVFPeWktSXFuenhndlE4ZmliUl9nWm1FTGZ2YVRkRUQ3S1ExOXQwY1l3bURna28zWDlKRk1XZk9XWURpSHJmVDI1andZXzlFM1R5elpBRlpUVTlsb01iMzFtSy1vOWsySnZJUFl3QQ?oc=5"
   },
   {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
@@ -2409,6 +2688,27 @@
    "source": "Cryptopolitan",
    "title": "Cerebras rallies nearly 20% pre-market on Nvidia agentic inference deal",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBabmg4djdQX0FsOC1VLVdySjI3cTZiYnJ1ZFQ1cFFXSS1DSnhmcXVIMXZzWmVsVC16LUVvM0w4dWdPNzJDckhLZnp3QWRWSUtPUGtzbFEzY0NldXE2Q3FtU1lKZHY5OFpCTnVmZ0dQSzBvZmRTbU15aw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "65941af3c9802a23",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Runpod hybrid cloud console for AI teams; no tracked project involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T14:00:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "Runpod Hybrid Cloud Lets AI Teams Run All Their Compute from One Console",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQR1A1V09iMFJQRXBiREFTWUIzSE5ta05UWWtVY1FfU3RPOHFOWXowN1JqYm5ldHlWVWhPZjQ0VnBmVGlVaVBBVmpqZDJXanlSU2xvaTJqX3VicUh4dGVDNldxSUVZS1ptaDFjQzM2dC1aT01RZUxRSkRHR0h0N0QyNXd4bnhTU1E0Y2NyRGVMbjBQU3IwYnc?oc=5"
   },
   {
    "first_seen": "2026-12-06T15:53:36.937414+00:00",
@@ -3330,6 +3630,28 @@
    "source": "GlobeNewswire",
    "title": "NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research",
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMmIwOUxwS0hGTXJQVlZOT1V1RDh0VzJZX3hLOEQ5elNGVmdHYndYZWdwcU80dXRVdThWX09wRjZNckdyOFBrekZlTkszaXZ2QlF4bkZWUURGVWF6ZW5GNUVKX2J3ZTFFejdBYmJ3aWZ5SEl5emZZcTJ1ZmpzYmR3N1BGOG1MdGh0b2dFSGVuVVAtd0lPRkJ0bGV6MGJmOHZPeDdFcW52S0syRVFvM0Z2SWJBTG95WVhLSEN4bTJ2eDB2VnBIWk5ub0ZwcmJvM1VEendiZGR3R0h5N3ByeG44Ynd1cy1iYXVNdWU1X0VUQ1JkUHNWQ3ZPcjRKc0xOOEVWdF83dXpVWVQ3ZEE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "f943b5a015d8b03b",
+   "llm": {
+    "category": "partnership",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Verse shows AI factories responding to the grid using NVIDIA DSX, a DSX AI Factory integration example."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX Exchange\" NVIDIA"
+   ],
+   "published": "2026-12-01T10:00:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "Verse Shows AI Factories Can Answer the Grid Using NVIDIA DSX",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEx6OTBKdEJKX3lTdmlROVkzcGpObFdsa0NOdjU3Zjl1Nks3NlVCT0JyOUlLSWxNM002YVZvSUk1ZHJ3RDlyNElUWHNrazRoNkxyZmlDM1ktTnlNUGsySkdZaUtmTnlJellvc3lhQ3M0OGNUc1hkYklvZ2pKV21vSk1hb1dHaWhZWmxETUtTeWxacXFDM2o4Z1V6VQ?oc=5"
   },
   {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
@@ -5400,6 +5722,27 @@
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYi1PajgzSWMySFVDek1OZmJxblp0bTNMYmVfMy1NelBQWGV1X0VqellRT3NxVjNmQUZ5Ullpajc5ZUlTTnJUYzZBSkN0cW9neEY2Y05pOTVGVmRHZXRMZjlIUTB0bVlweGstX1MyU0dFaDA2d2tmZEpxWVpWWVFNdTRMYV9kTDV6Q1hZVU15Z2M1UU5IUW83NW83bUtDNUlOVFpwN3hiS3hYcFNNRzF6b2dsbV9YeVpJakl3aUdyanBaNDJjZDI2a014YjBGVFFXblA4bVhpT0s?oc=5"
   },
   {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "6f5611485d1c82b9",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Export-control changes Nvidia made before Huang's Capitol Hill appearance; not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T14:20:10+00:00",
+   "snippet": "",
+   "source": "NDTV Profit",
+   "title": "Export-Control Curbs: What Nvidia Changed Just Before Jensen Huang's Capitol Hill Showdown",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONnlkY1drVGtsN1RBbFpvNXpydEsxQnhEbEJRcE0yRFFrSTVLTnZSSDc2cGE4OXN6LTZUVDF6MGlLeXJOZVRyUmVNYXdKZzV1UXBEMTRnVWdMcGFTOHpXeENzM2tZYWxEVEdnLVVCbUtRV2djRjlNN1VIQVBfZ3JUM3hwbUFrZ0Q2Q0ZTbF9FajQxeGR6bWM0Q1l3VXoyRXZLaGpQZFJNRlNQQm9aQUhqZjk4U0VvWUFmU1REem1wNGRhMlFzdmZNWVp0Vl9EZ9IB1gFBVV95cUxQWVVIR24ycEc1alhSck01aHhUZmV2LTk3MjhyVEpUUGtCd2hHXzFGb2dGLW1iY1Z1NmJOZFRwb3JRaXduRmN0RWVBNVJ0OUVqMWZrMHFkT1JEUVVWOFZBbXdndURmQnJzOVZIYUJuUHNSd2hsMVNjTXBpbWhTM1M1aHZLTERBM1RjTEktb1d3OHI0c1dSbEtfQmlzQl8wZUNlWjM0RGI1ZjN3c3RvZVpOaDlMOXFud3ZhaXMwUnVuVU5pdVRmYVkzQlRuYmh0UUNMeEs5T0ZR?oc=5"
+  },
+  {
    "first_seen": "2026-11-30T19:35:44.677339+00:00",
    "id": "51532da7ec6bc68f",
    "llm": {
@@ -5637,6 +5980,27 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Lb3FvYXJHS0pNRjUzNGZtS1JWbGI3X1pqaTlZczZFX3VqMXMtUDIwVVowSlZkM3hvWmY4STZ5N1ZIX0xMN3hYeTNzMEg3UG45dERkSGVWWWszYlFQTGNMMHVPRTdpbUU?oc=5"
   },
   {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "9d9bb7428995314b",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Scrutiny of Chinese access to American chip technology after Nvidia scandal; not about tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-11-30T08:00:00+00:00",
+   "snippet": "",
+   "source": "PBS",
+   "title": "How the Nvidia scandal heightens scrutiny of Chinese access to American chip technology",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3dOQkxqQU9iYWNwb2pwY1FBY2ZEVF9kT2lBOXBoejliLU9JWVBFaWxqaExrd2hRTUl0WnktaGROSTQ5Zm92SlNpaEhGMlM1U2tONVU3Z3ViM2NvLTFPbFphZTljM3B5Ni1ta0VCMU5iQ0g3b0hPeUxEY0RKMU82TGxPY3ZfSUJkWjc2SGhmZ2I5VWRwNmsyeW9ScTk0UU9vQjhLU21HUlZMWVB2a05MSFhxZzZNUDZVdE0wSm9HOA?oc=5"
+  },
+  {
    "first_seen": "2026-12-08T18:51:37.914032+00:00",
    "id": "41f866e48a8a523c",
    "llm": {
@@ -5701,6 +6065,27 @@
    "source": "explainx.ai",
    "title": "Nvidia Compliance Overhaul: CCO Role and Fleet Intelligence",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT0I4LVRwdl8wYnRSdzZWcnpjLTZMTEpQVlFiV3VLaDhvc0NLeUJhZWpyTklQb0N0V1h2c3lPNTNyZmpQaWNhSGFFeVB0Tks1V0pDenVMT1g0VzRNaFFwTDF6MjFRSXNsdTJYRENYYUdxNHhycDVsbERFUC1WQ1FiektWZURWTldjOGEzN2VVTQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "163be75df1905af5",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Consumer review of Mac Mini for local AI; no tracked project involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-11-29T08:00:00+00:00",
+   "snippet": "",
+   "source": "Engadget",
+   "title": "Is The Mac Mini A Good Pick For Local AI?",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mT0JnYlM5ZkFMN08yRXNXaUlHTkx4eElXR2JVOG1pUEVwTW41WWFtZ2ZhQVhWWEwyY3kwczNfcEtfS2d4T0p6LUROV1FsM3ZyRmZNd1NXUExRdnlOMlloV2pwQjBBaVZDQ2k0OA?oc=5"
   },
   {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
@@ -6294,6 +6679,48 @@
    "source": "Equitypandit",
    "title": "L&T Hits Rs 4,232 High, Bags Large AI GPU Order",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JZ1ZOZ0kwY1hzR2luaWZvYXNtSzVJVTdSUEw1c1JLQlVfUnIxeE5uSGNMM05JUGp6TG90am5hX3phdFJ1dlN6WHBhb2tqaF93a2s1UlhmZW9mOHVPbUh6NnI2Wl80OU1PeXppa2FFR2Q3eExhR0VPMUJQMDQ2eFE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "69c17cd35d8c7884",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Personal Medium guide on checking whether a PC can run local AI; no tracked project."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-11-23T08:00:00+00:00",
+   "snippet": "",
+   "source": "Medium",
+   "title": "Can Your PC Run Local AI? A 5-Minute Check Before You Upgrade | by Himansh | Nov, 2026",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY1hwYVYyOXFFUkJWQWs2NjFORlpfbXVIbmVmWU82a3VlNXUyQS10cVhHMEo0YnVxMEZ4dFkxa05oRWVVVW9rNzBJNFNnREpLZzhsTVZHMFV4MXR5Q1hoTWFNdGdmeWpsMUNsTTJVOFhpTFhCb1hVOWZ2c0FpQnlfQTUxMEUzVEJCbnYtZ0xTN1ZOY3BLQlRRV2xHUTAxelkxb3Nv?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "a7c757c12fe8dc83",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Phison AI SSD running PyTorch on the drive; no tracked project involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-11-23T08:00:00+00:00",
+   "snippet": "",
+   "source": "TweakTown",
+   "title": "Phison shows off an AI SSD that can run PyTorch and other frameworks directly on the drive",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRGNwU0VmalZ1blVmOUVoNlhhdEJ2TENXZDFGWmRyNGRsWmRIeXdFdWRPV2hlc0t1ZGlwRm9fNHZTU2czdk9aWEFXWGhQakl2c2JEc3VtbmZrbHlZa3I5LS1Ta2dIeHhVcGZrTDFBM0RnMmtINUJYSzZiM2R0NUlHUDh0dDhBWnIzZGdzVFA3MnFrRXRoVzR6dFhHVFdKNFdmMklybXJZLTlMdUM3RHdVNDkwQnpQOE9JdFVJa0lXUnN0OVUwZnNnOHo3WW8zcXBicFNFODB3?oc=5"
   },
   {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",
@@ -7245,6 +7672,27 @@
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdEZpNHROcHgycm1jN0c0YmZQYlcwU2swd0g3cUF6YWFmY0NFRG15a0FHTkdoeU1rUmlvcXAxcWhVV1JhU0p4TjMyeWJXdnZYdGk1dzVKMkJmMW8yOFhIZ3dqMzVCWFBleGNXV2pWa3JyZ0o1T3k2a0ZDODgwSGlvaUhIVTVhUmdrUE9OZF91S0F0al9iakJKRGJMNTZEcWNXaVJLN21wRjY1RW1lMno4WWlMWXgxVnY5aFhRODJBT0J2UW9tWWh5U3doQmdpeEFJTTRrbEdtZ1Jfd1RnbFcyU1ozaEpyS0VZdUZhVWsxRjlxRnk0TldIRy1YeWRENHFPQTM4TnVUSXVlbFhGc19mblhEcTI?oc=5"
   },
   {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "665a5d1c6f1a9bb5",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "ASUS ramps Vera Rubin NVL72 shipments and showcases NVIDIA AI Factory reference architecture at SC26."
+   },
+   "origin": "google:\"DSX OS\" NVIDIA",
+   "origins": [
+    "google:\"DSX OS\" NVIDIA"
+   ],
+   "published": "2026-11-16T08:00:00+00:00",
+   "snippet": "",
+   "source": "Yahoo! Finance Canada",
+   "title": "ASUS Ramps Up NVIDIA Vera Rubin NVL72 Shipments in Q4 Amid Strong Demand, Showcasing AI Factory Reference Architecture at SC26",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ1habE8tT18zWXJ6dDlyaVE0U09lanNYZjk1U29KY216aHB2LTMxbXlyeDFNX0N2d1NKaTE4OTl3SHhjdEwyYlB5UFdkUnV4UGZ3OUppVDQzWlRXRzFGRkhoNWhKN0FxaE8wOEZabk9aOWVFZ3ZDSUJSSlBnQ1VqQ0MtVQ?oc=5"
+  },
+  {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",
    "id": "e1079ca0e1f506d0",
    "llm": {
@@ -7736,6 +8184,27 @@
    "source": "MIT Technology Review",
    "title": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZRHNvWGxhc3RWbEt3ZTZ2emhUel9EUzFrU01YVE1hUno1bS1uU3d1SldtbVNvWG5RMTk2VGpNX09sNmtPQXR6RzZnMi1VOGxjT184RV9pLXpLLTc5OFlnV2twcGZUaVJMajBsZXplLVV1UHNYS05uNGRjcFltQdIBgwFBVV95cUxOUDNQX2tCZFM2MTYydndJcXVfdWNLUUNQQkZYSVQ2ZHRxWXZkc2ZGSEZRZ0g4SDltVVVISXdBZUktMC05ZUFBaWlyclZhcmVtRUE3UktNRlFzMGY3aDZQVTFVSTBsZ1NIWFRPRGh0a2V6eDlhbHJDd1VUdWJhYkpmOFp1RQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-09T21:24:45.950447+00:00",
+   "id": "0bbac0d4982d23a2",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Futurum analysis arguing NVIDIA's AI Factory blueprint sets the standard for DSX AI Factory design."
+   },
+   "origin": "google:\"DSX OS\" NVIDIA",
+   "origins": [
+    "google:\"DSX OS\" NVIDIA"
+   ],
+   "published": "2026-11-12T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Futurum Group",
+   "title": "After Huang, NVIDIA\u2019s AI Factory Blueprint Still Sets the Standard",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWVlSjhzZ19ZSHU2eHFiREJxMHo5YUpiaTBYMGN4RjRYUFU5VmdlaVc0N0gyS0Ytemx5X2Y1ZTJKczc5VDc4WFBTa0xqd2Mxd0NCWGhydUVHZEtKbVZhWGdFeFNXVWFMT3ctRUR2UFJiZkdDbnJLb3B4NmFYSVhlbnlvTFpnVGJ5V3h0YkRLVDk5dUtmVG54VGN4NVNzZExS?oc=5"
   },
   {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",

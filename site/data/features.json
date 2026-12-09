@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:54:54.747149+00:00",
+ "generated_at": "2026-12-09T21:32:07.301550+00:00",
  "repos": {
   "ai-dynamo/dynamo": {
    "classified_at": "2026-12-07T20:02:16.187919+00:00",
@@ -4194,6 +4194,97 @@
    "model": "claude-haiku-5-5",
    "name": "exemplar-performance",
    "summary": "The project is moving from benchmark recipes toward broader hardware coverage, with a Spectrum-X networking profile in review and CI and unit tests in progress. Planned work focuses on job lifecycle hooks and AI-assisted analysis of benchmark results."
+  },
+  "dsx-ai-factory/external-provider-example": {
+   "classified_at": "2026-12-09T21:32:07.301550+00:00",
+   "features": [
+    {
+     "id": "provider-scaffold-refresh",
+     "last_activity": "2026-11-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3,
+       "state": "merged",
+       "title": "Refresh provider scaffolds and external-provider documentation"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-03",
+     "status": "shipped",
+     "summary": "Updates the example and showcase providers to the current suite scaffold, adds network and storage checks, and documents suite integration for partners.",
+     "theme": "Provider Scaffolding",
+     "title": "Refresh provider scaffolds and external-provider documentation"
+    },
+    {
+     "id": "standalone-provider-ci",
+     "last_activity": "2026-11-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 4,
+       "state": "merged",
+       "title": "ci: bootstrap standalone validation on NVIDIA runners"
+      },
+      {
+       "kind": "pr",
+       "number": 5,
+       "state": "merged",
+       "title": "ci: strengthen standalone provider validation"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-03",
+     "status": "shipped",
+     "summary": "Runs provider validation independently on NVIDIA runners and exercises every stub command, so broken arguments and missing output fields fail CI.",
+     "theme": "CI Validation",
+     "title": "Run standalone provider validation on NVIDIA runners"
+    },
+    {
+     "id": "partner-repo-copy-support",
+     "last_activity": "2026-11-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 6,
+       "state": "merged",
+       "title": "ci: support repository copies outside dsx-ai-factory"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-04",
+     "status": "shipped",
+     "summary": "Lets copies of this repository outside dsx-ai-factory run working CI instead of queuing indefinitely, so partners can use it as their template.",
+     "theme": "CI Validation",
+     "title": "Support partner copies of this repository"
+    },
+    {
+     "id": "provider-security-scanning",
+     "last_activity": "2026-11-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 7,
+       "state": "merged",
+       "title": "ci: assign the maintainer team and follow infra-controller's security scanning"
+      }
+     ],
+     "size": "S",
+     "started": "2026-11-04",
+     "status": "shipped",
+     "summary": "Adds gated TruffleHog secret scanning and related security checks to validation, matching the infra-controller setup, and assigns maintainers as code owners.",
+     "theme": "Security",
+     "title": "Add secret and security scanning to provider validation"
+    }
+   ],
+   "input_hash": "b820b983f9545a93",
+   "model": "claude-haiku-5-5",
+   "name": "external-provider-example",
+   "summary": "The repository is now a working reference for partners building AI Cloud Validation providers, with scaffolds, documentation, and standalone CI all merged. Recent work focuses on keeping the example reliable when partners copy it outside dsx-ai-factory."
   },
   "dsx-ai-factory/fleet-intelligence-agent": {
    "classified_at": "2026-12-04T15:16:08.028941+00:00",
@@ -15376,72 +15467,11 @@
    "summary": "Topograph is broadening provider coverage across clouds and fabrics while hardening its release supply chain and contributor workflow. The largest in-flight work is a generic HTTP topology provider and GPU-to-NIC locality metadata."
   },
   "dsx-ai-factory/vmctl": {
-   "classified_at": "2026-12-02T03:07:12.380941+00:00",
+   "classified_at": "2026-12-09T21:32:07.301550+00:00",
    "features": [
     {
-     "id": "native-mlx5-doca-dpu",
-     "last_activity": "2026-10-21",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 232,
-       "state": "merged",
-       "title": "Enable native vendor DOCA and DPF integration for mlx5"
-      },
-      {
-       "kind": "pr",
-       "number": 229,
-       "state": "merged",
-       "title": "Add direct mlx5 devices with managed dual network uplinks"
-      },
-      {
-       "kind": "pr",
-       "number": 240,
-       "state": "merged",
-       "title": "Refactor ToR setup and provision a fixed 32-port DPF switch"
-      },
-      {
-       "kind": "pr",
-       "number": 247,
-       "state": "merged",
-       "title": "Make DPF the canonical NICo local example"
-      },
-      {
-       "kind": "pr",
-       "number": 238,
-       "state": "merged",
-       "title": "Resolve mlx5 boot configuration from shared device parameters"
-      },
-      {
-       "kind": "pr",
-       "number": 258,
-       "state": "merged",
-       "title": "Reduce mlx5 packet-path allocations and fix packet cache admission"
-      },
-      {
-       "kind": "pr",
-       "number": 275,
-       "state": "merged",
-       "title": "Fix native mlx5 bridge forwarding and receive checksums"
-      },
-      {
-       "kind": "pr",
-       "number": 231,
-       "state": "merged",
-       "title": "mlx5: isolate stalled receive queues and discard link-down traffic"
-      }
-     ],
-     "size": "XXL",
-     "started": "2026-10-03",
-     "status": "shipped",
-     "summary": "Runs vendor OVS, DOCA, and HBN datapaths on an emulated mlx5 device, enabling DPF workflows without physical DPUs.",
-     "theme": "Networking",
-     "title": "Emulate mlx5 SmartNIC and DPU with vendor DOCA"
-    },
-    {
      "id": "portable-stack-snapshots",
-     "last_activity": "2026-11-30",
+     "last_activity": "2026-12-08",
      "milestone": null,
      "refs": [
       {
@@ -15458,51 +15488,51 @@
       },
       {
        "kind": "pr",
+       "number": 352,
+       "state": "merged",
+       "title": "Split snapshot registry payloads into bounded 4 GiB blobs"
+      },
+      {
+       "kind": "pr",
        "number": 341,
        "state": "merged",
        "title": "Restore native SR-IOV device families from checkpoints"
       },
       {
        "kind": "pr",
-       "number": 352,
-       "state": "open",
-       "title": "Split snapshot registry payloads into bounded 4 GiB blobs"
+       "number": 345,
+       "state": "merged",
+       "title": "Restore volatile PCI VPD readback state from checkpoints"
       },
       {
        "kind": "pr",
-       "number": 353,
+       "number": 348,
+       "state": "merged",
+       "title": "Reference immutable device packages in stack snapshots"
+      },
+      {
+       "kind": "pr",
+       "number": 375,
        "state": "open",
-       "title": "Resolve pinned boot firmware on snapshot restore"
+       "title": "Fall back to byte ranges for large protected checkpoint pulls"
       },
       {
        "kind": "issue",
        "number": 343,
        "state": "open",
        "title": "Apply snapshots to compatible edited stack definitions"
-      },
-      {
-       "kind": "pr",
-       "number": 346,
-       "state": "merged",
-       "title": "Allow safe forced cleanup after interrupted checkpoint restore"
-      },
-      {
-       "kind": "pr",
-       "number": 344,
-       "state": "merged",
-       "title": "Use restore deadline for QMP migration negotiation"
       }
      ],
      "size": "XL",
      "started": "2026-11-15",
      "status": "in_progress",
-     "summary": "Pauses a stack, captures execution and storage into encrypted or OCI bundles, and restores it on another host.",
+     "summary": "Pauses a stack, captures execution state, storage, and BMC media, and restores it after teardown, with OCI transfer and encryption.",
      "theme": "Snapshots",
      "title": "Capture and restore portable stack checkpoints"
     },
     {
      "id": "pci-passthrough-stacks",
-     "last_activity": "2026-12-02",
+     "last_activity": "2026-12-07",
      "milestone": null,
      "refs": [
       {
@@ -15516,70 +15546,262 @@
        "number": 318,
        "state": "merged",
        "title": "Persist PCI hardware positions and remove device count quotas"
-      },
-      {
-       "kind": "pr",
-       "number": 299,
-       "state": "merged",
-       "title": "Keep volumes off NIC PCI slots"
       }
      ],
      "size": "XL",
-     "started": "2026-10-31",
+     "started": "2026-11-08",
      "status": "in_progress",
-     "summary": "Assigns host PCI functions or bundles such as GPU and audio to one VM alongside emulated devices.",
-     "theme": "Devices",
+     "summary": "Lets stacks assign host PCI functions, such as GPUs and their audio functions, to VMs with fixed guest placement.",
+     "theme": "Hardware",
      "title": "Passthrough host PCI functions to stack VMs"
     },
     {
-     "id": "stack-format-1-schema",
-     "last_activity": "2026-11-19",
+     "id": "bmc-virtual-media",
+     "last_activity": "2026-12-09",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 326,
-       "state": "merged",
-       "title": "Add stack 1.0 schema validation and stable attachment identities"
+       "number": 377,
+       "state": "open",
+       "title": "feat(bmc): configure virtual media import limits"
       },
       {
        "kind": "pr",
-       "number": 349,
+       "number": 303,
        "state": "merged",
-       "title": "Separate guest platform intent, runtime identity, and package compatibility"
+       "title": "Let a BMC insert an operating-system CD and a configuration CD"
       },
       {
        "kind": "pr",
-       "number": 348,
+       "number": 342,
        "state": "merged",
-       "title": "Reference immutable device packages in stack snapshots"
+       "title": "Preserve immutable BMC virtual media in stack checkpoints"
       }
      ],
      "size": "L",
-     "started": "2026-11-13",
-     "status": "shipped",
-     "summary": "Adds a stack 1.0 JSON Schema, offline validation, and normalized YAML output with stable attachment identities.",
-     "theme": "Stacks",
-     "title": "Validate stack format 1.0 with normalized config output"
+     "started": "2026-11-03",
+     "status": "in_progress",
+     "summary": "Lets a BMC insert OS and configuration CDs and import installer images larger than 4 GiB.",
+     "theme": "BMC",
+     "title": "BMC virtual media insertion and import limits"
     },
     {
-     "id": "stack-image-publishing",
-     "last_activity": "2026-11-02",
+     "id": "bluefield-bmc-board",
+     "last_activity": "2026-12-03",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 302,
+       "number": 359,
        "state": "merged",
-       "title": "Add stack image publishing and source-free deployment (DEVTECHEP-1357)"
+       "title": "Add a configurable BlueField BMC board to stack machines"
+      },
+      {
+       "kind": "pr",
+       "number": 368,
+       "state": "merged",
+       "title": "Support device-declared I\u00b2C targets on the BlueField BMC board"
+      },
+      {
+       "kind": "issue",
+       "number": 367,
+       "state": "open",
+       "title": "BlueField BMC HTTP downloads stall near 64 KiB with passt host egress"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-29",
+     "status": "in_progress",
+     "summary": "Runs a BlueField BMC board in stack machines and lets custom devices handle its I2C transactions, though HTTP download stalls remain open.",
+     "theme": "BMC",
+     "title": "BlueField BMC board with device-declared I2C targets"
+    },
+    {
+     "id": "native-device-arm-platform",
+     "last_activity": "2026-12-09",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 379,
+       "state": "open",
+       "title": "Expose Arm ACPI MMIO companions and SMCCC calls to native devices"
+      },
+      {
+       "kind": "pr",
+       "number": 316,
+       "state": "merged",
+       "title": "Add modeled firmware storage and native 64-bit BAR support"
+      },
+      {
+       "kind": "pr",
+       "number": 340,
+       "state": "merged",
+       "title": "Expose native firmware SDK and authenticated BMC firmware operations"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-06",
+     "status": "in_progress",
+     "summary": "Gives native device packages ACPI MMIO and firmware call access so stock DPU drivers can run unchanged in the guest.",
+     "theme": "Device SDK",
+     "title": "Expose Arm ACPI and firmware calls to native devices"
+    },
+    {
+     "id": "native-mlx5-doca-dpu",
+     "last_activity": "2026-10-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 258,
+       "state": "merged",
+       "title": "Reduce mlx5 packet-path allocations and fix packet cache admission"
+      },
+      {
+       "kind": "pr",
+       "number": 275,
+       "state": "merged",
+       "title": "Fix native mlx5 bridge forwarding and receive checksums"
+      },
+      {
+       "kind": "pr",
+       "number": 278,
+       "state": "merged",
+       "title": "mlx5: serialize meter state through flow transactions"
+      },
+      {
+       "kind": "pr",
+       "number": 238,
+       "state": "merged",
+       "title": "Resolve mlx5 boot configuration from shared device parameters"
+      },
+      {
+       "kind": "pr",
+       "number": 249,
+       "state": "merged",
+       "title": "Fix mlx5 firmware replication RX steering"
+      }
+     ],
+     "size": "XXL",
+     "started": "2026-10-07",
+     "status": "shipped",
+     "summary": "Emulates mlx5 NIC and DPU behavior in native QEMU, with steering, forwarding, and packet-path performance work.",
+     "theme": "Networking",
+     "title": "Emulate mlx5 SmartNIC and DPU with vendor DOCA"
+    },
+    {
+     "id": "host-boot-intent",
+     "last_activity": "2026-12-03",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 364,
+       "state": "merged",
+       "title": "Support default boot order beneath BMC selections"
+      },
+      {
+       "kind": "pr",
+       "number": 301,
+       "state": "merged",
+       "title": "Extract boot lifecycle core and validate reachable transitions"
+      },
+      {
+       "kind": "pr",
+       "number": 309,
+       "state": "merged",
+       "title": "Add netboot_mode to limit EDK2 network boot to HTTP"
       }
      ],
      "size": "L",
      "started": "2026-11-02",
      "status": "shipped",
-     "summary": "Stacks can publish VM images to a registry so consumers deploy unchanged YAML without build sources.",
-     "theme": "Images",
-     "title": "Publish stack images for source-free deployment"
+     "summary": "Adds per-machine boot order so disk boot can fall back to network, and keeps one-shot boot intent durable across recovery.",
+     "theme": "Boot",
+     "title": "Durable boot intent and boot order for hosts"
+    },
+    {
+     "id": "daemon-request-isolation",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 351,
+       "state": "merged",
+       "title": "Avoid forced recovery sweeps for daemon requests"
+      },
+      {
+       "kind": "pr",
+       "number": 338,
+       "state": "merged",
+       "title": "Isolate unrelated reconciliation failures from commands"
+      },
+      {
+       "kind": "pr",
+       "number": 370,
+       "state": "merged",
+       "title": "Reconcile machines independently and add `vm wait` for committed state"
+      },
+      {
+       "kind": "pr",
+       "number": 365,
+       "state": "open",
+       "title": "Validate NIC network anchors during focused machine recovery"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-17",
+     "status": "in_progress",
+     "summary": "Keeps CLI and BMC requests fast by avoiding full recovery sweeps, while machines reconcile independently in the background.",
+     "theme": "Scheduling",
+     "title": "Isolate daemon requests from full recovery sweeps"
+    },
+    {
+     "id": "vm-wait-committed-state",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 370,
+       "state": "merged",
+       "title": "Reconcile machines independently and add `vm wait` for committed state"
+      },
+      {
+       "kind": "pr",
+       "number": 315,
+       "state": "merged",
+       "title": "docs: BMC power requests return once accepted"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-06",
+     "status": "shipped",
+     "summary": "Lets callers block until a BMC power or reboot request is committed, instead of polling vm ps.",
+     "theme": "Scheduling",
+     "title": "Wait for committed machine state with vm wait"
+    },
+    {
+     "id": "bmc-vtpm-clear",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 356,
+       "state": "merged",
+       "title": "Allow a BMC to stage a virtual TPM clear for its bound host"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-28",
+     "status": "shipped",
+     "summary": "Lets a BMC stage a TPM clear for its bound host, applied on the next cold start without accepting caller-supplied targets.",
+     "theme": "Security",
+     "title": "BMC-staged virtual TPM clear"
     },
     {
      "id": "persistent-tpm-stack-vms",
@@ -15591,237 +15813,39 @@
        "number": 310,
        "state": "merged",
        "title": "Add optional persistent TPM 2.0 for stack VMs"
-      },
-      {
-       "kind": "issue",
-       "number": 300,
-       "state": "open",
-       "title": "Proposal: persistent TPM 2.0 for stack VMs (needs a stack field approval before implementation)"
       }
      ],
      "size": "L",
-     "started": "2026-10-31",
+     "started": "2026-11-04",
      "status": "shipped",
-     "summary": "Gives stack VMs a TPM that keeps its identity across stop, start, and host restarts for attestation.",
+     "summary": "Gives stack VMs a TPM whose identity survives stops, starts, and host restarts, so attestation services see the same endorsement key.",
      "theme": "Security",
      "title": "Persistent TPM 2.0 for stack VMs"
     },
     {
-     "id": "bmc-vtpm-clear",
-     "last_activity": "2026-12-01",
+     "id": "usb-device-attachments",
+     "last_activity": "2026-12-02",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 356,
-       "state": "open",
-       "title": "Allow a BMC to stage a virtual TPM clear for its bound host"
-      },
-      {
-       "kind": "pr",
-       "number": 310,
+       "number": 366,
        "state": "merged",
-       "title": "Add optional persistent TPM 2.0 for stack VMs"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-04",
-     "status": "in_progress",
-     "summary": "A bound BMC can stage a TPM clear that applies on the next cold start before guest execution.",
-     "theme": "BMC",
-     "title": "BMC-staged virtual TPM clear"
-    },
-    {
-     "id": "bmc-virtual-media",
-     "last_activity": "2026-12-01",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 303,
-       "state": "merged",
-       "title": "Let a BMC insert an operating-system CD and a configuration CD"
-      },
-      {
-       "kind": "pr",
-       "number": 361,
-       "state": "open",
-       "title": "feat(bmc): configure virtual media import limits"
-      },
-      {
-       "kind": "pr",
-       "number": 342,
-       "state": "merged",
-       "title": "Preserve immutable BMC virtual media in stack checkpoints"
-      },
-      {
-       "kind": "pr",
-       "number": 243,
-       "state": "merged",
-       "title": "Reserve bounded virtual-media capacity before uploads"
-      }
-     ],
-     "size": "L",
-     "started": "2026-10-08",
-     "status": "in_progress",
-     "summary": "BMCs can insert OS and configuration CDs and import media; large installers need higher import limits.",
-     "theme": "BMC",
-     "title": "BMC virtual media insertion and import limits"
-    },
-    {
-     "id": "host-boot-intent",
-     "last_activity": "2026-11-30",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 236,
-       "state": "merged",
-       "title": "Persist generic boot intent through interrupted starts and restarts"
-      },
-      {
-       "kind": "pr",
-       "number": 357,
-       "state": "open",
-       "title": "Persist boot order for a bound BMC target"
-      },
-      {
-       "kind": "pr",
-       "number": 308,
-       "state": "merged",
-       "title": "Let the BMC virsh shim arm a one-shot network boot directly"
-      },
-      {
-       "kind": "pr",
-       "number": 309,
-       "state": "merged",
-       "title": "Add netboot_mode to limit EDK2 network boot to HTTP"
-      },
-      {
-       "kind": "pr",
-       "number": 301,
-       "state": "merged",
-       "title": "Extract boot lifecycle core and validate reachable transitions"
-      }
-     ],
-     "size": "L",
-     "started": "2026-10-06",
-     "status": "in_progress",
-     "summary": "Boot requests survive interrupted starts, and a stored boot-order preference lets BMCs control reset behavior.",
-     "theme": "Boot",
-     "title": "Durable boot intent and boot order for hosts"
-    },
-    {
-     "id": "openbmc-arm64-guest",
-     "last_activity": "2026-11-30",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 355,
-       "state": "open",
-       "title": "Add an ARM64 OpenBMC library image prototype"
-      },
-      {
-       "kind": "pr",
-       "number": 261,
-       "state": "merged",
-       "title": "Bake the mock application into standalone BMC images"
-      }
-     ],
-     "size": "L",
-     "started": "2026-10-14",
-     "status": "in_progress",
-     "summary": "Adds an opt-in OpenBMC guest running upstream bmcweb and Phosphor services for ARM64 hosts.",
-     "theme": "BMC",
-     "title": "Native ARM64 OpenBMC guest image"
-    },
-    {
-     "id": "bluefield-bmc-board",
-     "last_activity": "2026-11-30",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 359,
-       "state": "open",
-       "title": "Add a configurable BlueField BMC board to stack machines"
+       "title": "Support USB-only attachments for native device ports"
       },
       {
        "kind": "pr",
        "number": 358,
-       "state": "open",
+       "state": "merged",
        "title": "Require USB redirection in native QEMU builds"
       }
      ],
      "size": "M",
      "started": "2026-11-29",
-     "status": "in_progress",
-     "summary": "Runs vendor BlueField-3 BMC firmware under TCG with configurable flash images and QEMU machine options.",
-     "theme": "BMC",
-     "title": "BlueField BMC board for stack machines"
-    },
-    {
-     "id": "bluefield-rshim-emulation",
-     "last_activity": "2026-11-30",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 274,
-       "state": "merged",
-       "title": "feat(rshim): add functional emulation and DPU serial recovery"
-      },
-      {
-       "kind": "pr",
-       "number": 358,
-       "state": "open",
-       "title": "Require USB redirection in native QEMU builds"
-      }
-     ],
-     "size": "L",
-     "started": "2026-10-21",
      "status": "shipped",
-     "summary": "Emulates RShim so stock BlueField images install onto virtual DPUs, with serial console recovery.",
+     "summary": "Lets native devices attach over a shared USB xHCI controller, so peripherals need no PCI function of their own.",
      "theme": "Devices",
-     "title": "BlueField-3 RShim emulation for DPU provisioning"
-    },
-    {
-     "id": "passt-egress-networking",
-     "last_activity": "2026-10-25",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 245,
-       "state": "merged",
-       "title": "Replace SLIRP egress with managed passt services"
-      },
-      {
-       "kind": "pr",
-       "number": 255,
-       "state": "merged",
-       "title": "Launch passt directly and repair main CI"
-      },
-      {
-       "kind": "pr",
-       "number": 264,
-       "state": "merged",
-       "title": "Require vmctl-managed source-built passt for host networking"
-      },
-      {
-       "kind": "pr",
-       "number": 290,
-       "state": "merged",
-       "title": "Build Passt and QEMU in matching containers"
-      }
-     ],
-     "size": "M",
-     "started": "2026-10-08",
-     "status": "shipped",
-     "summary": "Replaces SLIRP egress with managed passt, keeping TCP MSS correct so HTTPS no longer stalls on MTU-limited paths.",
-     "theme": "Networking",
-     "title": "Rootless passt networking for guest egress"
+     "title": "USB-only attachments for native device ports"
     },
     {
      "id": "managed-qemu-runtime",
@@ -15839,24 +15863,55 @@
        "number": 290,
        "state": "merged",
        "title": "Build Passt and QEMU in matching containers"
-      },
-      {
-       "kind": "pr",
-       "number": 287,
-       "state": "merged",
-       "title": "Capture native QEMU TCG startup diagnostics"
       }
      ],
      "size": "L",
-     "started": "2026-10-24",
+     "started": "2026-10-25",
      "status": "shipped",
-     "summary": "Upgrades managed QEMU to 11.1, enabling NVMe checkpoints and reusable preinstalled runtime directories.",
+     "summary": "Ships verified QEMU runtime directories that hosts can reuse without compiling, and records each launch's runtime for checkpoint restore.",
      "theme": "Runtime",
      "title": "Managed portable QEMU 11.1 runtimes"
     },
     {
+     "id": "passt-egress-networking",
+     "last_activity": "2026-12-03",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 255,
+       "state": "merged",
+       "title": "Launch passt directly and repair main CI"
+      },
+      {
+       "kind": "pr",
+       "number": 264,
+       "state": "merged",
+       "title": "Require vmctl-managed source-built passt for host networking"
+      },
+      {
+       "kind": "pr",
+       "number": 286,
+       "state": "merged",
+       "title": "Fix managed passt installation in Rocky L1 image"
+      },
+      {
+       "kind": "issue",
+       "number": 367,
+       "state": "open",
+       "title": "BlueField BMC HTTP downloads stall near 64 KiB with passt host egress"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-12",
+     "status": "shipped",
+     "summary": "Gives guests rootless host egress through a managed, source-built passt that launches directly without a systemd user service.",
+     "theme": "Networking",
+     "title": "Rootless passt networking for guest egress"
+    },
+    {
      "id": "per-stack-ssh-identity",
-     "last_activity": "2026-11-18",
+     "last_activity": "2026-11-16",
      "milestone": null,
      "refs": [
       {
@@ -15864,12 +15919,6 @@
        "number": 329,
        "state": "merged",
        "title": "Persist per-stack SSH identities in a shared keys table"
-      },
-      {
-       "kind": "pr",
-       "number": 334,
-       "state": "merged",
-       "title": "Add vm stack identity to print a stack's guest SSH identity"
       },
       {
        "kind": "pr",
@@ -15887,8 +15936,8 @@
      "size": "M",
      "started": "2026-10-31",
      "status": "shipped",
-     "summary": "New stacks get persistent Ed25519 identities, and guests can verify host keys against a managed known_hosts file.",
-     "theme": "Access",
+     "summary": "Gives each stack a persistent Ed25519 SSH identity and verifies guest host keys against an optional managed known_hosts file.",
+     "theme": "Security",
      "title": "Per-stack SSH identities and managed known_hosts"
     },
     {
@@ -15912,7 +15961,7 @@
      "size": "M",
      "started": "2026-10-31",
      "status": "shipped",
-     "summary": "VMs keep PCI positions across device removal and reordering, and fixed NIC and device count limits are removed.",
+     "summary": "Keeps each VM's guest PCI positions stable when devices change, so removals no longer move surviving devices.",
      "theme": "Devices",
      "title": "Persistent PCI positions and no device count quotas"
     },
@@ -15937,127 +15986,53 @@
      "size": "M",
      "started": "2026-11-07",
      "status": "shipped",
-     "summary": "Stacks choose virtio-blk or NVMe for each disk and named volume attachment.",
+     "summary": "Lets each disk attachment choose virtio-blk or NVMe, with controller changes applied at the restart point they require.",
      "theme": "Storage",
      "title": "Per-attachment NVMe disk controllers"
     },
     {
-     "id": "daemon-request-isolation",
-     "last_activity": "2026-12-02",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 351,
-       "state": "open",
-       "title": "Avoid forced recovery sweeps for daemon requests"
-      },
-      {
-       "kind": "pr",
-       "number": 338,
-       "state": "merged",
-       "title": "Isolate unrelated reconciliation failures from commands"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-17",
-     "status": "in_progress",
-     "summary": "Keeps CLI and BMC requests off synchronous recovery work so one broken stack cannot block unrelated commands.",
-     "theme": "Reliability",
-     "title": "Isolate daemon requests from full recovery sweeps"
-    },
-    {
-     "id": "cli-lifecycle-alignment",
+     "id": "stack-format-1-schema",
      "last_activity": "2026-11-19",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 350,
+       "number": 326,
        "state": "merged",
-       "title": "Align VM lifecycle, image, and network CLI commands with the API review"
+       "title": "Add stack 1.0 schema validation and stable attachment identities"
       },
       {
        "kind": "pr",
-       "number": 334,
+       "number": 349,
        "state": "merged",
-       "title": "Add vm stack identity to print a stack's guest SSH identity"
-      },
-      {
-       "kind": "pr",
-       "number": 330,
-       "state": "merged",
-       "title": "Accept bmc-mock's live dumpxml and device-update forms in the BMC shim"
+       "title": "Separate guest platform intent, runtime identity, and package compatibility"
       }
      ],
-     "size": "M",
-     "started": "2026-11-16",
+     "size": "L",
+     "started": "2026-11-13",
      "status": "shipped",
-     "summary": "Commands generate VM names, start detached by default, and share handlers across grouped machine commands.",
-     "theme": "CLI",
-     "title": "Align VM lifecycle and image CLI commands"
+     "summary": "Adds schema validation and normalized config output for the 1.0 stack format, with stable named attachment identities.",
+     "theme": "Stacks",
+     "title": "Validate stack format 1.0 with normalized config output"
     },
     {
-     "id": "bmc-account-persistence",
-     "last_activity": "2026-10-17",
+     "id": "stack-image-publishing",
+     "last_activity": "2026-11-02",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 244,
+       "number": 302,
        "state": "merged",
-       "title": "Persist BMC account credentials across VM reboots"
-      },
-      {
-       "kind": "pr",
-       "number": 246,
-       "state": "merged",
-       "title": "Update BMC mock pin and retire upstreamed patches"
-      },
-      {
-       "kind": "pr",
-       "number": 261,
-       "state": "merged",
-       "title": "Bake the mock application into standalone BMC images"
+       "title": "Add stack image publishing and source-free deployment (DEVTECHEP-1357)"
       }
      ],
-     "size": "M",
-     "started": "2026-10-08",
+     "size": "L",
+     "started": "2026-11-02",
      "status": "shipped",
-     "summary": "BMC accounts survive simulator restarts, and the mock pin moved upstream with local patches retired.",
-     "theme": "BMC",
-     "title": "Persist BMC account credentials across VM reboots"
-    },
-    {
-     "id": "nvidia-namespace-mit",
-     "last_activity": "2026-11-09",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 319,
-       "state": "merged",
-       "title": "fix: migrate Go module paths to NVIDIA namespace"
-      },
-      {
-       "kind": "pr",
-       "number": 304,
-       "state": "merged",
-       "title": "Adopt MIT licensing and update Go security dependencies"
-      },
-      {
-       "kind": "pr",
-       "number": 293,
-       "state": "merged",
-       "title": "Remove examples and library images now owned by other repositories"
-      }
-     ],
-     "size": "M",
-     "started": "2026-10-28",
-     "status": "shipped",
-     "summary": "Go module paths move to the NVIDIA namespace and first-party code is MIT licensed; outside contributions are closed.",
-     "theme": "Project",
-     "title": "Move to NVIDIA module path and MIT license"
+     "summary": "Lets a producer publish a stack image so consumers deploy unchanged stack YAML without the image build directory or Packer.",
+     "theme": "Stacks",
+     "title": "Publish stack images for source-free deployment"
     },
     {
      "id": "standalone-docs-site",
@@ -16092,13 +16067,13 @@
      "size": "M",
      "started": "2026-10-19",
      "status": "shipped",
-     "summary": "Core docs build as a standalone Sphinx site with lab guides and resource concept pages.",
-     "theme": "Documentation",
+     "summary": "Builds core user documentation as a standalone static site with a local preview command and getting started labs.",
+     "theme": "Docs",
      "title": "Standalone Sphinx user documentation site"
     },
     {
      "id": "dpf-nico-lab-example",
-     "last_activity": "2026-10-28",
+     "last_activity": "2026-10-19",
      "milestone": null,
      "refs": [
       {
@@ -16118,39 +16093,33 @@
        "number": 265,
        "state": "merged",
        "title": "Nico local cleanup"
-      },
-      {
-       "kind": "pr",
-       "number": 293,
-       "state": "merged",
-       "title": "Remove examples and library images now owned by other repositories"
       }
      ],
      "size": "M",
      "started": "2026-10-09",
      "status": "shipped",
-     "summary": "A reproducible twelve-VM ARM64 DPF lab with DPU provisioning and NICo local configuration, outside core.",
+     "summary": "Provides a reproducible ARM64 DPF and NICo lab that builds its role images and provisions DPUs without another lab's credentials.",
      "theme": "Examples",
      "title": "Standalone ARM64 DPF lab example"
     },
     {
-     "id": "per-vm-memory-merge",
-     "last_activity": "2026-12-01",
+     "id": "cli-lifecycle-alignment",
+     "last_activity": "2026-11-19",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 362,
-       "state": "open",
-       "title": "Add a per-VM `memory_merge` stack setting (QEMU `mem-merge`)"
+       "number": 350,
+       "state": "merged",
+       "title": "Align VM lifecycle, image, and network CLI commands with the API review"
       }
      ],
-     "size": "S",
-     "started": "2026-12-01",
-     "status": "in_progress",
-     "summary": "Lets operators disable KSM page merging per VM to avoid scanner overhead on nested virtualization guests.",
-     "theme": "Performance",
-     "title": "Per-VM memory merge setting for KSM"
+     "size": "M",
+     "started": "2026-11-19",
+     "status": "shipped",
+     "summary": "Makes vm create and run start detached by default, with attach on request and clearer listings for running and frozen VMs.",
+     "theme": "CLI",
+     "title": "Align VM lifecycle and image CLI commands"
     },
     {
      "id": "core-image-arch-variants",
@@ -16165,29 +16134,154 @@
       },
       {
        "kind": "pr",
-       "number": 271,
+       "number": 280,
        "state": "merged",
-       "title": "Fix Ubuntu 24.04 ARM64 cloud-init APT mirrors"
+       "title": "build: let Packer select acceleration for library images"
       }
      ],
      "size": "M",
-     "started": "2026-10-21",
+     "started": "2026-10-22",
      "status": "shipped",
-     "summary": "Core library images ship explicit amd64 and arm64 variants, each built from its matching Ubuntu root.",
+     "summary": "Adds explicit amd64 and arm64 variants for core library images, each inheriting its matching Ubuntu root.",
      "theme": "Images",
      "title": "amd64 and arm64 core library image variants"
+    },
+    {
+     "id": "per-vm-memory-merge",
+     "last_activity": "2026-12-02",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 362,
+       "state": "merged",
+       "title": "Add a per-VM `memory_merge` stack setting (QEMU `mem-merge`)"
+      }
+     ],
+     "size": "S",
+     "started": "2026-12-01",
+     "status": "shipped",
+     "summary": "Adds a per-VM memory_merge stack setting that maps to QEMU mem-merge for kernel same-page merging.",
+     "theme": "Performance",
+     "title": "Per-VM memory merge setting for KSM"
+    },
+    {
+     "id": "nvidia-namespace-mit",
+     "last_activity": "2026-11-09",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 319,
+       "state": "merged",
+       "title": "fix: migrate Go module paths to NVIDIA namespace"
+      },
+      {
+       "kind": "pr",
+       "number": 304,
+       "state": "merged",
+       "title": "Adopt MIT licensing and update Go security dependencies"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-04",
+     "status": "shipped",
+     "summary": "Moves Go module paths to the NVIDIA namespace and relicenses first-party code under MIT with updated security dependencies.",
+     "theme": "Project",
+     "title": "Move to NVIDIA module path and MIT license"
+    },
+    {
+     "id": "gpu-buffer-access-supernic",
+     "last_activity": "2026-11-09",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 320,
+       "state": "open",
+       "title": "Investigate registered GPU-buffer access for emulated SuperNICs: A400/VFIO proof of concept"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-09",
+     "status": "proposed",
+     "summary": "Investigates whether emulated SuperNICs can safely access registered GPU memory through VFIO, a research prototype that needs a design decision.",
+     "theme": "GPU",
+     "title": "Registered GPU buffer access for emulated SuperNICs"
     }
    ],
-   "input_hash": "4dcdb8b9852cc1ea",
+   "input_hash": "9acbd40367e513a1",
    "model": "claude-haiku-5-5",
    "name": "vmctl",
-   "summary": "vmctl is moving from single VMs toward reproducible, portable stacks that bundle device emulation, DPU and BMC control, and checkpoints that move between hosts. Current work centers on physical PCI passthrough, portable snapshots, and BMC-driven host control."
+   "summary": "vmctl is heading toward portable, reproducible stacks of VMs, emulated devices, and BMCs that can be checkpointed, published, and used as DPU and BMC test environments. Recent work centers on portable snapshots, BMC virtual media, host PCI passthrough, and BlueField board support."
   },
   "dsx-ai-factory/vmctl-examples": {
-   "classified_at": "2026-12-02T03:07:12.380941+00:00",
+   "classified_at": "2026-12-09T21:32:07.301550+00:00",
    "features": [
     {
-     "id": "dpu-bfb-rshim-provisioning",
+     "id": "stock-dpu-bmc-nico",
+     "last_activity": "2026-12-09",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 41,
+       "state": "open",
+       "title": "Support stock DPU BMCs in NICo example"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-09",
+     "status": "in_progress",
+     "summary": "Lets the NICo local lab boot a stock BlueField-3 DPU BMC and BFB on ARM64, with real ready events carried to the BMC.",
+     "theme": "NICo",
+     "title": "Support stock DPU BMCs in NICo example"
+    },
+    {
+     "id": "astra-host-readiness",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 40,
+       "state": "open",
+       "title": "Draft: Add installed-disk readiness gate for ASTRA hosts"
+      },
+      {
+       "kind": "pr",
+       "number": 38,
+       "state": "open",
+       "title": "Draft: Match ASTRA RDMA GIDs to rail IPv4 addresses"
+      },
+      {
+       "kind": "pr",
+       "number": 37,
+       "state": "open",
+       "title": "Draft: Order ASTRA CX9 setup after openibd"
+      },
+      {
+       "kind": "pr",
+       "number": 36,
+       "state": "open",
+       "title": "Draft: Add ASTRA SF identity qualification for the DPF MAC race"
+      },
+      {
+       "kind": "pr",
+       "number": 39,
+       "state": "open",
+       "title": "Draft: Add bounded REST path diagnostics for ASTRA resets"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-04",
+     "status": "in_progress",
+     "summary": "Adds installed-disk, RDMA GID, SF identity, CX9 boot-order and REST diagnostics so ASTRA hosts are verified before use.",
+     "theme": "Provisioning",
+     "title": "Harden ASTRA host provisioning and readiness checks"
+    },
+    {
+     "id": "stock-bfb-rshim",
      "last_activity": "2026-10-29",
      "milestone": null,
      "refs": [
@@ -16202,51 +16296,14 @@
        "number": 9,
        "state": "merged",
        "title": "Integrate RShim DMA daemon into NICo and DPF images"
-      },
-      {
-       "kind": "pr",
-       "number": 1,
-       "state": "merged",
-       "title": "Import lab examples and consume the shared native DPU runtime"
       }
      ],
      "size": "XL",
-     "started": "2026-10-20",
+     "started": "2026-10-23",
      "status": "shipped",
-     "summary": "Provisions DPF and NICo DPUs with NVIDIA's stock BFB over emulated RShim, checksum-verified, replacing the legacy Redfish workflow.",
-     "theme": "DPU Provisioning",
+     "summary": "Provisions DPUs with the vendor BFB over emulated RShim in DPF and NICo, with the repository-built image kept as an option.",
+     "theme": "DPU provisioning",
      "title": "Provision DPUs with stock NVIDIA BFB over RShim"
-    },
-    {
-     "id": "lab-examples-import",
-     "last_activity": "2026-10-22",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 1,
-       "state": "merged",
-       "title": "Import lab examples and consume the shared native DPU runtime"
-      },
-      {
-       "kind": "pr",
-       "number": 2,
-       "state": "merged",
-       "title": "Add example lab user documentation"
-      },
-      {
-       "kind": "pr",
-       "number": 4,
-       "state": "merged",
-       "title": "Organize example labs and clarify source requirements"
-      }
-     ],
-     "size": "L",
-     "started": "2026-10-20",
-     "status": "shipped",
-     "summary": "Imports NICo, DPF and BMC lab recipes that consume the shared native DPU runtime from vmctl-library.",
-     "theme": "Examples",
-     "title": "Import NICo, DPF and BMC labs on shared DPU runtime"
     },
     {
      "id": "infiniband-guest-lab",
@@ -16263,9 +16320,28 @@
      "size": "XL",
      "started": "2026-10-30",
      "status": "shipped",
-     "summary": "Adds native AMD64 and ARM64 RDMA guest labs with pinned perftest, rdma-core and unit-test compatibility profiles.",
+     "summary": "Adds AMD64 and ARM64 guest labs and reproducible compatibility profiles for RDMA perftest, rdma-core and unit tests.",
      "theme": "Networking",
      "title": "Add InfiniBand guest lab and acceptance workflow"
+    },
+    {
+     "id": "lab-examples-import",
+     "last_activity": "2026-10-20",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 1,
+       "state": "merged",
+       "title": "Import lab examples and consume the shared native DPU runtime"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-20",
+     "status": "shipped",
+     "summary": "Moves the NICo, DPF and BMC Redfish labs onto the shared native DPU runtime in vmctl-library, keeping core unchanged.",
+     "theme": "Examples",
+     "title": "Import NICo, DPF and BMC labs on shared DPU runtime"
     },
     {
      "id": "doca-ovs-dpf",
@@ -16282,13 +16358,13 @@
      "size": "L",
      "started": "2026-11-06",
      "status": "shipped",
-     "summary": "Runs vendor DOCA OVS with DPDK ports and hardware offload in the DPF example, replacing the kernel OVS profile.",
+     "summary": "Replaces the kernel OVS profile in the DPF example with vendor DOCA OVS using DPDK ports and hardware offload.",
      "theme": "Networking",
      "title": "Run DOCA OVS with hardware offload in DPF example"
     },
     {
      "id": "weave-bf4-physical-suite",
-     "last_activity": "2026-11-24",
+     "last_activity": "2026-11-18",
      "milestone": null,
      "refs": [
       {
@@ -16296,19 +16372,13 @@
        "number": 18,
        "state": "merged",
        "title": "Add reusable BF4/CX9 Weave physical-suite example"
-      },
-      {
-       "kind": "pr",
-       "number": 32,
-       "state": "merged",
-       "title": "Fix Weave MIT licensing and remove upstream patch context"
       }
      ],
      "size": "M",
      "started": "2026-11-06",
      "status": "shipped",
-     "summary": "Adds a pinned, reusable BF4/CX9 Weave physical-suite workflow for an existing dedicated test fixture.",
-     "theme": "Validation",
+     "summary": "Runs the DOCA Platform WeavePhysical suite against an existing BF4/CX9 fixture with pinned, verified upstream sources.",
+     "theme": "Testing",
      "title": "Add reusable BF4/CX9 Weave physical-suite example"
     },
     {
@@ -16324,36 +16394,36 @@
       },
       {
        "kind": "pr",
-       "number": 6,
-       "state": "merged",
-       "title": "nvlink-gpu: NVLink switch and GB200 GPU trays without a fabric manager"
-      },
-      {
-       "kind": "pr",
        "number": 8,
        "state": "merged",
        "title": "feat(nico-local): NVLink GB200 rack with NICo-managed partitions"
+      },
+      {
+       "kind": "pr",
+       "number": 6,
+       "state": "merged",
+       "title": "nvlink-gpu: NVLink switch and GB200 GPU trays without a fabric manager"
       }
      ],
      "size": "M",
      "started": "2026-10-27",
      "status": "shipped",
-     "summary": "Removes simulated GPU and NVLink demos that depended on the retired Mokka stack, keeping DPU and NICo onboarding.",
-     "theme": "Examples",
+     "summary": "Removes the simulated GPU and NVLink labs that depended on the retired Mokka and nvidia-smi guest stack.",
+     "theme": "GPU",
      "title": "Retire simulated GPU and NVLink labs"
     }
    ],
-   "input_hash": "b959b335ee681959",
+   "input_hash": "03c1200a4a7f4039",
    "model": "claude-haiku-5-5",
    "name": "vmctl-examples",
-   "summary": "The project is moving toward hardware-faithful DPU and NICo labs, with DPU provisioning, DOCA networking, and RDMA validation added and simulated GPU work retired. Its largest recent work centers on stock NVIDIA BFB provisioning and native DPU runtime consumption."
+   "summary": "The project is moving toward production-faithful DPU and host provisioning labs that run on stock NVIDIA BFB, BMC, and DOCA software, with the BlueField-3 BMC work and the ASTRA host reliability drafts still in flight. Simulated GPU and NVLink labs were retired in favor of this focus."
   },
   "dsx-ai-factory/vmctl-library": {
-   "classified_at": "2026-12-02T03:07:12.380941+00:00",
+   "classified_at": "2026-12-09T21:32:07.301550+00:00",
    "features": [
     {
      "id": "native-dpu-emulation",
-     "last_activity": "2026-11-06",
+     "last_activity": "2026-12-09",
      "milestone": null,
      "refs": [
       {
@@ -16364,9 +16434,9 @@
       },
       {
        "kind": "pr",
-       "number": 2,
+       "number": 16,
        "state": "merged",
-       "title": "Remove legacy mlx5 server backend"
+       "title": "Fix stock-BFB CQ creation and DPF flavor admission readiness"
       },
       {
        "kind": "pr",
@@ -16376,27 +16446,45 @@
       },
       {
        "kind": "pr",
-       "number": 16,
+       "number": 73,
        "state": "merged",
-       "title": "Fix stock-BFB CQ creation and DPF flavor admission readiness"
+       "title": "Fix BlueField discovery and DOCA memory registration compatibility"
+      },
+      {
+       "kind": "issue",
+       "number": 88,
+       "state": "open",
+       "title": "BlueField 5.15 OS installed from a BFB does not boot from disk on the virtual DPU"
       },
       {
        "kind": "pr",
-       "number": 26,
+       "number": 89,
+       "state": "open",
+       "title": "mlx5: report distinct native port numbers for DPU uplinks"
+      },
+      {
+       "kind": "pr",
+       "number": 9,
        "state": "merged",
-       "title": "Serve management registers through ACCESS_REG on the primary DPU function"
+       "title": "Fix native mlx5 bridge forwarding and receive checksums"
+      },
+      {
+       "kind": "pr",
+       "number": 55,
+       "state": "merged",
+       "title": "DSXOSSM-125: Accept RShim boot input while a DPU reset is pending"
       }
      ],
      "size": "XXL",
      "started": "2026-10-20",
-     "status": "shipped",
-     "summary": "Lets unmodified BlueField software and DOCA OVS run against the emulated mlx5 DPU, with the native DPU runtime consolidated in one library.",
-     "theme": "Device emulation",
+     "status": "in_progress",
+     "summary": "Runs unmodified BlueField software, including DPF and NICo stock-BFB flows, against emulated DPUs so lab stacks match production behavior.",
+     "theme": "DPU",
      "title": "Run stock BlueField software on emulated DPUs"
     },
     {
      "id": "bf4-cx9-devices",
-     "last_activity": "2026-11-19",
+     "last_activity": "2026-12-09",
      "milestone": null,
      "refs": [
       {
@@ -16407,28 +16495,52 @@
       },
       {
        "kind": "pr",
+       "number": 84,
+       "state": "open",
+       "title": "Configure BF4 and ConnectX-9 NIC resource limits"
+      },
+      {
+       "kind": "pr",
        "number": 71,
        "state": "merged",
        "title": "Fix overlapping default SF MACs on BF4 and ConnectX-9"
+      },
+      {
+       "kind": "pr",
+       "number": 42,
+       "state": "merged",
+       "title": "Support Weave HWS metadata and tunnel selectors"
+      },
+      {
+       "kind": "pr",
+       "number": 56,
+       "state": "merged",
+       "title": "fix(mlx5): support HWS inner TTL and hop-limit selectors"
       }
      ],
      "size": "XL",
      "started": "2026-11-06",
-     "status": "shipped",
-     "summary": "Adds BF4 and ConnectX-9 device models with shared multiport forwarding, enabling Weave qualification and fixed default SF addressing.",
-     "theme": "Devices",
+     "status": "in_progress",
+     "summary": "Adds BF4 and ConnectX-9 NIC models with shared-FDB multiport forwarding for Weave qualification; resource-limit configuration is still open.",
+     "theme": "NIC",
      "title": "Add BF4 and ConnectX-9 device profiles"
     },
     {
      "id": "device-checkpointing",
-     "last_activity": "2026-11-30",
+     "last_activity": "2026-12-07",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 72,
-       "state": "open",
-       "title": "Separate device checkpoint capture from live execution"
+       "number": 64,
+       "state": "merged",
+       "title": "Add shared mlx5 model checkpoint foundation"
+      },
+      {
+       "kind": "pr",
+       "number": 65,
+       "state": "merged",
+       "title": "Wire BF4 and CX9 native checkpoint lifecycle"
       },
       {
        "kind": "pr",
@@ -16444,39 +16556,33 @@
       },
       {
        "kind": "pr",
-       "number": 64,
-       "state": "merged",
-       "title": "Add shared mlx5 model checkpoint foundation"
-      },
-      {
-       "kind": "pr",
-       "number": 65,
-       "state": "merged",
-       "title": "Wire BF4 and CX9 native checkpoint lifecycle"
-      },
-      {
-       "kind": "pr",
        "number": 57,
        "state": "merged",
        "title": "Preserve mlx5 and RShim state across stack checkpoints"
       },
       {
        "kind": "pr",
-       "number": 70,
-       "state": "merged",
-       "title": "Add multiport/RDMA checkpoint qualification fixtures"
+       "number": 72,
+       "state": "open",
+       "title": "Separate device checkpoint capture from live execution"
       },
       {
        "kind": "pr",
-       "number": 67,
+       "number": 68,
        "state": "merged",
-       "title": "Quiesce power-controller watchers during checkpoints"
+       "title": "Add explicit reset-to-blank GPU checkpoint policy"
+      },
+      {
+       "kind": "pr",
+       "number": 70,
+       "state": "merged",
+       "title": "Add multiport/RDMA checkpoint qualification fixtures"
       }
      ],
      "size": "XL",
      "started": "2026-11-15",
      "status": "in_progress",
-     "summary": "Saves and restores mlx5, BF4, CX9 and RShim device state, including DPA execution, so guest VMs resume without a cold rebuild.",
+     "summary": "Saves and restores NIC, DPA, and PCC state across stack checkpoints so emulated labs can resume with guest-programmed devices intact.",
      "theme": "Checkpointing",
      "title": "Checkpoint and restore emulated devices with DPA state"
     },
@@ -16493,28 +16599,34 @@
       },
       {
        "kind": "pr",
-       "number": 42,
-       "state": "merged",
-       "title": "Support Weave HWS metadata and tunnel selectors"
-      },
-      {
-       "kind": "pr",
        "number": 56,
        "state": "merged",
        "title": "fix(mlx5): support HWS inner TTL and hop-limit selectors"
       },
       {
        "kind": "pr",
-       "number": 10,
+       "number": 42,
        "state": "merged",
-       "title": "mlx5: serialize meter state through flow transactions"
+       "title": "Support Weave HWS metadata and tunnel selectors"
+      },
+      {
+       "kind": "pr",
+       "number": 16,
+       "state": "merged",
+       "title": "Fix stock-BFB CQ creation and DPF flavor admission readiness"
+      },
+      {
+       "kind": "pr",
+       "number": 9,
+       "state": "merged",
+       "title": "Fix native mlx5 bridge forwarding and receive checksums"
       }
      ],
      "size": "L",
-     "started": "2026-10-22",
+     "started": "2026-10-21",
      "status": "shipped",
-     "summary": "Compiles DPF DOCA Flow and OVS packet rewrites, TTL actions and tunnel selectors into mlx5 hardware steering so routed traffic offloads correctly.",
-     "theme": "Offload",
+     "summary": "Lets DPF's OVS and DOCA Flow offload routed traffic, MAC and TTL rewrites, and HWS tunnel selectors through the emulated mlx5 device.",
+     "theme": "Networking",
      "title": "Offload OVS and DOCA Flow actions to mlx5"
     },
     {
@@ -16532,38 +16644,44 @@
      "size": "L",
      "started": "2026-10-30",
      "status": "shipped",
-     "summary": "Adds an experimental native cable linking two InfiniBand HCAs so stock drivers, OpenSM and libibverbs can exercise RDMA without IB hardware.",
+     "summary": "Connects two emulated mlx5 InfiniBand HCAs with a virtual cable so stock drivers and RDMA tools run without physical IB hardware.",
      "theme": "RDMA",
      "title": "Emulate two-HCA InfiniBand RDMA without hardware"
     },
     {
      "id": "rshim-boot-channel",
-     "last_activity": "2026-11-30",
+     "last_activity": "2026-12-09",
      "milestone": null,
      "refs": [
       {
-       "kind": "pr",
-       "number": 75,
+       "kind": "issue",
+       "number": 88,
        "state": "open",
-       "title": "Accept uncompressed ARM64 EFI kernels in RShim BFB boot media"
+       "title": "BlueField 5.15 OS installed from a BFB does not boot from disk on the virtual DPU"
       },
       {
        "kind": "pr",
        "number": 76,
-       "state": "open",
+       "state": "merged",
        "title": "Expose the managed RShim boot channel over USB redirection"
+      },
+      {
+       "kind": "pr",
+       "number": 75,
+       "state": "merged",
+       "title": "Accept uncompressed ARM64 EFI kernels in RShim BFB boot media"
+      },
+      {
+       "kind": "pr",
+       "number": 79,
+       "state": "merged",
+       "title": "Make the RShim USB boot FIFO size configurable"
       },
       {
        "kind": "pr",
        "number": 55,
        "state": "merged",
        "title": "DSXOSSM-125: Accept RShim boot input while a DPU reset is pending"
-      },
-      {
-       "kind": "pr",
-       "number": 31,
-       "state": "merged",
-       "title": "Add RShim device to component library"
       },
       {
        "kind": "pr",
@@ -16575,8 +16693,8 @@
      "size": "L",
      "started": "2026-11-05",
      "status": "in_progress",
-     "summary": "Lets hosts install BFBs over RShim, accepts older raw ARM64 EFI kernels, and adds USB redirection for BMC-driven DPU updates.",
-     "theme": "Boot and management",
+     "summary": "Provides the RShim boot path with BFB and uncompressed EFI support, configurable FIFO, and USB redirection for remote BMC updates.",
+     "theme": "DPU Boot",
      "title": "Managed RShim boot channel for BlueField DPUs"
     },
     {
@@ -16584,12 +16702,6 @@
      "last_activity": "2026-11-10",
      "milestone": null,
      "refs": [
-      {
-       "kind": "pr",
-       "number": 36,
-       "state": "merged",
-       "title": "mlx5: serve expansion-ROM NV TLVs and MNVDI for mlxconfig"
-      },
       {
        "kind": "pr",
        "number": 40,
@@ -16604,58 +16716,89 @@
       },
       {
        "kind": "pr",
+       "number": 46,
+       "state": "merged",
+       "title": "mlx5: report ROM TLV versions and accept mlxconfig ROM writes"
+      },
+      {
+       "kind": "pr",
+       "number": 36,
+       "state": "merged",
+       "title": "mlx5: serve expansion-ROM NV TLVs and MNVDI for mlxconfig"
+      },
+      {
+       "kind": "pr",
        "number": 26,
        "state": "merged",
        "title": "Serve management registers through ACCESS_REG on the primary DPU function"
       },
       {
        "kind": "pr",
-       "number": 33,
+       "number": 29,
        "state": "merged",
-       "title": "mlx5: log unserved management gateway accesses and failed ICMD requests"
+       "title": "mlx5: answer PFCC (flow control) through ACCESS_REG"
       },
       {
        "kind": "pr",
        "number": 47,
        "state": "merged",
        "title": "mlx5: bound the management gateway log and keep payloads out of it"
-      },
-      {
-       "kind": "pr",
-       "number": 29,
-       "state": "merged",
-       "title": "mlx5: answer PFCC (flow control) through ACCESS_REG"
       }
      ],
      "size": "L",
      "started": "2026-11-03",
      "status": "shipped",
-     "summary": "Answers mlxconfig, mlxfwreset and management register access so DPF agents can apply NV configuration and reboot DPUs correctly.",
+     "summary": "Answers mlxconfig, mlxfwreset, and ACCESS_REG so DPF and mlx5 tooling can read, write, and reset NV configuration as on hardware.",
      "theme": "Firmware",
      "title": "Emulate mlx5 firmware config and reset registers"
     },
     {
+     "id": "bluefield-bmc-inventory",
+     "last_activity": "2026-12-09",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 87,
+       "state": "open",
+       "title": "Add BlueField MCTP device"
+      },
+      {
+       "kind": "pr",
+       "number": 81,
+       "state": "merged",
+       "title": "Add BlueField-3 FRU and IPMB inventory device"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-03",
+     "status": "in_progress",
+     "summary": "Presents per-DPU FRU inventory and an MCTP/NC-SI endpoint so stock BlueField BMC firmware can discover each DPU and its OS state.",
+     "theme": "BMC",
+     "title": "Emulate BlueField BMC inventory and MCTP discovery"
+    },
+    {
      "id": "doca-dma-introspection",
-     "last_activity": "2026-12-02",
+     "last_activity": "2026-12-04",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
        "number": 73,
-       "state": "open",
+       "state": "merged",
        "title": "Fix BlueField discovery and DOCA memory registration compatibility"
       }
      ],
      "size": "M",
      "started": "2026-11-24",
-     "status": "in_progress",
-     "summary": "Lets DOCA discover the emulated BlueField, complete local DMA setup, and read paired-host state through a representor, read-only.",
-     "theme": "DOCA",
+     "status": "shipped",
+     "summary": "Lets DOCA discover the emulated BlueField, complete local DMA setup, and read paired-host state through a representor.",
+     "theme": "DPU",
      "title": "Enable DOCA DMA and paired-host introspection"
     },
     {
      "id": "bmc-vm-adapter",
-     "last_activity": "2026-11-10",
+     "last_activity": "2026-12-08",
      "milestone": null,
      "refs": [
       {
@@ -16666,21 +16809,33 @@
       },
       {
        "kind": "pr",
+       "number": 85,
+       "state": "merged",
+       "title": "Let a BMC factory reset restart the BMC's DHCP interfaces"
+      },
+      {
+       "kind": "pr",
        "number": 48,
        "state": "merged",
        "title": "bmc: accept bmc-mock's virsh dumpxml, attach-device and update-device forms"
+      },
+      {
+       "kind": "pr",
+       "number": 86,
+       "state": "open",
+       "title": "Say when a BMC factory reset is counted and which failures are final"
       }
      ],
      "size": "M",
      "started": "2026-11-06",
      "status": "shipped",
-     "summary": "Runs upstream bmc-mock unchanged inside a VM adapter, so Redfish management works against libvirt-backed hosts with fewer local patches.",
-     "theme": "Management",
+     "summary": "Runs upstream bmc-mock as a library for VM BMCs, and optionally restarts DHCP interfaces after factory reset as real BMCs do.",
+     "theme": "BMC",
      "title": "Run BMC mock as a VM management adapter"
     },
     {
      "id": "gb200-gpu-simulation",
-     "last_activity": "2026-10-28",
+     "last_activity": "2026-11-16",
      "milestone": null,
      "refs": [
       {
@@ -16694,13 +16849,25 @@
        "number": 17,
        "state": "merged",
        "title": "feat(nico): lab Scout from NICo's recipe with simulated GB200 GPUs"
+      },
+      {
+       "kind": "pr",
+       "number": 50,
+       "state": "merged",
+       "title": "Remove imported fixture and upstream iPXE patch context"
+      },
+      {
+       "kind": "pr",
+       "number": 60,
+       "state": "merged",
+       "title": "Remove Mokka/nvidia-smi guest and Scout integration"
       }
      ],
      "size": "L",
      "started": "2026-10-27",
      "status": "shipped",
-     "summary": "Presents simulated GB200 GPUs over PCI so unmodified Scout and nvidia-smi discover them with real GB200 identity in NICo labs.",
-     "theme": "Hardware simulation",
+     "summary": "Provides simulated GB200 GPUs that unmodified Scout and nvidia-smi discover on NICo lab hosts, with NVLink to the switch tray.",
+     "theme": "GPU",
      "title": "Simulate GB200 GPUs visible to NICo Scout"
     },
     {
@@ -16718,13 +16885,32 @@
      "size": "L",
      "started": "2026-10-26",
      "status": "shipped",
-     "summary": "Adds an NVLink switch tray image running simulated NVOS, serving the NMX-C and management surfaces NICo and RMS drive on hardware.",
-     "theme": "Hardware simulation",
+     "summary": "Provides an NVLink switch tray image with simulated NVOS, serving NMX-C gRPC so NICo labs can include NVLink switches.",
+     "theme": "NVLink",
      "title": "Simulate NVLink switch trays with NVOS"
     },
     {
+     "id": "nico-lab-ssh-allocations",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 82,
+       "state": "open",
+       "title": "Draft: Add management SSH user-data to NICo allocations"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-04",
+     "status": "in_progress",
+     "summary": "Adds an optional Ed25519 public key so new NICo allocations get a management account, since serial-console registration alone leaves SSH unavailable.",
+     "theme": "Lab Access",
+     "title": "Add management SSH access to NICo allocations"
+    },
+    {
      "id": "core-source-workspace",
-     "last_activity": "2026-11-09",
+     "last_activity": "2026-12-03",
      "milestone": null,
      "refs": [
       {
@@ -16735,36 +16921,85 @@
       },
       {
        "kind": "pr",
+       "number": 12,
+       "state": "merged",
+       "title": "Fix device SDK dependencies and simplify source instructions"
+      },
+      {
+       "kind": "pr",
        "number": 44,
        "state": "merged",
        "title": "fix: align Go imports with NVIDIA core module"
       },
       {
        "kind": "pr",
-       "number": 12,
+       "number": 61,
        "state": "merged",
-       "title": "Fix device SDK dependencies and simplify source instructions"
+       "title": "Update core pin for the x/crypto security upgrade"
+      },
+      {
+       "kind": "pr",
+       "number": 80,
+       "state": "merged",
+       "title": "Update pinned Core source to current public main"
       }
      ],
      "size": "M",
      "started": "2026-10-21",
      "status": "shipped",
-     "summary": "Assembles pinned Core sources with library device trees in an ignored local workspace, so builds reproduce and deleted files cannot reappear.",
-     "theme": "Build tooling",
+     "summary": "Pins the Core source and adds a source-workspace command that assembles library trees for local builds without leaking deleted upstream files.",
+     "theme": "Build",
      "title": "Pinned Core source workspace for local builds"
+    },
+    {
+     "id": "mit-licensing",
+     "last_activity": "2026-11-16",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 27,
+       "state": "merged",
+       "title": "Adopt MIT licensing and update security dependencies"
+      },
+      {
+       "kind": "pr",
+       "number": 53,
+       "state": "merged",
+       "title": "fix: align library licensing and remove upstream source context"
+      },
+      {
+       "kind": "pr",
+       "number": 58,
+       "state": "merged",
+       "title": "Complete source license headers and add regression checks"
+      },
+      {
+       "kind": "pr",
+       "number": 49,
+       "state": "merged",
+       "title": "Correct MIT source headers and include iPXE GPL terms"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-04",
+     "status": "shipped",
+     "summary": "Moves NVIDIA-owned library source to MIT with complete headers and checks, and keeps the upstream Mokka fixture under its own license.",
+     "theme": "Licensing",
+     "title": "Adopt MIT licensing for library source"
     }
    ],
-   "input_hash": "15646db3cf6978ee",
+   "input_hash": "60ebc98beb5df149",
    "model": "claude-haiku-5-5",
    "name": "vmctl-library",
-   "summary": "The project is heading toward faithful emulation of BlueField and ConnectX DPUs so stock vendor software and DPF/NICo deployments run unmodified. Checkpoint/restore and the managed RShim boot channel are the main work still in progress."
+   "summary": "The project is moving from emulating individual NICs and DPUs toward full BlueField DPU and BF4/ConnectX-9 qualification, with checkpoint and restore of device state as the main open work. Recent BMC, RShim, and BlueField inventory work points to running complete NICo and DPF lab stacks without hardware."
   },
   "dsx-ai-factory/vmctl-vis": {
-   "classified_at": "2026-12-02T03:07:12.380941+00:00",
+   "classified_at": "2026-12-09T21:32:07.301550+00:00",
    "features": [
     {
      "id": "device-layout-redraw",
-     "last_activity": "2026-11-18",
+     "last_activity": "2026-11-16",
      "milestone": null,
      "refs": [
       {
@@ -16772,20 +17007,39 @@
        "number": 22,
        "state": "merged",
        "title": "Refactor device layout"
-      },
-      {
-       "kind": "pr",
-       "number": 27,
-       "state": "merged",
-       "title": "Alternate stacked device shading and cover multiple connected devices"
       }
      ],
      "size": "L",
      "started": "2026-11-14",
      "status": "shipped",
-     "summary": "Devices now sit against the machines that bind them, and multi-bound devices draw as one shared card, making stacks easier to read.",
+     "summary": "Devices sit flush against the machines that bind them, and multi-bound devices render as one card, making stack topology easier to read.",
      "theme": "Topology",
      "title": "Draw devices as flush cards on bound machines"
+    },
+    {
+     "id": "cross-platform-releases",
+     "last_activity": "2026-11-17",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 1,
+       "state": "merged",
+       "title": "Add CI and portable cross-platform releases"
+      },
+      {
+       "kind": "pr",
+       "number": 28,
+       "state": "merged",
+       "title": "Limit automated native CI and release builds to Linux"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-19",
+     "status": "shipped",
+     "summary": "Automated CI and portable release builds cover Linux, Windows, and macOS on x64 and ARM64, with Linux-only native CI now keeping checks fast.",
+     "theme": "Release",
+     "title": "Add CI and portable cross-platform releases"
     },
     {
      "id": "palette-nvidia-colors",
@@ -16802,8 +17056,8 @@
      "size": "M",
      "started": "2026-11-11",
      "status": "shipped",
-     "summary": "Light and dark themes now use newly chosen original colors, removing copied Gruvbox palette values and attribution from the source tree.",
-     "theme": "Theming",
+     "summary": "Theme colors for light and dark modes are now original NVIDIA-authored values, removing copied Gruvbox palette attribution and assets.",
+     "theme": "Visual design",
      "title": "Replace Gruvbox palette with original NVIDIA colors"
     },
     {
@@ -16821,7 +17075,7 @@
      "size": "M",
      "started": "2026-11-09",
      "status": "shipped",
-     "summary": "The web UI now restricts script sources and blocks JavaScript evaluation, reducing the impact of injected scripts. It does not protect against all attacks.",
+     "summary": "The browser UI now sets a Content Security Policy that blocks injected scripts and JavaScript evaluation while keeping the app and live reload working.",
      "theme": "Security",
      "title": "Protect browser UI with a content security policy"
     },
@@ -16846,7 +17100,7 @@
      "size": "M",
      "started": "2026-11-11",
      "status": "shipped",
-     "summary": "A header checker guards first-party files, and README links document license scope and dependency provenance for source releases.",
+     "summary": "A header check now guards first-party files against missing license metadata, and README links clarify source-release licensing and dependency provenance.",
      "theme": "Compliance",
      "title": "Enforce license headers and clarify source licensing"
     },
@@ -16865,9 +17119,28 @@
      "size": "M",
      "started": "2026-11-18",
      "status": "shipped",
-     "summary": "Network captures are no longer cut off at a fixed count limit.",
+     "summary": "Network capture no longer stops at a fixed count, so users can inspect larger sets of captured network data.",
      "theme": "Networking",
      "title": "Remove arbitrary network capture count limits"
+    },
+    {
+     "id": "security-reporting-policy",
+     "last_activity": "2026-11-30",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 34,
+       "state": "merged",
+       "title": "Align SECURITY.md and private vulnerability reporting"
+      }
+     ],
+     "size": "S",
+     "started": "2026-11-30",
+     "status": "shipped",
+     "summary": "SECURITY.md now follows the core project policy and routes vulnerability reports through NVIDIA Product Security with mode details.",
+     "theme": "Security",
+     "title": "Align security policy and private vulnerability reporting"
     },
     {
      "id": "device-stack-shading",
@@ -16884,40 +17157,9 @@
      "size": "S",
      "started": "2026-11-17",
      "status": "shipped",
-     "summary": "Stacked devices use alternating shading and cover multiple connected devices, making groupings easier to distinguish.",
-     "theme": "Visualization",
+     "summary": "Stacked devices use alternating shading, and one card covers multiple connected devices, so grouped hardware is easier to tell apart.",
+     "theme": "Topology",
      "title": "Alternate stacked device shading across connected devices"
-    },
-    {
-     "id": "cross-platform-releases",
-     "last_activity": "2026-11-17",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 1,
-       "state": "merged",
-       "title": "Add CI and portable cross-platform releases"
-      },
-      {
-       "kind": "pr",
-       "number": 28,
-       "state": "merged",
-       "title": "Limit automated native CI and release builds to Linux"
-      },
-      {
-       "kind": "pr",
-       "number": 4,
-       "state": "merged",
-       "title": "Fix Linux desktop CI XKB runtime dependency"
-      }
-     ],
-     "size": "L",
-     "started": "2026-10-19",
-     "status": "shipped",
-     "summary": "Adds CI and portable releases for Linux, Windows, and macOS; pull-request native CI now runs Linux only, while releases cover Linux x64 and ARM64.",
-     "theme": "Release",
-     "title": "Add CI and portable cross-platform releases"
     },
     {
      "id": "web-favicon",
@@ -16934,15 +17176,15 @@
      "size": "S",
      "started": "2026-10-21",
      "status": "shipped",
-     "summary": "The web app uses the compact noodle-bowl logo as its favicon, with transparency and support for dark browser chrome.",
-     "theme": "Web UI",
+     "summary": "The web app now uses the compact noodle-bowl logo as its favicon, versioned to avoid stale browser caches.",
+     "theme": "Branding",
      "title": "Add noodle bowl favicon to web app"
     }
    ],
-   "input_hash": "a897d4aaabe113a8",
+   "input_hash": "898c3f6cebe461a6",
    "model": "claude-haiku-5-5",
    "name": "vmctl-vis",
-   "summary": "Recent work centers on the topology view, which now draws devices more clearly, and on hardening the web UI and release process. Licensing and security checks were also tightened for source releases."
+   "summary": "The project is hardening and polishing the vmctl stack visualizer: recent work redrew the topology graph, added browser security and license compliance checks, and made CI and releases cross-platform. No open PRs, issues, or milestones point to a new major capability yet."
   },
   "dsx-ai-factory/workload-map": {
    "classified_at": "2026-12-04T15:16:08.028941+00:00",

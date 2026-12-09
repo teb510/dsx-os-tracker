@@ -1625,6 +1625,11 @@
    "name": "Nishan Acharya",
    "type": "User"
   },
+  "Naster17": {
+   "blog": "https://naster17.xyz/",
+   "name": "Naster17",
+   "type": "User"
+  },
   "NastyaEvdokymova": {
    "blog": "",
    "name": "NastyaEvdokymova",
@@ -2094,6 +2099,11 @@
    "blog": "",
    "name": "Legion Programming System",
    "type": "Organization"
+  },
+  "StarBalll": {
+   "blog": "",
+   "name": "StarBalll",
+   "type": "User"
   },
   "StarPappy": {
    "blog": "",
@@ -5060,6 +5070,11 @@
    "name": "jerrylagosc",
    "type": "User"
   },
+  "jguillemat": {
+   "blog": "",
+   "name": "jguillemat",
+   "type": "User"
+  },
   "jimsmith": {
    "blog": "",
    "name": "jimsmith",
@@ -5610,6 +5625,11 @@
    "name": "Ilias Rinis",
    "type": "User"
   },
+  "liqcui": {
+   "blog": "",
+   "name": "Liquan Cui",
+   "type": "User"
+  },
   "liudaze": {
    "blog": "",
    "name": "liudaze",
@@ -5778,6 +5798,11 @@
   "malvira": {
    "blog": "mc1322x.devl.org",
    "name": "Mariano Alvira",
+   "type": "User"
+  },
+  "mamingyuan-nv": {
+   "blog": "",
+   "name": "Mingyuan Ma",
    "type": "User"
   },
   "mansimengde17": {
@@ -6413,6 +6438,11 @@
   "open-beagle": {
    "blog": "",
    "name": "Beagle Cloud Team",
+   "type": "Organization"
+  },
+  "open-policy-agent": {
+   "blog": "http://www.openpolicyagent.org",
+   "name": "Open Policy Agent",
    "type": "Organization"
   },
   "open-telemetry": {
@@ -7544,6 +7574,11 @@
    "blog": "",
    "name": "smg-project",
    "type": "Organization"
+  },
+  "sneh2909": {
+   "blog": "https://sneh2909.github.io/Portfolio/",
+   "name": "Sneh Shah",
+   "type": "User"
   },
   "snisarg": {
    "blog": "snisarg.github.io",
@@ -9451,13 +9486,14 @@
    "v": 2
   },
   "DiweiSun": {
-   "checked_at": "2026-11-27T03:54:41.535906+00:00",
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
    "confidence": "high",
    "domain": "intel.com",
-   "evidence": "intel.com commit email; 33 commits to Intel repos",
+   "evidence": "intel.com commit email; 33 commits to intel org (ai-reference-models)",
    "internal": false,
    "method": "claude",
-   "org": "Intel"
+   "org": "Intel",
+   "v": 2
   },
   "Efeselimsurekli": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -9683,6 +9719,16 @@
    "internal": false,
    "method": "claude",
    "org": "ByteDance",
+   "v": 2
+  },
+  "Hrishikeshkashyap": {
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
+   "confidence": "high",
+   "domain": "microsoft.com",
+   "evidence": "Profile company @microsoft and microsoft.com commit email; 17 commits to Azure org",
+   "internal": false,
+   "method": "claude",
+   "org": "Microsoft",
    "v": 2
   },
   "Hritik003": {
@@ -12806,6 +12852,16 @@
    "org": "",
    "v": 2
   },
+  "dry923": {
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
+   "confidence": "high",
+   "domain": "",
+   "evidence": "nvidia.com commit email",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "dsimpsonNV": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -13445,6 +13501,16 @@
    "internal": false,
    "method": "claude",
    "org": "Groq",
+   "v": 2
+  },
+  "gregmankes": {
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
+   "confidence": "low",
+   "domain": "digitalocean.com",
+   "evidence": "Only 2 commits to digitalocean org (app_action); gmail commit email",
+   "internal": false,
+   "method": "claude",
+   "org": "DigitalOcean",
    "v": 2
   },
   "gshtrasberg": {
@@ -14146,6 +14212,16 @@
    "internal": true,
    "method": "claude",
    "org": ""
+  },
+  "jblau-nv": {
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
+   "confidence": "low",
+   "domain": "",
+   "evidence": "-nv login suffix; bio says Senior Solutions Architect",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
   },
   "jdesfossez": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -15131,6 +15207,16 @@
    "org": "",
    "v": 2
   },
+  "lzw06061139": {
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Location only; no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "magicYang1573": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -15423,6 +15509,16 @@
    "internal": false,
    "method": "claude",
    "org": "Google",
+   "v": 2
+  },
+  "mitican": {
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "No profile, org, or commit signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "mitroko": {
@@ -15729,14 +15825,14 @@
    "v": 2
   },
   "naut-brian": {
-   "checked_at": "2026-11-27T03:54:41.535906+00:00",
-   "confidence": "unknown",
-   "domain": "",
-   "evidence": "Commits spread across community/various orgs",
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
+   "confidence": "low",
+   "domain": "octo.ai",
+   "evidence": "7 commits to octoml org (.github, relax); most other commits are to TVM community orgs",
    "internal": false,
    "method": "claude",
-   "org": "",
-   "web_checked_at": "2026-11-27T04:41:09.187566+00:00"
+   "org": "OctoAI",
+   "v": 2
   },
   "navyabijoy": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -15853,6 +15949,16 @@
    "confidence": "high",
    "domain": "",
    "evidence": "nvidia.com commit email",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "nmedveditsko-nvidia": {
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
+   "confidence": "low",
+   "domain": "",
+   "evidence": "-nvidia login suffix only; no other signals",
    "internal": true,
    "method": "claude",
    "org": "",
@@ -16361,13 +16467,14 @@
    "v": 2
   },
   "prbinu-nvidia": {
-   "checked_at": "2026-11-27T03:54:41.535906+00:00",
-   "confidence": "low",
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
+   "confidence": "medium",
    "domain": "",
-   "evidence": "login suffix -nvidia",
-   "internal": true,
+   "evidence": "22 commits to verda-cloud infra-controller; NVIDIA activity (23 commits) is not heavy",
+   "internal": false,
    "method": "claude",
-   "org": ""
+   "org": "Verda Cloud",
+   "v": 2
   },
   "preetham-p-m": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -17671,6 +17778,16 @@
    "org": "",
    "v": 2
   },
+  "svcprodigy": {
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "No profile, org, or commit signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "svcrunai-triage": {
    "checked_at": "2026-12-03T07:38:52.884619+00:00",
    "confidence": "low",
@@ -17994,6 +18111,16 @@
    "org": "",
    "v": 2
   },
+  "tummidijayavardhan": {
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "No profile, org, or commit signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "tungns84": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -18302,6 +18429,16 @@
    "internal": false,
    "method": "claude",
    "org": "WithJam",
+   "v": 2
+  },
+  "wjinxu": {
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Only 3 commits to elizaOS, a community project; no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "wnswo23": {
@@ -18804,6 +18941,16 @@
    "v": 2,
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
+  },
+  "ziyixiong-nv": {
+   "checked_at": "2026-12-09T21:13:59.094546+00:00",
+   "confidence": "high",
+   "domain": "",
+   "evidence": "Profile company field is NVIDIA",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
   },
   "ziyodovanvar": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
