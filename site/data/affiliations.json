@@ -1,5 +1,10 @@
 {
  "orgs": {
+  "0wnerDied": {
+   "blog": "https://t.me/OwnerDiedddd",
+   "name": "Neptune",
+   "type": "User"
+  },
   "0xle0ne": {
    "blog": "",
    "name": "leone",
@@ -128,6 +133,11 @@
   "Aarana12": {
    "blog": "",
    "name": "Areli Arana",
+   "type": "User"
+  },
+  "Aayush-Joshi23": {
+   "blog": "",
+   "name": "Aayush Joshi",
    "type": "User"
   },
   "Abhisht01": {
@@ -1395,6 +1405,11 @@
    "name": "Mallesh5150",
    "type": "User"
   },
+  "ManTD2003": {
+   "blog": "",
+   "name": "Tr\u1ea7n Duy M\u1eabn",
+   "type": "User"
+  },
   "Mandala-Software-House": {
    "blog": "",
    "name": "Mandala Software House",
@@ -2570,6 +2585,11 @@
    "name": "abdoshabakat-1",
    "type": "User"
   },
+  "abhijithshreesh": {
+   "blog": "https://www.linkedin.com/in/abhijithshreesh/",
+   "name": "Abhijith Shreesh",
+   "type": "User"
+  },
   "abhinavrathee": {
    "blog": "https://rathee.is-a.dev/",
    "name": "Abhinav Rathee",
@@ -3023,6 +3043,11 @@
   "aryanbhave": {
    "blog": "",
    "name": "Aryan Bhave",
+   "type": "User"
+  },
+  "aryanxk02": {
+   "blog": "aryankx.vercel.app",
+   "name": "Aryan Kenchappagol",
    "type": "User"
   },
   "asas1asas200": {
@@ -3740,6 +3765,11 @@
    "name": "danmohedano",
    "type": "User"
   },
+  "darshangodase": {
+   "blog": "https://darshangodase.netlify.app/",
+   "name": "Darshan  godase",
+   "type": "User"
+  },
   "data-dot-all": {
    "blog": "",
    "name": "data-dot-all",
@@ -4018,6 +4048,11 @@
   "dunefro": {
    "blog": "",
    "name": "Vedant Pareek",
+   "type": "User"
+  },
+  "dungdinh60240505": {
+   "blog": "",
+   "name": "dungdinh60240505",
    "type": "User"
   },
   "dvdsantamaria": {
@@ -4409,6 +4444,11 @@
    "blog": "",
    "name": "fuhao009",
    "type": "User"
+  },
+  "fullcontact": {
+   "blog": "http://fullcontact.com/",
+   "name": "FullContact",
+   "type": "Organization"
   },
   "fullstorydev": {
    "blog": "https://bionic.fullstory.com/",
@@ -8205,6 +8245,11 @@
    "name": "Tracel AI",
    "type": "Organization"
   },
+  "trantrunganh2k3": {
+   "blog": "",
+   "name": "Tran Trung Anh",
+   "type": "User"
+  },
   "trg0124": {
    "blog": "",
    "name": "trg0124",
@@ -9660,6 +9705,16 @@
    "org": "Intel",
    "v": 2
   },
+  "DucChung2123": {
+   "checked_at": "2026-12-11T23:39:45.529107+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no employer signals; only gmail commit email and no org activity",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "Efeselimsurekli": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -10436,6 +10491,16 @@
    "org": "",
    "v": 2
   },
+  "Nikhitkumar": {
+   "checked_at": "2026-12-11T23:39:45.529107+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "bio says SRE but names no employer; only gmail commit email",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "Niv-Fadida": {
    "checked_at": "2026-12-08T18:40:12.773584+00:00",
    "confidence": "unknown",
@@ -10561,6 +10626,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "No employer signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "QuasarRay": {
+   "checked_at": "2026-12-11T23:39:45.529107+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no company, org, or corporate email signals",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -11137,6 +11212,16 @@
    "org": "Calderdale College",
    "v": 2
   },
+  "YifanLi3": {
+   "checked_at": "2026-12-11T23:39:45.529107+00:00",
+   "confidence": "high",
+   "domain": "nvidia.com",
+   "evidence": "explicit profile company NVIDIA",
+   "internal": true,
+   "method": "claude",
+   "org": "NVIDIA",
+   "v": 2
+  },
   "Yizrael": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -11678,6 +11763,16 @@
    "internal": true,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "anthonylu23": {
+   "checked_at": "2026-12-11T23:39:45.529107+00:00",
+   "confidence": "low",
+   "domain": "nyu.edu",
+   "evidence": "nyu.edu commit email, possibly student affiliation rather than employment",
+   "internal": false,
+   "method": "claude",
+   "org": "New York University",
    "v": 2
   },
   "anwarchk": {
@@ -12315,6 +12410,16 @@
    "v": 2,
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
+  },
+  "bshephar": {
+   "checked_at": "2026-12-11T23:39:45.529107+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "commits only to kernel.org mirror repos and a 2-commit personal-style org; bne-home.net is a personal domain",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
   },
   "buddha-dai": {
    "checked_at": "2026-12-04T14:58:03.163456+00:00",
@@ -13574,6 +13679,16 @@
    "org": "",
    "v": 2
   },
+  "frronan": {
+   "checked_at": "2026-12-11T23:39:45.529107+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no commit email domains or org activity",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "futurianh1k": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -13622,6 +13737,16 @@
    "internal": true,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "gazz": {
+   "checked_at": "2026-12-11T23:39:45.529107+00:00",
+   "confidence": "high",
+   "domain": "groq.com",
+   "evidence": "groq.com commit email domain; one NVIDIA-org commit is not significant",
+   "internal": false,
+   "method": "claude",
+   "org": "Groq",
    "v": 2
   },
   "gertln": {
@@ -15275,6 +15400,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "no signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "lifengli137": {
+   "checked_at": "2026-12-11T23:39:45.529107+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no employer signals; only gmail commit email",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -18923,6 +19058,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "yasho191": {
+   "checked_at": "2026-12-11T23:39:45.529107+00:00",
+   "confidence": "medium",
+   "domain": "amazon.com",
+   "evidence": "bio states LLM Inference Optimization @Amazon; profile company field lists UCSD as a student affiliation",
+   "internal": false,
+   "method": "claude",
+   "org": "Amazon",
    "v": 2
   },
   "ybogucharov": {
