@@ -1,6 +1,138 @@
 {
- "generated_at": "2026-12-11T23:48:45.314286+00:00",
+ "generated_at": "2026-12-12T22:28:55.479994+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-12T22:28:55.479994+00:00",
+   "id": "325333e438e9b321",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Article on a 96 MW Nvidia Aurora data center and grid impact; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-12T20:15:00+00:00",
+   "snippet": "",
+   "source": "MLQ.ai",
+   "title": "Nvidia's 96 MW Aurora data center will throttle AI for the grid in 2027",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmxiSjlraEJGVjJJQjhDTWtHYjMzS05oZm84WDdmR254amphdmo4U3NkUkwzLTc5MUtGU3hpN3ZvcW5lUlFaOUw4TnRia25NUXFTQlVaVW9xQXBQLU9VUk1ZNWRpdGdYVjAtanNhYTVEMHItSm9uWWdsY2V4d05pOWVZZDlERGpGcV9aczM1Z2lzejlER0E?oc=5"
+  },
+  {
+   "discussion_url": "https://news.ycombinator.com/item?id=50863889",
+   "first_seen": "2026-12-12T22:28:55.479994+00:00",
+   "id": "c163b3c52cd8ce15",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Hacker News thread on running AI locally on low-RAM PCs; unrelated to tracked projects."
+   },
+   "origin": "hn:\"Run:ai\"",
+   "origins": [
+    "hn:\"Run:ai\""
+   ],
+   "points": 4,
+   "published": "2026-12-12T09:00:42+00:00",
+   "snippet": "",
+   "source": "Hacker News",
+   "title": "Run AI locally on PCs with limited RAM, even without a dedicated GPU",
+   "url": "https://news.ycombinator.com/item?id=50863889"
+  },
+  {
+   "first_seen": "2026-12-12T22:28:55.479994+00:00",
+   "id": "1ce0f0eac6d08efa",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent"
+    ],
+    "summary": "Reports Nvidia will retain ownership of GPUs sold to regional cloud providers and add fleet surveillance telemetry."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-12T02:38:03+00:00",
+   "snippet": "",
+   "source": "news.lavx.hu",
+   "title": "Nvidia to Retain Ownership of GPUs Sold to Regional Cloud Providers, Adds Fleet Surveillance",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcXhqTk5VVWdKYUYyV3dpS05FZ1NNcVN1UUlDdzZBbmR5Rkxrdk9lQUJWZ1hoMUNqQ0NwTHRHNFJ1VGxTNWVDdURScDEzMjVXaDZGMlZkNERSd01VSjZNZmwyb01UWjYyeXF6NzBEQk1INGltYTJuN2ZEd3BqTndsaTkyWWplZE1hSi1MVjVUNlRmZXRwM3YycW44aC1ZdXc4NjVxR1JTTnBCV0NhYXRhT1pQS0F6dldnOGNXTQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-12T22:28:55.479994+00:00",
+   "id": "b8b31cf5f9bbe5e7",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports Nvidia plans a lease-only supply model for Vera Rubin systems; no tracked project involved."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-12T00:43:00+00:00",
+   "snippet": "",
+   "source": "TradingView",
+   "title": "Nvidia Plans Lease-Only Supply Model for Next-Generation Vera Rubin Systems",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZEJzdjFQaDZ3bllFVUNaNEFjU2JxRC01TEdmR1JNSVo0VHg0aDV1Tkw4REI1SExuMnlPNDhiNFR0OHVlOUNKb1lYRUVvc09uYk92eDhSbmVhVTRhQWx5QVI3LS0tam96TEl3S2hCOXBaVUg4dkxYbnZSaEplYkFDR25PdWV1b3JobnZoSUpzcTZBTUl0YmpuSUM5QTZkM3puVGtRSGZHRnNiaEpFanN1OGdUWTM1SGxGcnAycFJQeWx2ZjNpVi1rWFBOVy1zTUg0T1ZubA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-12T22:28:55.479994+00:00",
+   "id": "96ab491877c06a50",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent"
+    ],
+    "summary": "Reports Nvidia will own cloud systems and add Fleet Intelligence, linking to the fleet telemetry tooling."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-11T23:01:00+00:00",
+   "snippet": "",
+   "source": "Briefs Finance",
+   "title": "Nvidia to Own Cloud Systems, Add Fleet Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObGtWUEtzTXZSNE9nTS1Eb2k5ZXh6dGdFNklRck8wV1QybkhxeXl3TV9zUHh4aVRYeHNWYUo4VlFtTldYcExIUWhvV1BKcEl2WlgxSUsxN3pQR2E2UTlKSmE4dzY2UG5IdjUyZkM5NUdhVEpmNnpkSndHeVJfVUtOakVRQWZMbXlwV01MUTVfb0xhUQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-12T22:28:55.479994+00:00",
+   "id": "3a11ae85c5fc431b",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports Nvidia leasing AI chips to block smuggling to China; no tracked project involved."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-11T15:49:22+00:00",
+   "snippet": "",
+   "source": "\uc870\uc120\uc77c\ubcf4",
+   "title": "NVIDIA Leases AI Chips to Block Smuggling to China",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlB5MzdMNExkamVXVzc2NXdJUlZlTG51RkFaZ0FrM2dyNXJDQkdWUHlwZXNWRFFRN0JrZ3paYk9iQTRub1ltc0NGZGVtdnhNZG1KSy0yNEZJN3JYSnZqMGZSQlBwSTJ5TEpxbFE0TTI3bzlSc2RLaVYtak5lRGZ0bnNwWklwLWRF?oc=5"
+  },
   {
    "first_seen": "2026-12-11T23:48:45.314286+00:00",
    "id": "7ca52f946eae9846",
@@ -84,6 +216,27 @@
    "source": "Certified Strategic",
    "title": "Huang apologises as NVIDIA moves to renting its newest chips",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcDFnZUZvbGg5ejlsMkpGM2FaMUMwVEVkM1FlSDdFcW42ZkFESXNUYjdkNlQyd1dKQ2taU092OWNWb09WQXp6dWJ5SDZ6Q0FyWFZyVE5tOXNkXzJvTVZxZ19Sc2xOc0dfWjlFTTJDWEtpNmRWWEs2VlA4U0tabkI5RWRzVVJmSW8tbE5vSFIycENiNjBmT3RuQkdtb3Z3NU1XVjUtUlhBMA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-12T22:28:55.479994+00:00",
+   "id": "5530adb0df89f9cc",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Taiwan asks Nvidia to explain reported chip export violations; no tracked project involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-11T04:35:00+00:00",
+   "snippet": "",
+   "source": "Free Malaysia Today",
+   "title": "Taiwan seeks Nvidia\u2019s explanation on reported chip export violations",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa3RnLVNIZWRmY3RLWHBiLUNQNjVVdnk1YmtVT3VvR2Rwc0pEcGdPNW1PcnBDUTdXNW9MVmtaUU9VMVN6eWR3NklyZ3lsWnBlSk9wbzlZSWh0UHA3bl9TQXVpbU1xVUZrMzRYUF9rdkF0a3VfQjN5MTFOb2NnaWhsa0YxbVJtbXJkMjI0WHRzOFNvdGVlZE1xS0VHRVoyS2VtVkp5aXNkZXlnTW8tTDFEaUxvNVBudWJwanpiY3otSEZyWkVSbXA3dA?oc=5"
   },
   {
    "first_seen": "2026-12-11T23:48:45.314286+00:00",
@@ -958,6 +1111,27 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWhmUlhVekxSdU5uUzAtUFZEaWhQdFdPNVc1YVZIS084cDctVUxhWjAxVGR0eU1CcVlmaF93TkhvWWhaajVuaWMwRWVwaU5DS0RxYXpxSFhWUzJmUDRBZzlqREl4LTlWX0NQUGxUY0tJelJCTE9CRXpiREdPRWtNbGxXQUtkTjJSS3RmWWRjWDFDLUpJSnNYMHpkQThQaTA?oc=5"
   },
   {
+   "first_seen": "2026-12-12T22:28:55.479994+00:00",
+   "id": "0ebdfa293ca53955",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Red Hat piece on UK institutions building resilient AI; no tracked project named."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-12-07T17:45:35+00:00",
+   "snippet": "",
+   "source": "AI Magazine",
+   "title": "Red Hat: How UK Institutions are Building for Resilient AI",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZlhOZEZfMGNFNEN3TXRDUjlmMDFuUGp2THBIODlSVFVBUDRENUxRU0dFR1BjV1NOc2FUNmJsN1RpNmRMZUpGakNuRUNDZTczQnV6T2o5OFdQY3VZUm9oVl9YcXRmalYtZWx0eXNKbkx2LUtqQl9MREhCUVdkaVJvckRPT2RmZ3VBclUxRFFJZTNKeEVNSjlWOHVzdzRaTWRDak5DRjV5b2l6QWM?oc=5"
+  },
+  {
    "first_seen": "2026-12-08T18:51:37.914032+00:00",
    "id": "65fb9bfc8ee323b7",
    "llm": {
@@ -977,6 +1151,27 @@
    "source": "Wisevoter",
    "title": "Nvidia Hires Firm to Find First Compliance Chief",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdmNZbVdkbkR2b1M5M056c1VZWjhKVDBLejZGN2pTbmFTd2hrZWFVXzlncHlBTWdndU9qdnI3aVl3MmFCY2tOcVplQ3R6ZW5vSjZqcy1NcXYzYVNxSl9DakFEZjBrZGlGSzFWNG53N1N2aWNENk1BR1RzSTI4OC1MYXdXUVlVMlQ4dXc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-12T22:28:55.479994+00:00",
+   "id": "289b09338507a54c",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Red Hat piece on UK banks and sovereign AI choice; no tracked project named."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-12-07T16:31:51+00:00",
+   "snippet": "",
+   "source": "FinTech Magazine",
+   "title": "Red Hat: How UK Banks Are Rebuilding for Sovereign AI Choice",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaUU1V01yTWtnRnZDOWVTZkZmZ1duVDlqY19hOG1rR29uZkJnMkwtZDFxbmpMcW55NjVELUVFVGtsdW82VF9BMTJUb2MzX2pKU1JQWHBfLU04VEtvWUhtS0s0bDlZTjBpMkZsY2J0ZGhDbWhVZXJfOC1xMEpzVDBJQkZVUDY5Z3VXWG1wZERLOVZlR001RjZWeGhESQ?oc=5"
   },
   {
    "first_seen": "2026-12-07T19:59:02.611875+00:00",
@@ -2152,6 +2347,27 @@
    "source": "NeoTeo",
    "title": "Jensen Huang\u2019s written statement on Nvidia\u2019s export controls response",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlllNUthWE9id096Z2dmQ2VybmtYbTEwZzRubDhaRkhUXzU1RV9nWjZNUFhUWWxnNlRvRDh2c3luYVlzazYyajRhMkJXV0tRTksyalc4eExCempBMkdRb28tMjRfWGdWLW82MWk5VUpoa3VtRWE3ckNBb0xlWEFnY2Faa3V2dWdJWVkwdnV2TUdsQjZEbk1NS1Z4ZFlmMDUxT2tFZjFQallndDQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-12T22:28:55.479994+00:00",
+   "id": "d4d2b59fcd9fa1f6",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Data Center Frontier article on physical architecture of AI infrastructure; no tracked project named."
+   },
+   "origin": "google:\"DSX Exchange\" NVIDIA",
+   "origins": [
+    "google:\"DSX Exchange\" NVIDIA"
+   ],
+   "published": "2026-12-03T08:00:00+00:00",
+   "snippet": "",
+   "source": "Data Center Frontier",
+   "title": "Beyond Modular: Reengineering the Physical Architecture of AI Infrastructure",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSm9YMkotOXZ1cEtCTjJQOHdJNkh3dXlGUXdtZkhQMXJER05XY01lM0F0ZTcxakxOYWJzb3pJYnZyeVpObFVpdWFQX2tjSFNsR2R2Y1RseUJ6enVtSTdsQWRQYjdKVU9VYm8tMlkweUxHaUE2Y0c5bWZmNEM0TV9ESzlHRG5nZ1JHcW01MF9pUC05ZEM2dnVCSzg3MHBRV2J5bWE5Wk9lUDF5dWU4T3kydmhHZ3R4eElJUHVCY2tZZ21CUncwX0VjOERoWmpnMWs?oc=5"
   },
   {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
@@ -5465,6 +5681,27 @@
    "source": "PCMag Australia",
    "title": "Nvidia Makes AI GPU Location Tracking Mandatory for Foreign Buyers",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObElaMThlMXB5YXVQcHIyNjN5VFRQQm1BckxlQTNlM0RuZWxudEVQWkJfYV95bHJHR1JUSjg1NWw0ZEFqaERXSGhodDI3OW5ma1FySmJveV9mZS1OTDg4M1A5MnlRZlo0cFdVUmdoUU9vbEtabkd1SWdvS09OTFV3cHVBMklHREU1dUVldDBPYzd6d3FkaDJDYjJLQnV4dw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-12T22:28:55.479994+00:00",
+   "id": "fbc50c93f0a7acc9",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports mandatory GPU location tracking for foreign buyers; no tracked project named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T21:03:00+00:00",
+   "snippet": "",
+   "source": "PCMag UK",
+   "title": "Nvidia Makes AI GPU Location Tracking Mandatory for Foreign Buyers",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWlBYkFBejgzb2k0LU03VHAzUWw2X3FUeFY5Tkp3R1dJY3U0eE9PcFJMQUdDc2N2OHl5YlB1NWdOcVJiUlhscmZJbUVGS2lZUHZGZGJGZnFzWDZrOE5ONFJJX0MtaTEwcnB3MGxxMjRpX0x1V290RkRfdGFaeGJPQ3JZakV6ekVkcVRwaXMzcVhNQnFIazhtYm1hUEJMdw?oc=5"
   },
   {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
@@ -8960,6 +9197,27 @@
    "source": "Cloud Native Now",
    "title": "Kubernetes Is Strengthening its Position as the AI Platform of Choice",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOVptRDBiZ05UdVdvZmdvSmtRbDVnWUhDMW9raGFqXzNSbGpzVDhBamh2SkVXQjV4aVdVaGRtYWFWakR1Z19PWGZ6bTQ3c3c3bnZZbUk4NzEydWFuR2NnZ1ppbHhjZW5WbDZiTk9NZlQ2S3VnaHFXeXY5WXFyVThPdGpsNzRFQUNRTDI5dVlrUmpIUGZEVHJoOU1hWFNaMkVteWJXUXlrNXdxZw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-12T22:28:55.479994+00:00",
+   "id": "40895ce03ac1898d",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Investor commentary on Broadcom versus Nvidia rivals; no tracked project involved."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-11-13T08:00:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "How Investors May Respond To Broadcom (AVGO) As Nvidia Rivals Gain Attention",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX0xWSnBueFFzSXBQWHpGdGNBY1NPYW1uMnA4aWFzSkhTXy04WTh2SmZoSU95LThlZ254RmZhRTk5NFNHSXcyRlJmT2Vwd094T3ZFa1JUYkx0ZmtBSGl1Mnp4eUtPNzRDeTJraWhjMWpfTEs4T0lwRUNfUUJPa0ZJcEIxNU45akFkTXJ1czVLVHVHNzZqRnItTVJBUHE4RktPZUE?oc=5"
   },
   {
    "discussion_url": "https://news.ycombinator.com/item?id=50479603",

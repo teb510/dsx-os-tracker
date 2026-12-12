@@ -1840,6 +1840,11 @@
    "name": "Prescience Lab",
    "type": "Organization"
   },
+  "Prism-Shadow": {
+   "blog": "https://prismshadow.com/",
+   "name": "PrismShadow",
+   "type": "Organization"
+  },
   "Priyansh-Techno": {
    "blog": "",
    "name": "Priyansh-Techno",
@@ -2178,6 +2183,11 @@
   "Syllo": {
    "blog": "",
    "name": "Maxime Schmitt",
+   "type": "User"
+  },
+  "TKONIY": {
+   "blog": "https://dengyangshen.netlify.app",
+   "name": "Yangshen Deng",
    "type": "User"
   },
   "TStarkLtd": {
@@ -5153,6 +5163,11 @@
   "jay1871": {
    "blog": "",
    "name": "jay1871",
+   "type": "User"
+  },
+  "jaykay233": {
+   "blog": "https://blog.nowcoder.net/zyx233",
+   "name": "jaykay233",
    "type": "User"
   },
   "jdehotin": {
@@ -10196,6 +10211,16 @@
    "org": "AIGravity",
    "v": 2
   },
+  "KeBbboy": {
+   "checked_at": "2026-12-12T22:21:18.796108+00:00",
+   "confidence": "low",
+   "domain": "prismshadow.com",
+   "evidence": "2 commits to Prism-Shadow repos (penguin-harness-benchmark, penguin-harness-plugins); only qq.com commit email, no profile company",
+   "internal": false,
+   "method": "claude",
+   "org": "Prism-Shadow",
+   "v": 2
+  },
   "KellyGong": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -10990,6 +11015,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "SteaVq": {
+   "checked_at": "2026-12-12T22:21:18.796108+00:00",
+   "confidence": "high",
+   "domain": "njupt.edu.cn",
+   "evidence": "explicit profile company and bio describing graduate student status at the university",
+   "internal": false,
+   "method": "claude",
+   "org": "Nanjing University of Posts and Telecommunications",
    "v": 2
   },
   "Stillstellung": {
@@ -11923,6 +11958,16 @@
    "internal": false,
    "method": "claude",
    "org": "Stony Brook University",
+   "v": 2
+  },
+  "attack204": {
+   "checked_at": "2026-12-12T22:21:18.796108+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "single commit to an NVIDIA repo, qq.com email, no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "aung-san-i": {
@@ -19335,6 +19380,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "Only few commits to openEuler/Kunpeng; weak",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "zhaodong-ai": {
+   "checked_at": "2026-12-12T22:21:18.796108+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile company, no org commits, only qq.com commit email",
    "internal": false,
    "method": "claude",
    "org": "",

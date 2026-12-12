@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T23:50:57.007729+00:00",
+ "generated_at": "2026-12-12T22:30:54.751738+00:00",
  "repos": {
   "ai-dynamo/dynamo": {
    "classified_at": "2026-12-07T20:02:16.187919+00:00",
@@ -12803,115 +12803,128 @@
    "summary": "NKTP is moving from hand-written Collector YAML toward reusable blueprints that users configure through named parameters, with Kubernetes enrichment and trace routing now landing by default. Work is also shifting to proving the pipeline at scale and making operator docs easier to find."
   },
   "dsx-ai-factory/nvkr": {
-   "classified_at": "2026-12-04T15:16:08.028941+00:00",
+   "classified_at": "2026-12-12T22:30:54.751738+00:00",
    "features": [
     {
      "id": "composite-gpu-site-release",
-     "last_activity": "2026-11-16",
+     "last_activity": "2026-12-12",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 373,
-       "state": "merged",
-       "title": "feat(inputs): release the NVKE GPU site as one composite Definition"
+       "number": 810,
+       "state": "open",
+       "title": "feat(qualification)!: verify native executable index members"
       },
       {
        "kind": "pr",
-       "number": 377,
-       "state": "merged",
-       "title": "feat(factory): grow result collectors to 64 buckets and add GB200 to the GPU site composite"
+       "number": 822,
+       "state": "open",
+       "title": "chore(catalog): pin every NVKE source to v0.25.0-rc.4"
       },
       {
        "kind": "pr",
-       "number": 436,
-       "state": "merged",
-       "title": "feat(qualification): generate complete composite qualify and smoke workflows"
-      },
-      {
-       "kind": "pr",
-       "number": 505,
-       "state": "merged",
-       "title": "docs(evidence): record the hosted GPU-site composite publication"
+       "number": 821,
+       "state": "open",
+       "title": "feat(nvke): include the provisioned provider chart in releases"
       }
      ],
      "size": "XL",
-     "started": "2026-11-04",
+     "started": "2026-12-10",
      "status": "in_progress",
-     "summary": "One Definition and one Run now build all NVKE GPU-site outputs into one Release, with hosted publication proof still pending.",
+     "summary": "Assembles the NVKE family Definitions into one composite Release, so a GPU site is published and verified as a single unit.",
      "theme": "Release",
      "title": "Release the NVKE GPU site as one composite Definition"
     },
     {
-     "id": "workflow-scaling",
-     "last_activity": "2026-11-20",
+     "id": "native-toolchains-in-run",
+     "last_activity": "2026-12-11",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 264,
+       "number": 597,
        "state": "merged",
-       "title": "feat(ci): partition one logical run with a core execution graph"
+       "title": "feat: build native disk runtimes inside each Run"
       },
       {
        "kind": "pr",
-       "number": 271,
+       "number": 651,
        "state": "merged",
-       "title": "perf(factory): split execution partitions at declared timeout gaps"
+       "title": "feat(runtime): build management toolchains inside each Run"
       },
       {
        "kind": "pr",
-       "number": 565,
+       "number": 642,
        "state": "merged",
-       "title": "feat(factory)!: shrink Plan store to 3.55 MB with stable records"
-      },
-      {
-       "kind": "pr",
-       "number": 522,
-       "state": "merged",
-       "title": "feat(factory)!: share generated Plan records across bundles"
-      },
-      {
-       "kind": "pr",
-       "number": 509,
-       "state": "merged",
-       "title": "feat(factory): set GitHub job boundaries by authority and runner"
-      },
-      {
-       "kind": "pr",
-       "number": 534,
-       "state": "merged",
-       "title": "perf(factory): share Run sources and batch image publication"
-      },
-      {
-       "kind": "pr",
-       "number": 273,
-       "state": "merged",
-       "title": "perf(factory): forward partition results through per-worker fragments"
+       "title": "feat(catalog): capture pinned-tool authored inputs"
       }
      ],
-     "size": "L",
-     "started": "2026-10-29",
+     "size": "XL",
+     "started": "2026-12-01",
      "status": "shipped",
-     "summary": "Large generated workflows now split into bounded partitions and share compact Plan records, keeping them within provider limits.",
-     "theme": "Pipeline",
-     "title": "Scale generated workflows with partitions and shared Plans"
+     "summary": "Disk jobs build their Packer runtime inside the same Run, so no runtime artifact must exist before the pipeline starts.",
+     "theme": "Build system",
+     "title": "Build toolchains and disk runtimes inside each Run"
+    },
+    {
+     "id": "platform-executable-indexes",
+     "last_activity": "2026-12-12",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 805,
+       "state": "open",
+       "title": "feat(lifecycle): publish executable outputs as platform indexes"
+      },
+      {
+       "kind": "pr",
+       "number": 810,
+       "state": "open",
+       "title": "feat(qualification)!: verify native executable index members"
+      },
+      {
+       "kind": "pr",
+       "number": 795,
+       "state": "merged",
+       "title": "feat(delivery): add executable index identity and held packaging"
+      },
+      {
+       "kind": "issue",
+       "number": 296,
+       "state": "open",
+       "title": "feat(delivery): publish multi-platform executables as OCI image indexes"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-02",
+     "status": "in_progress",
+     "summary": "Executables publish one OCI index covering amd64 and arm64, with each child signed, attested, and checked before consumers use it.",
+     "theme": "Release",
+     "title": "Publish executable outputs as multi-platform OCI indexes"
     },
     {
      "id": "validator-framework",
-     "last_activity": "2026-12-03",
+     "last_activity": "2026-12-12",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 658,
+       "number": 844,
        "state": "open",
-       "title": "feat(validation)!: remove validators run --profile and the indexed catalog"
+       "title": "feat(validation): pass run-scoped parameters to validator suites"
+      },
+      {
+       "kind": "pr",
+       "number": 826,
+       "state": "open",
+       "title": "feat(validation): add the junit-xml/v1 result interpreter"
       },
       {
        "kind": "pr",
        "number": 657,
-       "state": "open",
+       "state": "merged",
        "title": "feat(validation): interpret go test results of registered validators"
       },
       {
@@ -12919,12 +12932,6 @@
        "number": 593,
        "state": "merged",
        "title": "feat(validation): run registered validators and print a ValidationResult"
-      },
-      {
-       "kind": "pr",
-       "number": 587,
-       "state": "merged",
-       "title": "feat(validation): execute bound suites through an isolated container command"
       },
       {
        "kind": "pr",
@@ -12940,21 +12947,21 @@
       },
       {
        "kind": "pr",
-       "number": 567,
+       "number": 587,
        "state": "merged",
-       "title": "docs(adr-24): define validators as registered container commands bound to a Run"
+       "title": "feat(validation): execute bound suites through an isolated container command"
       }
      ],
      "size": "XL",
      "started": "2026-11-19",
      "status": "in_progress",
-     "summary": "Validators run as registered containers against a completed Run, and interpreted test results make skipped suites fail.",
+     "summary": "Validators run as registered containers bound to a finished Run, with a structured result and new result interpreters for test reports.",
      "theme": "Validation",
      "title": "Registered container validators bound to completed Runs"
     },
     {
      "id": "hardware-e2e-workflow",
-     "last_activity": "2026-12-03",
+     "last_activity": "2026-12-12",
      "milestone": null,
      "refs": [
       {
@@ -12965,34 +12972,28 @@
       },
       {
        "kind": "pr",
-       "number": 576,
-       "state": "merged",
-       "title": "ci: register the NVKE hardware E2E workflow placeholder"
-      },
-      {
-       "kind": "pr",
-       "number": 601,
+       "number": 830,
        "state": "open",
-       "title": "feat(release): plan the NVKE hardware suite with the nvke-qualify planner"
+       "title": "test(nvke): check running NVKE images with nvkr observe in the nightly E2E"
       }
      ],
      "size": "L",
      "started": "2026-11-19",
      "status": "in_progress",
-     "summary": "A dispatch-only workflow runs NVKE hardware site-controller tests against a committed validation plan, without signing or gating releases.",
-     "theme": "Testing",
+     "summary": "A dispatch-only workflow runs NVKE hardware site-controller tests against a validation plan generated from a published Release.",
+     "theme": "Validation",
      "title": "NVKE hardware E2E against NVKR-built artifacts"
     },
     {
      "id": "qualification-testgrid",
-     "last_activity": "2026-12-03",
+     "last_activity": "2026-12-11",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 423,
-       "state": "merged",
-       "title": "feat(qualification): publish qualification outcomes to TestGrid"
+       "number": 815,
+       "state": "open",
+       "title": "feat(qualification): generate the results publish job for qualification Runs"
       },
       {
        "kind": "pr",
@@ -13002,84 +13003,66 @@
       },
       {
        "kind": "pr",
-       "number": 337,
-       "state": "merged",
-       "title": "feat(qualification): write the qualification outcome with --out"
+       "number": 828,
+       "state": "open",
+       "title": "docs(adr): propose a validation results index"
+      },
+      {
+       "kind": "pr",
+       "number": 818,
+       "state": "open",
+       "title": "docs(adr): publish qualification proof as verified signed bundles"
       },
       {
        "kind": "issue",
-       "number": 158,
+       "number": 829,
        "state": "open",
-       "title": "Follow up on qualification coverage, hosted acceptance, and docs from #143"
-      },
-      {
-       "kind": "issue",
-       "number": 293,
-       "state": "open",
-       "title": "feat(qualification): qualify aicr for the combined NVKE release"
+       "title": "[Feature]: Publish e2e hardware validation results to internal TestGrid"
       }
      ],
      "size": "L",
-     "started": "2026-10-14",
+     "started": "2026-11-12",
      "status": "in_progress",
-     "summary": "Each release qualification attempt records an outcome that is published to TestGrid, including outcomes from failed producer Runs.",
-     "theme": "Qualification",
+     "summary": "Qualification outcomes, including failed producer Runs, are published to the TestGrid board so release status is visible on a dashboard.",
+     "theme": "Observability",
      "title": "Publish qualification outcomes to TestGrid"
     },
     {
      "id": "nightly-nvke-e2e",
-     "last_activity": "2026-12-04",
+     "last_activity": "2026-12-12",
      "milestone": null,
      "refs": [
       {
-       "kind": "issue",
-       "number": 704,
+       "kind": "pr",
+       "number": 830,
        "state": "open",
-       "title": "[Bug]: Sources with unused submodules are refused, breaking the nightly and NVKE OS validation"
+       "title": "test(nvke): check running NVKE images with nvkr observe in the nightly E2E"
       },
       {
        "kind": "pr",
-       "number": 706,
+       "number": 824,
        "state": "open",
-       "title": "fix(source): admit inert submodule descriptors for sources the build never reads"
+       "title": "fix(catalog): checksum NVKE cluster-service in nightly vendor overlays"
       },
       {
        "kind": "pr",
-       "number": 547,
+       "number": 812,
        "state": "merged",
-       "title": "fix(nightly): restore installer inputs and hosted E2E capacity"
-      },
-      {
-       "kind": "pr",
-       "number": 596,
-       "state": "merged",
-       "title": "fix(nightly): acquire NVKE main's CAPI init parent when freezing main"
-      },
-      {
-       "kind": "pr",
-       "number": 259,
-       "state": "merged",
-       "title": "feat(ci): test generated nightly artifacts through native VM bootstrap"
+       "title": "fix(catalog): supply the nvke-node-sysconfig package to NVKE node image composition"
       }
      ],
      "size": "XL",
-     "started": "2026-10-28",
+     "started": "2026-12-10",
      "status": "in_progress",
-     "summary": "Nightly builds of NVKE main run end to end on hosted runners, but a source-admission bug is currently breaking the run.",
+     "summary": "A nightly job builds NVKE main with NVKR artifacts and runs end-to-end checks, including the nvkr observe check against the real cluster.",
      "theme": "Testing",
      "title": "Nightly NVKR-to-NVKE end-to-end tests on hosted runners"
     },
     {
      "id": "s3-delivery",
-     "last_activity": "2026-12-04",
+     "last_activity": "2026-12-10",
      "milestone": null,
      "refs": [
-      {
-       "kind": "pr",
-       "number": 341,
-       "state": "merged",
-       "title": "feat(delivery): publish signed artifact closures to S3"
-      },
       {
        "kind": "pr",
        "number": 542,
@@ -13088,27 +13071,9 @@
       },
       {
        "kind": "pr",
-       "number": 699,
-       "state": "open",
-       "title": "feat(publication): publish per-output and selective boot under the local profile"
-      },
-      {
-       "kind": "pr",
        "number": 697,
-       "state": "open",
+       "state": "merged",
        "title": "feat(publication): copy local profile publications to a loopback S3"
-      },
-      {
-       "kind": "pr",
-       "number": 696,
-       "state": "open",
-       "title": "feat(publication): sign and verify local profile publications with an ephemeral key"
-      },
-      {
-       "kind": "issue",
-       "number": 384,
-       "state": "open",
-       "title": "[Feature]: Enable selective EFI and QCOW2 delivery in a maintained NVKE workflow"
       },
       {
        "kind": "issue",
@@ -13118,21 +13083,27 @@
       },
       {
        "kind": "issue",
+       "number": 384,
+       "state": "open",
+       "title": "[Feature]: Enable selective EFI and QCOW2 delivery in a maintained NVKE workflow"
+      },
+      {
+       "kind": "issue",
        "number": 385,
        "state": "open",
        "title": "[Feature]: Expose selective and full-mirror object-publication verification through CLI and SDK"
       }
      ],
      "size": "XL",
-     "started": "2026-11-03",
+     "started": "2026-11-04",
      "status": "in_progress",
-     "summary": "Complete signed artifact sets and selected boot assets publish to S3 with verifiable proofs, and local publication is being added.",
+     "summary": "Selected boot assets and artifact closures publish to S3 with original release proofs, so consumers can verify them from the bucket.",
      "theme": "Delivery",
      "title": "Publish signed artifact closures and boot assets to S3"
     },
     {
      "id": "gitlab-tekton-adapters",
-     "last_activity": "2026-12-04",
+     "last_activity": "2026-12-11",
      "milestone": null,
      "refs": [
       {
@@ -13148,60 +13119,48 @@
        "title": "feat(ci): add authenticated Tekton execution and kind acceptance"
       },
       {
-       "kind": "issue",
-       "number": 691,
-       "state": "open",
-       "title": "[Feature]: Decide tag pipelines, variables, services and signing for the GitLab profile"
+       "kind": "pr",
+       "number": 745,
+       "state": "merged",
+       "title": "feat(gitlab): run the generated pipeline as a child pipeline"
+      },
+      {
+       "kind": "pr",
+       "number": 738,
+       "state": "merged",
+       "title": "feat(gitlab): admit disk outputs on native KVM runners"
       },
       {
        "kind": "issue",
-       "number": 690,
+       "number": 801,
        "state": "open",
-       "title": "[Feature]: Fetch one repository commit once per GitLab Run"
+       "title": "[Feature]: Decide signing for the GitLab profile"
       },
       {
        "kind": "issue",
-       "number": 693,
+       "number": 800,
        "state": "open",
-       "title": "[Feature]: Serialize the generated GitLab publish job per ref"
+       "title": "[Feature]: Decide job services for the GitLab profile"
       },
       {
        "kind": "issue",
-       "number": 686,
+       "number": 799,
        "state": "open",
-       "title": "[Feature]: Admit disk outputs in the GitLab pipeline through a native KVM route"
-      },
-      {
-       "kind": "issue",
-       "number": 685,
-       "state": "open",
-       "title": "[Feature]: Run the generated GitLab pipeline next to a project's own jobs"
-      },
-      {
-       "kind": "issue",
-       "number": 687,
-       "state": "open",
-       "title": "[Feature]: Fetch private sources with the job token and mirror redirects in GitLab jobs"
+       "title": "[Feature]: Decide job variables for the GitLab profile"
       }
      ],
      "size": "XL",
      "started": "2026-11-09",
      "status": "in_progress",
-     "summary": "Tekton and GitLab adapters run the same build graph as GitHub, and several GitLab follow-up capabilities remain open.",
-     "theme": "CI providers",
+     "summary": "Generated GitLab and Tekton pipelines run NVKR recipes with the same build graph as GitHub, without copying build logic into CI scripts.",
+     "theme": "CI",
      "title": "Run NVKR builds natively on GitLab and Tekton"
     },
     {
      "id": "aicr-pinned-bundles",
-     "last_activity": "2026-12-04",
+     "last_activity": "2026-11-19",
      "milestone": null,
      "refs": [
-      {
-       "kind": "pr",
-       "number": 662,
-       "state": "open",
-       "title": "feat(inputs)!: supply management charts and image indexes"
-      },
       {
        "kind": "pr",
        "number": 529,
@@ -13210,33 +13169,27 @@
       },
       {
        "kind": "pr",
-       "number": 239,
+       "number": 531,
        "state": "merged",
-       "title": "feat(bundle): build and deliver AICR bundles as OCI artifacts"
+       "title": "feat(release): publish derived AICR inventory"
       },
       {
-       "kind": "issue",
-       "number": 288,
-       "state": "open",
-       "title": "feat(inputs): ship AICR flux and argocd-helm bundles"
-      },
-      {
-       "kind": "issue",
-       "number": 316,
-       "state": "open",
-       "title": "chore(inputs): address #239's nonblocking review recommendations"
+       "kind": "pr",
+       "number": 527,
+       "state": "merged",
+       "title": "feat(release): select outputs for AICR inventory export"
       }
      ],
      "size": "L",
-     "started": "2026-10-20",
+     "started": "2026-11-17",
      "status": "in_progress",
-     "summary": "AICR bundles are built from pinned executables instead of source-built renderers, so their manifests match what AICR publishes.",
-     "theme": "Bundles",
+     "summary": "Replaces source-built AICR renderers with pinned executables, so the GB300 and GB200 bundles ship the manifest AICR produced.",
+     "theme": "Packaging",
      "title": "AICR bundles from pinned release tools"
     },
     {
      "id": "management-cluster-bundles",
-     "last_activity": "2026-12-04",
+     "last_activity": "2026-12-10",
      "milestone": null,
      "refs": [
       {
@@ -13246,109 +13199,67 @@
        "title": "[Feature]: Ship management-cluster bundles in NVKE Releases"
       },
       {
-       "kind": "issue",
-       "number": 624,
-       "state": "open",
-       "title": "[Feature]: Include management bundles in production and floating nightly Releases"
+       "kind": "pr",
+       "number": 727,
+       "state": "merged",
+       "title": "feat(catalog): add the management-clusters recipe catalog and config checks"
       },
       {
-       "kind": "issue",
-       "number": 623,
-       "state": "open",
-       "title": "[Feature]: Add the management-clusters recipe catalog and config checks"
+       "kind": "pr",
+       "number": 662,
+       "state": "merged",
+       "title": "feat(inputs)!: supply management charts and image indexes"
       },
       {
        "kind": "pr",
        "number": 626,
-       "state": "open",
+       "state": "merged",
        "title": "docs(adr): record management-cluster bundle contracts"
-      },
-      {
-       "kind": "pr",
-       "number": 651,
-       "state": "open",
-       "title": "feat(runtime): build management toolchains inside each Run"
-      },
-      {
-       "kind": "issue",
-       "number": 621,
-       "state": "open",
-       "title": "[Feature]: Supply management-cluster charts and two-platform image indexes"
-      },
-      {
-       "kind": "issue",
-       "number": 615,
-       "state": "open",
-       "title": "[Feature]: Record the management-cluster bundle contracts"
-      },
-      {
-       "kind": "issue",
-       "number": 622,
-       "state": "open",
-       "title": "[Feature]: Resolve the seed PostgreSQL chart with the NVKE team"
       }
      ],
      "size": "XL",
      "started": "2026-12-02",
      "status": "in_progress",
-     "summary": "Reference-only management-cluster bundles become signed members of NVKE Releases, following the approved management-plane design.",
-     "theme": "Management plane",
+     "summary": "Management-cluster deploy bundles ship as signed Release members, following the approved management-plane design.",
+     "theme": "Release",
      "title": "Ship management-cluster bundles in NVKE Releases"
     },
     {
-     "id": "native-toolchains-in-run",
-     "last_activity": "2026-12-04",
+     "id": "release-inventory",
+     "last_activity": "2026-12-07",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 597,
-       "state": "open",
-       "title": "feat: build native disk runtimes inside each Run"
+       "number": 531,
+       "state": "merged",
+       "title": "feat(release): publish derived AICR inventory"
       },
       {
        "kind": "pr",
-       "number": 651,
-       "state": "open",
-       "title": "feat(runtime): build management toolchains inside each Run"
+       "number": 652,
+       "state": "merged",
+       "title": "feat(inventory)!: produce inventories from packaged outputs"
       },
       {
        "kind": "pr",
-       "number": 642,
-       "state": "open",
-       "title": "feat(catalog): capture pinned-tool authored inputs"
-      },
-      {
-       "kind": "issue",
-       "number": 617,
-       "state": "open",
-       "title": "[Feature]: Capture and stage authored files for pinned-tool producers"
-      },
-      {
-       "kind": "issue",
-       "number": 618,
-       "state": "open",
-       "title": "[Feature]: Build management-bundle execution toolchains inside the Run"
-      },
-      {
-       "kind": "issue",
-       "number": 479,
-       "state": "open",
-       "title": "Native toolchain refresh"
+       "number": 488,
+       "state": "merged",
+       "title": "feat(release): add AICR inventory export format"
       },
       {
        "kind": "pr",
-       "number": 683,
-       "state": "open",
-       "title": "fix(catalog): upgrade BuildKit to v0.35.1-rootless"
+       "number": 481,
+       "state": "merged",
+       "title": "feat(release): compare two release inventories with release diff"
       }
      ],
-     "size": "XL",
+     "size": "L",
      "started": "2026-11-11",
      "status": "in_progress",
-     "summary": "Build tools and disk runtimes are built inside the same Run that consumes them, removing the need for separate pre-built runtime artifacts.",
-     "theme": "Build system",
-     "title": "Build toolchains and disk runtimes inside each Run"
+     "summary": "Each release gets an independently signed inventory derived from its packaged outputs, so consumers see what the release contains.",
+     "theme": "Release",
+     "title": "Produce and validate release inventories from packaged outputs"
     },
     {
      "id": "imds-agent-node-disks",
@@ -13371,8 +13282,8 @@
      "size": "L",
      "started": "2026-11-18",
      "status": "shipped",
-     "summary": "NVKE node disks ship the native IMDS attestation agent for amd64 and arm64, checked against its authenticated executable bytes.",
-     "theme": "Node images",
+     "summary": "The source-built IMDS attestation agent is packaged into NVKE SPIRE packages for amd64 and arm64 node disks.",
+     "theme": "Security",
      "title": "Native IMDS attestation agents in NVKE node disks"
     },
     {
@@ -13390,38 +13301,19 @@
      "size": "L",
      "started": "2026-11-20",
      "status": "in_progress",
-     "summary": "Plain disks record installed-package evidence, and the remaining work lists what each finished disk actually contains.",
-     "theme": "Supply chain",
+     "summary": "Plain disks now carry installed-package evidence, and the next step lists what the finished disk actually contains.",
+     "theme": "Security",
      "title": "Installed-package SBOMs for finished node disks"
     },
     {
-     "id": "ubuntu24-disks",
-     "last_activity": "2026-11-03",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 336,
-       "state": "merged",
-       "title": "feat(nvke): publish Ubuntu 24.04 node disks as a sibling disk family"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-03",
-     "status": "shipped",
-     "summary": "A sibling disk family publishes Ubuntu 24.04 node disks, which GB200 and GB300 targets need, separately from the 26.04 family.",
-     "theme": "Node images",
-     "title": "Ubuntu 24.04 NVKE node disk family"
-    },
-    {
      "id": "k8s-137-node-images",
-     "last_activity": "2026-12-04",
+     "last_activity": "2026-12-07",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
        "number": 487,
-       "state": "open",
+       "state": "merged",
        "title": "feat(catalog): build nvke-kubeadm-distro 1.37.2 into the NVKE node images"
       },
       {
@@ -13432,21 +13324,21 @@
       },
       {
        "kind": "pr",
-       "number": 636,
+       "number": 750,
        "state": "merged",
-       "title": "fix(node-images): take the kubeadm-distro Debian revision from the NVKE source"
+       "title": "feat(catalog): add the Kubernetes 1.37 conformance suite image"
       },
       {
        "kind": "pr",
-       "number": 681,
-       "state": "open",
-       "title": "fix(node-images): refuse unsupported kubeadm-distro DEB_REVISION forms"
+       "number": 749,
+       "state": "merged",
+       "title": "refactor(catalog): share the kubeadm-distro build script and test both architectures"
       }
      ],
      "size": "M",
      "started": "2026-11-12",
-     "status": "in_progress",
-     "summary": "The kubeadm distribution builds Kubernetes 1.37.2 into NVKE node images, and older 1.34 builds are dropped.",
+     "status": "shipped",
+     "summary": "NVKE node images build kubeadm distro packages for Kubernetes 1.37.2, with its conformance suite image available.",
      "theme": "Node images",
      "title": "Kubernetes 1.37.2 in NVKE node images"
     },
@@ -13469,28 +13361,22 @@
       },
       {
        "kind": "pr",
-       "number": 468,
+       "number": 565,
        "state": "merged",
-       "title": "refactor(catalog): consolidate shared sources and producer recipes"
+       "title": "feat(factory)!: shrink Plan store to 3.55 MB with stable records"
       },
       {
        "kind": "pr",
-       "number": 554,
+       "number": 522,
        "state": "merged",
-       "title": "refactor(inputs)!: replace residual gpu-site names with NVKE"
-      },
-      {
-       "kind": "pr",
-       "number": 467,
-       "state": "merged",
-       "title": "ci: fetch public NVKE sources without NKE_SOURCE_TOKEN"
+       "title": "feat(factory)!: share generated Plan records across bundles"
       }
      ],
      "size": "L",
      "started": "2026-11-10",
      "status": "shipped",
-     "summary": "Thirty-four catalog entrypoints became twelve domain catalogs, and family bumps update pins, overlays and generated bundles together.",
-     "theme": "Catalog",
+     "summary": "Consolidated the catalogs into domain catalogs and added coordinated family bumps, so upstream NVKE pins move together.",
+     "theme": "Catalogs",
      "title": "Consolidated domain catalogs and coordinated family bumps"
     },
     {
@@ -13498,18 +13384,6 @@
      "last_activity": "2026-11-18",
      "milestone": null,
      "refs": [
-      {
-       "kind": "pr",
-       "number": 453,
-       "state": "merged",
-       "title": "feat(catalog): explain one component with catalog show"
-      },
-      {
-       "kind": "pr",
-       "number": 460,
-       "state": "merged",
-       "title": "feat(run): list recorded local Runs in one attempts root"
-      },
       {
        "kind": "pr",
        "number": 533,
@@ -13527,49 +13401,43 @@
        "number": 510,
        "state": "merged",
        "title": "feat(release): add --format json to release pull"
+      },
+      {
+       "kind": "pr",
+       "number": 469,
+       "state": "merged",
+       "title": "feat(release): filter release browse by kind and platform"
       }
      ],
      "size": "L",
-     "started": "2026-11-09",
+     "started": "2026-11-10",
      "status": "shipped",
-     "summary": "Users can browse catalogs, inspect components and list recorded Runs and releases offline, without contacting a registry.",
+     "summary": "Offline commands let operators browse catalogs, inspect authored inputs, and read releases without network access.",
      "theme": "CLI",
      "title": "Offline catalog, run and release inspection commands"
     },
     {
      "id": "cli-interface-cleanup",
-     "last_activity": "2026-12-04",
+     "last_activity": "2026-12-05",
      "milestone": null,
      "refs": [
       {
-       "kind": "issue",
-       "number": 629,
-       "state": "open",
-       "title": "NVKR interface cleanup"
-      },
-      {
-       "kind": "issue",
-       "number": 631,
-       "state": "open",
-       "title": "NVKR interface cleanup: Wave 1 flags on visible commands"
-      },
-      {
-       "kind": "issue",
-       "number": 632,
-       "state": "open",
-       "title": "NVKR interface cleanup: Wave 2 verbs and help"
-      },
-      {
-       "kind": "issue",
-       "number": 633,
-       "state": "open",
-       "title": "NVKR interface cleanup: Wave 3 authored files"
+       "kind": "pr",
+       "number": 653,
+       "state": "merged",
+       "title": "feat(cli): align output filters and presentation flags"
       },
       {
        "kind": "pr",
-       "number": 640,
-       "state": "open",
-       "title": "feat(cli): unify catalog inspection and group stage help"
+       "number": 656,
+       "state": "merged",
+       "title": "feat(cli): name document inputs and select stdout encoding"
+      },
+      {
+       "kind": "pr",
+       "number": 639,
+       "state": "merged",
+       "title": "feat(cli): define interface rules and deprecation support"
       },
       {
        "kind": "pr",
@@ -13579,122 +13447,97 @@
       },
       {
        "kind": "pr",
-       "number": 650,
-       "state": "open",
-       "title": "feat(cli): clarify projection, runtime-plan, and catalog flags"
-      },
-      {
-       "kind": "pr",
-       "number": 653,
-       "state": "open",
-       "title": "feat(cli): align output filters and presentation flags"
+       "number": 643,
+       "state": "merged",
+       "title": "refactor(cli)!: centralize vocabulary and result schemas"
       }
      ],
      "size": "L",
      "started": "2026-12-03",
      "status": "in_progress",
-     "summary": "Visible commands, flags and help text align with the Definition, Run and Release lifecycle, with deprecated names kept for a while.",
+     "summary": "Standardizes CLI verbs, flags, and help text across commands so operators learn one vocabulary.",
      "theme": "CLI",
      "title": "Consistent CLI verbs, flags and help text"
     },
     {
-     "id": "digest-staged-dev-disks",
-     "last_activity": "2026-11-30",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 583,
-       "state": "merged",
-       "title": "feat(factory)!: stage development disks by digest"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-21",
-     "status": "shipped",
-     "summary": "Development disks are staged at their destination by digest, so consumers can tell exactly which image bytes they received.",
-     "theme": "Delivery",
-     "title": "Stage development disks by digest at destination"
-    },
-    {
      "id": "controller-profiles-capi",
-     "last_activity": "2026-12-04",
+     "last_activity": "2026-12-10",
      "milestone": null,
      "refs": [
       {
-       "kind": "pr",
-       "number": 607,
+       "kind": "issue",
+       "number": 324,
        "state": "open",
-       "title": "fix(nightly): acquire both CAPI exec-auth images from the frozen NVKE commit"
+       "title": "feat(inputs): deliver an offline CAPI repository in the NVKE core Release"
       },
       {
-       "kind": "pr",
-       "number": 329,
-       "state": "merged",
-       "title": "feat(inputs): deliver controller-profiles from the NVKE core family"
+       "kind": "issue",
+       "number": 316,
+       "state": "open",
+       "title": "chore(inputs): address #239's nonblocking review recommendations"
+      },
+      {
+       "kind": "issue",
+       "number": 288,
+       "state": "open",
+       "title": "feat(inputs): ship AICR flux and argocd-helm bundles"
+      },
+      {
+       "kind": "issue",
+       "number": 242,
+       "state": "open",
+       "title": "Integrate matching-source controller image and chart package diagnostics"
       }
      ],
      "size": "M",
-     "started": "2026-11-03",
+     "started": "2026-10-20",
      "status": "in_progress",
-     "summary": "Controller setup artifacts and an offline CAPI repository ship in the NVKE core Release, so clusters can be set up without internet access.",
+     "summary": "Controller setup artifacts, including an offline clusterctl repository, ship inside the NVKE core Release for air-gapped installs.",
      "theme": "Controllers",
      "title": "Controller profiles and an offline CAPI repository"
     },
     {
      "id": "machineimage-manifests",
-     "last_activity": "2026-12-04",
+     "last_activity": "2026-12-11",
      "milestone": null,
      "refs": [
       {
+       "kind": "pr",
+       "number": 545,
+       "state": "merged",
+       "title": "feat(catalog): add NVKE MachineImage candidate checked against pinned source CRD"
+      },
+      {
        "kind": "issue",
-       "number": 517,
+       "number": 804,
        "state": "open",
-       "title": "[Feature]: Render release-bound NVKE MachineImage manifests"
+       "title": "[Feature]: Record qcow-imager EFI builds, NVKE compatibility tests and publication"
+      },
+      {
+       "kind": "issue",
+       "number": 803,
+       "state": "open",
+       "title": "[Feature]: Bind the exact qcow-imager EFI member for raw serving"
       },
       {
        "kind": "issue",
        "number": 516,
        "state": "open",
        "title": "[Feature]: Build pinned qcow-imager EFI outputs for amd64 and arm64"
-      },
-      {
-       "kind": "pr",
-       "number": 660,
-       "state": "open",
-       "title": "feat(efi): prepare pinned sources and checked imager packaging"
-      },
-      {
-       "kind": "pr",
-       "number": 654,
-       "state": "open",
-       "title": "fix(nico): preserve source symlinks and acquire pinned children"
       }
      ],
      "size": "L",
      "started": "2026-11-17",
      "status": "in_progress",
-     "summary": "Signed MachineImage manifests reference release-bound QCOW2 images and a source-built qcow-imager EFI for both architectures.",
+     "summary": "Adds MachineImage manifests checked against the pinned CRD, and a pinned qcow-imager EFI build for amd64 and arm64.",
      "theme": "Node images",
      "title": "Release-bound NVKE MachineImage manifests and qcow-imager EFI"
     },
     {
      "id": "release-lifecycle",
-     "last_activity": "2026-12-04",
+     "last_activity": "2026-12-10",
      "milestone": null,
      "refs": [
-      {
-       "kind": "pr",
-       "number": 600,
-       "state": "open",
-       "title": "feat(release): describe what to validate for a published release"
-      },
-      {
-       "kind": "pr",
-       "number": 599,
-       "state": "open",
-       "title": "feat(lifecycle): read a release's build Plan under its signed root"
-      },
       {
        "kind": "issue",
        "number": 359,
@@ -13702,36 +13545,36 @@
        "title": "feat(release): signed revocation markers checked by consumer verification"
       },
       {
-       "kind": "pr",
-       "number": 601,
+       "kind": "issue",
+       "number": 363,
        "state": "open",
-       "title": "feat(release): plan the NVKE hardware suite with the nvke-qualify planner"
+       "title": "feat(release): one-command node-image verification"
+      },
+      {
+       "kind": "issue",
+       "number": 357,
+       "state": "open",
+       "title": "feat(release): release-tag concurrency, interruption recovery and a durable record store"
+      },
+      {
+       "kind": "issue",
+       "number": 355,
+       "state": "open",
+       "title": "feat(qualification): requalify a published Release without rebuilding"
       }
      ],
      "size": "L",
      "started": "2026-11-03",
      "status": "in_progress",
-     "summary": "Validation plans describe what to test for a published release, with planned revocation markers and movable channels to follow.",
+     "summary": "Adds signed revocation, movable channels, and release-tag handling, so consumers can reject bad releases and track accepted ones.",
      "theme": "Release",
      "title": "Release lifecycle: validation plans, revocation and channels"
     },
     {
      "id": "hosted-release-proof",
-     "last_activity": "2026-11-30",
+     "last_activity": "2026-12-10",
      "milestone": null,
      "refs": [
-      {
-       "kind": "issue",
-       "number": 352,
-       "state": "open",
-       "title": "docs(release): record an independent consumer verification of a main-branch Release"
-      },
-      {
-       "kind": "issue",
-       "number": 342,
-       "state": "open",
-       "title": "ci(nvke): run and record the first hosted Release for each NVKE family"
-      },
       {
        "kind": "issue",
        "number": 383,
@@ -13740,15 +13583,15 @@
       }
      ],
      "size": "L",
-     "started": "2026-11-03",
+     "started": "2026-11-04",
      "status": "planned",
-     "summary": "Family Releases are recorded from hosted runs and verified by an independent consumer, giving outside users evidence the release works.",
+     "summary": "Records hosted family Releases and independent consumer verification, with Ubuntu 24.04 disk boot evidence, to prove publication end to end.",
      "theme": "Release",
      "title": "Hosted release proof and independent consumer verification"
     },
     {
      "id": "authenticated-result-reuse",
-     "last_activity": "2026-11-14",
+     "last_activity": "2026-12-11",
      "milestone": null,
      "refs": [
       {
@@ -13758,73 +13601,73 @@
        "title": "feat(factory): implement ADR-30 authenticated result reuse"
       },
       {
-       "kind": "pr",
-       "number": 266,
-       "state": "merged",
-       "title": "docs(adr): design authenticated result reuse"
-      },
-      {
-       "kind": "pr",
-       "number": 347,
-       "state": "merged",
-       "title": "docs(adr): order and bind the embedded-result reuse check"
+       "kind": "issue",
+       "number": 802,
+       "state": "open",
+       "title": "feat(factory): share one producer result between sibling outputs within a Run"
       }
      ],
      "size": "M",
-     "started": "2026-10-29",
+     "started": "2026-11-03",
      "status": "proposed",
-     "summary": "Runs can reuse outputs from earlier Runs when an authenticated receipt matches, which would cut repeated build time.",
-     "theme": "Pipeline",
+     "summary": "Proposed reuse of authenticated producer results across Runs, and sharing one result between sibling outputs within a Run.",
+     "theme": "Build system",
      "title": "Authenticated result reuse across Runs"
     },
     {
-     "id": "release-inventory",
-     "last_activity": "2026-12-04",
+     "id": "cluster-observe-check",
+     "last_activity": "2026-12-11",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 652,
-       "state": "open",
-       "title": "feat(inventory)!: produce inventories from packaged outputs"
-      },
-      {
-       "kind": "pr",
-       "number": 647,
-       "state": "open",
-       "title": "feat(catalog): validate inventory binding names and kinds"
-      },
-      {
-       "kind": "issue",
-       "number": 619,
-       "state": "open",
-       "title": "[Feature]: Replace derived inventory outputs with a release-inventory producer"
-      },
-      {
-       "kind": "issue",
-       "number": 620,
-       "state": "open",
-       "title": "[Feature]: Validate inventory binding names and kinds during planning"
-      },
-      {
-       "kind": "pr",
-       "number": 531,
+       "number": 784,
        "state": "merged",
-       "title": "feat(release): publish derived AICR inventory"
+       "title": "feat(observation): add nvkr observe to check what a cluster runs against a Release"
+      },
+      {
+       "kind": "pr",
+       "number": 760,
+       "state": "merged",
+       "title": "feat(observation): compare observed workloads with an authenticated Release baseline"
+      },
+      {
+       "kind": "pr",
+       "number": 737,
+       "state": "merged",
+       "title": "feat(observation): read live cluster workload images with client-go"
+      },
+      {
+       "kind": "issue",
+       "number": 380,
+       "state": "open",
+       "title": "[Feature]: Compare running container images with selected NVKR artifacts"
+      },
+      {
+       "kind": "issue",
+       "number": 379,
+       "state": "open",
+       "title": "[Feature]: Include installed Helm and Argo releases in cluster snapshots"
+      },
+      {
+       "kind": "issue",
+       "number": 378,
+       "state": "open",
+       "title": "[Feature]: Capture a scoped cluster snapshot"
       }
      ],
      "size": "L",
-     "started": "2026-11-17",
-     "status": "in_progress",
-     "summary": "Inventories are derived from packaged outputs and check chart and image names and kinds during planning, not after builds finish.",
-     "theme": "Release",
-     "title": "Produce and validate release inventories from packaged outputs"
+     "started": "2026-11-04",
+     "status": "shipped",
+     "summary": "The nvkr observe command compares images running on a cluster with a verified Release, showing whether they match what was selected.",
+     "theme": "Observability",
+     "title": "Check a running cluster against a verified Release"
     }
    ],
-   "input_hash": "94b1f70ede0851c0",
+   "input_hash": "ee6018b646d89ed3",
    "model": "claude-haiku-5-5",
    "name": "nvkr",
-   "summary": "NVKR is moving from individual node-image builds toward composite, release-verified delivery: one composite release for the NVKE GPU site, signed S3 publication, and validators bound to completed Runs. Work in flight also covers management-cluster bundles and building toolchains inside each Run, so builds depend less on pre-built tools."
+   "summary": "NVKR is moving from single-output builds to one composite Release for the NVKE GPU site, with native toolchains built inside each Run and multi-platform executable indexes. Near-term work centers on release proof, validation, and S3 delivery, while the longer-range items cover controller artifacts, AICR bundles, and management-cluster bundles."
   },
   "dsx-ai-factory/remediation-orchestrator": {
    "classified_at": "2026-12-07T20:02:16.187919+00:00",
@@ -15190,24 +15033,18 @@
    "summary": "The project is heading toward finer scheduling and quota control per node pool, load-aware and authenticated inference endpoints, and richer GPU selection covering models, sharing modes, MIG, and DRA. Workflow submission and guided cluster installation are also expanding."
   },
   "dsx-ai-factory/topograph": {
-   "classified_at": "2026-12-05T15:57:07.139318+00:00",
+   "classified_at": "2026-12-12T22:30:54.751738+00:00",
    "features": [
     {
      "id": "generic-http-provider",
-     "last_activity": "2026-12-05",
+     "last_activity": "2026-12-09",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
        "number": 706,
-       "state": "open",
+       "state": "merged",
        "title": "feat(providers): add generic HTTP API provider"
-      },
-      {
-       "kind": "issue",
-       "number": 697,
-       "state": "open",
-       "title": "[FEA]: Generic HTTP API topology provider with configurable authentication and parsing"
       },
       {
        "kind": "pr",
@@ -15220,31 +15057,31 @@
        "number": 700,
        "state": "merged",
        "title": "feat(auth): add shared HTTP authentication helpers"
+      },
+      {
+       "kind": "issue",
+       "number": 754,
+       "state": "open",
+       "title": "[FEA]: Add http-sim simulation variant"
       }
      ],
      "size": "XL",
-     "started": "2026-11-17",
-     "status": "in_progress",
-     "summary": "Lets any cloud expose one HTTPS JSON topology endpoint instead of a dedicated Topograph provider, with shared auth helpers.",
+     "started": "2026-11-18",
+     "status": "shipped",
+     "summary": "Reads fabric paths and accelerator domains from any HTTPS JSON endpoint, so clouds can onboard by exposing one API.",
      "theme": "Providers",
      "title": "Generic HTTP API topology provider"
     },
     {
      "id": "gpu-nic-locality",
-     "last_activity": "2026-12-04",
+     "last_activity": "2026-12-10",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
        "number": 676,
-       "state": "open",
+       "state": "merged",
        "title": "feat(gpunic): publish GPU/NIC locality and switch names per node"
-      },
-      {
-       "kind": "issue",
-       "number": 442,
-       "state": "open",
-       "title": "[FEA] Provider-independent GPU/NIC locality and switch discovery"
       },
       {
        "kind": "pr",
@@ -15261,10 +15098,29 @@
      ],
      "size": "XL",
      "started": "2026-08-02",
-     "status": "in_progress",
-     "summary": "Optional addon publishes each NIC's closest GPUs and LLDP switch name so DRA drivers can expose NIC attributes.",
-     "theme": "Networking",
+     "status": "shipped",
+     "summary": "Publishes per-node GPU-to-NIC locality and LLDP switch names as NodeNICTopology resources for consuming DRA drivers.",
+     "theme": "Node metadata",
      "title": "Publish GPU and NIC locality per node"
+    },
+    {
+     "id": "akamai-provider",
+     "last_activity": "2026-12-10",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 654,
+       "state": "merged",
+       "title": "feat(provider/akamai): add topology provider and simulator"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-29",
+     "status": "shipped",
+     "summary": "Discovers region-scoped GPU fabric topology from the Akamai Cloud API, with a simulator for testing without access.",
+     "theme": "Providers",
+     "title": "Akamai Cloud topology provider and simulator"
     },
     {
      "id": "dsx-provider",
@@ -15287,34 +15143,9 @@
      "size": "L",
      "started": "2026-08-07",
      "status": "in_progress",
-     "summary": "Reads topology from the DSX Topology API and returns it as the canonical graph for Slurm and Kubernetes engines.",
+     "summary": "Reads topology from the DSX Topology API so DSX AI Factory clusters can use the standard Slurm and Kubernetes engines.",
      "theme": "Providers",
      "title": "DSX Topology API provider"
-    },
-    {
-     "id": "akamai-provider",
-     "last_activity": "2026-11-24",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 654,
-       "state": "open",
-       "title": "feat(provider/akamai): add topology provider and simulator"
-      },
-      {
-       "kind": "issue",
-       "number": 653,
-       "state": "open",
-       "title": "[FEA]: Add Akamai Cloud topology provider and simulator"
-      }
-     ],
-     "size": "L",
-     "started": "2026-10-29",
-     "status": "in_progress",
-     "summary": "Discovers region-scoped switch topology from the Akamai external API and includes a simulator for testing without cloud access.",
-     "theme": "Providers",
-     "title": "Akamai Cloud topology provider and simulator"
     },
     {
      "id": "ib-compute-fabric-selection",
@@ -15337,9 +15168,53 @@
      "size": "M",
      "started": "2026-08-28",
      "status": "in_progress",
-     "summary": "Include and exclude regex filters pick the compute fabric so storage subnets on default ports do not hide it.",
+     "summary": "Adds include and exclude regex filters for InfiniBand switches, so storage fabrics do not hide the compute fabric.",
      "theme": "Networking",
      "title": "Select compute InfiniBand fabric with name filters"
+    },
+    {
+     "id": "provider-none-mode",
+     "last_activity": "2026-12-09",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 756,
+       "state": "open",
+       "title": "feat: support provider none to run without topology discovery"
+      },
+      {
+       "kind": "issue",
+       "number": 677,
+       "state": "open",
+       "title": "[FEA]: Support plugin-only operation with provider none"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-05",
+     "status": "in_progress",
+     "summary": "Adds provider none so Kubernetes releases can run node-metadata addons without deploying the topology API server.",
+     "theme": "Deployment",
+     "title": "Run node-metadata plugins without topology discovery"
+    },
+    {
+     "id": "node-observer-controller",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 751,
+       "state": "open",
+       "title": "[FEA]: Run the Node Observer as a controller with leader election"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-08",
+     "status": "planned",
+     "summary": "Reimplements the Node Observer as a controller-runtime controller with leader election to simplify its deployment model.",
+     "theme": "Node Observer",
+     "title": "Run Node Observer as a leader-elected controller"
     },
     {
      "id": "ethernet-roce-discovery",
@@ -15356,7 +15231,7 @@
      "size": "L",
      "started": "2026-10-03",
      "status": "proposed",
-     "summary": "Would build switch trees for non-InfiniBand on-premises fabrics from LLDP neighbor data, which current providers do not cover.",
+     "summary": "Would build the switch tree for on-premises Ethernet and RoCE fabrics from LLDP neighbor data, not just InfiniBand.",
      "theme": "Networking",
      "title": "Ethernet and RoCE fabric discovery from LLDP"
     },
@@ -15375,7 +15250,7 @@
      "size": "L",
      "started": "2026-11-16",
      "status": "proposed",
-     "summary": "Would discover topology for Kubernetes or Slurm clusters on vSphere and return the canonical topology graph.",
+     "summary": "Would discover topology for Kubernetes or Slurm clusters running on VMware vSphere, with a simulator variant.",
      "theme": "Providers",
      "title": "VMware vSphere topology provider"
     },
@@ -15389,14 +15264,144 @@
        "number": 558,
        "state": "merged",
        "title": "feat(k8s-node-labels): discover topology from node labels"
+      },
+      {
+       "kind": "pr",
+       "number": 589,
+       "state": "merged",
+       "title": "feat: support configurable node identity metadata sources"
       }
      ],
      "size": "L",
      "started": "2026-09-29",
      "status": "shipped",
-     "summary": "Reads operator-chosen node labels to build fabric tiers, letting clusters without vendor APIs supply topology.",
+     "summary": "Builds fabric topology from operator-chosen Node labels, letting Kubernetes clusters supply topology without a vendor API.",
      "theme": "Providers",
      "title": "Discover topology from Kubernetes node labels"
+    },
+    {
+     "id": "slurm-topology-validation",
+     "last_activity": "2026-12-12",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 763,
+       "state": "open",
+       "title": "fix(slurm): reject switch, node and block names Slurm cannot read"
+      },
+      {
+       "kind": "issue",
+       "number": 742,
+       "state": "open",
+       "title": "[BUG]: Slurm topology output does not validate or escape switch IDs"
+      },
+      {
+       "kind": "pr",
+       "number": 726,
+       "state": "open",
+       "title": "fix(translate): split direct nodes off switches that also have child switches"
+      },
+      {
+       "kind": "issue",
+       "number": 725,
+       "state": "open",
+       "title": "[BUG]: slurmctld fails with \"Switch has already been defined\" when nodes and switches share a switch"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-03",
+     "status": "in_progress",
+     "summary": "Rejects names Slurm cannot read and splits direct nodes from child switches so slurmctld loads the generated topology.",
+     "theme": "Engines",
+     "title": "Validate and fix Slurm topology.conf output"
+    },
+    {
+     "id": "topology-refresh-freshness",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 745,
+       "state": "open",
+       "title": "feat(server): expose topology refresh freshness and status"
+      },
+      {
+       "kind": "issue",
+       "number": 740,
+       "state": "open",
+       "title": "Expose topology refresh freshness for scheduling consumers"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-07",
+     "status": "in_progress",
+     "summary": "Adds Prometheus gauges for the last successful refresh and latest status, so schedulers can tell when labels are stale.",
+     "theme": "Observability",
+     "title": "Expose topology refresh freshness and status"
+    },
+    {
+     "id": "helm-chart-hardening",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 738,
+       "state": "open",
+       "title": "fix(helm): add OpenShift restricted-v2 values"
+      },
+      {
+       "kind": "issue",
+       "number": 737,
+       "state": "open",
+       "title": "[BUG]: Topograph Helm chart defaults fail OpenShift restricted-v2 admission"
+      },
+      {
+       "kind": "issue",
+       "number": 739,
+       "state": "open",
+       "title": "[BUG]: helm test --logs fails after both Topograph probes succeed"
+      },
+      {
+       "kind": "pr",
+       "number": 743,
+       "state": "open",
+       "title": "fix(helm): retain probe Pods for helm test logs"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-07",
+     "status": "in_progress",
+     "summary": "Adds OpenShift restricted-v2 values and keeps helm test logs readable, so the chart installs on stricter clusters.",
+     "theme": "Helm chart",
+     "title": "Harden Helm chart for OpenShift and helm test"
+    },
+    {
+     "id": "topology-label-retirement",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 744,
+       "state": "open",
+       "title": "docs(k8s): document safe retirement of topology labels"
+      },
+      {
+       "kind": "issue",
+       "number": 741,
+       "state": "open",
+       "title": "Define ownership and cleanup for generated Node topology labels"
+      }
+     ],
+     "size": "S",
+     "started": "2026-12-07",
+     "status": "in_progress",
+     "summary": "Documents how to find and remove stale topology labels without disturbing labels from other sources.",
+     "theme": "Kubernetes",
+     "title": "Document safe retirement of topology labels"
     },
     {
      "id": "nautobot-provider",
@@ -15413,7 +15418,7 @@
      "size": "M",
      "started": "2026-10-21",
      "status": "shipped",
-     "summary": "Discovers switch connections from Nautobot and infers fabric tiers from cabling, grouping redundant paths.",
+     "summary": "Discovers switch connections from Nautobot cabling and infers fabric tiers, so network inventory can drive topology.",
      "theme": "Providers",
      "title": "Nautobot topology provider"
     },
@@ -15432,7 +15437,7 @@
      "size": "M",
      "started": "2026-10-14",
      "status": "shipped",
-     "summary": "Discovers fabric topology from Firebird's paginated nodes API, with bearer auth, retries and a model-based simulator.",
+     "summary": "Discovers fabric topology from Firebird's paginated API, with a model-based simulator for tests.",
      "theme": "Providers",
      "title": "Firebird topology provider with simulation"
     },
@@ -15451,7 +15456,7 @@
      "size": "M",
      "started": "2026-09-02",
      "status": "shipped",
-     "summary": "Initial Minerva provider discovers fabric topology for clusters running on that platform.",
+     "summary": "Adds an initial Minerva provider that discovers topology from that platform's data.",
      "theme": "Providers",
      "title": "Minerva topology provider"
     },
@@ -15470,7 +15475,7 @@
      "size": "M",
      "started": "2026-10-21",
      "status": "shipped",
-     "summary": "Reads instance ID and region from chosen node labels or annotations, so clusters can skip the metadata broker.",
+     "summary": "Lets instance ID and region come from chosen node labels or annotations, instead of only Topograph's own annotations.",
      "theme": "Configuration",
      "title": "Configurable node identity metadata sources"
     },
@@ -15495,7 +15500,7 @@
      "size": "M",
      "started": "2026-12-03",
      "status": "shipped",
-     "summary": "Requests use either full request settings or server configuration, preventing mixed provider and credential sources.",
+     "summary": "Selects topology settings entirely from the request or server config, which prevents mixing sources across requests.",
      "theme": "Configuration",
      "title": "Single source for topology configuration"
     },
@@ -15521,12 +15526,18 @@
        "number": 596,
        "state": "open",
        "title": "[FEA]: Publish the Helm chart to GHCR as an OCI artifact and sign it with cosign"
+      },
+      {
+       "kind": "issue",
+       "number": 599,
+       "state": "open",
+       "title": "[FEA]: Report unsigned commits on pull requests"
       }
      ],
      "size": "L",
      "started": "2026-10-22",
      "status": "in_progress",
-     "summary": "Signs release images with cosign and attaches SBOM and OpenVEX attestations, so users can verify what they deploy.",
+     "summary": "Signs release images and charts with cosign and attaches SBOM and OpenVEX attestations for supply-chain verification.",
      "theme": "Security",
      "title": "Signed release images with SBOM attestations"
     },
@@ -15557,7 +15568,7 @@
      "size": "M",
      "started": "2026-10-22",
      "status": "shipped",
-     "summary": "Grype scans the image, Checkov scans the rendered chart, and CodeQL analyzes Go code, reporting to code scanning.",
+     "summary": "Scans the container image, rendered Helm chart and Go code on every change, reporting results to code scanning.",
      "theme": "Security",
      "title": "Container image, chart and CodeQL scanning"
     },
@@ -15582,13 +15593,13 @@
      "size": "M",
      "started": "2026-10-08",
      "status": "shipped",
-     "summary": "Release images and charts publish to NGC through a staged, promotable workflow.",
+     "summary": "Publishes release images and charts to NVIDIA NGC, moving release artifacts off the previous registry.",
      "theme": "Release",
      "title": "Publish release images and charts to NGC"
     },
     {
      "id": "contributor-automation",
-     "last_activity": "2026-12-05",
+     "last_activity": "2026-12-11",
      "milestone": null,
      "refs": [
       {
@@ -15599,15 +15610,15 @@
       },
       {
        "kind": "pr",
-       "number": 643,
+       "number": 671,
        "state": "open",
-       "title": "ci(workflows): nudge idle pull requests and close idle questions"
+       "title": "ci(workflows): check that pull request descriptions follow the template"
       },
       {
        "kind": "pr",
-       "number": 642,
+       "number": 672,
        "state": "open",
-       "title": "ci(workflows): welcome first-time issue and pull request authors"
+       "title": "fix(workflows): check only main PRs and retry null mergeability and failed comments in conflict-check"
       },
       {
        "kind": "pr",
@@ -15617,21 +15628,15 @@
       },
       {
        "kind": "pr",
-       "number": 671,
-       "state": "open",
-       "title": "ci(workflows): check that pull request descriptions follow the template"
+       "number": 643,
+       "state": "merged",
+       "title": "ci(workflows): nudge idle pull requests and close idle questions"
       },
       {
        "kind": "pr",
-       "number": 670,
-       "state": "open",
-       "title": "docs(github): restructure the pull request template"
-      },
-      {
-       "kind": "pr",
-       "number": 672,
-       "state": "open",
-       "title": "fix(workflows): check only main PRs and retry null mergeability and failed comments in conflict-check"
+       "number": 642,
+       "state": "merged",
+       "title": "ci(workflows): welcome first-time issue and pull request authors"
       },
       {
        "kind": "pr",
@@ -15643,8 +15648,8 @@
      "size": "L",
      "started": "2026-10-22",
      "status": "in_progress",
-     "summary": "Labels, stale nudges, welcome messages and PR checks reduce manual triage and make review ownership visible.",
-     "theme": "Governance",
+     "summary": "Automates PR labeling, conflict checks, stale nudges and template checks so reviews reach the right people sooner.",
+     "theme": "Contributor workflow",
      "title": "Automate pull request and issue triage"
     },
     {
@@ -15662,8 +15667,8 @@
      "size": "S",
      "started": "2026-10-28",
      "status": "shipped",
-     "summary": "Adds liveness and readiness probes so Kubernetes detects a stalled node observer instead of only a crashed one.",
-     "theme": "Observability",
+     "summary": "Adds liveness and readiness probes to the Node Observer, so Kubernetes restarts it when it stops responding.",
+     "theme": "Node Observer",
      "title": "Health endpoints for node observer"
     },
     {
@@ -15681,15 +15686,15 @@
      "size": "S",
      "started": "2026-10-15",
      "status": "shipped",
-     "summary": "Demo lab shows Topograph feeding topology to Kube Scheduler and Kueue for topology-aware placement.",
+     "summary": "Provides a lab showing Topograph with the Kubernetes scheduler and Kueue for topology-aware scheduling.",
      "theme": "Demos",
      "title": "Topology Aware Scheduling demo lab"
     }
    ],
-   "input_hash": "492a5c6f3744cbe9",
+   "input_hash": "83681e288ca9ab32",
    "model": "claude-haiku-5-5",
    "name": "topograph",
-   "summary": "Topograph is broadening provider coverage across clouds and fabrics while hardening its release supply chain and contributor workflow. The largest in-flight work is a generic HTTP topology provider and GPU-to-NIC locality metadata."
+   "summary": "Topograph is widening its discovery sources with new cloud and generic HTTP providers, while hardening Slurm output, Helm deployments and contributor workflows. Near-term work centers on the DSX provider, compute-fabric selection, and running without topology discovery for node-metadata use."
   },
   "dsx-ai-factory/vmctl": {
    "classified_at": "2026-12-09T21:32:07.301550+00:00",
