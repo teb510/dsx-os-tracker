@@ -790,6 +790,11 @@
    "name": "EDAV-final-project-group23",
    "type": "Organization"
   },
+  "EKKOLearnAI": {
+   "blog": "",
+   "name": "ekko",
+   "type": "User"
+  },
   "ELK4N4": {
    "blog": "https://www.linkedin.com/in/elkana-hendler/",
    "name": "Elkana",
@@ -1029,6 +1034,11 @@
    "blog": "",
    "name": "Happy-Boat",
    "type": "User"
+  },
+  "Hawiyat-Org": {
+   "blog": "hawiyat.org",
+   "name": "Hawiyat",
+   "type": "Organization"
   },
   "HawkmoonEternal": {
    "blog": "https://www.ce.cit.tum.de/caps/mitarbeiter/dominik-huber/",
@@ -1535,6 +1545,11 @@
    "name": "ModelTC",
    "type": "Organization"
   },
+  "ModernAmusements": {
+   "blog": "https://modern-amusement.dev/",
+   "name": "Shady Nathan Tawfik",
+   "type": "User"
+  },
   "Moonchild1227": {
    "blog": "https://www.ustc.edu.cn/",
    "name": "Moonchild1227",
@@ -1804,6 +1819,11 @@
    "blog": "",
    "name": "Paburusan25",
    "type": "User"
+  },
+  "PacktPublishing": {
+   "blog": "https://www.packtpub.com",
+   "name": "Packt",
+   "type": "Organization"
   },
   "Parveenj52": {
    "blog": "",
@@ -2310,6 +2330,21 @@
    "name": "Twi-etn",
    "type": "User"
   },
+  "UAM-HTTP2-2": {
+   "blog": "",
+   "name": "UAM/HTTP2-2",
+   "type": "Organization"
+  },
+  "UAM-HTTP2-20": {
+   "blog": "",
+   "name": "UAM/HTTP2-20",
+   "type": "Organization"
+  },
+  "UAM-HTTP2-4": {
+   "blog": "",
+   "name": "UAM/HTTP2-4",
+   "type": "Organization"
+  },
   "UNH-Android-Fall2022": {
    "blog": "",
    "name": "UNH-Android-Fall2022",
@@ -2513,6 +2548,11 @@
   "Yinbenxin": {
    "blog": "",
    "name": "yinbenxin",
+   "type": "User"
+  },
+  "ZJZAC": {
+   "blog": "https://zjzac.github.io/",
+   "name": "Jie Zhang",
    "type": "User"
   },
   "ZenMan123": {
@@ -3224,6 +3264,11 @@
    "blog": "",
    "name": "bijualbert",
    "type": "User"
+  },
+  "bilab-manipulation": {
+   "blog": "",
+   "name": "SNU BI Lab Robotics Team",
+   "type": "Organization"
   },
   "binhnguyen2114": {
    "blog": "https://www.facebook.com/profile.php?id=100035060406689",
@@ -3975,6 +4020,11 @@
    "name": "Distributed (Deep) Machine Learning Community",
    "type": "Organization"
   },
+  "doggy8088": {
+   "blog": "https://blog.miniasp.com/",
+   "name": "Will \u4fdd\u54e5",
+   "type": "User"
+  },
   "dong0321": {
    "blog": "",
    "name": "Dong Zhong",
@@ -4415,6 +4465,11 @@
    "name": "IAC Controllers for Flux ",
    "type": "Organization"
   },
+  "fluxcd": {
+   "blog": "https://fluxcd.io",
+   "name": "Flux CD project",
+   "type": "Organization"
+  },
   "forked-by-avivkeller": {
    "blog": "",
    "name": "forked-by-avivkeller",
@@ -4428,6 +4483,11 @@
   "fproulx-boostsecurity": {
    "blog": "",
    "name": "Fran\u00e7ois Proulx",
+   "type": "User"
+  },
+  "francesko004": {
+   "blog": "",
+   "name": "Francesko",
    "type": "User"
   },
   "franztao": {
@@ -4805,6 +4865,11 @@
    "name": "heldersaojoao-lang",
    "type": "User"
   },
+  "helloworldjhb": {
+   "blog": "",
+   "name": "Jobin",
+   "type": "User"
+  },
   "heroku": {
    "blog": "https://heroku.com/",
    "name": "Heroku",
@@ -5135,6 +5200,11 @@
    "name": "Jalaj Thanaki",
    "type": "User"
   },
+  "janaka-madusanka": {
+   "blog": "https://janaka-os.vercel.app/",
+   "name": "Janaka Madusanka",
+   "type": "User"
+  },
   "jandhyala-dev": {
    "blog": "www.model-ai.app",
    "name": "Ajay Jandhyala",
@@ -5305,6 +5375,11 @@
    "name": "Benjamin Chew Jun Jie",
    "type": "User"
   },
+  "jungjh404": {
+   "blog": "",
+   "name": "jungjh404",
+   "type": "User"
+  },
   "jurgen-paul": {
    "blog": "",
    "name": "Joachim paul westerveld",
@@ -5453,6 +5528,11 @@
   "king3799": {
    "blog": "",
    "name": "King",
+   "type": "User"
+  },
+  "kingcharleslzy-ai": {
+   "blog": "",
+   "name": "kingcharleslzy-ai",
    "type": "User"
   },
   "kintohubtest": {
@@ -7540,6 +7620,11 @@
    "name": "sctp-team2",
    "type": "Organization"
   },
+  "sehandev": {
+   "blog": "",
+   "name": "Sungdon Kim",
+   "type": "User"
+  },
   "selcukakbas": {
    "blog": "www.selcukakbas.com.tr",
    "name": "Selcuk Akbas",
@@ -8395,6 +8480,11 @@
    "name": "ustaxes",
    "type": "Organization"
   },
+  "ustc-lishuai": {
+   "blog": "",
+   "name": "ustc-lishuai",
+   "type": "User"
+  },
   "utarn": {
    "blog": "",
    "name": "Utharn Buranasaksee",
@@ -8429,6 +8519,11 @@
    "blog": "",
    "name": "vClusterLabs Experiments",
    "type": "Organization"
+  },
+  "vammm121": {
+   "blog": "",
+   "name": "van m",
+   "type": "User"
   },
   "vanpilog": {
    "blog": "",
@@ -8993,6 +9088,11 @@
   "zr2d2": {
    "blog": "http://zach.systems/",
    "name": "Zach Rowe",
+   "type": "User"
+  },
+  "zx5920": {
+   "blog": "",
+   "name": "zx5920",
    "type": "User"
   },
   "zxwzxw": {
@@ -9864,6 +9964,16 @@
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
   },
+  "Gaoshou101": {
+   "checked_at": "2026-12-13T21:49:57.012204+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Only outlook.com email and no org commits or profile signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "Garir-Mansour": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -9902,6 +10012,16 @@
    "internal": false,
    "method": "claude",
    "org": "Metify",
+   "v": 2
+  },
+  "H3xKatana": {
+   "checked_at": "2026-12-13T21:49:57.012204+00:00",
+   "confidence": "low",
+   "domain": "",
+   "evidence": "estin.dz email suggests ESTIN school affiliation; commits are to student course and project orgs (UAM, Hawiyat)",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "HUJameson": {
@@ -10310,6 +10430,16 @@
    "internal": false,
    "method": "claude",
    "org": "Microsoft",
+   "v": 2
+  },
+  "LimSeunghyeon1": {
+   "checked_at": "2026-12-13T21:49:57.012204+00:00",
+   "confidence": "low",
+   "domain": "snu.ac.kr",
+   "evidence": "3 commits to SNU BI Lab Robotics Team org; naver.com personal email",
+   "internal": false,
+   "method": "claude",
+   "org": "Seoul National University",
    "v": 2
   },
   "Lins2001": {
@@ -15256,6 +15386,16 @@
    "org": "Tenstorrent",
    "v": 2
   },
+  "kstanghere": {
+   "checked_at": "2026-12-13T21:49:57.012204+00:00",
+   "confidence": "high",
+   "domain": "ustc.edu.cn",
+   "evidence": "Profile company field and mail.ustc.edu.cn commit domain",
+   "internal": false,
+   "method": "claude",
+   "org": "University of Science and Technology of China",
+   "v": 2
+  },
   "kthui": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "medium",
@@ -15400,6 +15540,16 @@
    "org": "",
    "v": 2
   },
+  "leninworld": {
+   "checked_at": "2026-12-13T21:49:57.012204+00:00",
+   "confidence": "low",
+   "domain": "packtpub.com",
+   "evidence": "57 commits to PacktPublishing repo (book code repo, likely author contribution rather than employment); gmail commit domain",
+   "internal": false,
+   "method": "claude",
+   "org": "Packt",
+   "v": 2
+  },
   "leonardchan": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -15515,6 +15665,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "47 commits to NVIDIA Fuser, not heavy enough; mixed AMD activity",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "liteemupskylanterns-commits": {
+   "checked_at": "2026-12-13T21:49:57.012204+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "No profile fields, commit domains, or org activity",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -16801,6 +16961,16 @@
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
   },
+  "pgqihere": {
+   "checked_at": "2026-12-13T21:49:57.012204+00:00",
+   "confidence": "high",
+   "domain": "ustc.edu.cn",
+   "evidence": "Profile company field and mail.ustc.edu.cn commit domain",
+   "internal": false,
+   "method": "claude",
+   "org": "University of Science and Technology of China",
+   "v": 2
+  },
   "pietrotavares": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -17565,6 +17735,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "no employer signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "saylee21": {
+   "checked_at": "2026-12-13T21:49:57.012204+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Only gmail commit domain and community/foundation repo commits (llm-d, vLLM, Flux, Kubernetes SIGs); no employer signal",
    "internal": false,
    "method": "claude",
    "org": "",

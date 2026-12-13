@@ -1,6 +1,48 @@
 {
- "generated_at": "2026-12-12T22:28:55.479994+00:00",
+ "generated_at": "2026-12-13T21:58:39.484261+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-13T21:58:39.484261+00:00",
+   "id": "1c98343fb2997de9",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports Nvidia will retain ownership of Vera Rubin systems offered to regional clouds; no tracked project is involved."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-13T09:52:48+00:00",
+   "snippet": "",
+   "source": "ShiftDelete.Net",
+   "title": "Nvidia Will Keep Ownership of Vera Rubin Systems for Regional Clouds",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcjIwQWMxUmhKV2dVT1FCaWR5ZjRkRWFEWFpnaWY3M2tKNzZ1Y3Q4ZTU1WS1SUE8zRUdWN2xIOFd0bEQyS2NkcEZsaF9lbHhvaVdTbHNlZVl1aGxjOXJrd3FRS3Z5SjZzUEViaTN5QnV5RDAyYm5hdEFmRHNPLUZxcnNESXRsbW03S2FXUEZn?oc=5"
+  },
+  {
+   "first_seen": "2026-12-13T21:58:39.484261+00:00",
+   "id": "8139674b686a21e4",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Analysis of Jensen Huang's plan to stop chip diversion; general Nvidia business news without tracked project content."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-13T06:35:18+00:00",
+   "snippet": "",
+   "source": "Artificial Intelligence News & Cryptocurrency News: Latest Trends | Analytics Insight",
+   "title": "What is Jensen Huang\u2019s Plan to Stop NVIDIA Chip Diversion",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkE0TEdPSTFEb2xKVDMxMjRyU04walMwU25UV0RfUWRoVGlFZlNBdTgwbkg0SlY5WEZTLTdJc1phZnZiQjlLWjF3WWRiaTVFLTAwLVpnRm9zWHV5X3dMbUhpRDNGZngxaFMwRUlXQjduX1pRZ3lrWUh1T0FNMmc0cFpxWW5RZ1ZuRUJnam1TQkZZYWFXVVNpcExHbmxqNGVpU1ZYRllkQWczd201QWfSAa4BQVVfeXFMUHZBNExHT0kxRG9sSlQzMTI0clNOMGpTMFNuVFdEX1FkaFRpRWZTQXU4MG5INEpWOVhGUy03SXNaYWZ2YkI5S1oxd1lkYmk1RS0wMC1aZ0Zvc1h1eV93TG1IaUQzRmZ4MWhTMEVJV0I3bl9aUWd5a1lIdU9BTTJnNHBacVluUWdWbkVCZ2ptU0JGWWFhV1VTaXBMR25sajRlaVNWWEZZZEFnM3dtNUFn?oc=5"
+  },
   {
    "first_seen": "2026-12-12T22:28:55.479994+00:00",
    "id": "325333e438e9b321",
@@ -799,7 +841,8 @@
    },
    "origin": "google:\"NVIDIA Dynamo\"",
    "origins": [
-    "google:\"NVIDIA Dynamo\""
+    "google:\"NVIDIA Dynamo\"",
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
    ],
    "published": "2026-12-08T19:56:45+00:00",
    "snippet": "",
@@ -895,6 +938,27 @@
    "source": "blogs.nvidia.com",
    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
    "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
+  },
+  {
+   "first_seen": "2026-12-13T21:58:39.484261+00:00",
+   "id": "af0bb7dee8e351e8",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Stock comparison of Nvidia and AMD heading into 2027; generic market coverage."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-08T13:54:00+00:00",
+   "snippet": "",
+   "source": "TradingView",
+   "title": "NVIDIA vs. AMD: Which AI Chip Stock Looks Better Heading Into 2027?",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUGY3b2lTek1FWmNjLS1Fd25aeWR4TW9QWW5nbXBSc3FzVXJpWW9sREMtQzBKcTVqVVZ1bGdhTXBwcWZFaEpNVmtYRUpobUVvNktBbm5JeG14eC04OUdFNDI0bldFTXozR01aQ2gydUs5dTY1UTVXUUNLTldIak9mTzBhakFndjFmZ0dNUFVqSXBCd1JURUlrYlpleFJnd01KaXdvSmE4b2tRV0NIUTIxa3pyWE0xRjdfbG9RQg?oc=5"
   },
   {
    "first_seen": "2026-12-11T23:48:45.314286+00:00",
@@ -1321,6 +1385,27 @@
    "source": "PR Newswire",
    "title": "AIEnergy Bridge Selects the Rafay Platform to Turn Independent Power Sites into AI Factories",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbHI4ZE1RNWQ2NExfSDFXMi1BZVd4VWczYWFoVUR0ZTFWN3A4Z0U4b2lYWnRzZEFtUHQtdHhFVS1BN3hVTlMwTFBFX0RuejJYMkY4MWR4SFdacnBxT2lIRTNJQ21iV0E5bWdpcWNZQ3VDVHQxZzd2VVFhcGhHNUNaV29yNTJIaW81cnNoMnJFM3NaOG1TV1lzdnhSN05YaWZQWmJid3RHWHNIQXY3S1h5TTZpMzZ0eEhvVGYxOVUxTUFURDRtNG1XUkdRdnR0M0pPUElEU3dHbW5zUVJRcTNTUjJn?oc=5"
+  },
+  {
+   "first_seen": "2026-12-13T21:58:39.484261+00:00",
+   "id": "97deb75c4488a4c6",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "AIEnergy Bridge selects the Rafay Platform to build AI factories; involves no tracked NVIDIA project."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-12-07T11:26:00+00:00",
+   "snippet": "",
+   "source": "Morningstar",
+   "title": "AIEnergy Bridge Selects the Rafay Platform to Turn Independent Power Sites into AI Factories",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMldIYmdUb2pIaTJFUm5Oa09RcGM3ZWN0eGFUd0RXOFlfQTd2a2dNcXZYUGpqS3IwV2UxaWFtbm1XUGlDVEtpU2NwTmdRRkJ3aTY0WkpUd0hIaTNEM1BGdTZ1TXpobENyNGxnT0hneUFJWGF1OVBXYjhXZTJxOGx1NWJySVdEeVI5SGtpNG9pTkpONnByck5aYVZMbUtIdzJNQUk3M3pZRExBWm0xcTlBUTBpNzlwM3QwSjFKbzY0RzVfNlBhUzlzSFBremcwT1ZMbnJxQ241akdrbXp5UUstSHByTUw2Q0NF?oc=5"
   },
   {
    "first_seen": "2026-12-11T23:48:45.314286+00:00",
@@ -1767,6 +1852,27 @@
    "source": "Engineering.com",
    "title": "NVIDIA expands U.S. manufacturing and workforce development",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcF9UTzJ1Z2NLeDNHQ3YyY08zQ2NRWElIcExPclQybmF3RGpjUUVfd0lUTWlCT19DX2tReWx4YnJ4LWwwTXZ2NVJ5VUZwSkNfR09FdXd3aFE3SkZzblEtZmtUV2pVSWFJNFhVSFJsWkg2eEZ3ZmNhOFRBZDRkb081M0N2b29aR3pxalRqeUh1Z1g?oc=5"
+  },
+  {
+   "first_seen": "2026-12-13T21:58:39.484261+00:00",
+   "id": "f6c371eaec67e818",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Generic roundup of GPUs for AI in 2026; mentions Nvidia hardware only in passing."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-04T08:00:00+00:00",
+   "snippet": "",
+   "source": "Hostinger",
+   "title": "10 best GPUs for AI in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MeTNvdHpHNS1hb3ZJbGc5Ny1zdlcwQW45VzVFWmtTaGpBNUhEUDRWOTIxSWJDLXlsMFRreWFSNksxcGQ0cXAzbWc2MV9fZHFDaWNoSFE2TGFaN1h1eFJ1bjQ1aE1TQQ?oc=5"
   },
   {
    "first_seen": "2026-12-07T19:59:02.611875+00:00",
@@ -2389,6 +2495,27 @@
    "source": "NeoTeo",
    "title": "Nvidia chip diversion to China: Huang\u2019s account",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOamR1MFZOZVFvZGpfTGRvdHZfTlRKLXZzVV9hZ3pCcmNYOGJ4czNZREZQazR2a0Zfek5zWFV4d0ZOTzZEOThaMU1jMlFCWEJINGMxd0VZbWFkdE53em92dW5hdjFfdllYWEh5SjFfV29EVkp1RXBtMjZIWQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-13T21:58:39.484261+00:00",
+   "id": "27f566dd6d4a998a",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Profile of a former Nvidia employee working on AI access in Africa; no tracked project is involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-03T07:22:09+00:00",
+   "snippet": "",
+   "source": "Financial Fortune Media",
+   "title": "How a former Nvidia employee is ensuring Africa has access to AI",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLUZpM21BNGFCa1FxS2xyaFZjWGJhU0tKb0ZOdkNfMVVyWklTYUpTY1ZTN2xQVkNHNHUwRzliNjhvanhjWVpjMDluQ2tDT0RHNXoxN1pkaFU4dzVPaXUxYUNra0gtUGNzTzRTQmNBRjhNcnRtb2ZVclktdG9Ub1ctQm5XNElZRWMwRXkxTHpnT3VvdU1sNmlLc1pIamJ6WkJhOGxrQ3JB?oc=5"
   },
   {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
@@ -7273,6 +7400,48 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9maEpSWnowOGF5cl9DdmNLX0tWdk93WGpBTWJFdm9HMGp5b2lJajA4cWR3OG8tOVlSSDc3THZWbG1NUHByQkFMUkthS25ZRWM4Um5ReA?oc=5"
   },
   {
+   "first_seen": "2026-12-13T21:58:39.484261+00:00",
+   "id": "513ed7e476de48e4",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "LG partnership with Microsoft and Nvidia on AI data centers; general industry coverage without tracked projects."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-11-27T08:00:00+00:00",
+   "snippet": "",
+   "source": "\ub274\uc2a41",
+   "title": "LG Partners with Microsoft and Nvidia: What This Means for AI Data Centers in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4bnl3a0dtaUNpeGZPMGNOekxHWlgyWl9jdWZYa1hQUk5zQmgwb0hCeksxZXB5UkFsbUhocVBORzVWb3g2dFgyN2dYc3J5dGZUOXRLZg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-13T21:58:39.484261+00:00",
+   "id": "df29e898cf0ddc46",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Sponsored content about token factories; no tracked NVIDIA project is named."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-11-27T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Register",
+   "title": "SPONSORED: The token factory never sleeps",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPXzNXZUdpbVZhSGZjOXBqdnJJWGV5cThoNHZqQ0s2QU1kMk42TFBoZ2VSellaZEhqWVctYzAwdUdqanFrTzRhUkpyZ1dyLVVkcVBrcF9YV01ZWEYwMDZSSkVUSjM5Zzl6OTJKLUJpcW4zZ0FyU0tmSG1ZSmI0V3piQ2F3YVYxZS1VaVB0Yjk4MVg5eTlScVBhQ1p6RUFZdw?oc=5"
+  },
+  {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
    "id": "da895d3758bbf2d4",
    "llm": {
@@ -7420,6 +7589,27 @@
    "source": "The Economic Times",
    "title": "HP launches OmniBook Ultra 16 with NVIDIA RTX Spark in India at Rs 5,49,999",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWHU4Mnp6c2tQVDJOcm1GenpNRWo0bk8xcnlDR1c5dVhHVGF4RU42NkxwTFd4UmdCX0dCWG9DZmFNbWc4dVZRUHJ5WXBCdUtKVWVsRExZWXZfRkM1eVhZeHNOUjcwLXIxRThtakFkSVFPd3RKZThySnU4Z0xCWU44Yk8ycUZ4TnllYXRfdEljOEg1aUpTbTd2VWRCUmNqUjdXckZmYnYzQjJNdHE5cFZaeVBJTUVYM2VHZ0lnbkZ6dVUtNTB5RG81Rm16ZHR4eWl0a01OSEc2d3RrUUhGYWfSAeMBQVVfeXFMTU9TR2VJbkNIZ1EwU3RuZXcyUVIyVWR6X043alRMbW9XMm1nN0xmTjIyUkNKbU1JVUVVLThydk5IZzlmOU1HTnR0ZUs1V3lMdEt2bkQ5bXlYTzZZNF9TSjBtb0RyRnE3TmMxaUVTSU1NMWNXZXdJN0ZocmpGR2pSaWk0MEI5QW1DanJ5WmFNU25rRTdYU3JzLTdlTl92dVJBNzRCbUhaVTdBOXNhcjZRY0w4bUdQa05BeHNjQUdlTWlmWDRHMGszWGZhWkNNbkJtRTQxS0VncXFRRklaUXladWcyWTg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-13T21:58:39.484261+00:00",
+   "id": "fa17997fd5ebff04",
+   "llm": {
+    "category": "launch",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "HP launches OmniBook Ultra 16 laptop with NVIDIA RTX Spark; consumer hardware unrelated to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-11-26T09:40:27+00:00",
+   "snippet": "",
+   "source": "digital terminal",
+   "title": "HP Unveils OmniBook Ultra 16 with NVIDIA RTX Spark for Advanced AI Computing",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbzUzdFc2TkNiNHBTbHYyd2J3Qm9aS3luYTBCb28tS0ZXdGUwcmt6T3dva1o0YnJHR0hFRUFka3RqUG5USG54SlJjMGxDdEtHT085bWFMRkNLRVlOUHJmTDNHbmxtSUEtbUxINXdLS0IwR3ViYzE1Zmk0ODB4aDNXcUNUcWQ5bHJBcXRuTkhsX2xwUWFJWlB2eGljR3FlRDZVZmJVNlFnNDlZU2hTMVRn0gG8AUFVX3lxTE1rSXBnczAzd1hfSUtoSWFEZ0tEUnpzaFJ5UnBCNWI1Wkk2N0Jsb0t6TzRCbGJWa2F4Tk9RbWRBQUJIUk5DNVJWdjNoVGoxaW1wT08tZ3NGVUs2d1RjeHZJb1dkNjYxcHNLaElIcXNCNUdPbW9ZMk85N1l1MUo3WVRaVV9ad1U2ek55N2ozY3dRb1Z2eHBUNllpRXVjUm9sUndrcktKemVnZDZrTzdGX1Q5dU16T0JtMzRGNjhC?oc=5"
   },
   {
    "first_seen": "2026-12-04T15:12:07.919302+00:00",
@@ -7866,6 +8056,27 @@
    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPb1VtWk9tYTdHOVg0WnVLaXNIelBmNXV4UEpGMnhQU2V6a05iZFQ3M0NJUG14VUJZU1dVQXV0dmRDakdGMzVtbWxwZFpUSVlxZHRidXRFWTdGYWZvSjh5RzNSRjB6X0JjZldhNEItbHJyN1pGNDROWW5kQ3FpNG04V3NscFNhVzZjeEZuMk5QUHNhMXRPNm1vd2IyRWluTlJSWEJXNVdjMkpzTzFVcXlEb08xQ3NLUE1XMy01N1hoZUNTUFNjcUpaT1lFa0FnRFZJd1NaMWVSdjZXb05xVWJQMW90OFRuREczdE55WXVkUzNvS2diLTgyMzVCZ1Z5NWtjSHYwQU9ZdjRBV1U?oc=5"
   },
   {
+   "first_seen": "2026-12-13T21:58:39.484261+00:00",
+   "id": "81ee57b332b59078",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia stops shipping US-approved AI chips to China; export policy news without tracked project content."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-11-22T11:42:57+00:00",
+   "snippet": "",
+   "source": "Gulf Business",
+   "title": "Nvidia stops shipping US-approved AI chips to China",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUXYtSTdxR0N2aFpUUzduZlQwcXVBdExhaElZcWNuSjIwelJjc2FwZkJPSXEzWVk0clVRMjlESHJsaEl2OXo5RVFIQ2JpQlg0Wm9jcHFWWkFmVVBXWjlhV1RZT2EtcElDLXlCYWhJN3Z2UzhyMko3ejNhOW9jaHVZUXY5U21SRlBabTI3NWtiS2w?oc=5"
+  },
+  {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",
    "id": "6887d9dce114618d",
    "llm": {
@@ -8146,6 +8357,27 @@
    "source": "Mezha",
    "title": "ASUS, Dell and MSI Launch Compact NVIDIA RTX Spark PCs for Running AI Locally",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRVpyNFlwOV94NTg3UlNTbVl3ejlBZW1mVXhlek9HRzVtUm15NHFKc09QMDdMSlJNYS1FazFXMWdWcGRXQWRZOFYxRHdtX2thRFpsd2NieU9ZRTQwUVJ2cmxTX29VZUpwb2JOV2RLNUNscWRXcl9pLTUybzBGVEtZU1p30gGHAUFVX3lxTFBxblo1ZzBySUpKUDF0Q251bFV6cFNuaUUzQURyS1l0UDFKb3dWd0oycjBGaEw5a0Y3TU91Ym5hRFFzS1hQWXUySzhjXzFDakZpQzBhdF81eWJoU1BMTENPd1VRTlR6SUxYNVhZSzJQUVluS3NMRlBTZ09pSzFWMlVPUk1yeG5nYw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-13T21:58:39.484261+00:00",
+   "id": "6f3963fd0bc21a70",
+   "llm": {
+    "category": "launch",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia and Microsoft bring RTX Spark to compact desktops; consumer hardware unrelated to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-11-19T08:00:00+00:00",
+   "snippet": "",
+   "source": "PCMag Middle East",
+   "title": "Nvidia and Microsoft Bring RTX Spark to Compact Desktops",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaTlCNnM2YmJVYTB1VXRVNkpCWm9tcEJ0cklJQWk3Z0dVWWgzbHQ5RzFqa2JveDNjZDlTc1hCN3NPRFFBYVE0aE9yX2pnMzBFTDBMcFZ1RkNTSGpuNllBMkpXSzg0Y1JmSjlyakpSV180czNoejItMEluUGFMX0RLcnBicG9RLWdQVXRNSVR2VUN2azNXVXoweTloSndVX3RUc0hOOQ?oc=5"
   },
   {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",
