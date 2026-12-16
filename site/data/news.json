@@ -1,6 +1,851 @@
 {
- "generated_at": "2026-12-16T02:37:23.892523+00:00",
+ "generated_at": "2026-12-16T17:32:54.531899+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "74ed21c7a4f02c28",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Consumer water heater product that uses Nvidia GPUs for AI; not about any tracked project."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T16:40:34+00:00",
+   "snippet": "",
+   "source": "Gadget Review",
+   "title": "This $15,000 Water Heater Uses Nvidia GPUs to Run AI and Heat Your Shower",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRktabXpvMTRjaHNUd3FFZUtUWHN2NFpoMk9mR1VLUXhmci1oYjdqaWpOVXpXNnZyRmdFeWpTcUpRbU5kQTFUbnVQcDBnYnp6dmJMRDNxUG94eS1RTU5CTDZuUzM5aDdnYmxjaXpCakFud0R1T0wyQXJzb014N0RuTG9jLVhuWTZPR3J0UlZyanZhbVp6RWVEN3JRbU1Lck9RUmc?oc=5"
+  },
+  {
+   "discussion_url": "https://news.ycombinator.com/item?id=50921838",
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "85e46afb51ef57dd",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Consumer water heater rental using RTX 4090 GPUs for AI; not about any tracked project."
+   },
+   "origin": "hn:\"Run:ai\"",
+   "origins": [
+    "hn:\"Run:ai\""
+   ],
+   "points": 52,
+   "published": "2026-12-16T16:24:50+00:00",
+   "snippet": "",
+   "source": "Hacker News",
+   "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "c72917a477712bdb",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Roundup of Nvidia news including the EU court win over the Run:ai deal review and a China-related halt."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T15:33:34+00:00",
+   "snippet": "",
+   "source": "AD HOC NEWS",
+   "title": "Nvidia's Legal Victory and China Halt: A Mixed Day for the AI Chipmaker",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWUI5bTN1RXUtdThHNm54YWZPSFhTTFFPcHBGTXA3QUM3UlpXbnlINTM2Qkcwa3Nsc0w0dWJmVnYxeHpGdmtKQ3pNZVZQOEJ5MjZ5Umt3azAtM0RkQ2MwVHpCUU96Mkh6azRENVJxZk9sQkV6QkVDcFNYbFp3dXVJOEw4T0pJT2ZiNXFtdWVGOE9BX0hmRm12YXJzUTdBODJpcnlXMXk1YWljU3lKYWY1YkowWkRYUWZPMjczRGhzOWR5TV9aT2NtVk1ubGp6WGR3T0RRbGwwdFQyQQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "6d4f0efffb53f62c",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court annulled the European Commission order probing Nvidia's Run:ai acquisition."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T15:04:10+00:00",
+   "snippet": "",
+   "source": "The 420.in",
+   "title": "\u200bEU Court Annuls European Commission Order Probing Nvidia\u2019s Acquisition of Run:ai",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTnI2RDU1SFZCdmVhTWt4VVlnclRoTG4wM1kxaWJLM090dXBxVHlFUldCT0lWdklfampEeFBuOUJIVGNMYmtDY2N0azluZFFsMXJUVThQS0o3WFVVSnhYWFlyNFZBVUJFeVFPVzZ3WUE1eFVRU3pmT2JUd3FDdnlqbEZ4NTJ2akpwUVAyclZld1EzUEtIQmlKSW5VTkM1dw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "f095ea4088f57ed4",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "General Court annulled the EU review of the Nvidia and Run:ai merger on procedural grounds."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T14:48:45+00:00",
+   "snippet": "",
+   "source": "Global Competition Review",
+   "title": "General Court annuls EU review of Nvidia/Run:ai",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlFZYldmcVVQT3JxYmdpWVZ3QnZhLVQtdlpyYlhERlg4RU9WbXBCaXVxdnU5UGR6NmdzY1g2S0JVVU9UQk41MkphTTVVOTJtUm81aFFhdF93YmVRa1lITUdRMXFfbC1VcEtFUm5KYzZkMGg4akNMdV9OcnB5YWZCalk5bFN1Znh2TzJPOWhGcnotbG8?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "f4a27db72c7cacb7",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Nvidia won a procedural challenge against the EU regulator's Run:ai merger review."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T14:43:43+00:00",
+   "snippet": "",
+   "source": "MLex",
+   "title": "Nvidia scores procedural win against EU regulator\u2019s Run:ai merger review",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN2JZUFdLZ2RMakdjX0pYZ0wtQndqM3dmYVdKcEJkZ2NxWF9KMnJCZHNQb1NiUlRCU3RTV2lCOVVGNHd5enhDczZNYzhSLVcwX1dfSVN4RjY2cFBIVEViV0NJYjc4RmdzbS1TYktvbzc1UWtwQ0xmcFRicVNCdE1RNVhucmxNOEdTTXBJRF9VMnZQN0E5ekwwNmlSQnBWRDVyYUxwOEl2OHJqNVdEUElzQ2ZIS1paRzdicVlGUjVPbkt4aWhmdUNaZkJsM3pEbUxwMGYxMVNn0gFaQVVfeXFMUGRIMmtLMWNGOS1HVTktMXJ3NVVlNWQ5bFk2OTNab1ZnSkpzdW1pX3VaeE91Sl9hOXNaLUVrUkJwSXppZi05dlozdFRoSi1OOF9oMTV2N24yempB?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "254abaeb5274d128",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court annulled the review of Nvidia's Run:ai acquisition."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T13:57:25+00:00",
+   "snippet": "",
+   "source": "UA.NEWS",
+   "title": "EU court annuls review of Nvidia\u2019s Run:ai acquisition",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQXZIS01qeDlzT1NONGVWc0VTRWgtZXZsU2RZUzNpbEFGN2RJZ0FfNUxUcmRMUFpkMlJvbnZFWXFLUUl4NWxpd3FfRzZ1cTl2TUFId1lOelZCc3BZajcyUUdhd29IdkotU1ZILUFvOXozczQ4eG5NLXJlUUR2UVJIVm1kNm9teDcyQmZ5SXZFZGlkY1czemZpNGx4anlqS2hKR3g0WXc3SWdBWV9TYVE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "d438a16e4c338bc2",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court overturned the Commission's decision to review Nvidia's acquisition of the Israeli AI firm Run:ai."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T13:41:31+00:00",
+   "snippet": "",
+   "source": "Anadolu Ajans\u0131",
+   "title": "EU court overturns Commission decision to review Nvidia's acquisition of Israeli AI firm",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONHNreF9pMEhHTktIM0ZSS3dqUlUyUmZHRnNnX2hyME5IUWdrZTh0RWVZMDJlUE9TczVKS1d5ZGRRNnduamNWMC1QaUJrd1lwQUFWVW83RGdseXRyeHJCRnhyRG9VYk1uZlNhWWo0Nm5zSERMNjlReGpoZ2VjVmRweGJ2WjZoa0RhLWJRbmFYUENjQVNibkZPbzJNNnlzb096RDdsV2JHUmwwT1htWnhDV2ViY2dsbEdBc3ppTjU0T2c?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "26d6a84e216e8473",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Stock-focused coverage of Nvidia's Run:ai court win with analyst ratings; little new project detail."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T13:23:30+00:00",
+   "snippet": "",
+   "source": "AD HOC NEWS",
+   "title": "Nvidia Wins Run:ai Court Fight as Barron's Turns Seller and UBS Stays Bullish",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQaDdpTTRrTExPNFhzTFhSNHpyNHpmNm85c3E3WFgxWEwyVE9oRTFrUjlZamxBZmlkZEl2YVEyVGdnemRiOXZ1VHZPamVUMmhsVmZzemhob3UzbW11Ymg1bjJmWXRPVGMzLW5GRnRBZkJ3aW9RTFl3b1ZCeWhBWDBZcmR4YzlUZl9XdkZjckxEajBlTVNtY3BySm42azlFd0xHYVVsZFMzQzI0di0tNlU3eHFZNU1Cd0c0YjNVWVF1LV8wQzM1TVJQZ3BtNVN3bDFZd1J6QWdrVHd4aURCZnVaR2t3SQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "61cd28f812114d69",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Bloomberg reports Nvidia and the EU both claim court wins over the Run:ai deal probe."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T13:22:14+00:00",
+   "snippet": "",
+   "source": "Bloomberg.com",
+   "title": "Nvidia, EU Both Get to Claim Court Wins Over Deal-Probe Blunder",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWWxjSlhmMjNGeGdBN2htRmpBeWZpQ3V4MnNudk9RUk5GTmlLTXB0cHFVRENzWUpzS3ZwR3g5QUNKZ3hhV3I1Mzg2OHdhaE9LNDItUXBEN29EdEt5R3FOSjB3Z3JIVmRyVjlEQ0VrYkNJSUhsd3Y5Z0RCV1RUUWR1dnVNWDI2azlXeXJHdWpNc0t4aGRueE8wUmpjTU9USTNFWkdOQlpvNDJVR2pJODhWTHNTcw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "d7e7e1fe692602cb",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court rules in Nvidia's favor, finding the Commission's review of the Run:ai deal was invalid."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T13:18:44+00:00",
+   "snippet": "",
+   "source": "marketscreener.com",
+   "title": "Nvidia Gets Favorable Backing From EU Court Against EC's Decision to Review its Acquisition of Run:ai",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM2V0RzJBekVMbExWTkZNODIxTTdtSDRFaGN0eFI5dEZOLVExSU5lOUd3TXNfQVpNQUVQb3pLQURsMW51UkRjbDlnTi1qTi1KZ29ad3lCeEZpc0JVMzFwbDQydGVtcW9vaFdXLVVmdzZFOFVjS29zeU0xMVBoSnExZi1wZFVaTWhOR0tEbkE3aTRBS285Ti1ZNV9YWFNqV01NT3UzVGkwamVRYUQ0R2tDZFBKa2l5dlp1b29Eb1J3eEFZUk81YXFxQmowYzRaWFd4d2NXWkxsRUhjU2N3cnF4eV9QM1RvbWo4?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "ee7e86bb840981d4",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Nvidia wins EU court case over the Run:ai deal, with caveats on the ruling's scope."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T12:45:24+00:00",
+   "snippet": "",
+   "source": "Crisis Monitor",
+   "title": "Nvidia wins EU court case over Run:ai deal, but with caveats",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbTlTTGMzc0REYlVYcHRXc242UnRrRi16QlF5VHNzTnN4RG1fNWIxblg0WkgtU0U2Vzk4SWEwQlhqZlFpQmUyZS11S1NzQzlvZXNncjA4bUQ3TUxySXQweVdUcjRWZ3dieURkbW5GOE94VkFPS1BRRE9VVi1teV9LN2tVTm1sbnhtNmxfQg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "49586197505edb33",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "WSJ reports EU court annulled the decision to probe Nvidia's Run:ai takeover."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T12:28:00+00:00",
+   "snippet": "",
+   "source": "WSJ",
+   "title": "EU Court Annuls Decision to Probe Nvidia\u2019s Run:ai Takeover",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFFRT19WOUMybW50cGtTTkpYZzRTWkpDcXhlSi1RUDR4cGNMYWgzVHFkV2hFdlBXMnVUdFM5UzB1cG5pVFVfYWNRRk9XTDlFSUpKeHIwdkRkY3ZvNVd0UlNqSHRHRmlHeFA2SGxwaVdFSTBOdW9TWXRybDdYSGhyWXFKWmxpV2huQnViOU9oRHFqeTFPNEh3X1Y2ZUlCVGF5?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "42fb189965979e9a",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Nvidia wins EU court challenge over Run:ai scrutiny; the approved deal stays unchanged."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T12:08:46+00:00",
+   "snippet": "",
+   "source": "Superpower Daily",
+   "title": "Nvidia wins EU court challenge over Run:ai scrutiny, leaving approved deal unchanged",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaHA5TE1EQXA1SHNWcmJleU5zMEdnV0dFS2VlLW1qd0F4WWh4VW1mSWNiaXFmYWhHbWtQWWFxSkJrdEdvd1I1ektHeWJkYi1CNmdxejBxcFNJRWV6R0Z5T1lib05sRXZYOWFzMU9oNlVibjg0ZmptckRFUG5nS2p6czhXbkxaQ1FMOS01eWc4OGRiYkoyU2o0VzFPdEx1VFdmLV9MVFZYbEI0NlE2b1RZQXpzV25XaTZI?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "6f15c3b6d54fc0ac",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Nvidia wins EU court challenge over Run:ai review after Italy missed its referral deadline."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T11:54:39+00:00",
+   "snippet": "",
+   "source": "Lawyer Monthly",
+   "title": "Nvidia Wins EU Court Challenge Over Run:ai Acquisition Review After Italy Misses Referral Deadline",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55ZkltRzFUOUgxMEM1RU5nYnRxZjBrd21BTl9zRVFod2JtWE9ST1IxN01zOEtfT1AyNk1YMDR0c1RRaUZON2FDdHZKbkkyV183V0dDTm8xWTN6NFNVVmQ2aUJRUU8yOU5BUG93ZzlSWWJIZ182UVlMU0p3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "eee6d97eea859c54",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU General Court rules for Nvidia in antitrust review of the Run:ai acquisition."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T11:03:59+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "EU General Court Rules in Nvidia\u2019s Favour Over Antitrust Review of Run:ai Acquisition",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNazM4TU56MXdUZWxPMmMyZGxzYnIyZXI1TFpnMGdNcDNMRTNWNVo0N2VXc0NRbDlDLTdlZzRlaFJGbm1ESm45RG5OXzhEZkk5RHpidmt3NDZWbk1Oc1FzVmVWSktpTlpQbW42SUFIa3E0T1ZRektjOUdkUlNOREJvbGlPS2NUQlg2c2RpeVdRTzltMXloRzBKNQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "8aed810a76ed80d9",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court annulled Italy's referral of Nvidia's $700M Run:ai deal."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T10:57:55+00:00",
+   "snippet": "",
+   "source": "AI Weekly",
+   "title": "EU Court Annuls Italy's Referral of Nvidia's $700M Run:ai Deal",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbllGX0JVSGlySGhNVmdkRTdqN01tS2pnbkxlMUlwX0NNQ2N6c2ZfSEhiTURTZVRpc2FWY2VOeHVZNFJaeEgzOHgtVmJadXlIaHpZTjhndmdpMllZNjd0QkNrXzJCUW5IQjFaM1A0ZzN4VjJ6dm5ndDA5ZmFtVUdCS0JrQU9tU3V3R1FOckVB?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "1404335db5b7b100",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court rules in Nvidia's favor over antitrust scrutiny of the Run:ai acquisition."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T10:43:12+00:00",
+   "snippet": "",
+   "source": "Arise News",
+   "title": "EU Court Rules In Nvidia\u2019s Favour Over Antitrust Scrutiny Of AI Startup Acquisition",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbEt4aENTREx6U1BmMDIzdzE2NHVzTW9WcTJBWlAtbHJGU0VwaTFEbzZOaUcwcFRGZ0k1cjFGYkk5OTVpWjZkSVlzNFljeFdEdlJSTHIwQVBwRmlIdGRfMDI2TU02ZWZtQXVmUTBSaWJHc2E4RXBqQzl5Tld6cEdHSXk4SVcwNm5IMENidllVVl9mbzc1bDI5Y0ZfTG5ZRFVxdHhYWl9YVQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "5d510c27d016a0af",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Reuters reports the EU may vet small deals but was too late to review the Nvidia Run:ai case."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T10:29:12+00:00",
+   "snippet": "",
+   "source": "Reuters",
+   "title": "EU has right to vet small deals but was too late in Nvidia case, court says",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXhrMEJJNDd3R0ozdEZYWWRZQUFkdUg5bzlPd2lyenlCaXBrY2hWNTlpX016akRKb2o3UDZveVpXNUNhd2xfRGxLZEFZaFFMWHBaLXNwN2xNd2JwUHNkand4Xzh4MUVLSldud051cExGcUV2MnE4angwUjFkNlJtaldPU1JNZDYta3pRck1WTUhmV0tjNEFwZXZmeENFSGRSbER4TFNkYnhXd1RQRS13?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "3fb46237386de300",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Explainer on GPUs in the India-US trade deal; not about any tracked project."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T10:21:09+00:00",
+   "snippet": "",
+   "source": "Hindustan Times",
+   "title": "GPUs in India-US trade deal: How a chip built for video games came to run AI | HT Explainers",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPdE44cFpqamtJMVJCNWQ2cExySEVXcEwxem0tc2JEbWhYZFlxSGRVR0Z1TkdSSUE0eWR0NWVxUmVQZ2lyYmwxRHAzdWRfM0tJUVpVbWFWS0J6SU04eTdaMUxNdlFjYTR1TUVVU0dGUHR1WERzWDVtRnFNSUlGbEluTVFXOTlTSkZCQlI4bEFTNk1KT3BKWE9GUkhGSHZFYU5Gd1lmUGdqRlJNVGNhT29MU2IxTnlBUVhDclZCcy1tc1RuX3ViRFVoUXhKdnpuMkEwSVpIVzFiTkQ0T3NkdDhxaEZoZS00YVVydnNrcUtqbEJHOUJZSXViWWpyeEs4OE0zdU0wUjctUEV3dHdBSElrM1ZjdExvNnkxTU5lYtIBogJBVV95cUxOU1NqX0h0dFdsOG5NOWVvUW8wN3B5UWZZa1BaZ1RQRU9zRV9XMXE4cTVQVXZvZUxxbEstQWYtdFgzSEI3ZS1Tb1NFLUtiRFpPcGtULW5KLTZLTmVmMGNMRTRKM0dRWm43Mi1VOWpuakotbDFrY2RBQXlKNTU5bldYaUtKMWRSMDdXQUNieVM2UENjMnpJcTYtOG9nUkJsOExXSE13anNVdDRoMEtHdnBCbmxPUXZZTmxOZmQyMEQxVlB0QjN3LVhFQVpJUnFoa0VDaHN4cWx5b2pFRS02Tl9ocmtwVGROTHJod2tJMV8wMnVOMFZuOXBadzRubTY3RTJWaWRuZTNVOW03MHhzV3AtdW1OYTRpSDYySnN4MkpNUTZ5UQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "583c0725d9864f01",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU General Court annulled the probe into Nvidia's Run:ai takeover."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T10:10:25+00:00",
+   "snippet": "",
+   "source": "\u5bcc\u9014\u725b\u725b",
+   "title": "EU General Court Annuls Probe Into Nvidia's Run:ai Takeover",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEdsSDBXU1RMT2V3cHpfbVZOcWNaS3FLWEctVl9GNTlaMkJVUmtaNlExS2pVZFNYZURKREgxVktZSUN2b2s4TVk0WHFXX21Ba0daNWlaUExLMEZ2S1VELUcwS01QM2RRT1duczBUUm4zbVptbEtTT2dleEotQVg3M2hab2NNdHIxN21qR3FFRm9OSUxKeVdNbw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "192513905eda8ab6",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court voids the Commission decision to review Nvidia's Run:ai deal."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T09:59:28+00:00",
+   "snippet": "",
+   "source": "The Defiant",
+   "title": "EU Court Voids Decision to Review Nvidia\u2019s Run:ai Deal",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnk0cXd6M21SLTAzR0F6aU1hTE12YnpUaXJEM2t5aGVBVGxtdjNQaFYyV0w0MkpHSHlfemZPd2J3Z2VlWUlUa0sxTGxzZjh2cW9TaHRxclc3c1dPR3RyVm45MXU4MnFmWWs4OXRUNE93Xzh6NEppTWpmWndPOWh6U1VnU0RYTWYzZlhJNjJtVFhrcVNJMUVKcDgxWFg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "29421f026d07dcf3",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court sides with Nvidia in the Run:ai antitrust challenge."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T09:56:10+00:00",
+   "snippet": "",
+   "source": "Investing.com Australia",
+   "title": "EU court sides with Nvidia in Run:ai antitrust challenge By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONVdwcmZwbzBsNzU0aHdyZGpVak5CM0lqTDg5U3AzcWJRdGdWcFpqeUFRbENHSFpZZHRpRjlHclpQUjRyamY0U0gtdlllc2h1a2Q1UTZsdnBHRXBYM0pKOXBuVTBZd3RzaXd0X2pTQWgxT0pmV0ZNZDVkUTlMbDZER0pDVldaNGZYcWZBYnptTDE0a2k4UFhiVENOYkIxSG4wSFgyVlFuWlM3UHBtZi1scS1mcmdUWEU?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "faeb4297561cfd1c",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court rules Brussels was wrong to review Nvidia's Run:ai deal."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T09:42:20+00:00",
+   "snippet": "",
+   "source": "The Next Web",
+   "title": "EU court rules Brussels was wrong to review Nvidia\u2019s Run:ai deal",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAydU91ZzR0NUlSYVFJZGhSZFNtV0g5em5nV3ZFMUVCcTNjRTB6WkE4WElVTWxfX18xRjhzc3hTX1BFWXY1RFgtbTlrYUZXc2ZiclpPWjI4U2ZEVFdaa050WE5Zc2I3cVJCYTNSQUZBZHdITTV0ZTZOckdwNDQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "e81bf87abf98a2b3",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court annulled the Commission review of Nvidia's Run:ai acquisition."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T09:12:20+00:00",
+   "snippet": "",
+   "source": "marketscreener.com",
+   "title": "EU Court Annuls Commission Review of Nvidia's Run: ai Acquisition",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONmkzQjRXTXBVY3ZZcG1FTWtNZ3JNY1oxZXJYMUZaSEx3d3o3TTZsNTFXc3V1WlVGVDc5ZzJGN3FBMVFCQ3RaSEZlalN4Y1VWT2p6MHVFZ2U0Ti0yYUVnMkRJODRLS2hRZnBEVG5RY2RDb0owNFRiVHR0RkpGd2U2azBZOUF5VUpILVVnbFgyeTN6b083UWR2NFNqeXJvQ25aYVpJN3R4bkloSUsyb1psNmw5RW5HWXFX?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "a5e12769e73a7c0c",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court backs Nvidia on Run:ai, limiting reviews of below-threshold deals."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T09:09:14+00:00",
+   "snippet": "",
+   "source": "MLQ.ai",
+   "title": "EU court backs Nvidia on Run:ai, curbing reviews of below-threshold deals",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTnhmaVl5QzRIdkw3WW8xN3NpNXNSR2tuc3dhVzAtRDlEUTV1NDdURFFzbW8zaDhEam5sTXVOTTFjbGN2WG1QQnNmTU9tNkNXY0I3VWlmWk8xenA0ZmRkXzZxQ0RUX0tNdWdNc0pISmNqNFp0RUFjN3lHOWs2RllxbWFSbWJPYWdDSFFmNzhsZkpNMlVYeEprd1VJUDRKVjVaNUN1enU5aHlnc21vcVBLcTZrNEVKNTQ2OGc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "3a5d8694624037a2",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court sides with Nvidia and curbs antitrust review of the Run:ai deal."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T09:05:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "EU Court Sides With Nvidia, Curbs Antitrust Review of Run:ai Deal",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nNEhrZFZNZUFqUU9KUUFIUE81c1l1NkJlbTRVWWUzVW5kZGp6QU14R1ZuQngzb3VlMS13WGVONkRiQVBpWDFxTzBkQlFWX0duc25DelRvTE40WHhZajdUMVNXWWotNnRpSU1lbDU4Mk9ta3JoZEE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "a02f99c2cb992470",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Nvidia wins EU court challenge over the Run:ai deal referral."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T09:02:04+00:00",
+   "snippet": "",
+   "source": "PrimeXBT",
+   "title": "Nvidia Wins EU Court Challenge Over Run:ai Deal Referral",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbjEyQ0dmdkFONC1pSzJNM3RHNzZZT09qVE9KaGN5Z2pkdGxrbjJ0LTZVaHEtZk9OcVZBcjhGdEphOXVkdjJ1VlRsbVJIbTdBX1ZfVkFaUTZwblpxdkQySjNia1pGWE1fRUF3Q2tUVHNCQzlEZUhxOEE5RTYwYVJJOFVGelBtOVhNTFE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "2de3117f916fe168",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court sides with Nvidia in the Run:ai antitrust challenge."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T08:47:08+00:00",
+   "snippet": "",
+   "source": "Investing.com",
+   "title": "EU court sides with Nvidia in Run:ai antitrust challenge",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmFXQ0w1TWpoWThMZHZLU2ZhVi10dEd6T1k5T21uNVY4Y25sWGxBNE5XV2RtMl9nWkNuTjJPY016emMtRGlDcXhzVVA5M2dsMTl6azluTzVtNmg4cDllT3pERTdKaXdpT1hDRGk4LVNYUzV1Ny0yRDBzZHZyQ19PQ2RZcWQ1TkwzNEhwZXc0YVZpaERxa0xOdHhKYy1xQlN4QlNGUzctZnRZcEtpLUpHMERBNDZRSEgw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "d0c73b1d9dd3a7d8",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court sides with Nvidia in the Run:ai antitrust challenge, syndicated report."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T08:46:36+00:00",
+   "snippet": "",
+   "source": "Investing.com Nigeria",
+   "title": "EU court sides with Nvidia in Run:ai antitrust challenge By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMnB1dzBUaHBKbTcyZUIxYk1SWkhjVjVQM2hEN0tRUG5SUG9vd1BCRnNNYmJ4bExBZUVHYzQtMWNHNzdidE5nUGQ2UnlOSk51TDFSdnV2a1ZEeWV3cml5UmlHUktIMDlpN3hhMTF1U3JELWRzU0tRWF9uZjlMVVh4X1VQcHc1T1pfSng2OGhUM3JTdVZxVHA0cmJpN2ktMjV1VGM1eF9ZbHRqZC1XMTl5ZDhlVDk5MTQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "62bf136e8455b640",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Nvidia wins EU court challenge over the review of the Run:ai deal."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T08:45:34+00:00",
+   "snippet": "",
+   "source": "www.tokenpost.com",
+   "title": "Nvidia Wins EU Court Challenge Over Review of Run:ai Deal",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzei1fMXMyU3lIRUZwSWZZN1lpa3JMcFUyWEY1RmhYdFdZVEd2c2hhOWZZVVNkVDRCdXRUWHBaN0pqZl9JdkFVOEFSM085R3VzaXJKSXU3bllJOU0?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "a5bf80f93a72e4c3",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court rules the review of the Nvidia-Run:ai deal was out of time."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T08:41:49+00:00",
+   "snippet": "",
+   "source": "MLex",
+   "title": "Review of Nvidia-Run:ai deal was out of time, EU court rules",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOVAxcHptUzBPSGtpSzA1M0dpakw0ODNzX3plb3N1RUE5OXphSHdld21DWWdvMG1MajZCVlp4cVBUV1hYVlphdWVSMEZBNS1rTm5EZHRvNmFQWjB3T2ZiVFlHanhIT1lqQWQ1UlhiTFViSUtNaXZuR2RiOU9WMkwtcFVvUGRrSkh5MnVaTzZxLXdsNktPNFVfLWZ4Wnhpbjd3cHdBZl80N21McFQ2Y1B4OdIBWkFVX3lxTFBVbmNtNTJVZ29uREtOVE1vSzFONjJhNWtuemNWbmcwMjZQVmVtUUFXZklZaHNZRVFsVUJyOEVIWUN1eEhDZ1N2ZTFEemZWaWN1eEpELWxxYzQ4UQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "2db1e12cdb6c2205",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Duplicate MLex report that the EU court ruled the Nvidia-Run:ai deal review was out of time."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T08:41:00+00:00",
+   "snippet": "",
+   "source": "MLex",
+   "title": "Review of Nvidia-Run:ai deal was out of time, EU court rules",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVbmNtNTJVZ29uREtOVE1vSzFONjJhNWtuemNWbmcwMjZQVmVtUUFXZklZaHNZRVFsVUJyOEVIWUN1eEhDZ1N2ZTFEemZWaWN1eEpELWxxYzQ4UdIBWkFVX3lxTFBVbmNtNTJVZ29uREtOVE1vSzFONjJhNWtuemNWbmcwMjZQVmVtUUFXZklZaHNZRVFsVUJyOEVIWUN1eEhDZ1N2ZTFEemZWaWN1eEpELWxxYzQ4UQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "146000f34269f413",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Nvidia wins court challenge to EU antitrust scrutiny of the Run:ai deal."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T08:39:50+00:00",
+   "snippet": "",
+   "source": "Crypto Briefing",
+   "title": "Nvidia wins court challenge to EU antitrust scrutiny of Run:ai deal",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYLUdsNG9YQUJlU1ZyZXpILXpfRjFKYkdsUlc1bHZ0QlFjeFVqUkVNcmg1MzFDLUZtcnhTZWJlQlZwb3EydV9SUlBlZnBzMV9wcFBiWjhtUHlSZkFlUnhuOERPa0dicW9XeTJn?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "a875c64f1badae6c",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Nvidia wins its court fight against EU antitrust scrutiny of the Run:ai deal."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T08:36:03+00:00",
+   "snippet": "",
+   "source": "marketscreener.com",
+   "title": "Nvidia wins its court fight against EU antitrust scrutiny of its Run: AI deal",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOTlXUXdUNF9vcGZYZTduU3B5c1RQS3d5aF9Cd3g0VTdLV3hyN3U5N0hPYXRseE40M0lQQ3Z0c0JwNktDSmk5Y0RibjYzX1RaSER6Wk9kNGRlNVRVNll1X3doUHpmQ2F0dXc2RVNYcjZGcnc1U3JsbDhOUi1RLXRRODk2Y1hxT3lWN3M5bmdaVDJnX0FuTjBUYTFta3A5Xzhjb3JhTGt5NUJ4QTcyNEZZai0yX1hNSnVTTDJuVnhkSUt4MDBiWkw2Sg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "fc5773dcb6c279de",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Hostinger offers hourly rental of Nvidia GPUs; not about any tracked project."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T07:00:00+00:00",
+   "snippet": "",
+   "source": "TechRadar",
+   "title": "Hostinger now lets developers rent Nvidia GPUs by the hour",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOYU1qc1dQWjdzX0VxcXhpWUU1TnZmZVZNVXZQTks3Y1ptM1MyYjFNY2FMTGVJQVhXcnd2MHRxOF8xVWVGRTVWQzdITGFKd3BCaFhKNkdhamRIWmZYTDNWSGZnWFVXYlExV2tucHZ5dkdxM3hkdkxTUlRmZjRtVXdUWTE1Nk9BYW9YX2ZKNmthTmF4TWFLMEdldWxLcUJIWnN2cjFvUkVhMDM0UkhkWm1FX1RYRFY0dV8wdmw3VWtWbmVpYzVRbVZCX3dUZVNld3lYazVwVGV4akZ0UFVYNks5VHM4cF85MGo0VFFUV0NXZ1M1VHpLUHlHZDZQaTRWRUN5QkF0QTFxQ0R5ak9sU2Ywa2EzbUVCZm1vV3VR?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "a864f877d6b78114",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court annuls the Commission review of the Nvidia Run:ai deal as too late."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "snippet": "",
+   "source": "explainx.ai",
+   "title": "Nvidia Run:ai EU Court Ruling: Review Annulled, Too Late",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWHpMeGh0SEV5MlltMW9VbjlRcUc5LVpINUFPSWRNRjlmbjRkd0FwN09ueFJWUks2a3dJSnVzSVF1dk5qb0RSakM5bGszcEstck5wUGlwMjkwbGJvaUdIVUpEcXV1WVFOM1IzaDhNMmt2dG43b2xMejJoSEI2LS1sOXJzMi14eWZIWDlHQzlsRDZSbkNldlItNmZtTklmV1pTZ0VCMUJURXFQV3JfMkxjMFd0TDI?oc=5"
+  },
   {
    "first_seen": "2026-12-16T02:37:23.892523+00:00",
    "id": "6a84d898f3ee5ce0",
@@ -449,6 +1294,27 @@
    "source": "\uc870\uc120\uc77c\ubcf4",
    "title": "NVIDIA Leases AI Chips to Block Smuggling to China",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlB5MzdMNExkamVXVzc2NXdJUlZlTG51RkFaZ0FrM2dyNXJDQkdWUHlwZXNWRFFRN0JrZ3paYk9iQTRub1ltc0NGZGVtdnhNZG1KSy0yNEZJN3JYSnZqMGZSQlBwSTJ5TEpxbFE0TTI3bzlSc2RLaVYtak5lRGZ0bnNwWklwLWRF?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "46bc77f8bc9547d3",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia tightens AI chip export controls to prevent diversion to China; not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-11T14:32:45+00:00",
+   "snippet": "",
+   "source": "International Business Times",
+   "title": "NVIDIA tightens AI chip controls to prevent diversion to China",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rMzBLdnhzeGphbjVMTm9mT2hhelNyOHhLZWNfQVJTdDdKQVBHVUtweUdydk5yWkxHRGs0VElVY0RlRUlJSUJIMWxqRlBkZndCczdzTlpWc0J4d0ZMbUtxbTNQb0NCeUhv?oc=5"
   },
   {
    "first_seen": "2026-12-11T23:48:45.314286+00:00",
@@ -2309,7 +3175,8 @@
    },
    "origin": "google:\"NVIDIA DSX\"",
    "origins": [
-    "google:\"NVIDIA DSX\""
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX AI Factory\""
    ],
    "published": "2026-12-04T00:25:00+00:00",
    "snippet": "",
@@ -2898,6 +3765,27 @@
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUTRZQWJDbTB1Rk5UMEZjUEdIZDFnWTc5VVdGSTJjQzdOUnpVc2k0bU9iQjE4QjZOejFHazdYZ3p2YWplUkRuMWVabmoxTDMtNHZmTWlRZVRWT3hncXI1dHJMOE1NU3JGT3FidkVKZkNxVEFick1YTmNNeF9LdFNNazFB?oc=5"
   },
   {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "9bc8e4acc6cac7c8",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Analysis of US scrutiny of Nvidia and supply chain risk; not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-03T08:00:00+00:00",
+   "snippet": "",
+   "source": "TechTarget",
+   "title": "Feds\u2019 Nvidia scrutiny could increase supply chain risks for AI buyers",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUw1d2NfekNkX2R2cEVMMlJKZ19wYkJWS1R1YjZIdE1YdDJLY1ZRQ2NyV2FRQUIwOE0tWUdjQVRhdHR0b2owMmhnTDBINlJZeUNRSUdyRXdoTUhqNXp2WGMtOWpBSEdEVEhDRnV0VWVFS2xsQWZ6TmdzNFA1R1BZd29rcnU5M2xnRk1KSUVSNGU0bFVYTG1LWGhnX25zcWRjQklWREZTYnpReEw0?oc=5"
+  },
+  {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
    "id": "52b70a00129185aa",
    "llm": {
@@ -3279,6 +4167,27 @@
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lczBNS2ZLZzdQS0Q1MlVSUTVETzI5UWlKX05HQ29aVkt2NnVTLUxwT2p3dW1uRVRXLWxRVVNvdjRDUQ?oc=5"
   },
   {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "b6ef3981c325669d",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Crusoe and Waabi autonomous trucking partnership; not about tracked projects."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-12-02T14:03:02+00:00",
+   "snippet": "",
+   "source": "Crusoe",
+   "title": "Crusoe & Waabi Partner on Autonomous Trucking for AI Factories",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN1U2NTJHSXQwM0Q1QkJxY2lOZVA3dTNVaWI2OURGdTlnaDFZTXVhN3d3NlYzbUJBSDhzUDUyeHY0LW5GejIzT2xTUjBnMDFwSFBseWR3aThuemN6ekItODJXS1oyMWNWQVI4dmRvWF9CdWFybVd0V1hyanA0RXhaZEdkbXk0NnAzdHJHMUtn?oc=5"
+  },
+  {
    "first_seen": "2026-12-09T21:24:45.950447+00:00",
    "id": "fe4896fcede90c3e",
    "llm": {
@@ -3508,6 +4417,48 @@
    "source": "ANI News",
    "title": "Nvidia expands US manufacturing with TSMC, Foxconn, Wistron; targets over 300,000 jobs",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNWd0SHNqRzVjMTdYbDlibmtmbHpTOFVyYW53R0wzUnJ1ako1TDVnal9xV05JSEF5ejFVcm1URGFqWXlDSUEzUF9vd3JsQ21LaFZNcGlDS2VBa1ZpUXllLXppQjY1U2J5aWk3akh5SUNDOE1Ka2pGbjdwdFh5eTc3SFlPRi02MUFDNVR4MWVCQWJxNmlobUgwS3U5UG5nQ3U0YldCQ2lqSlMyU3ZPYzZnOXk1SmE3VXhWaV80bk9yT2dUVUp0TUt1ZnNsemdMT2M?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "eae6a8109f28307f",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "DeepSeek open-sources code to run AI models on Huawei chips amid US export curbs; no tracked NVIDIA project involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-02T08:00:00+00:00",
+   "snippet": "",
+   "source": "South China Morning Post",
+   "title": "As US curbs grow, DeepSeek open-sources code to run AI on Huawei chips",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQTJTcW0tRzZ4NFNhR3dfYWZCbWZadzJkdFNWWmpfVS16bkZ1SnVaV2tjVVB3d1RUZWRUNzlMaUMwUGpTVkM3ZWpiN3pZaHRIVmVuem94ZFVxc2dBZm1PSXI2UEpKbi1EQ0hSNkY3alJiQ1o5Qkd3Z0s2bmRlWEgxbGRZUGJiaVZSUWttVE8zMXdQNjhGeUJ3MFRnOEYyXzJCdnh6SmRSck54M1EwVTh3ajJxamlvdDAwandmWXJMMjJWV0VUVmtTYTNBYw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "d5379e8e5c98c756",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Aible announces agent platform built on NVIDIA with Dell and HPE benchmarks; not about a tracked project or DSX."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-02T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Palm Beach Post",
+   "title": "Aible Minimum Viable Agency(TM), Built on NVIDIA and Benchmarked Across Dell Technologies, HPE, and Independent Testing, Delivers 1,000 Times More Cost-Efficient AI Agents at Scale",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPaXU4S0JxVjBTaUFmTnphT0czblRwSWtmNWpfNTNyVmYwVG5qT25jWV9yWnoxb3k0RnRNLWtiYTI1bmZEX0R0NkdCNjZBRWJZMnZ5ZGZjQW92WTBpVEhva3BoWU84X0Y3NjZTWmZqMzdLdldVS1QzNzJzUGc1dy1rc0FWM3E1eXRBUGkxWXE2dHhmT1R2d1dxcXAyVm1Zc3NXWlk4NkZZLVNWMnBGcFQtV0NjRlN2TE9jUWxyZEk3WkcxSUhyaEhTeTU3d1pRTzlrM2dhVHRlbEx2bTM2SVBINUNtX21ZSnNFeTV4YXgwRE5JaHl6c3RKNlhLc181WTF0QzVfNkJvRlhtUmNEeG42aFFHTlVHOURiY0ZIUTN5RnhnWmJuMEI5aVJ2elp0M0d2NjhTZm1acllLbFRya3RpcGVLcWdyckpXNm8ycnp2Y3E?oc=5"
   },
   {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
@@ -5535,6 +6486,69 @@
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01QW5JbVh0czRZckN3QlhVSFJmdVl2NjZBMVpnMWxGck9BWFNvYV81dlNibUp4eVk3SXBOVzN6bjVzb3RaZ3J0Y0VlZnZkYmN5b1RVWUNVRTNaRGhVWm81M21qMkxtMEFCVHluUmp4Q0VSSzdrNTdpWjYwMEctUQ?oc=5"
   },
   {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "c8baa25b1fb5e511",
+   "llm": {
+    "category": "partnership",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Phaidra expands its platform support across the NVIDIA DSX AI Factory, aiming at end-to-end facility optimization."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "Phaidra Expands Support Across the NVIDIA DSX AI Factory Platform to Enable End-to-End AI Factory Optimization",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORkFPSld5VEFIN0o2NXdpYV9rYTJMQ1FYekVjWm5xa1dteEZ6MDhBajlYRFU4bWdZNjNaZ0JGQmQ1X1BlZ3FtSWI5d3NFNGVZV1E4eTRTcHR6RlpRcUdRdGphZC1KbzJ3R1pkLUZ3LXRhdURFUGxueF9oVHVMSGVBcWNfbGlvNlRxaVY3Z2hBRXBNSzE1MmoxcVNiRUEyU1pzRXhj?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "3c3bd936c608aa36",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Jensen Huang says NVIDIA complies with export controls; general policy news, not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "Cryptonews.net",
+   "title": "Nvidia CEO Jensen Huang says the company has complied with export controls",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4OU04OW5xTS15V2dNbmZCZDNzTFR6MTRfdVpWbUpuVlpHLWZiQjVCTTJ2WE85M1paeWw1NEpFbnB0elhxNmxsanlaNlItYmRxdmdpb1Z3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "ed3c608b684cc392",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Cisco and H2O.ai partnership on enterprise AI with private data; no tracked NVIDIA DSX project involved."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "Cisco Blogs",
+   "title": "Bringing enterprise AI to private data with Cisco and H2O.ai",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc2lZZXJ2c19nTTNwZnZfNnEzMnFwT0l2SUh2bFMtRFk1QlptN3BSMnRET2tlOEo5aGpvQUtQR0E1eUZIUXlSazFXWjd6bGd2Nl85cW5OVVUzYi10aGRFX2d2WkxMYmRlNU9TM25BNS1IYVpyM2E1ZUpOaU9CN0Zpa0xKa2Jqd2pDaXlIampNc29uQ2gwVmhoWHZVSQ?oc=5"
+  },
+  {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
    "id": "d5a4b38229890102",
    "llm": {
@@ -6001,6 +7015,27 @@
    "source": "Business Standard",
    "title": "Nvidia tightens AI chip export controls a day before Huang's testimony",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkF1WjhXWkJEWDhCeFZ0NHFHNzlLUFFwdkVNUlVTRUxOeFdYUV85eTJDSjlGTGJ2VW9DUnBpVVlhS0VJMTY4Y3RRYkMzOEdWWFBSQTFUbUgxZlZTWTNsVGJ3d0VLYUdxQnlTR18xOHJfbWlvV2U1ekNfRy1VSzNPOTlCM295blpETWJfMGUxRXNiOXVRMHJ1V25weWNINGw1cC11b29TWFhSbV85ZnQ1RHphXzREc0x3V29jR3BDYmdXOGNNY05laFdhVWh2VC010gHWAUFVX3lxTE5BOUcxYmhob194Zm5DWWZGLXg0WDZuUnplMUVISnJfdmNMQlRFUjBoWUdBX0RUSTdXUTBwVDNpTU9Uem5EdVZyU29ISjZUdmk2YzN4YVVlQm9EOUpTYmQ5VVZONVh1RWc0dWxocU11eWt3SEZUOWpVNHZ4VUZqTVpOU2RzdUNyMUdmU0xVdXZ5UnFONlhvOUtLRFR4RHFrSmpOR0haTmNyM3dHdHBZV05nRVphVlhGOHIyUmN2bjFJMGhuTWlVVGtzdzJ2Sk1fZlFWdXBuRlE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "6a79daf301a83990",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA will require GPU location checks at non-US neoclouds; policy coverage without tracked project involvement."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T01:43:56+00:00",
+   "snippet": "",
+   "source": "Certified Strategic",
+   "title": "NVIDIA to require GPU location checks at non-US neoclouds",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd3FFeHNXOTZ1RG9vNWRBT3F4UjBqelYyREhRbml4elpYeFJJRzlfTE9SS2txekZBZ2UtTkFaTVpLemNLMlEzTm1RbThCVWo0bFNPb3RyR3lJY3ptczFOUkhzV2JNeHpCbTA1UlQ1ZjJ4YjQ0Q3hYMTFVbElmRm9EeFVMM2UxMG5XSk5wTmw1NTVrT21zaFFIdU9xdjNGY28yczNPQw?oc=5"
   },
   {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
@@ -7820,6 +8855,48 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZFRNSVJYbzRqSmhadW9saGtjcXlJOHVPUXVPQ24tNG9McjMzVEVyOGFXSEl0b3pTU0hnTDYwYUtRNzY0RTlUckl5cGxhU05hTVpjYXpkSmU2OU1FcjFrSG1RU2IzUU16TGFRYllNOGU3emJhRGVqR3p4Q1hLZDBISzUxREZFOG5nTVpHSmZn0gGTAUFVX3lxTFBGOTFjRVgzUTVtTkQteG5tdFZ3eGdtMVl4Y1UzOGRrN3VQcXRrcllLdmZETTdWUGN6UUg0R0FJanMyVHUyTUpaajF3OEhGLXI4bE1XWVoyb0k5cFVXOXZEWkZJMGtMOVFoZDZIQ3dISGRJNnJjRWVSMzQ4OEJkdDlMaFplTTYtMU94QXNkWnpzY1dEYw?oc=5"
   },
   {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "e35e7690813230b4",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA and partners plan to deploy over 200,000 AI chips in Israel by 2030; general infrastructure news, not DSX."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-11-30T08:00:00+00:00",
+   "snippet": "",
+   "source": "A News",
+   "title": "Nvidia, partners to deploy more than 200,000 AI chips in Israel by 2030",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFdjUWtzZzlscFFDaTRHUWlobkhueDI4TXVjR0RKcUVmU0YyVkMzVWxLR0szZVEzaXBKOUZEUzZCRmlya0xhb0kxUDNGa2pESVJLdUhKS1cyN1JxRTJoZWdoY0R3MGhia3RPUXd6WmVKU1IyOUhzdjdMMDZUYmRMRVpydVd5NjhadmRpQU1MeHZOenhYLXpTdTN6UXVQVW1RbXAyYmRTeE1FcTROelhGSg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-16T17:32:54.531899+00:00",
+   "id": "b29c006b01789362",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA expands export control compliance with new leadership roles; corporate governance news, not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T08:00:00+00:00",
+   "snippet": "",
+   "source": "scanx.trade",
+   "title": "NVIDIA expands export control compliance with new leadership roles",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmlUQXBUSFdDTVpLVkVMZE9PRXVKMHhVZDhvUUZxWFRGak1jMXhrSjE1NE1fVnpOck9kZHljQW04aUVTbGVIQXAyakxUOU5WaHZlUlFBU0szeVBaZ1ZwbmZhajdLU05TTl9JbFdHTzVlcWhaNHkzVXdHaElMR3FmazlTcHVNNXc5RVZPSm9sTlFGTG9ITnhOMVZrQW1TQnpKeGJGR24zbE9XZjZJSW9LT2UtSWtWZmFIS1E?oc=5"
+  },
+  {
    "first_seen": "2026-12-08T18:51:37.914032+00:00",
    "id": "41f866e48a8a523c",
    "llm": {
@@ -8003,7 +9080,8 @@
    },
    "origin": "google:\"NVIDIA DSX\"",
    "origins": [
-    "google:\"NVIDIA DSX\""
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX AI Factory\""
    ],
    "published": "2026-11-27T08:00:00+00:00",
    "snippet": "",

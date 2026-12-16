@@ -5,6 +5,11 @@
    "name": "Neptune",
    "type": "User"
   },
+  "0x00-Migration": {
+   "blog": "",
+   "name": "0x00-Migration",
+   "type": "Organization"
+  },
   "0xle0ne": {
    "blog": "",
    "name": "leone",
@@ -680,6 +685,11 @@
    "name": "CynicDora",
    "type": "User"
   },
+  "DICL": {
+   "blog": "http://dicl.skku.edu",
+   "name": "SKKU/UNIST Data Intensive Computing Lab",
+   "type": "Organization"
+  },
   "DSHIVAAY-23": {
    "blog": "https://www.linkedin.com/in/divyank-rai-9331b8192/",
    "name": "Dshivaay-23",
@@ -993,6 +1003,11 @@
   "Garito": {
    "blog": "http://twitter.com/garito",
    "name": "Garito",
+   "type": "User"
+  },
+  "Geeker1": {
+   "blog": "https://libaakee.com",
+   "name": "Ibaakee Ledum",
    "type": "User"
   },
   "GlobiFYE": {
@@ -1910,6 +1925,11 @@
    "name": "Peisong Xiao",
    "type": "User"
   },
+  "PierreNowak": {
+   "blog": "",
+   "name": "Pierre Nowak",
+   "type": "User"
+  },
   "Plonky3": {
    "blog": "",
    "name": "Plonky3",
@@ -2414,6 +2434,11 @@
    "blog": "",
    "name": "TripGuiders",
    "type": "Organization"
+  },
+  "Trungsherlock": {
+   "blog": "",
+   "name": "Trungsherlock",
+   "type": "User"
   },
   "Twi-etn": {
    "blog": "",
@@ -2980,6 +3005,11 @@
    "name": "Lay",
    "type": "User"
   },
+  "alphaXiv": {
+   "blog": "https://www.alphaxiv.org",
+   "name": "alphaXiv",
+   "type": "Organization"
+  },
   "altera-laboratories": {
    "blog": "https://altera-labs.com/",
    "name": "Altera Labs",
@@ -3094,6 +3124,11 @@
    "blog": "",
    "name": "THIS IS A TEST GROUND",
    "type": "Organization"
+  },
+  "antonlee59": {
+   "blog": "",
+   "name": "antonlee59",
+   "type": "User"
   },
   "antricoretech": {
    "blog": "",
@@ -4025,6 +4060,11 @@
    "name": "DeepSeek",
    "type": "Organization"
   },
+  "deepspeedai": {
+   "blog": "",
+   "name": "deepspeedai",
+   "type": "Organization"
+  },
   "defilantech": {
    "blog": "defilan.com",
    "name": "Defilan Technologies",
@@ -4144,6 +4184,11 @@
    "blog": "",
    "name": "Distributed (Deep) Machine Learning Community",
    "type": "Organization"
+  },
+  "dmtrung14": {
+   "blog": "https://dmtrung.com/",
+   "name": "Trung Dang",
+   "type": "User"
   },
   "doggy8088": {
    "blog": "https://blog.miniasp.com/",
@@ -4535,6 +4580,11 @@
    "name": "finalfusion",
    "type": "Organization"
   },
+  "finbud2024": {
+   "blog": "",
+   "name": "finbud2024",
+   "type": "User"
+  },
   "fipso": {
    "blog": "https://fipso.dev",
    "name": "fipso",
@@ -4810,6 +4860,11 @@
    "name": "Graham Lynch",
    "type": "User"
   },
+  "go-echarts": {
+   "blog": "go-echarts.github.io/go-echarts/",
+   "name": "go-echarts",
+   "type": "Organization"
+  },
   "goodfire-ai": {
    "blog": "https://goodfire.ai",
    "name": "Goodfire",
@@ -4908,6 +4963,11 @@
   "guozhangbin": {
    "blog": "",
    "name": "guozhangbin",
+   "type": "User"
+  },
+  "guqiong96": {
+   "blog": "",
+   "name": "guqiong96",
    "type": "User"
   },
   "gvisor": {
@@ -5524,6 +5584,11 @@
    "blog": "https://www.jaedonataylor.com/",
    "name": "Jaedon Taylor",
    "type": "User"
+  },
+  "juicedata": {
+   "blog": "https://juicefs.com",
+   "name": "juicedata",
+   "type": "Organization"
   },
   "jun9187": {
    "blog": "",
@@ -6715,6 +6780,11 @@
    "name": "Nick Epps",
    "type": "User"
   },
+  "nickthelegend": {
+   "blog": "nickthelegend.tech",
+   "name": "Nivesh Gajengi",
+   "type": "User"
+  },
   "nihalmaddala": {
    "blog": "",
    "name": "nihalmaddala",
@@ -6793,6 +6863,11 @@
   "numpy": {
    "blog": "http://www.numpy.org/",
    "name": "NumPy",
+   "type": "Organization"
+  },
+  "nus-cs2103-AY2223S2": {
+   "blog": "",
+   "name": "nus-cs2103-AY2223S2",
    "type": "Organization"
   },
   "nutanix": {
@@ -7143,6 +7218,11 @@
   "pbasov": {
    "blog": "",
    "name": "Paul Basov",
+   "type": "User"
+  },
+  "pedronazarito98": {
+   "blog": "",
+   "name": "Pedro Nazarito",
    "type": "User"
   },
   "pengcheng171001207": {
@@ -8025,6 +8105,11 @@
    "name": "SIGHUP",
    "type": "Organization"
   },
+  "siisee11": {
+   "blog": "https://namjaeyoun.com",
+   "name": "Jaeyoun Nam",
+   "type": "User"
+  },
   "singularityware": {
    "blog": "https://singularityware.github.io",
    "name": "Singularity",
@@ -8158,6 +8243,11 @@
   "spotify": {
    "blog": "https://spotify.github.io/",
    "name": "Spotify",
+   "type": "Organization"
+  },
+  "spring-projects": {
+   "blog": "https://spring.io/projects",
+   "name": "Spring",
    "type": "Organization"
   },
   "spyder-ide": {
@@ -8895,6 +8985,11 @@
    "name": "Vlademir Rosa",
    "type": "User"
   },
+  "vlasenkoalexey": {
+   "blog": "https://docs.google.com/document/d/1Ni9wB-FX0eAdwY7DI8dZYlSxC11pyUHRJ_OENlwKj1c/edit?tab=t.0#heading=h.2863h6umvpba",
+   "name": "Aleksey Vlasenko",
+   "type": "User"
+  },
   "vllm-project": {
    "blog": "",
    "name": "vLLM",
@@ -8938,6 +9033,11 @@
   "voxifyapp": {
    "blog": "",
    "name": "voxifyapp",
+   "type": "Organization"
+  },
+  "vsphere-tmm": {
+   "blog": "",
+   "name": "VCF Technical Marketing Team",
    "type": "Organization"
   },
   "vvenv": {
@@ -9185,6 +9285,11 @@
    "name": "yinyu",
    "type": "User"
   },
+  "yiwzhao": {
+   "blog": "",
+   "name": "Yiwen Zhao",
+   "type": "User"
+  },
   "yl8908": {
    "blog": "",
    "name": "yl8908",
@@ -9329,6 +9434,11 @@
    "blog": "https://www.zendesk.com/",
    "name": "Zendesk",
    "type": "Organization"
+  },
+  "zerazyrus": {
+   "blog": "",
+   "name": "The Zera",
+   "type": "User"
   },
   "zero1srl": {
    "blog": "",
@@ -9681,13 +9791,14 @@
    "v": 2
   },
   "Aphoh": {
-   "checked_at": "2026-11-27T03:54:41.535906+00:00",
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
    "confidence": "high",
-   "domain": "",
-   "evidence": "nvidia.com commit email domain",
+   "domain": "nvidia.com",
+   "evidence": "nvidia.com commit email plus 44 commits to NVIDIA-owned repos",
    "internal": true,
    "method": "claude",
-   "org": ""
+   "org": "NVIDIA",
+   "v": 2
   },
   "ArangoGutierrez": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -9747,6 +9858,16 @@
    "internal": true,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "BRIKIAchraf": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "high",
+   "domain": "r-iset.tn",
+   "evidence": "institutional commit email domain djerba.r-iset.tn",
+   "internal": false,
+   "method": "claude",
+   "org": "ISET Djerba",
    "v": 2
   },
   "BabarZKhan": {
@@ -10795,6 +10916,16 @@
    "internal": false,
    "method": "claude",
    "org": "University of Southern California",
+   "v": 2
+  },
+  "LukaszGawendaAI": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "bio gives a role but names no company",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "ManasBhole": {
@@ -11946,6 +12077,16 @@
    "internal": true,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "aditchawdhary": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "medium",
+   "domain": "alphaxiv.org",
+   "evidence": "4 commits to alphaXiv repos (alphaXiv)",
+   "internal": false,
+   "method": "claude",
+   "org": "alphaXiv",
    "v": 2
   },
   "ahreehong": {
@@ -13426,6 +13567,16 @@
    "org": "Salesforce",
    "v": 2
   },
+  "colman08": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "bio mentions only SGLang focus, no employer",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "complexsplit": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -13464,6 +13615,16 @@
    "internal": true,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "daegyu94": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "high",
+   "domain": "samsung.com",
+   "evidence": "explicit profile company Samsung Electronics",
+   "internal": false,
+   "method": "claude",
+   "org": "Samsung Electronics",
    "v": 2
   },
   "danal97": {
@@ -14007,6 +14168,16 @@
    "org": "",
    "v": 2
   },
+  "elvern18": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only a course organization (nus-cs2103) with 2 commits, not an employer",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "elvischenv": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -14400,6 +14571,16 @@
    "org": "Amini",
    "v": 2
   },
+  "giaphoang": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no employer signals in profile or commits",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "giranntu": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -14737,6 +14918,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "126.com email only; no org signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "huadeng408": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only personal email (163.com) and 3 community commits to deepspeedai",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -15527,6 +15718,16 @@
    "org": "Akamai",
    "v": 2
   },
+  "jungwonparis": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no employer signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "junnyea": {
    "checked_at": "2026-12-03T07:38:52.884619+00:00",
    "confidence": "unknown",
@@ -15760,6 +15961,16 @@
    "internal": false,
    "method": "claude",
    "org": "Corvex",
+   "v": 2
+  },
+  "kennethsebastian": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "high",
+   "domain": "yahoo.com",
+   "evidence": "explicit profile company Yahoo India R&D",
+   "internal": false,
+   "method": "claude",
+   "org": "Yahoo",
    "v": 2
   },
   "keven1024": {
@@ -16076,6 +16287,16 @@
    "org": "",
    "v": 2
   },
+  "liaopinghua": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "high",
+   "domain": "vastai3d.com",
+   "evidence": "corporate commit email domain vastai3d.com",
+   "internal": false,
+   "method": "claude",
+   "org": "Vastai3D",
+   "v": 2
+  },
   "lifengli137": {
    "checked_at": "2026-12-11T23:39:45.529107+00:00",
    "confidence": "unknown",
@@ -16134,6 +16355,16 @@
    "internal": false,
    "method": "claude",
    "org": "Tenstorrent",
+   "v": 2
+  },
+  "lingquan11": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only personal email domains and a university-undergrad bio, no employer",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "liqiangxl": {
@@ -17023,6 +17254,16 @@
    "internal": false,
    "method": "claude",
    "org": "UC San Diego",
+   "v": 2
+  },
+  "nikhaild": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "high",
+   "domain": "broadcom.com",
+   "evidence": "corporate commit email domain broadcom.com",
+   "internal": false,
+   "method": "claude",
+   "org": "Broadcom",
    "v": 2
   },
   "niralidev": {
@@ -18429,6 +18670,16 @@
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
   },
+  "shakedbuk": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile, email, or commit signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "shallyg05": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -19382,6 +19633,16 @@
    "org": "",
    "v": 2
   },
+  "unspecifiedcoder": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "medium",
+   "domain": "",
+   "evidence": "bio states Founding Engineer at Xythum",
+   "internal": false,
+   "method": "claude",
+   "org": "Xythum",
+   "v": 2
+  },
   "untwal": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -20159,6 +20420,16 @@
    "internal": true,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "yyywah": {
+   "checked_at": "2026-12-16T17:20:53.457950+00:00",
+   "confidence": "medium",
+   "domain": "juicefs.com",
+   "evidence": "4 commits to Juicedata's juicefs repo (Juicedata)",
+   "internal": false,
+   "method": "claude",
+   "org": "Juicedata",
    "v": 2
   },
   "zaidrain06": {
