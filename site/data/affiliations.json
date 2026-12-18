@@ -70,6 +70,11 @@
    "name": "56ix8",
    "type": "User"
   },
+  "5o-hyun": {
+   "blog": "https://velog.io/@5o_hyun",
+   "name": "5o-hyun",
+   "type": "User"
+  },
   "6tcbpvb4h7jszwz2": {
    "blog": "",
    "name": "LANREN LI",
@@ -158,6 +163,11 @@
   "Abdelhamid2007": {
    "blog": "",
    "name": "Abdelhamid BAHAJJI",
+   "type": "User"
+  },
+  "AbhiramCommits": {
+   "blog": "",
+   "name": "Abhiram Kasireddi",
    "type": "User"
   },
   "Abhisht01": {
@@ -510,6 +520,11 @@
    "name": "CN-ComplianceCow",
    "type": "Organization"
   },
+  "CO18326": {
+   "blog": "",
+   "name": "CO18326",
+   "type": "User"
+  },
   "COMP2281": {
    "blog": "",
    "name": "COMP2281",
@@ -568,6 +583,11 @@
   "Changjae-LE": {
    "blog": "",
    "name": "Changjae-LE",
+   "type": "User"
+  },
+  "CharveeSaraiya": {
+   "blog": "",
+   "name": "Charvee Pragnesh Saraiya",
    "type": "User"
   },
   "ChenluJi": {
@@ -920,6 +940,11 @@
    "name": "FRETKAK",
    "type": "User"
   },
+  "Fanlab-Team": {
+   "blog": "https://cs.seu.edu.cn/fanlab/",
+   "name": "Fanlab Team",
+   "type": "Organization"
+  },
   "FatProteins": {
    "blog": "",
    "name": "Daniel Rotaermel",
@@ -1025,6 +1050,11 @@
    "name": "GoSmarter.ai",
    "type": "Organization"
   },
+  "GoelAnshika99": {
+   "blog": "",
+   "name": "GoelAnshika99",
+   "type": "User"
+  },
   "GoogleCloudDataproc": {
    "blog": "https://cloud.google.com/dataproc",
    "name": "Google Cloud Dataproc",
@@ -1113,6 +1143,11 @@
   "HeChangHaoGary": {
    "blog": "",
    "name": "Hech",
+   "type": "User"
+  },
+  "Hoblayerta": {
+   "blog": "",
+   "name": "0xScarf",
    "type": "User"
   },
   "Holly-94": {
@@ -1313,6 +1348,11 @@
   "Kanhaiya-TAMRAKAR": {
    "blog": "",
    "name": "Kanhaiya-TAMRAKAR",
+   "type": "User"
+  },
+  "Kanika1799": {
+   "blog": "",
+   "name": "Kanika1799",
    "type": "User"
   },
   "Kanol": {
@@ -1915,6 +1955,11 @@
    "name": "PDX-CS445-ML-Project",
    "type": "Organization"
   },
+  "PJYasuna": {
+   "blog": "https://pjyasuna.github.io/",
+   "name": "Joe Pang",
+   "type": "User"
+  },
   "PabloPavan": {
    "blog": "http://lattes.cnpq.br/7093545604364909",
    "name": "Pablo Jos\u00e9 Pavan",
@@ -1934,6 +1979,11 @@
    "blog": "https://www.packtpub.com",
    "name": "Packt",
    "type": "Organization"
+  },
+  "PartNthiwa": {
+   "blog": "",
+   "name": "Patrick W. Nthiwa",
+   "type": "User"
   },
   "Parveenj52": {
    "blog": "",
@@ -1963,6 +2013,11 @@
   "Prad-v": {
    "blog": "",
    "name": "Prad-v",
+   "type": "User"
+  },
+  "PranitaJadhav": {
+   "blog": "",
+   "name": "PranitaJadhav",
    "type": "User"
   },
   "Prasanth595": {
@@ -1999,6 +2054,11 @@
    "blog": "",
    "name": "PufferAI",
    "type": "Organization"
+  },
+  "Puliczek": {
+   "blog": "https://pulik.dev/",
+   "name": "Maciej Pulikowski",
+   "type": "User"
   },
   "PureStorage-OpenConnect": {
    "blog": "https://code.purestorage.com",
@@ -2225,6 +2285,11 @@
    "name": "ShreenivasHJ",
    "type": "User"
   },
+  "Shwetavi5": {
+   "blog": "",
+   "name": "Shwetarani",
+   "type": "User"
+  },
   "Sievehouse": {
    "blog": "",
    "name": "Sievehouse",
@@ -2400,10 +2465,20 @@
    "name": "Roopesh S",
    "type": "User"
   },
+  "Temamamankabeto": {
+   "blog": "",
+   "name": "Temam",
+   "type": "User"
+  },
   "TerraformFoundation": {
    "blog": "",
    "name": "Terraform Foundation",
    "type": "Organization"
+  },
+  "TeusEE": {
+   "blog": "https://teus-kiwiee.tistory.com/",
+   "name": "TeusEE",
+   "type": "User"
   },
   "ThanhNgoan2705": {
    "blog": "",
@@ -2630,6 +2705,11 @@
    "name": "Wendy Hamlet",
    "type": "User"
   },
+  "WenhaoZhao1010": {
+   "blog": "",
+   "name": "WenhaoZhao1010",
+   "type": "User"
+  },
   "WhiteCatFly": {
    "blog": "",
    "name": "WhiteCatFly",
@@ -2810,6 +2890,11 @@
    "name": "Abhinav Rathee",
    "type": "User"
   },
+  "aboisvert": {
+   "blog": "http://www.alexboisvert.org",
+   "name": "Alex Boisvert",
+   "type": "User"
+  },
   "abrar71": {
    "blog": "https://abrar.me",
    "name": "Abrar Ahmed",
@@ -2880,9 +2965,19 @@
    "name": "Adrian Chen",
    "type": "User"
   },
+  "advik482-ui": {
+   "blog": "",
+   "name": "advik482-ui",
+   "type": "User"
+  },
   "aeolialiu2051": {
    "blog": "",
    "name": "AeoliaLiu",
+   "type": "User"
+  },
+  "aephedrae": {
+   "blog": "https://aephedrae.xyz/",
+   "name": "aephedrae",
    "type": "User"
   },
   "aeraki-mesh": {
@@ -2909,6 +3004,11 @@
    "blog": "http://ate.dev",
    "name": "Agent Substrate",
    "type": "Organization"
+  },
+  "aggarmoksh": {
+   "blog": "",
+   "name": "Moksh Aggarwal",
+   "type": "User"
   },
   "ai-calypse": {
    "blog": "",
@@ -3220,6 +3320,11 @@
    "name": "Arafat Husayn",
    "type": "User"
   },
+  "ardanlabs": {
+   "blog": "www.ardanlabs.com",
+   "name": "Ardan Labs",
+   "type": "Organization"
+  },
   "ardifx01": {
    "blog": "https://mnkdigital.id",
    "name": "dhiff",
@@ -3273,6 +3378,11 @@
   "aryanbhave": {
    "blog": "",
    "name": "Aryan Bhave",
+   "type": "User"
+  },
+  "aryanrevv": {
+   "blog": "",
+   "name": "Aryan Revankar",
    "type": "User"
   },
   "aryanxk02": {
@@ -3368,6 +3478,11 @@
   "azige1": {
    "blog": "",
    "name": "azige",
+   "type": "User"
+  },
+  "baiyi111": {
+   "blog": "",
+   "name": "baiyi111",
    "type": "User"
   },
   "bakirzahran-MBZ": {
@@ -3614,6 +3729,11 @@
    "blog": "",
    "name": "Maksat",
    "type": "User"
+  },
+  "caeser-org": {
+   "blog": "",
+   "name": "caeser",
+   "type": "Organization"
   },
   "caiasprojects": {
    "blog": "",
@@ -4018,6 +4138,11 @@
   "daixiang0": {
    "blog": "",
    "name": "Loong Dai",
+   "type": "User"
+  },
+  "dandavison": {
+   "blog": "",
+   "name": "Dan Davison",
    "type": "User"
   },
   "dangleptr": {
@@ -4630,6 +4755,11 @@
    "name": "Victor Nogueira",
    "type": "User"
   },
+  "ferdlcx": {
+   "blog": "",
+   "name": "ferdlcx",
+   "type": "User"
+  },
   "fermyon": {
    "blog": "https://fermyon.com",
    "name": "Fermyon",
@@ -5018,6 +5148,11 @@
   "groq": {
    "blog": "https://groq.com",
    "name": "Groq",
+   "type": "Organization"
+  },
+  "groundbasesoft": {
+   "blog": "",
+   "name": "groundbasesoft",
    "type": "Organization"
   },
   "growise-tw": {
@@ -5484,6 +5619,11 @@
    "blog": "",
    "name": "iw-all-stars",
    "type": "Organization"
+  },
+  "izrake": {
+   "blog": "https://spheron.network",
+   "name": "Prashant Maurya",
+   "type": "User"
   },
   "ja-zoe": {
    "blog": "",
@@ -6330,6 +6470,11 @@
    "name": "Luminal",
    "type": "Organization"
   },
+  "lumpen-mya": {
+   "blog": "",
+   "name": "Dark Night",
+   "type": "User"
+  },
   "lupinemachines": {
    "blog": "https://lupine.sh/",
    "name": "Lupine Machines",
@@ -6373,6 +6518,11 @@
   "magnusvk": {
    "blog": "",
    "name": "Magnus von Koeller",
+   "type": "User"
+  },
+  "mahendruShivam29": {
+   "blog": "",
+   "name": "mahendruShivam29",
    "type": "User"
   },
   "mail2nsrajesh": {
@@ -6834,6 +6984,16 @@
    "blog": "https://n42-gateway.github.io",
    "name": "N42 Gateway",
    "type": "Organization"
+  },
+  "nafg": {
+   "blog": "",
+   "name": "Naftoli Gugenheim",
+   "type": "User"
+  },
+  "nagcas": {
+   "blog": "https://portfolio-gianluca-phi.vercel.app/",
+   "name": "Gianluca Chiaravalloti",
+   "type": "User"
   },
   "nairita87": {
    "blog": "",
@@ -8945,6 +9105,11 @@
    "name": "Tom Wieczorek",
    "type": "User"
   },
+  "tylerjrbuell": {
+   "blog": "",
+   "name": "Tyler Buell",
+   "type": "User"
+  },
   "tyz211": {
    "blog": "",
    "name": "tyz",
@@ -9695,6 +9860,11 @@
    "name": "Zach Rowe",
    "type": "User"
   },
+  "ztsubaki": {
+   "blog": "https://www.ztsubaki.top",
+   "name": "ZTsubaki",
+   "type": "User"
+  },
   "zx5920": {
    "blog": "",
    "name": "zx5920",
@@ -9842,6 +10012,16 @@
    "internal": false,
    "method": "claude",
    "org": "Universit\u00e4t Stuttgart",
+   "v": 2
+  },
+  "AkhileshTandur": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only a location and gmail address; no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "AkivaNotkinNvidia": {
@@ -10977,6 +11157,16 @@
    "org": "UZINFOCOM",
    "v": 2
   },
+  "Kaefer-Z": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile, email, or commit signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "KaiDecker": {
    "checked_at": "2026-12-03T07:38:52.884619+00:00",
    "confidence": "high",
@@ -11146,6 +11336,16 @@
    "internal": false,
    "method": "claude",
    "org": "University of Southern California",
+   "v": 2
+  },
+  "LiuChangli317": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only a yeah.net personal email domain; no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "LukaszGawendaAI": {
@@ -11367,6 +11567,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "Only a personal qq.com email domain and no org activity",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "Nightwing-77": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no company, bio, or commit signal pointing to an employer",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -12019,6 +12229,16 @@
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
   },
+  "TongLiu678": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "medium",
+   "domain": "cas.cn",
+   "evidence": "bio says PhD student at CAS; tsinghua.org.cn email points to Tsinghua, so conflicting",
+   "internal": false,
+   "method": "claude",
+   "org": "Chinese Academy of Sciences",
+   "v": 2
+  },
   "Tristan0666": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -12151,6 +12371,16 @@
    "internal": false,
    "method": "claude",
    "org": "Calderdale College",
+   "v": 2
+  },
+  "Yashbhu": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "68 commits to caeser-org, a personal-style project org with no clear employer",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "YifanLi3": {
@@ -12488,6 +12718,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "only community project commits",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "almacro": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only ACM email domain and a public lift org membership; no employer signal",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -14965,6 +15205,16 @@
    "org": "DigitalOcean",
    "v": 2
   },
+  "gseidlerhpe": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "high",
+   "domain": "hpe.com",
+   "evidence": "commit email domain hpe.com",
+   "internal": false,
+   "method": "claude",
+   "org": "Hewlett Packard Enterprise",
+   "v": 2
+  },
   "gshtrasberg": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -16444,6 +16694,16 @@
    "org": "",
    "web_checked_at": "2026-11-27T04:41:09.187566+00:00"
   },
+  "ky946": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "high",
+   "domain": "",
+   "evidence": "profile company Yunova and bio Senior Platform Architect at Yunova",
+   "internal": false,
+   "method": "claude",
+   "org": "Yunova",
+   "v": 2
+  },
   "l8huang": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -16798,6 +17058,16 @@
    "internal": false,
    "method": "claude",
    "org": "Vacasa",
+   "v": 2
+  },
+  "lumpenop": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "low",
+   "domain": "codestates.com",
+   "evidence": "50 commits to codestates repos (course-style project names, likely a bootcamp student)",
+   "internal": false,
+   "method": "claude",
+   "org": "Code States",
    "v": 2
   },
   "lunaaastudio": {
@@ -17404,6 +17674,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "mynotwo": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "high",
+   "domain": "bytedance.com",
+   "evidence": "profile company and bio name ByteDance as employer",
+   "internal": false,
+   "method": "claude",
+   "org": "ByteDance",
    "v": 2
   },
   "nadavox": {
@@ -18443,6 +18723,16 @@
    "org": "",
    "v": 2
   },
+  "rekpero": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "high",
+   "domain": "spheron.network",
+   "evidence": "profile company @spheronFdn and blog spheron.network",
+   "internal": false,
+   "method": "claude",
+   "org": "Spheron",
+   "v": 2
+  },
   "relliott40": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -18816,6 +19106,16 @@
    "internal": false,
    "method": "claude",
    "org": "Adobe",
+   "v": 2
+  },
+  "samruddhichitnis02": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "medium",
+   "domain": "sjsu.edu",
+   "evidence": "bio says Master's student at San Jose State University",
+   "internal": false,
+   "method": "claude",
+   "org": "San Jose State University",
    "v": 2
   },
   "sandeepkumarkar99": {
@@ -19468,6 +19768,16 @@
    "internal": false,
    "method": "claude",
    "org": "Networkers",
+   "v": 2
+  },
+  "stars-spark": {
+   "checked_at": "2026-12-18T12:55:19.309422+00:00",
+   "confidence": "medium",
+   "domain": "seu.edu.cn",
+   "evidence": "13 commits to Fanlab-Team lab repos (SEU Fanlab website); profile company reads HHU, which is ambiguous",
+   "internal": false,
+   "method": "claude",
+   "org": "Southeast University",
    "v": 2
   },
   "stephliu-nv": {

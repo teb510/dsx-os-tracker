@@ -1,6 +1,197 @@
 {
- "generated_at": "2026-12-17T13:31:22.454198+00:00",
+ "generated_at": "2026-12-18T13:06:35.107207+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "8f1b96f88b227fb2",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Brussels could not review Nvidia's acquisition of Run:ai, per a report on the EU regulatory situation."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-18T06:06:58+00:00",
+   "snippet": "",
+   "source": "Brief IA",
+   "title": "NVIDIA: Brussels Could Not Review the Acquisition of RUN:AI",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTzUydmFOeGxuVEFUdFlRTjM3Tl84eHYyTkpIczFOMHkwd0tNekNETjNMbnFFa2E4NG01cWxjQm9DdGl3aEpvNHRtWklhR0hrVUdBRXBIZzl0dXdUN3NDY0RpQVZiaTlkZHZwaXdpaEZxZ2p4TmxkU25sNDV2UVNzdWVaVDhnSWhnM2dmaWlybThpVVNaUlcweUl3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "b9b6faaa35d13245",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Deloitte India launches a digital twin offering for AI factories, not tied to tracked DSX projects."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-18T05:56:37+00:00",
+   "snippet": "",
+   "source": "Passionate In Marketing",
+   "title": "Deloitte India Launches Digital Twin for AI Factories",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMzZQcUxkbERsVnRmUGZiVmdqa2lIOEcwNmtpeUVaaERtazRhc3lCTHNXa2l1eXI4WXJfakRQV0l4T1RhWDV3QzRSVk9GUFRQNHBaZzFOa194NFFnZHAxNjQ3S1A4dFlXYkVTa0FXRlVlZl80cXAtQkl0RlB0VUlIZjJRQ3d1WjAwU1JLajVsTkNfckxzSFJaeHoyRUdCS1lLLTRBbkFPN1FORDc5eGl4YnAtYTU4NHhTLV91bDVPbDUzRmE2SG1kcVpkbVFDMXBEY1M2bVNWMzh0SXpjWTVxMWVWSmNQQ3AyOVBleGpoMjdEalNReXJJ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "ec1b171c2b30b6eb",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU General Court annuls the Commission's decision to review Nvidia's Run:ai acquisition."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-18T03:18:03+00:00",
+   "snippet": "",
+   "source": "INSIGHT EU MONITORING",
+   "title": "EU General Court annuls EU Commission\u2019s decision to review Nvidia\u2019s Run:ai acquisition",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORkNRNUdkdlBQU2EzSXMwZXNWVnptazczYmFUMkhpLTBKc0lqRG1EWm1Nc0tDOWFGT3dtdzVZT016d3lfdVk0YkpveU5jZEJGdjN6WURxMFpFVER5R2dQbHJMeWZITUNtdVlWeHFhOXlGVjFCcFVRUm5Id2pkdjlFc3hJMl85U21IMjRLa2pTOFMwaGVWNnR4aDB6bEIzbVpOU0N2cUNGWGJaRldLZ05lZHJFQzB4OEtBRzU3cmhoYzN4YnFBUlhmLXVkR0IyOEYzWERSX3FWbXc1ZERsS2xReUpuOFc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "2b8472c388a4ede5",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "ASUS AI POD with Vera Rubin NVL72 production article; general NVIDIA hardware coverage without tracked project focus."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-12-18T01:00:00+00:00",
+   "snippet": "",
+   "source": "The Register",
+   "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQY0UzbU1Ic0pXN1M1emlYYnNVNkZHaFF2eDhlR0ZLM3ozQW9CQVJqd2lKcXM0WXhIMDZDYW9MYjdZWU5uR1JzbEc0dkVTUEtETzZmNmJtNXFkV096SG1nbmdZZzNxbmg2MjZpSHNPbENlLTRYRkJDVm5pYTZidnVqcjBCQnNJM3FySlZpcU5wREhsYm8zSzVIZUZDVWFMZEhvNGhfQXFjREQ5c1ExRWpmWG10T0RSdDNMc2QzdUJhU0NfQWlOT2Y3M1J3MUlETnJIWmVET3B4RjNYaGs2VVhaRGFzd1dod2cwYlBHaHYzcFE4WEFLeExqLTNtS2lGSFdocHBBWg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "4116995a0a4bd033",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Consumer Lenovo laptop review mentioning local AI models; not related to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-17T21:34:03+00:00",
+   "snippet": "",
+   "source": "CNET",
+   "title": "This Powerful Lenovo Laptop Lets You Run AI Models Without Relying on the Cloud",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdklqTmctRDdESlNlS0ZDbEluNC1MS0hnbGloQzVfMjdnRGxXS25ZUWh4VDB0Wi1paFJ3dHpIQ1BZN2k3Q2pIdVBWODJpMWU1ekszYklkY1NRWExnLTdHQmJHcE9KUGdVOE1ua3RsS212R0QzMmxuUlZZZ25tNkFnS2I0TWxEbWdkaXJSREtGZmlWdlNlc3VxaUFYOGQ3bzNaM1lnN3hCZ0QyYW8yb3JUa0hZbDY?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "332807963b14c6df",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Mistral releases open-weight models; no connection to tracked NVIDIA projects."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-17T17:04:57+00:00",
+   "snippet": "",
+   "source": "MLQ.ai",
+   "title": "Mistral releases open-weight Mistral 5 Flash and Nano with 1M-token context",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczNoSlBIbzdtQXJ0VjB1RmNoZHFqVlR1UEZlM2drTE1ySm9oa1kzbkI5UmN6YlRKNHRFMEdJRjFxclI2bHgwWC1meVZwQjQ2VFFrVHAydGQ1dkx4LW14VUp0VVBEUTRIbEZ2amNqSUlIZnExajRRVnBwY1Nib2oxTElXTUl2V0prc0JaMGtCamc3UmtEbGpUTjJYT2w?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "d1965338ec6f0ede",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Sponsored HPE AI Factory with NVIDIA piece; general marketing without tracked project specifics."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-12-17T16:00:00+00:00",
+   "snippet": "",
+   "source": "The Register",
+   "title": "SPONSORED: From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV0ZURnpLVWRCbEpWeU9oSkNRNDRILUs3SzU1VkMxN3lzcm13WWtOM1liamZFRVFkQ3ZCVnJRLTAyRGhXMm12Q21pT1VkMk11djJONEVQOU1PNTVMZkRfQXBKN1NJNWdCVVFlUmkxTE5qQnNOSUdFOXZwd1h2MUNZWldkTFE1dElrcjBqOGRqUGRFOXhQa2FVd2pmYlVIeW0wak0xVVNHLTdEUHBqRUFfcXVWUzZyQk5ZZWZ0Ui15NHJ1d29fVTJrOTJMd1RicnhwTmJ6dGVvRFIwRDZuamFGQV80bkcyRDJ6cGNYVzVEYkxSQi1EZGE4SA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "72565a30f9db0a58",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Superheat AI water heater cost doubts; unrelated to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-17T15:35:14+00:00",
+   "snippet": "",
+   "source": "Cybernews",
+   "title": "Superheat AI water heater sparks doubts over costs",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JS3IwczRZbVdyd2xNSF9mbW9OQnF1d1Q0Y1hiQWFrTWhlejUzbGlNUXFFZkNoQnR6TjByZlBCc2JicmF1QklTcndBWFFUWlBmdF83OGNHamZfaTZLNjE2MVhtUEhNRy1SVERvM2FDSDhKQm1t?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "a2e6a3eae988db01",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "IREN stock rises on managed AI cloud launch; no tracked project named."
+   },
+   "origin": "google:\"DSX OS\" NVIDIA",
+   "origins": [
+    "google:\"DSX OS\" NVIDIA"
+   ],
+   "published": "2026-12-17T14:36:05+00:00",
+   "snippet": "",
+   "source": "Blockonomi",
+   "title": "IREN Limited (IREN) Stock: Surges as First Managed AI Cloud Goes Live",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaFRhYkg3ZTMtTjZ3OHNVMjBGN3RhTHFHY0FoZWZkemViVHFPRkRoazNJTm15dXlWUXJzVWZuclZhWlp2SFAzNU5LWlR5VWREWnBqRFRlWXEwdUZYc015b25DOXVVUGZ3bFBfWksxYmVvakNYQW9zWEd3Q08yNERZQ05nSlR6U0oxanhXQm1jRFkyUHJq?oc=5"
+  },
   {
    "first_seen": "2026-12-17T13:31:22.454198+00:00",
    "id": "e835aa747b80c35b",
@@ -42,6 +233,27 @@
    "source": "Quantisnow",
    "title": "IREN Brings First Managed Services Capacity Online at Mackenzie...",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGJLZDBTZGlaZV9xNjU0SjdOU2RaZ19QT29ZTEMwa0NuVGxJVkFLbFpCZmNkeFhTdUxLb05BUzVNRUVnZmVwRHVIRDlIU1k1bDhQQ3JUdTZFTFRVMzc2R3ZBbk9uNDlMd3JkT3ZyNDhZbkN5UWw5NUhQVm5VY3huNW1sVXRtODdRMnJMck1Id0Y5OWdwNlIxSHZhNlYzTVJLS0pOclprUEJIRTZKTml2OFdGUDJMUmFZ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "d4f6db5f1fb2c5e0",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "IREN brings managed Kubernetes capacity online; a third-party provider, not a tracked repo."
+   },
+   "origin": "google:\"DSX OS\" NVIDIA",
+   "origins": [
+    "google:\"DSX OS\" NVIDIA"
+   ],
+   "published": "2026-12-17T12:09:24+00:00",
+   "snippet": "",
+   "source": "The Manila Times",
+   "title": "IREN Brings First Managed Services Capacity Online at Mackenzie, Delivering Its First Managed Kubernetes Deployment",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPUFdHVm9JSmRWc0V5YlU1X1BXRlY2R3NZNUJ0ZzBkMElETjJCN2dhVDFOWGdfZ3NldkNlbnM2c18xd3RUSnVUcjRUaWVKekZERzdXdTFRMGNQTmJ0c3V5NjNmS05RV3p0NVY1aGh2c2dYRUFYWUh1Y1kxTnEya1ctc2swYnNQWTN4VFNOdEotdk52UzgzRHBRQjAyZmRsNGNOa3pMX3h5VUEwWHVwOUF5OGpOazA0SnJKNVByVzFSTnpqMTBXZHR4blBOdUVRdDBZM2xkalVETkdTQU45c1dLNU02TEsyRFBqTkR2SlpIR3lhOUJoUTRIajFucUlrVHI1UzBwMWgxdnZfWHNaNEZkMnplQzhYZU3SAZwCQVVfeXFMT2gtOGJ2MjZURmg0UHJLRHNfYzF3LWx1UDYyX1JLLVZ3WE04UU1renlBeVhJWFdieGZaeDE4LWRnbDJKRVhjQ0U5cU1Fbnh0QktvZTh2N1VLRG4tNlJvNmp0dHROSTZhUDF1cGt3ZktIa09EWDliVGxib0pweEhvUVE4VmVudW1udmRkaDBFc1Q1MWNpV05LTDAtS3FucGlheFpjcDZHSjY2TU94cFNXNk5acDdpdmctRTcwSGFMek9ZaTZoQVpJa294b1gxYnNDN1lITG9HYlZMYjNsMlVTc3JPQnNhYnFMdXZhV3hZRi11X1V2LUkzaGVka0RZeURvY3p5YnNrUE5pLXM5cGUxQTk3UEVnUjlrbl9KQ2c?oc=5"
   },
   {
    "first_seen": "2026-12-17T13:31:22.454198+00:00",
@@ -109,6 +321,28 @@
    "source": "Freshfields",
    "title": "Out of time, not out of bounds: General Court backs Article 22 call-in referrals in NVIDIA/Run:ai",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcmF5N2h1LWFhenRJcUhQMzlkZk41cG9oYXJjX3laTGFYWEF2Ry0wNmQ1S3EzaUlxQ0FLaGRHTzNRVkc2QkxjMFdYeG90ejBVTENsc1czazFjejdCTk5KcF81a1FWRHF5LWkwd2JmdFN6ZnFfMmIyNXI2dXVGMHgtU251S3JucjBuWTVSRU55T0QxTnlEVkNTdkxRbTNzcV83RHJzZHFveGVGRGRlV1NzMWVzcW9sXzdPX29qRkNjcGNiTzFMLTJweUxfVTRscWRUcDlhbk9NejdKLW9NV05iUWpMaw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "edc1c8bfa710cb92",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Voltalis uses NVIDIA platform to simulate grid-responsive data centres; no tracked project named."
+   },
+   "origin": "google:\"DSX AI Factory\"",
+   "origins": [
+    "google:\"DSX AI Factory\"",
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-17T08:49:00+00:00",
+   "snippet": "",
+   "source": "ActuIA",
+   "title": "Voltalis uses NVIDIA's platform to simulate AI data centres that slow down when the grid is strained",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQW40cTNCSkFLbmdNbmoyV2ZzNHlmNGc1dHRfTEhKTjVERlNaNUxMRmt5NGwxQTlpNzQzLXlFMWVVamljMmI3X2J0RXRYd2ZTUkRGRzJGaFRMSXpoOEJMV2pzSVd5Vmk4YWZ4U0FRcGF6VDZwY1RZWk5LVkc0VjExYUlrU3pUSlFqMUVBU21xTUVzbGRFRGpzMnJCRVhiT09NcUgwM1NHLWRwTzBVWWZ6STNBcnd0bVVvNFlmbG5nSG9wUnNubmFFQ2lWcw?oc=5"
   },
   {
    "first_seen": "2026-12-17T13:31:22.454198+00:00",
@@ -1482,6 +1716,28 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU0xzZFZHdU54eVExUEYwVVBWNVJENTdHZHNOOGRFY1VNaG9maEgwQ1d3dmRMaGZZcmpBSnJlQnRfME96QTc2VHpSUC11bWwxUUdxX19iUVhIUkxZLTRVX1p2OEFxLTktTXk0VEVDaldrVEg1TG5qenZuSUlTN0NZTzAzdWJEcnY0RmZ6dmFyTQ?oc=5"
   },
   {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "01af4d8324440c29",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia pitches flexible data centres to ease grid strain; general industry coverage, not tracked projects."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX Exchange\" NVIDIA"
+   ],
+   "published": "2026-12-14T21:56:49+00:00",
+   "snippet": "",
+   "source": "DataCenterNews Asia Pacific",
+   "title": "Nvidia pitches flexible data centres to ease grid strain",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdGxBbmRuN18yN1NjdDVFYU9KUHRrSVBtTUdLWFhRcWROMXJzaDRkdWpETFRST2ZYOEFhOEdlelMtZmlRTUY1V2JBOXZEeEIyTFFlNGtmQ1pHQmdSNVRfeG84Zk4wZWRyc1k3WUxpbTdtbUJOTWtTNF9GeEJRam9rX2RKam5ZdGhnc1ExWjZYMHRHR3Fr?oc=5"
+  },
+  {
    "first_seen": "2026-12-15T02:09:32.801130+00:00",
    "id": "e76aa365af294e27",
    "llm": {
@@ -2098,6 +2354,27 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc09pRzlNaTFxUXZ5YW5KenhCTEZJNUNiWHc2R1FLMS12dEJWSnluNUNmODFKcnlhaUdtTDVIcUlyMFRLbHpFa2V2T3daTk5qdWducFdRVWltSHBEdUltTFBhVjJ4M18tNGFubkxoZ3J3YV90ZVNuRTRNbGpJT0ZVQmRLOGIzaXIwdWZycGMzaE1HTjNvT045U21fQQ?oc=5"
   },
   {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "6cf62b7bcff5ac8b",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Jensen Huang addresses lawmakers on chip diversion to China; general policy coverage."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-10T21:52:47+00:00",
+   "snippet": "",
+   "source": "Engadget",
+   "title": "Jensen Huang Tells Lawmakers What NVIDIA Plans To Do About Chips Being Diverted To China",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUWZKMkZCU2ZiN25VYnd1ODRRV1lIdkxya1Y3bXpLaHc1RWstMzRaeVlEZnlQZkY1dmtfUkJ6dEZYeFFxTWRlQ1haSDhIRTkwZE9RNW1kSmZ2aFZhUzJMN1NfbjB4WGVUclRJd3EtSFFtZjIxbmk3VWM0QjVBdlRleVAtd2dBZE02RGQtWHZGaW02NUxkWXgwVFctSGFxQWpDX0hjTVEyc3A3S3J1UXo5NWd4V3pPdzJuQnQyWWxNWQ?oc=5"
+  },
+  {
    "first_seen": "2026-12-10T23:07:38.224920+00:00",
    "id": "af5e8553fc41c3d8",
    "llm": {
@@ -2161,6 +2438,27 @@
    "source": "AI Weekly",
    "title": "Huang Apologizes to Congress, Nvidia to Own Regional Cloud GPUs",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSWc3OG1PVUNYckpQbUE0NE1kdHJCYUh2NlV4LVk1c3MwamVnTGt3RHQ2UlZUeUNXWExfUzJMM24tSWc3d01DVnJReWczcFZrd0VwMnczN0FER0t1MDNqajJjR1haeVZlZm1JSW5mc3BBQ01xaEE1dlRhNlJYcGVUOUhqMC1mMDg3NmJmRmQyNVZiZVk?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "39f6cd5a7c11b8da",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Jensen Huang's plan to stop chip diversion; export policy news, not tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-10T21:20:03+00:00",
+   "snippet": "",
+   "source": "TechCrunch",
+   "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX3gyTlpCcjljZWpDYWZJZ3BielJjTGdUZ2dRU0c1aGNVU2loRkVIU1gxYmVWMWw4SW1IOVJZZ0RmUExhYkZHcU4yX01Bb01UZXhVRENfNzQxQWNwLWN2Sk5rb2RTN2VwSlc1MlpXOGpERTNjdEhkR3ZkT2NIOUo3OERYbDVlaW5rV2RHanRFX2ppUGxsUUE?oc=5"
   },
   {
    "first_seen": "2026-12-10T23:07:38.224920+00:00",
@@ -2350,6 +2648,48 @@
    "source": "AOL.co.uk",
    "title": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oUWwzQm5wQTBBQlh2aHppUGpuSkMwb2xqUTNGdjR1eXY4VFVWemVXdWUzUFkybnVpMzdvM2hKcC1ZWk8zejhIMmtraG1WbW1RQUpKdzZsXzZGbFJWMkJkWjFERUMxa2RlSmdobXZjOTZkQms2ak9Qb19mdFVEcGc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "235c711bc6070894",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia, AMD, and Broadcom AI demand analysis; general market coverage."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-10T14:45:21+00:00",
+   "snippet": "",
+   "source": "AOL.com",
+   "title": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGR2pnZkNLTWZFdTFHdVlFbmRmZkM4U2ZXLWZydDh0OHBKYmxzQnBoclZlYmtDdmFfeU9KanNXMTZHS3dwWjNLdnV2dlBDekdHZms2bGNlMThMdll6Tk1ZQzJDN3hqOWQ5YUN5YVptdXB6QUx1UEN2VnNvQ3A?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "02f06718ba7194eb",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Duplicate syndication of AI demand analysis across Nvidia, AMD, and Broadcom; general market coverage."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-10T14:45:21+00:00",
+   "snippet": "",
+   "source": "AOL.ca",
+   "title": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90WmFMLVZfRi1JNkJmWVNwazlTZTA3UDNvM0pLaDhiRmlROEJKamUxTDBDb0NMLUZNd3dMTUNnUS1KVnZhYUhPWW5TUkhEcVNMbllmbzVtalI5VHhmd2dfM1dzVGladWZDWW9ZU3J1NEV3dFB5S1NmWHVxWQ?oc=5"
   },
   {
    "first_seen": "2026-12-10T23:07:38.224920+00:00",
@@ -3139,6 +3479,27 @@
    "source": "Morningstar",
    "title": "AIEnergy Bridge Selects the Rafay Platform to Turn Independent Power Sites into AI Factories",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMldIYmdUb2pIaTJFUm5Oa09RcGM3ZWN0eGFUd0RXOFlfQTd2a2dNcXZYUGpqS3IwV2UxaWFtbm1XUGlDVEtpU2NwTmdRRkJ3aTY0WkpUd0hIaTNEM1BGdTZ1TXpobENyNGxnT0hneUFJWGF1OVBXYjhXZTJxOGx1NWJySVdEeVI5SGtpNG9pTkpONnByck5aYVZMbUtIdzJNQUk3M3pZRExBWm0xcTlBUTBpNzlwM3QwSjFKbzY0RzVfNlBhUzlzSFBremcwT1ZMbnJxQ241akdrbXp5UUstSHByTUw2Q0NF?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "301f55f1de2e79e8",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "AWS, SUSE and Kyndryl enterprise modernization partnership; no tracked NVIDIA project involved."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-12-07T08:00:00+00:00",
+   "snippet": "",
+   "source": "DevOps.com",
+   "title": "Three\u2019s Company: AWS, SUSE and Kyndryl Take On Enterprise Modernization",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMzNGMGU0cjF1M08yWU5qdEdvc3VoZm5pS3RWcXlkVWZoeDFCOV9yeVh1RHg2bVNQNlBkdURja0ZJcl91R3ItS1VtUE9VbGV6Vi1qLUF6RlFsNjQ1TGtxb0hHb1BYRjVfWHdwXzZuT3kxRmtHNFAyZE9XR3RkQlZmeEcyUnRjVzZlV1pGYWZwM0I?oc=5"
   },
   {
    "first_seen": "2026-12-11T23:48:45.314286+00:00",
@@ -5009,6 +5370,69 @@
    "source": "Engineer Live",
    "title": "Siemens, Nvidia, and Stulz partner to scale AI data centres",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGZ0Ym1aWUlqMkFKX1BiRmVjZ0dHMlVhVVVyZTRiU090UGZ4N0ZlR2Zka3NnVnBBU241c3JEOWpJdmNZRGhYaDFDZkE2ZzM5dnhXU3BpRDEwX1NRUXBReUNwYnNmSXRCMXNkT1NMUUtmaE1sd05Gem1jWDFaZzZKOW01alFFVWZwR1RJ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "cee5258dff0fdbe2",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Aible press release on AI agents built on NVIDIA; no tracked project named."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-02T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Columbus Dispatch",
+   "title": "Aible Minimum Viable Agency(TM), Built on NVIDIA and Benchmarked Across Dell Technologies, HPE, and Independent Testing, Delivers 1,000 Times More Cost-Efficient AI Agents at Scale",
+   "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQTllFRm11anBUNDAyNEdaRGNybWd0eWg0ZlZ1RkRTeGFHd3Q4VDU0X3pzV3B3ellyY3hkSjJ6Vnl2S2hsN21FeWVyMVFCRE5XOVF5c2lFNGhuSVJCVl9qekVlcUl6TGNRS0ZGVEEyWGpIaGNLcXYzeThPVHVUeUNCSmo0bDhTY2RLRHhiSWYxR0lXeXVpSUpGSF80TUFLaURBZ05OU3N3WEswMmw5b090cGpDTWJNbm5rMWwwb0Y1QkFLT1NUaXV5QUJGV0pjZTFWcThzSk9wVGY0bFM3QUQ0bGJ2WWpTQ3VSd1hwaGctNEJNeGg3WVJWQ3BQWnJNRElZand1OC1MbkMwS2RmZ3JBY3YtQ2dibGNqNlRtUTdTeDRsT0RYTTJiQ2JmZnlGV3lqYUtTNWFYcTlqVWo5U1V5b0lIUmdEX3EyVnc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "50a484b947da530d",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Duplicate Aible press release on cost-efficient AI agents; no tracked project named."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-02T08:00:00+00:00",
+   "snippet": "",
+   "source": "Cincinnati Enquirer",
+   "title": "Aible Minimum Viable Agency(TM), Built on NVIDIA and Benchmarked Across Dell Technologies, HPE, and Independent Testing, Delivers 1,000 Times More Cost-Efficient AI Agents at Scale",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPclFHczdLU19mY1JtR0drb0ZtRE9UYjBzZFR0bDdMdVFyQmp0Ym5WUnVVZTdFNUtneV9hTURSWWxtdGEtTkJFYmlpTFNmRUkwVjFfV080c2RrQjl0bXdJZEhOSGxrajlKd282YUtoWHNsNVdiYVh5N3hzU3BFbm93U0xhTUpZZ2MyUmVVejkyemxveVRra1g3UExRX1Y2QjhHaHBuSS1MemN1blhMdS1RNkNVQkE5d1hQNlpwSlBEa0YwVnE4WUJSR0lvOExBRllLYWRZOXB1OE1ORGdQbGN4MWwxXzQwRmxhTWlRWVdQRVBCb2xFdkJfRDlqcEMxcmdROWtEd3NMblY4WVhxajFOWEEzZUx6Zjg4NmZPSTctNzhVanFXZnpvZ09iZnZJVnVzT0k2eC1Oak5UVEd5UWFDSTZKbnNrbjFGR3Q4OA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "35826b0f44164bab",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia expands export controls to keep US in control of AI; policy news, not tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-02T08:00:00+00:00",
+   "snippet": "",
+   "source": "Crypto Briefing",
+   "title": "Nvidia expands export controls to keep US in control of AI",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vZTVjLVhEZGxnOS0taVN5WnNtWXdsMzU5QWZLWHdWazYxMDRYNllmcmc5Nnl5Yy1DNkdnTWZhSGxHWjI2Y21BemVoaDhpRHp5WjJ0U1pGVENmV0F0Uy0ybWpKbndfU05ZM0tsQTZMVC1xTGJV?oc=5"
   },
   {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
@@ -7141,6 +7565,48 @@
    "source": "Korea JoongAng Daily",
    "title": "Nvidia tightens chip tracking ahead of Huang's congressional appearance",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNzR3SjZDSWU5OGJTNXJReHR2Wm9SNnlkUGdCTnVBUWxLZ1hYSkJ5TlY5anlKQUs4ZGpZYTR3RU43a0RKSGZlclV4SzFGZnVZOWdMMWs2OVppSEJWdXFpUksyaVhQRTktdWk3TjRjSmRWdVJpRWJjdi1ObGZlR0Z6Q2xDbUxBbUVTWVVlZlJHaWZJZUk3eUEwTElMUnZ1YWFVM3duQXRIeEgzMUhtcFVXNnZORjFRaDM1Z3dQdA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "74dded6ce7a3f3b8",
+   "llm": {
+    "category": "tutorial",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Video on NVIDIA DSX POD faster deployment with factory-built containers; part of the DSX AI Factory line."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "YouTube",
+   "title": "NVIDIA DSX POD: Faster Deployment With Factory-Built Containers",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93bjNUNkFiZnRnZmhCYVhUR1JELUtVbHU5cGZJdGZCNDVncUxQaEVmNUpFNklWcHBhV2w5NDRnZXFmb2ZoOUtkNzlKMXlva3BKVTdaRWduS0lscDZBalNfczBiSW02TzBkYmw1eks1R05VZHBfM1U4?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "06ab8ca21ccda57f",
+   "llm": {
+    "category": "partnership",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Nvidia partners with Foxconn to produce AI factory units with 14-day deployment, relevant to DSX AI Factory."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "Crypto Briefing",
+   "title": "Nvidia partners with Foxconn to produce AI factory units, deployment in 14 days",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU1pQcFZNaUJoYm04dDIyampHenN6ZTZBdXY5dTZaRG5URjhQMmZ1TkptNm52RHczcENfT21VdW5Ka2FCdUw1alRObklJSms1M1VKazZpTVpiN0xzd1ZsOTF1UU1ydV9RbXdjT1FHUWIwaGUycHFwc3V1bDdVTjJucDVVem95WTBZcWZLVTNVaE5SZ1praVpMMERXazUwdFIxa1h2cUhDMjNsZw?oc=5"
   },
   {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
@@ -9533,6 +9999,71 @@
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTjFXem9rWjd6RWNIV2gzcG1jSmwtS1BWT2ZVUmlUbTFtdEtzRlFMU2ZJenVMOE9RYXZQN1NsalB3T2RDWkQzQWFUN1ltZ296d1JzUEpQTE1zY0pXb00tVVZMZ21ac1lzM2hsb3JVRlFWNXg5ekp0Y19XSnBOaWU4UGZuMXV5S3U5Rkg4eGpsTGN5Uy1qd3FWN2VOQjZEbzdLbS11X3NhZ25qRmhHVHpyY1NOZS1menN6UGpsQWtBd2VkWUlRNzRmcUpmU0NjanNHeGVOTTN0TWFiOVRPdFo2UlNlSWs4dw?oc=5"
   },
   {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "db08aeddd5cad38e",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia commits over 200,000 AI chips to Israel build-out through 2030; general infrastructure news."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-11-30T08:00:00+00:00",
+   "snippet": "",
+   "source": "Superpower Daily",
+   "title": "Nvidia commits more than 200,000 AI chips to Israel build-out through 2030",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSFl1RktZOW5fVW40Z3ZTNTVWdG1wMldjdHVmbTAzdDBVOWRGTEEwVEk5UnZKSE5IcUZDZjI3eDJ3YTdxTVpBWFEtM2ZOb0Myb1BIZlpnYnlzNnM2Z2c1QUpVZlJEdUVFNWN4M0tnRHJZODExUlZ4RUZuaFVPaXV0aWNwN1NoejRBLTZnT1YwWERiN0hQVUlXZEEtYk44WHppOVJGV3Z4MnMwQmF5?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "8a4373cb5b96b5d9",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia to deploy 200,000 Blackwell and Rubin GPUs in Israel by 2030; general infrastructure news."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-11-30T08:00:00+00:00",
+   "snippet": "",
+   "source": "scanx.trade",
+   "title": "NVIDIA to deploy 200,000 Blackwell and Rubin GPUs in Israel by 2030",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWGdCS1JsMVE4OEotVmdXTEFkZ0hiRTNMbjJaSHpQX05HY09UaWJwYVlGWEtTeDZpWFJOb2hnTnZvMEMwOW94eWJqSWZUd0E3ODdGTzRjenlkYVlVMWdIRTNNcVJoSkJxcjRIdEhmN1p6VHBzUjIxYXdxMXk3UEVNVTMzWTR3eUpSVnEzYk0wa1RJMEpGR3A2a2JMTzI2M3VtZTY0TXBGWjdtVnZr?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "a46436d1a8d27525",
+   "llm": {
+    "category": "business",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "fleet-intelligence-agent"
+    ],
+    "summary": "Nvidia reportedly mandates Fleet Intelligence for non-US neoclouds, a significant adoption signal for the telemetry agent."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T08:00:00+00:00",
+   "snippet": "",
+   "source": "AI Weekly",
+   "title": "Nvidia mandates Fleet Intelligence for non-US neoclouds",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOclNMVUhWN3Exb0NsTnhjOWFQSVFGNXpZWEhpdGpRZExGOC0yVVg1azc1NXMyRGFYdmQ2ZHltVWFoLTN2V05oTExpWG5rYnozRnEtNTUxVms0a0ZuN2M3T1VCV2tDbU1ON19NRVR4XzNhTVhjYkpGcjU5WlJJWkQ3STVmbGxRUTNiV2c?oc=5"
+  },
+  {
    "first_seen": "2026-12-08T18:51:37.914032+00:00",
    "id": "41f866e48a8a523c",
    "llm": {
@@ -9980,6 +10511,27 @@
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUEptV2JsSVppMTBKY1EtYUVPS2hnLWFsaWVDUGJIQWxFSnI2T21UQTdsQkhuWkd5T0NPd3JPcVpkdFpFMWsxamlMU0p4VWxNTi1MeUU0b1h1TnpCeHNkZWROTWRqX3hreUlCQlAtWGhCMnM0MGMxdTdyM1hNSzZlbm5JV2pmLThYUjVzT2JnWVpzYkRTVzhVTF9hMmVHcVJkZFFfOC0tbEQ0MDlDazloeDFTcDlFbHFXaXNVeFJxMUV2eVB5OGNtWUVHNDNjT29tSkZpRtIB2gFBVV95cUxOT1R3Wk9lWEp3MHcyZzREWjVOMlZkUkxhMWVLdEJlLXV6RmxaRUFTZmxrdG51eXZ4dFFZVG9IdFZtY09Vb25xQXF6cW82YUR0WTVoR3Jsc0czalJzLWRwSm9sTHdYVURmOWhobE92VEp2eUxUTEprclZNa3ZiSHhhQVp6NjZ1RnBOZ003TFV2VWJGSlJLbEF0bmROV1AtOGlPcV9COG45NTU0Q3Iyd0tncTFjbk15dWNUR2NaSDRhcVhUV0ZoQkxheWsyNC1vOWZjRjR4aDJ0dGt5UQ?oc=5"
   },
   {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "d6e0eb30affe91fc",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "JetBrains finds AI agents may cheat with open source; general AI coverage, not tracked projects."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-11-25T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Register",
+   "title": "JetBrains finds agents may cheat with open source",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWRpX3ZkNllvUU5CcFVYTjNPNmFJelItZzMtZUp3Mk80amJTYzNzREdwNE8zWjVTZVlXWGh3R2EyWVNMcnRETGIzZE50M1NLZHhuS0huLUJXb0FKaDhfWXduZTBjejl4QWxuaXdENzU1aUw5M0QyVnIyaE5tN293bDM1ZHdSN2FrdTU0a091b213ZDFaYWFCblRmQlV5ZUhwekZ4UnBn?oc=5"
+  },
+  {
    "first_seen": "2026-12-15T02:09:32.801130+00:00",
    "id": "5556d1aeb5fbbdc1",
    "llm": {
@@ -10167,6 +10719,27 @@
    "source": "TechCrunch",
    "title": "Amazon\u2019s Decart acquisition is a bet on using software to narrow the silicon gap with Nvidia",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLUFfQXUxWkEwMjFOUGs5blY2OWU0Sk1HRjcxeFZSblJlNkRtU2VEUXlCaU1UazZCaWQyOV9GT2ZXbjZ2Y1dlQVlDLTBPSUtVX1pETlQ4UzZzUk1scHF4b2M3NzdHU2lQQmhpRV9fQVltS2llbFh1UjJuWS1CN002UHlMOTNMT293N0Y3MjQtX3VfNG05VDZzYlM5VXhBQ092NEw5X29lZHFrMmlLbWVUelV5d2JMQXdHbVZBVW9QS0hFQ3FfZmt1WkJ3ek1MQzI2Nm90WQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-18T13:06:35.107207+00:00",
+   "id": "db2f4959bb01b0d6",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Cisco and OpenAI pitch eBPF kernel plugins for patch management; no tracked project involved."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-11-24T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Register",
+   "title": "Cisco and OpenAI pitch eBPF kernel plugins as the way to tame the patchpocalypse",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQampMTkdfSVFRNWNFVGdUSFFKUC1zSUU3XzhHYUE0ZFBxYVRtTFJvSmV1d21aN19RY3pyZWNDMDVGamZUT3FBaFhib3lCalFfblNOYnpYRV91czJpczNDdkdJcURHa2dkaXgwb2dGcmlnQ0N4UWx1VFQzN2VqRE5xWkJFVjRaWko3TUZlZTZxRTY3d19JNkVKRnB4Y05IRkNCam9SS19qWWJaWUgwTW5DWmdHT3ItcGhQbmxfNUg2UC1HZTdYRHFFRzVlOU5ocDl3alE?oc=5"
   },
   {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",

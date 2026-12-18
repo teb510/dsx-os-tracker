@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:39:00.440214+00:00",
+ "generated_at": "2026-12-18T13:09:11.326519+00:00",
  "repos": {
   "ai-dynamo/dynamo": {
    "classified_at": "2026-12-15T02:11:52.785892+00:00",
@@ -4122,6 +4122,659 @@
    "model": "claude-haiku-5-5",
    "name": "dsx-github-actions",
    "summary": "The project is moving release promotion and external artifact publishing into GitLab while GitHub keeps tags, releases and verified manifests. Recent work also hardens supply-chain security, including image attestations, scanner configuration and CA trust."
+  },
+  "dsx-ai-factory/dsx-os-devstats": {
+   "classified_at": "2026-12-18T13:09:11.326519+00:00",
+   "features": [
+    {
+     "id": "company-attribution-rules",
+     "last_activity": "2026-12-11",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 109,
+       "state": "merged",
+       "title": "feat(affiliation): company by company email or the person's own PR; NVIDIA only by @nvidia.com or an NVIDIA org"
+      },
+      {
+       "kind": "pr",
+       "number": 114,
+       "state": "merged",
+       "title": "fix(affiliation): NVIDIA only from nvidia.com, an NVIDIA org or a declaration"
+      },
+      {
+       "kind": "pr",
+       "number": 27,
+       "state": "merged",
+       "title": "feat(affiliations): use the public profile email, refresh unplaced profiles sooner, and add 19 employers"
+      },
+      {
+       "kind": "pr",
+       "number": 24,
+       "state": "merged",
+       "title": "feat(affiliations): read employers over time in gitdm's format and use gitdm as a last resort"
+      },
+      {
+       "kind": "pr",
+       "number": 51,
+       "state": "merged",
+       "title": "feat(affiliation): count hosts under a mapped domain; map 20 more email domains and five people"
+      },
+      {
+       "kind": "pr",
+       "number": 8,
+       "state": "merged",
+       "title": "feat: normalize company names"
+      },
+      {
+       "kind": "pr",
+       "number": 33,
+       "state": "merged",
+       "title": "fix(affiliation): treat 'kubernetes' and '(Robots)' as non-employers"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-14",
+     "status": "shipped",
+     "summary": "Names a contributor's company from the strongest evidence available, and NVIDIA only from nvidia.com, an NVIDIA org or a declaration, so company figures can be trusted.",
+     "theme": "Affiliation",
+     "title": "Company attribution from email, sign-off and own PR"
+    },
+    {
+     "id": "affiliation-by-pull-request",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 72,
+       "state": "merged",
+       "title": "chore: make a pull request the only way to fix an affiliation"
+      },
+      {
+       "kind": "pr",
+       "number": 52,
+       "state": "merged",
+       "title": "feat(affiliation): an issue form that becomes a pull request editing the affiliations, linked from the page"
+      },
+      {
+       "kind": "pr",
+       "number": 66,
+       "state": "merged",
+       "title": "chore: remove gitdm as an affiliation source"
+      },
+      {
+       "kind": "pr",
+       "number": 26,
+       "state": "merged",
+       "title": "fix(affiliations): add 39 NVIDIA org members and four confirmed employers"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-18",
+     "status": "shipped",
+     "summary": "Contributors add their company to the affiliations file through a reviewed pull request, replacing the earlier request form and bot, with an issue form linked from the page.",
+     "theme": "Affiliation",
+     "title": "Declare your affiliation through a pull request"
+    },
+    {
+     "id": "contributor-opt-out",
+     "last_activity": "2026-12-14",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 113,
+       "state": "merged",
+       "title": "feat: let a contributor opt out of the dashboard (#110)"
+      },
+      {
+       "kind": "pr",
+       "number": 125,
+       "state": "merged",
+       "title": "fix(collector): stop collecting emails from pushes in other repositories"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-11",
+     "status": "shipped",
+     "summary": "A login listed under opt_out is excluded from every table, total, chart and name, so contributors can keep their activity out of the published data.",
+     "theme": "Privacy",
+     "title": "Let contributors opt out of the dashboard"
+    },
+    {
+     "id": "agent-readable-data",
+     "last_activity": "2026-12-13",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 111,
+       "state": "merged",
+       "title": "feat(site): make the dashboard agent-digestible, phase 1 (pulse.md, llms.txt, schema)"
+      },
+      {
+       "kind": "issue",
+       "number": 112,
+       "state": "open",
+       "title": "Make the dashboard agent-digestible: agree the scope"
+      },
+      {
+       "kind": "issue",
+       "number": 120,
+       "state": "open",
+       "title": "Phase 2 Look up: fetch one person, company or repo without all of data.json"
+      },
+      {
+       "kind": "issue",
+       "number": 121,
+       "state": "open",
+       "title": "Phase 3 Ask: an MCP server so agents can query the data"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-11",
+     "status": "in_progress",
+     "summary": "Adds pulse.md, llms.txt and a field schema so agents can read the headline numbers; lookup and query steps for single people, companies and repos are still open.",
+     "theme": "Agent access",
+     "title": "Publish dashboard data for AI agents"
+    },
+    {
+     "id": "repo-coverage",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 29,
+       "state": "merged",
+       "title": "feat(repos): add 34 more NVIDIA and DSX repos to the dashboard"
+      },
+      {
+       "kind": "pr",
+       "number": 35,
+       "state": "merged",
+       "title": "feat(config): track ai-dynamo/snapshot and ai-dynamo/modelexpress"
+      },
+      {
+       "kind": "pr",
+       "number": 59,
+       "state": "merged",
+       "title": "feat(config): add remediation-orchestrator to the tracked repos"
+      },
+      {
+       "kind": "pr",
+       "number": 16,
+       "state": "merged",
+       "title": "feat: track six more repos"
+      },
+      {
+       "kind": "pr",
+       "number": 20,
+       "state": "merged",
+       "title": "Add nvidia-workload-identity to repos.yml"
+      },
+      {
+       "kind": "pr",
+       "number": 85,
+       "state": "merged",
+       "title": "feat: make start optional; collect each repo from its own beginning"
+      },
+      {
+       "kind": "pr",
+       "number": 82,
+       "state": "merged",
+       "title": "refactor: replace --since with a start date in config/repos.yml"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-17",
+     "status": "shipped",
+     "summary": "Collects commits, pull requests and issues from 59 repositories in several orgs, each from its own start date, so the dashboard covers the whole DSX OS project.",
+     "theme": "Collection",
+     "title": "Track 59 DSX OS repositories across GitHub orgs"
+    },
+    {
+     "id": "repo-selection",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 98,
+       "state": "merged",
+       "title": "feat: select several repositories on the dashboard"
+      },
+      {
+       "kind": "pr",
+       "number": 100,
+       "state": "merged",
+       "title": "feat: type-ahead field to add a repository or group"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-07",
+     "status": "shipped",
+     "summary": "Viewers tick repositories and groups in a selection bar with a shareable link, so they can follow any list of repositories rather than one at a time.",
+     "theme": "Dashboard",
+     "title": "Select several repositories or groups on the dashboard"
+    },
+    {
+     "id": "repository-groups",
+     "last_activity": "2026-11-20",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 36,
+       "state": "merged",
+       "title": "feat: group repositories by DSX stack layer and filter the page by group"
+      },
+      {
+       "kind": "pr",
+       "number": 45,
+       "state": "merged",
+       "title": "feat(site): search repositories in the By repository view"
+      },
+      {
+       "kind": "pr",
+       "number": 38,
+       "state": "merged",
+       "title": "feat: show company repositories by default, in a wider column"
+      },
+      {
+       "kind": "pr",
+       "number": 4,
+       "state": "merged",
+       "title": "feat(site): show the repos each contributing company works in"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-14",
+     "status": "shipped",
+     "summary": "Repositories are grouped by DSX stack layer, with contributors, companies and bus factor counted once per group, so each layer can be compared.",
+     "theme": "Repositories",
+     "title": "Group repositories by DSX stack layer"
+    },
+    {
+     "id": "community-health-panel",
+     "last_activity": "2026-11-19",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 11,
+       "state": "merged",
+       "title": "feat: add Community health panel with bus factor and elephant factor"
+      },
+      {
+       "kind": "pr",
+       "number": 31,
+       "state": "merged",
+       "title": "feat(site): show how concentrated the work is, with a slider, in Community health"
+      },
+      {
+       "kind": "pr",
+       "number": 14,
+       "state": "merged",
+       "title": "feat: add a new contributors card to Community health"
+      },
+      {
+       "kind": "pr",
+       "number": 22,
+       "state": "merged",
+       "title": "feat: add new contributors and a health line to the summary card, and drop the tiers"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-16",
+     "status": "shipped",
+     "summary": "Shows the bus factor and elephant factor for the selected window, so viewers can see how many people or companies carry most of the work.",
+     "theme": "Health",
+     "title": "Community health panel with bus and elephant factors"
+    },
+    {
+     "id": "contributor-momentum",
+     "last_activity": "2026-11-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 12,
+       "state": "merged",
+       "title": "feat: add active contributors view and momentum card"
+      },
+      {
+       "kind": "pr",
+       "number": 14,
+       "state": "merged",
+       "title": "feat: add a new contributors card to Community health"
+      },
+      {
+       "kind": "pr",
+       "number": 22,
+       "state": "merged",
+       "title": "feat: add new contributors and a health line to the summary card, and drop the tiers"
+      },
+      {
+       "kind": "pr",
+       "number": 23,
+       "state": "merged",
+       "title": "feat(site): choose who and what the contributors table shows"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-16",
+     "status": "shipped",
+     "summary": "Charts active contributors per month, split by who they are and whether they are new or returning, with first-time contributors compared across windows.",
+     "theme": "Health",
+     "title": "Active and new contributor trends"
+    },
+    {
+     "id": "pr-response-time",
+     "last_activity": "2026-11-20",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 41,
+       "state": "merged",
+       "title": "feat: show how fast PRs are answered (Response time view in Community health)"
+      },
+      {
+       "kind": "pr",
+       "number": 56,
+       "state": "merged",
+       "title": "feat(site): show the typical and oldest age of open PRs, and an Overview card for External"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-20",
+     "status": "shipped",
+     "summary": "Shows how quickly pull requests get a first reply, split by who opened them, and how old open pull requests are, to reveal review bottlenecks.",
+     "theme": "Health",
+     "title": "PR response time and open PR age views"
+    },
+    {
+     "id": "contributions-card-views",
+     "last_activity": "2026-11-20",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 44,
+       "state": "merged",
+       "title": "feat: one Contributions card with four views, Health above it, and a URL for every view"
+      },
+      {
+       "kind": "pr",
+       "number": 46,
+       "state": "merged",
+       "title": "fix(site): open the definition in a box from the ? beside a section title"
+      },
+      {
+       "kind": "pr",
+       "number": 6,
+       "state": "merged",
+       "title": "feat(site): reorder the page and put the Who cards side by side"
+      },
+      {
+       "kind": "pr",
+       "number": 7,
+       "state": "merged",
+       "title": "feat(site): one over-time chart, section links, shorter descriptions"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-14",
+     "status": "shipped",
+     "summary": "Contributors, companies, repositories and countries share one card with a count on each view and a link for each, so the page is easier to scan.",
+     "theme": "Dashboard",
+     "title": "One Contributions card with four views"
+    },
+    {
+     "id": "country-view",
+     "last_activity": "2026-11-20",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 37,
+       "state": "merged",
+       "title": "feat: show contributors by country, as a table or a world map"
+      },
+      {
+       "kind": "pr",
+       "number": 43,
+       "state": "merged",
+       "title": "fix: publish world.json so the Countries map loads on Pages"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-20",
+     "status": "shipped",
+     "summary": "Shows contributors per country, split by NVIDIA, other companies and unknown, as a sortable table or a world map.",
+     "theme": "Geography",
+     "title": "Contributors by country as table or world map"
+    },
+    {
+     "id": "date-window-controls",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 75,
+       "state": "merged",
+       "title": "feat(site): open on the last 90 days, add Last 6 months, accept any past start date"
+      },
+      {
+       "kind": "pr",
+       "number": 80,
+       "state": "merged",
+       "title": "feat(site): compact Overview window card, and open on the last 30 days"
+      },
+      {
+       "kind": "pr",
+       "number": 86,
+       "state": "merged",
+       "title": "feat(site): show the window exactly as chosen, with a short coverage note"
+      },
+      {
+       "kind": "pr",
+       "number": 53,
+       "state": "merged",
+       "title": "fix(site): give the scope line a change link for the dates and one for the repositories"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-20",
+     "status": "shipped",
+     "summary": "Viewers pick presets or exact start and end dates, kept in the URL, so every figure on the page uses the same window they chose.",
+     "theme": "Dashboard",
+     "title": "Date window presets and exact custom ranges"
+    },
+    {
+     "id": "dco-and-license-compliance",
+     "last_activity": "2026-12-09",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 79,
+       "state": "merged",
+       "title": "feat: reject commits without a DCO sign-off"
+      },
+      {
+       "kind": "pr",
+       "number": 60,
+       "state": "merged",
+       "title": "chore: OSRB compliance fixes (NVBug 7118839)"
+      },
+      {
+       "kind": "pr",
+       "number": 61,
+       "state": "merged",
+       "title": "test: require the SPDX header on every tracked .py and .js file"
+      },
+      {
+       "kind": "pr",
+       "number": 96,
+       "state": "merged",
+       "title": "test: hold shell scripts to the SPDX header rule"
+      },
+      {
+       "kind": "pr",
+       "number": 101,
+       "state": "merged",
+       "title": "ci: pin every GitHub Action to a commit SHA"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-01",
+     "status": "shipped",
+     "summary": "Requires a sign-off on every commit, adds SPDX headers to code files and pins GitHub Actions to commit SHAs, reducing legal and supply-chain risk.",
+     "theme": "Security",
+     "title": "DCO sign-off, SPDX headers and pinned actions"
+    },
+    {
+     "id": "automation-account-filtering",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 39,
+       "state": "merged",
+       "title": "fix: exclude Kubernetes and NVIDIA automation accounts"
+      },
+      {
+       "kind": "pr",
+       "number": 93,
+       "state": "merged",
+       "title": "fix: leave five more automation accounts out of the people counts"
+      },
+      {
+       "kind": "pr",
+       "number": 10,
+       "state": "merged",
+       "title": "feat(config): exclude the coveralls service account"
+      }
+     ],
+     "size": "S",
+     "started": "2026-11-14",
+     "status": "shipped",
+     "summary": "Leaves known bots, service accounts and automation logins out of contributor counts so totals reflect people.",
+     "theme": "Data quality",
+     "title": "Exclude bots and automation accounts from people counts"
+    },
+    {
+     "id": "dated-employer-history",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 95,
+       "state": "open",
+       "title": "Count people under their employer at the time in older windows"
+      },
+      {
+       "kind": "pr",
+       "number": 24,
+       "state": "merged",
+       "title": "feat(affiliations): read employers over time in gitdm's format and use gitdm as a last resort"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-18",
+     "status": "planned",
+     "summary": "Uses dated employer records so older windows credit work to the company a person worked for then, not the one they work for now.",
+     "theme": "Affiliation",
+     "title": "Count people under their employer at the time"
+    },
+    {
+     "id": "compare-date-windows",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 87,
+       "state": "open",
+       "title": "Compare a repository or group across two different time windows"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-04",
+     "status": "proposed",
+     "summary": "Lets viewers compare one repository or group across two different time windows, so they can see whether activity is rising or falling.",
+     "theme": "Dashboard",
+     "title": "Compare a repository or group across two windows"
+    },
+    {
+     "id": "self-declared-country",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 69,
+       "state": "open",
+       "title": "Let a developer declare their own country for the Contributors by country view"
+      }
+     ],
+     "size": "S",
+     "started": "2026-12-03",
+     "status": "proposed",
+     "summary": "Lets a developer state their country directly, so the country view does not depend on free-text profile locations that are often empty.",
+     "theme": "Geography",
+     "title": "Let developers declare their own country"
+    },
+    {
+     "id": "nvidia-org-member-tracking",
+     "last_activity": "2026-12-13",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 116,
+       "state": "open",
+       "title": "Track NVIDIA people who should be public members of the NVIDIA org"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-12",
+     "status": "proposed",
+     "summary": "Finds NVIDIA colleagues who review and comment without committing, so they are counted as NVIDIA even without public org membership.",
+     "theme": "Affiliation",
+     "title": "Track NVIDIA staff who are not public org members"
+    },
+    {
+     "id": "affiliation-config-sharding",
+     "last_activity": "2026-12-03",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 71,
+       "state": "open",
+       "title": "Better handling of affiliations as the config grows: sharding and conflict-free edits"
+      }
+     ],
+     "size": "S",
+     "started": "2026-12-03",
+     "status": "proposed",
+     "summary": "Splits the single affiliations file into smaller files so edits are easier to review and conflicts are rarer as the config grows.",
+     "theme": "Configuration",
+     "title": "Split the affiliations config as it grows"
+    }
+   ],
+   "input_hash": "d73a29f3ea1aa4e1",
+   "model": "claude-haiku-5-5",
+   "name": "dsx-os-devstats",
+   "summary": "The project is moving from counting contributors to attributing them reliably, with privacy controls for contributors and published data that AI agents can read. Next work covers dated employer history, agent lookup and query tools, and comparing date windows."
   },
   "dsx-ai-factory/exemplar-performance": {
    "classified_at": "2026-12-11T23:50:57.007729+00:00",
