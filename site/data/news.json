@@ -1,6 +1,205 @@
 {
- "generated_at": "2026-12-18T13:06:35.107207+00:00",
+ "generated_at": "2026-12-19T12:32:33.488953+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "a29f4f6f2e4245ec",
+   "llm": {
+    "category": "launch",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Deloitte India launched an NVIDIA-powered Data Centre Digital Twin for AI factory planning and operations, tied to the DSX AI Factory concept."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-19T05:34:04+00:00",
+   "snippet": "",
+   "source": "MediaNews4U",
+   "title": "Deloitte India launches NVIDIA-powered Data Centre Digital Twin to support AI factory planning and operations",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN29FWlFIbW1mUXAybGY0TXZqRGxPTUc5TkZQXy1iYnNuVGsyVURTN0xMWGsxU1JCSXJxcE9Md3ZobGYtWjVfSWdfYUV0eVFVY2RuMVh6REVPMU92OElxSlFyWVVhdEZMck9rd3V5dWZIREN4ZXNNWDdUWVgxRnRQQXpyLURCd29LbVgzOHd3ZlpnZDduak5QbWR0U1pmaWxhanBKMnZ6cXhuZTNhSUZjbzFQdGdQNWVmM2dKZDBqTHgyYlEzN0l6S3lXMlVlbXlpeFcyNA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "db4e722f0c39b9ee",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Coverage of an EU merger-referral timeline following a court ruling in NVIDIA's Run:ai acquisition."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-19T01:03:25+00:00",
+   "snippet": "",
+   "source": "London Insider",
+   "title": "NVIDIA\u2019s (NVDA) Run:ai Ruling Sets A Strict Early Clock On EU Merger Referral Deadlines",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDVYZ0luRU96VVVVNnNqMEhHRHY5Qml1dUNyOG10VFVrazdCckVTOXp3cUpnV2tXZ0RtLUh3OXZVYU8xUEswSHppMUNkeUhCOVVMdE0zNmJPOTRVNXVtUFA0S21xWThzSnVnMllKX1BjZGFKQ3N5SjFySW84bnZVbkNsRFRXMllMZDFiNkV1cEJJRE1iT2hvY0lWRVFpSjVtSDdGTTlUN3FWSVNxNUhqMXB3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "4fc63d2688dfd919",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "General Court confirmed the EU call-in route for merger referrals in NVIDIA/Run:ai but found Italy's request was too late."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-19T00:46:56+00:00",
+   "snippet": "",
+   "source": "The National Law Review",
+   "title": "NVIDIA/Run:ai\u2014General Court Confirms Call-In Route for EU Merger Referrals but Finds Italy's Request Too Late",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkctV2VKaEVTc21reDQ4U01sUm5MUXluUGVZMmNCVTZZWjJLR2x3Q2xxNEctenFhUFRjb1NFVG5WT0ZPV1d3SG9qU3g4M2JQQ1BlZERhZEl0MnhGc0EwWDVsbTJVM2o2Uk02M0VYRjNyZjQ1SGliSmVpZWJpcWs2MHVkS1Jnd0RsTVZrd3htNlI5N09XRjNLS1NGczlEUUxKZHB2cFR6V1V1VzE5MVhicFRn0gG3AUFVX3lxTE5WTlA3U2VxY2cyek8tYm5rYTFjTlJweHVwMU05eTFtNHBLcUx2MzF4YWdsT250c2VaUDNOOFhMSGtUbTVXVU43T09OZkpZV0dZaElqd241OXJoZWtmWDNzMnVTTjdVOGotdWJPajh5V1k2eG95M1Utdm5XQm02NGxtbm9xVG5rbXNEckxRVDJhWHFXSlpmX3gwTW9wWmlrdjFSMVI1ak5URlNnaGRqNDlVUnhEblRBaw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "9dc8b020cd551b1b",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Startup uses RTX 4090 GPUs in a water heater for AI compute; no tracked project involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-18T20:45:04+00:00",
+   "snippet": "",
+   "source": "Dexerto",
+   "title": "Startup stuffs two RTX 4090s into a water heater to run AI and heat your shower",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcnZXb01HN0hXbE1XUnNFOEhVOTdXUzhJZVpEM0dQUzVRczcxZHlBT3JpVXFoazZJUXhTSlBYUU1uaEY0OURReTc3QTllWmVNODZnYjl1WC1pM2dJOXVyMGJmaFR6T2R3STZKZV9qbUdja0tERWlJUWducEVodzEzd0VNOU9OdFJ6N1QxV19DMHFVcmVvZmp5NjQwN2lycmgwajh5d3duOWxDQ25sM2ZXUHVPYU5DWGZ6STNqOEpnYlJBU0ZX?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "b2e2f772f0763af5",
+   "llm": {
+    "category": "release",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "dynamo"
+    ],
+    "summary": "NVIDIA Dynamo 1.8.0 adds sidecar deployment for running inference engines alongside the serving framework."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-18T18:58:30+00:00",
+   "snippet": "",
+   "source": "www.tokenpost.com",
+   "title": "NVIDIA Dynamo 1.8.0 Adds Sidecar Deployment for Inference Engines",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9raFFjemlIRlc3bXFXcWEwV3FZTkxua05ab1EtM1FjU2JUUTNKanpDMUZkM1REOWk1RWJ5eTBMSVpkUkVtWlI0eEFQQWhmdV9WTk9nT1ZmSEF0OEU?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "0f00139dbeeb8fa3",
+   "llm": {
+    "category": "release",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "dynamo"
+    ],
+    "summary": "Dynamo 1.8.0 ships a Rust sidecar that runs inference engines unmodified in their own containers."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-18T18:00:54+00:00",
+   "snippet": "",
+   "source": "news.lavx.hu",
+   "title": "NVIDIA Dynamo 1.8.0 ships a Rust sidecar that runs inference engines unmodified in their own containers",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSFRTTVE0MzA0RVN1SXN6bHlvYmVfVldSU28xVzNNdHZYX2RCVjRtRzR5YjYySHVMRnNKdXlZNWdNamZ4WjBTNV8yX3dqYWJxdFNfWHBrV3djX0pRVU1uVFhRSkotbVdkdV9Yam9kWnI1bjI2NjA2NVdoSjg5ZnJXM2M1UVEwN1hwcnBCNURzUEhkZTlPMzFGTlJheXFISUJObk9xSzRJa2tiY29EOGxlOUotal9ieTdSVERlSnM4RUZXdUV1bFFRRVFkU1g?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "67af34ade0876bf3",
+   "llm": {
+    "category": "technical_deep_dive",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "dynamo"
+    ],
+    "summary": "NVIDIA Developer post explains how Dynamo's modular design runs any inference engine in its own container."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-18T17:08:47+00:00",
+   "snippet": "",
+   "source": "NVIDIA Developer",
+   "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNanB6OGlGZU9JYXVaS3U0Q0pNQ3VmUFBabngtdlZ1RldhMUYxN1d3ZVJMLU5Tb21tZ1Q3ZlRsZjFydTFzeWo4RFFLVkFSOXNBLWRXcHV5NXdYaW1GOWw5cTZZZHNGR2x0bHFQVDJMTG0tcktUSzFpeklJbjQxQnlyVmQ3YS1RRVJHOGpKSmpkV2FfcVhlNU1hY0ZqU2d1d05OXzQ1anVoSnh2eEU?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "184fef9c851b9f39",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Report on NVIDIA chip integrity and location verification; no tracked project is substantively covered."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-18T16:49:50+00:00",
+   "snippet": "",
+   "source": "Superpower Daily",
+   "title": "Nvidia explains how it checks chip integrity, but not how it proves chip location",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNktQNU1lUEpubm9IRVFZZktMeGhlbVhSNUMxWWNkODBQTWxSazZVMFNHWENrZTBQVzZrOWF0UU9DTFhGbzU3VGVwSVZUVTV4SzNEVTlBVzlXcEVLSEhNZmVOWjJ1cGtiekVUUVRoUHJRMnRKZ0pRa1BaVlhfenBUd0VsR3RGblVsdm54aktXeDlaN2dXZHVQV1N6aVhmdG5tdzBDbFFZZUNrejh5RXFUc0gtY3M?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "9a73078dd2fcdba1",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Mistral and NVIDIA co-pretrained a MoE model; no tracked project is involved."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-18T12:12:02+00:00",
+   "snippet": "",
+   "source": "AI Weekly",
+   "title": "Mistral, NVIDIA co-pretrain NemoChonk Nano: 95B MoE, 6.7B active",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS25NdllJLVBOZmFibzBTTkp3dEtQRWgtbnp1TEdUbTJGelp5RXU5dWNWaS1fYk8zTzI0czBobzVyRnJfWERwSzhOa3lFX3A0Z016aFROaWRORkxndGFRZjdrdWtCQ2FsZDFqcHQ0OE1DMHZKVmYwVFhUNUV5M0NSbUdfbzJzZExUMGwwM3VLVW8?oc=5"
+  },
   {
    "first_seen": "2026-12-18T13:06:35.107207+00:00",
    "id": "8f1b96f88b227fb2",
@@ -172,6 +371,27 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JS3IwczRZbVdyd2xNSF9mbW9OQnF1d1Q0Y1hiQWFrTWhlejUzbGlNUXFFZkNoQnR6TjByZlBCc2JicmF1QklTcndBWFFUWlBmdF83OGNHamZfaTZLNjE2MVhtUEhNRy1SVERvM2FDSDhKQm1t?oc=5"
   },
   {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "e6dd0cade5856245",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Malaysia AI token factory built on Rafay platform; no tracked DSX project is named."
+   },
+   "origin": "google:\"DSX OS\" NVIDIA",
+   "origins": [
+    "google:\"DSX OS\" NVIDIA"
+   ],
+   "published": "2026-12-17T15:15:00+00:00",
+   "snippet": "",
+   "source": "PR Newswire Canada",
+   "title": "WTS TO LAUNCH AI TOKEN FACTORY IN MALAYSIA POWERED BY RAFAY",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY1EwMExob24ySGVwNHdNS0lRVThLQjUyZGlFUmhKc0Y2bEtNY3FJQ19lZ0tjWEtjZnZiRGFFdTg3NGUwRVNBeGVwLWNOeDJZUFhUdU56NUF2ZEo5N3BWOGs4dnZmT2lDSlcwbU05VVZmempUNU9oU2MtN05tMV96am5QLVFPbDBaQkVnclpSODZITHlkVzF5bmRBZ2VxOWpEcTYxUWFxWE9YRlBEcDhPNEpR?oc=5"
+  },
+  {
    "first_seen": "2026-12-18T13:06:35.107207+00:00",
    "id": "a2e6a3eae988db01",
    "llm": {
@@ -191,6 +411,27 @@
    "source": "Blockonomi",
    "title": "IREN Limited (IREN) Stock: Surges as First Managed AI Cloud Goes Live",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaFRhYkg3ZTMtTjZ3OHNVMjBGN3RhTHFHY0FoZWZkemViVHFPRkRoazNJTm15dXlWUXJzVWZuclZhWlp2SFAzNU5LWlR5VWREWnBqRFRlWXEwdUZYc015b25DOXVVUGZ3bFBfWksxYmVvakNYQW9zWEd3Q08yNERZQ05nSlR6U0oxanhXQm1jRFkyUHJq?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "c5864d2ce668dec5",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "IREN deploys a managed Kubernetes cluster in Canada; no tracked project is named."
+   },
+   "origin": "google:\"DSX OS\" NVIDIA",
+   "origins": [
+    "google:\"DSX OS\" NVIDIA"
+   ],
+   "published": "2026-12-17T13:18:56+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "IREN Deploys First Managed Kubernetes Cluster at Mackenzie Data Centre in Canada",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeFQ3TDd2V3MzS21Lbllkem9aM08wWE0teDV2MzBfNmt0Z2lKSTVtWnVSa1dSX29UZ2QxTWhrV3JNU2NObDJteVRDRnBiUWdiMVktekJHenh1aV9IdHZ2dmg4bFVaYzBETFJZQ2hlNUN2R0Y2MnhOMk1lbjMtU3l6Q2t6WV94UVp2eXRTVDBGakQwVkxoenBWOHdjdElKV3ZxTWpv?oc=5"
   },
   {
    "first_seen": "2026-12-17T13:31:22.454198+00:00",
@@ -843,6 +1084,29 @@
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55ZkltRzFUOUgxMEM1RU5nYnRxZjBrd21BTl9zRVFod2JtWE9ST1IxN01zOEtfT1AyNk1YMDR0c1RRaUZON2FDdHZKbkkyV183V0dDTm8xWTN6NFNVVmQ2aUJRUU8yOU5BUG93ZzlSWWJIZ182UVlMU0p3?oc=5"
   },
   {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "2ddb4bb7bc582ded",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court sides with NVIDIA in antitrust challenge over its Run:ai acquisition."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T11:40:56+00:00",
+   "snippet": "",
+   "source": "Investing.com Canada",
+   "title": "EU court sides with Nvidia in Run:ai antitrust challenge By Investing.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2ViT0Q1QjVfZk1RVFpMaUZMa044WDk3SGxyRVJDSXB6emxwWW1mcXVxWU1YQWtTWEN0TWg1RUY1Qms2SkJ6WWF0THp6TTVGcXR0VFlRNGdLcjNidEcxY0xCUnJ0QUVaUWdVMzJrNUZXNzFqNVNRNFhHTE8yNkh0OGYyUnBfMHFKLXdfWHoxNEx2bmtSUTFONm1JcklnSmJ3dEpSSlRBZEh1dkpkcUt2eC1yVkVjWFk?oc=5"
+  },
+  {
    "first_seen": "2026-12-16T17:32:54.531899+00:00",
    "id": "eee6d97eea859c54",
    "llm": {
@@ -1092,6 +1356,29 @@
    "source": "marketscreener.com",
    "title": "EU General Court Annuls Probe Into Nvidia's Run : ai Takeover",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc0Y1NGtiTmJSdE9NVUgzNVlrUnVCWnk2WXFWNGZVZk1qRFdNYzB4SHd1ZkdZNXVRMUFwQlJLc2VCQ3Izc0lhU1dscGtWZmxNY1pyRU9BZG9OcjJLT3kza2x6TkxMLWZpRzkyTXAtcjVfcElGM3ZHQlhXLUlPeUdvRVVCZXg2SmxtNzl5TlZPQVVmQU9YNkhfU2RnV0hvbzJhbUdtVjFBWjVfalZ5blBFZHNB?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "f6286855e0954e9b",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "General Court annuls Brussels' decision to investigate NVIDIA's purchase of Run:ai."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T09:34:43+00:00",
+   "snippet": "",
+   "source": "Dem\u00f3crata",
+   "title": "The General Court annuls Brussels' decision to investigate the purchase of Run:ai by Nvidia",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdVFjd1ZpWDNGN2M0OUdMdURwYmxFLTdISFJlZXlyNllBZS1wSklEaUdiV1VDZ0hZWVd1NGpUSjcxS3p1Ylppekh4V2dVdEl1cEtxNkNFck5YalJVMEZOUVlxVzJ6azlQRC1BbDhLSFlMaGZNSTlIN0dlQUNqWk01T2U2OHRuSzVmbTFsaUtOemdGbW5ad0xDYURMbVJPaGM1QnNUOHY1S2FLRzRwWThFNndQRVdqNWZ6WTFYd3BGZXZUWFh1aHfSAcsBQVVfeXFMT3BxeWhycTZtVXZ4SFQtOGcxODlHelJtZHBsM25oNkQ0TWVYQXg2TUxpMmxxT28tTTlsLTZHaFpiTFhkTkZhUWpCSU5rcWN4S2dIeHVqTjI4b0xyTHZQeWwtRmpQYlN4b0hXUWpWZ0NJMm5IMzJpdzZYQ0VKeXpVZF9YbnF0aWFDVjlSNS1tY2h6WUpvVDI5Y1NuMkpnYlBIZjlNbzA1TmhZRi1xNlNGUHNfR2xSNTVMS1k3Z0I2WG96eWZyd2xUQjI0VWs?oc=5"
   },
   {
    "first_seen": "2026-12-16T17:32:54.531899+00:00",
@@ -3714,6 +4001,27 @@
    "source": "TechTarget",
    "title": "Roundup: Where should enterprises run AI inference?",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPejlST1llNDB3azV5dVREeDlEZjloRkZVOVBfTk10c3BRUWhWd2ZYdnJUQVFtWk03ZXlNSHlfT1c4WEh1QTRZREdVXzhXdk9UeWVteFF1RlBvMFV6a1dtN3JYRFRoTHNHcGlQRGxJaDhYemxEbGlkeWExSV9Zai1sQ0xqczNOMW1nNlhER3d2ZmgxR2c?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "dbf26463eeaff8f0",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Siemens, NVIDIA and STULZ present a 100MW AI data center blueprint; no tracked project is named."
+   },
+   "origin": "google:\"DSX Exchange\" NVIDIA",
+   "origins": [
+    "google:\"DSX Exchange\" NVIDIA"
+   ],
+   "published": "2026-12-04T17:49:54+00:00",
+   "snippet": "",
+   "source": "the Electrical Distributor magazine",
+   "title": "Siemens, NVIDIA, STULZ Develop 100MW AI Data Center Blueprint",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUEo5Y3p1YVRBWlBobkhiS2lCeHB1ajVfZWFNb1hVSmZNdGlZRGF3dGtfaG9lWjJjbFN2U2ZydjZwNmFLS3FwZV9EV1JDb3Q4QWxsQk1Ya1R4Z25YSndUbjcyZmxmV0JHVmFYdVAwTXd2YzdCUlJmSmNvMUFaMktQRmI2akNGZw?oc=5"
   },
   {
    "first_seen": "2026-12-05T15:54:30.925272+00:00",
@@ -10062,6 +10370,27 @@
    "source": "AI Weekly",
    "title": "Nvidia mandates Fleet Intelligence for non-US neoclouds",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOclNMVUhWN3Exb0NsTnhjOWFQSVFGNXpZWEhpdGpRZExGOC0yVVg1azc1NXMyRGFYdmQ2ZHltVWFoLTN2V05oTExpWG5rYnozRnEtNTUxVms0a0ZuN2M3T1VCV2tDbU1ON19NRVR4XzNhTVhjYkpGcjU5WlJJWkQ3STVmbGxRUTNiV2c?oc=5"
+  },
+  {
+   "first_seen": "2026-12-19T12:32:33.488953+00:00",
+   "id": "3a3c8b0a75d457aa",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA plans tighter control over remote access to its AI GPUs; no tracked project is specifically named."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T08:00:00+00:00",
+   "snippet": "",
+   "source": "VideoCardz.com",
+   "title": "NVIDIA to tighten control over who can remotely access its AI GPUs",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdHZBamdEMjJwaUE0WEwxWGdOVUVFLWZRTEJjZVNyV3RtV2lIMnF3aHhsZ2hoRC00eWowU3Q5elVkckZ5OUZ1LV93aHNHZ1NySUFnSkE0MmNncGl3Q1NZd3dfdU9IMEdSUjdTWUtNaEwxRlJ3S0VBRzZvTVZ0UFptVHRIYnVtU2djR0g1bE9GMWNKRy0zTERZVnVR?oc=5"
   },
   {
    "first_seen": "2026-12-08T18:51:37.914032+00:00",

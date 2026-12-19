@@ -795,6 +795,11 @@
    "name": "Dexter Yan",
    "type": "User"
   },
+  "Dinaverse": {
+   "blog": "",
+   "name": "Dina",
+   "type": "User"
+  },
   "Disgruntled": {
    "blog": "exit23a.ca",
    "name": "Liam Wadman",
@@ -828,6 +833,11 @@
   "Doremi203": {
    "blog": "",
    "name": "Ivanov Maxim Romanovich",
+   "type": "User"
+  },
+  "Douniacs": {
+   "blog": "",
+   "name": "Dounia.z",
    "type": "User"
   },
   "Dragverse": {
@@ -1480,6 +1490,11 @@
    "name": "LayerZero-eng",
    "type": "User"
   },
+  "LibreChat-AI": {
+   "blog": "https://librechat.ai",
+   "name": "LibreChat-AI",
+   "type": "Organization"
+  },
   "LinHuangYuan901013": {
    "blog": "",
    "name": "LinHuangYuan901013",
@@ -1684,6 +1699,11 @@
    "blog": "https://www.ustc.edu.cn/",
    "name": "Moonchild1227",
    "type": "User"
+  },
+  "MooreThreads": {
+   "blog": "https://www.mthreads.com/",
+   "name": "Moore Threads Corporation",
+   "type": "Organization"
   },
   "Morph3us-Sigma": {
    "blog": "",
@@ -2315,6 +2335,11 @@
    "name": "Skyvern",
    "type": "Organization"
   },
+  "SledgeUp": {
+   "blog": "sledge.live",
+   "name": "Sledge",
+   "type": "Organization"
+  },
   "Soboler": {
    "blog": "",
    "name": "Soboler",
@@ -2573,6 +2598,16 @@
   "UAM-HTTP2-4": {
    "blog": "",
    "name": "UAM/HTTP2-4",
+   "type": "Organization"
+  },
+  "UCB-INFO-BACKEND-WEBARCH": {
+   "blog": "",
+   "name": "UCB-INFO-BACKEND-WEBARCH",
+   "type": "Organization"
+  },
+  "UCB-INFO-FRONTEND-WEBARCH": {
+   "blog": "",
+   "name": "UCB-INFO-FRONTEND-WEBARCH",
    "type": "Organization"
   },
   "UNH-Android-Fall2022": {
@@ -2848,6 +2883,11 @@
   "a85tract": {
    "blog": "https://a85tract.github.io/SciRecast/",
    "name": "The Abstract Lab",
+   "type": "Organization"
+  },
+  "aaif-goose": {
+   "blog": "https://goose-docs.ai/",
+   "name": "goose",
    "type": "Organization"
   },
   "aalkilani": {
@@ -3625,6 +3665,11 @@
    "name": "BlueOptima",
    "type": "Organization"
   },
+  "blutrich": {
+   "blog": "",
+   "name": "Blutrich",
+   "type": "User"
+  },
   "bmansheim": {
    "blog": "",
    "name": "Ben Mansheim",
@@ -3960,6 +4005,11 @@
    "name": "Cloud Foundry",
    "type": "Organization"
   },
+  "cloudlabs-ufscar": {
+   "blog": "",
+   "name": "Cloudlabs UFSCar",
+   "type": "Organization"
+  },
   "cloudnativelyhq": {
    "blog": "https://www.cloudnatively.com",
    "name": "CloudNatively",
@@ -4028,6 +4078,11 @@
   "codehornets": {
    "blog": "https://codehornets.com",
    "name": "Codehornets Inc.",
+   "type": "Organization"
+  },
+  "coderhub-os": {
+   "blog": "",
+   "name": "CoderHub OS",
    "type": "Organization"
   },
   "codestates": {
@@ -5240,6 +5295,11 @@
    "name": "Hanzo AI",
    "type": "Organization"
   },
+  "haobinyao": {
+   "blog": "",
+   "name": "Binyao Hao",
+   "type": "User"
+  },
   "harnesscloud": {
    "blog": "http://www.harness-project.eu",
    "name": "FP7 HARNESS Project",
@@ -5643,6 +5703,11 @@
   "jaeopt": {
    "blog": "",
    "name": "Jae Kim",
+   "type": "User"
+  },
+  "jaineshita8-eng": {
+   "blog": "",
+   "name": "jaineshita8-eng",
    "type": "User"
   },
   "jalajthanaki": {
@@ -6738,6 +6803,11 @@
   "michelle-tan-ai": {
    "blog": "",
    "name": "Michelle Tan",
+   "type": "User"
+  },
+  "michelleclairea22-ai": {
+   "blog": "",
+   "name": "michelleclairea22-ai",
    "type": "User"
   },
   "mick": {
@@ -8664,6 +8734,11 @@
    "blog": "",
    "name": "Such & Such",
    "type": "Organization"
+  },
+  "sudarshanmk29": {
+   "blog": "",
+   "name": "Sudarshan M K",
+   "type": "User"
   },
   "sudo-devKm": {
    "blog": "",
@@ -11366,6 +11441,16 @@
    "internal": false,
    "method": "claude",
    "org": "Armada",
+   "v": 2
+  },
+  "ManiBAJPAI22": {
+   "checked_at": "2026-12-19T12:23:18.883103+00:00",
+   "confidence": "medium",
+   "domain": "sledge.live",
+   "evidence": "71 commits to SledgeUp repos (Sledge)",
+   "internal": false,
+   "method": "claude",
+   "org": "Sledge",
    "v": 2
   },
   "MarkBramnik": {
@@ -14380,6 +14465,16 @@
    "org": "",
    "v": 2
   },
+  "dina": {
+   "checked_at": "2026-12-19T12:23:18.883103+00:00",
+   "confidence": "high",
+   "domain": "squareup.com",
+   "evidence": "Corporate commit email domain squareup.com",
+   "internal": false,
+   "method": "claude",
+   "org": "Block",
+   "v": 2
+  },
   "divyesh-khandhedia": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -14479,6 +14574,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "no signals",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "dpathai": {
+   "checked_at": "2026-12-19T12:23:18.883103+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "No profile, email, or org signals",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -18080,6 +18185,16 @@
    "org": "",
    "v": 2
   },
+  "ofer": {
+   "checked_at": "2026-12-19T12:23:18.883103+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Only 1 commit to an NVIDIA repo and no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "oferla": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -18784,6 +18899,16 @@
    "v": 2,
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
+  },
+  "rishabhmthakur2": {
+   "checked_at": "2026-12-19T12:23:18.883103+00:00",
+   "confidence": "high",
+   "domain": "nvidia.com",
+   "evidence": "Explicit profile company NVIDIA Corporation",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
   },
   "rishavrajraj123-cmd": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -19799,6 +19924,16 @@
    "method": "claude",
    "org": "Domino Data Lab"
   },
+  "stmcginnis": {
+   "checked_at": "2026-12-19T12:23:18.883103+00:00",
+   "confidence": "high",
+   "domain": "",
+   "evidence": "Explicit profile company Lambda Inc.; commit email domains dell.com and huawei.com conflict",
+   "internal": false,
+   "method": "claude",
+   "org": "Lambda",
+   "v": 2
+  },
   "stolo": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -20059,6 +20194,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "Only community repo commits",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "tang-ontheway": {
+   "checked_at": "2026-12-19T12:23:18.883103+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "No profile company; commits spread across unrelated community and project repos",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -20732,6 +20877,16 @@
    "internal": true,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "xe69iqjU5D": {
+   "checked_at": "2026-12-19T12:23:18.883103+00:00",
+   "confidence": "high",
+   "domain": "",
+   "evidence": "Explicit profile company XILO",
+   "internal": false,
+   "method": "claude",
+   "org": "XILO",
    "v": 2
   },
   "xeophon": {
