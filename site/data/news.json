@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:32:33.488953+00:00",
+ "generated_at": "2026-12-20T12:38:33.055897+00:00",
  "items": [
   {
    "first_seen": "2026-12-19T12:32:33.488953+00:00",
@@ -285,6 +285,30 @@
    "source": "The Register",
    "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQY0UzbU1Ic0pXN1M1emlYYnNVNkZHaFF2eDhlR0ZLM3ozQW9CQVJqd2lKcXM0WXhIMDZDYW9MYjdZWU5uR1JzbEc0dkVTUEtETzZmNmJtNXFkV096SG1nbmdZZzNxbmg2MjZpSHNPbENlLTRYRkJDVm5pYTZidnVqcjBCQnNJM3FySlZpcU5wREhsYm8zSzVIZUZDVWFMZEhvNGhfQXFjREQ5c1ExRWpmWG10T0RSdDNMc2QzdUJhU0NfQWlOT2Y3M1J3MUlETnJIWmVET3B4RjNYaGs2VVhaRGFzd1dod2cwYlBHaHYzcFE4WEFLeExqLTNtS2lGSFdocHBBWg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-20T12:38:33.055897+00:00",
+   "id": "fd56153dac4cd65b",
+   "llm": {
+    "category": "release",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "dynamo"
+    ],
+    "summary": "Article claims a Dynamo 1.8 release with a sidecar feature, 20% more tokens, and a Rust path; details are unverified and sourced from an aggregator."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\"",
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-12-18T00:00:00+00:00",
+   "snippet": "",
+   "source": "explainx.ai",
+   "title": "NVIDIA Dynamo 1.8 Sidecar: 20% More Tokens, Rust Path",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjVNb1lvUG1hRGxPNXE4Tk95aml1V1hqNC0xcnlkYkVmaG5Gd0g4MHdKZDFteHVId25UbHNIb3F2RXpmV1VxbGkteEVsN0c1U2ZhODlJOXBLWmhBcHpkQWZGUThOWWg3Q1ZjTV91Rk9mX0VWTDRFQ0R3dmJxWEpoWDAwWS1QNXB0aGFyNWtZSzRuNEZCNHctVkZHbUpFZlBIVDNqMzBMR25LT3BvNkNVLXc0aXpBbXVYQi0wempMU01TcTZ6d1AtckRtYw?oc=5"
   },
   {
    "first_seen": "2026-12-18T13:06:35.107207+00:00",
@@ -1770,6 +1794,27 @@
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdkJMRlFkMFhCSW11ZWY2ZnV0MkVIUGZJazJXMGNHd0JFZzlUT3pvWVJJanZLaHdLNldOOTZSdXdsV1dqeXpsSi1zbEp5dDVsNkVzSEx3QTYtVURYTE1CYWlDd1FNR0phUlNGZWY5aGUyVFNFU1M0VVNlblMzQlV1YUJpYzBBSmRHSzI0dGdsZkxTVFd5SURIOUNtaXRlZVktWEN3TVl0ME1ZcXJ3cTFTVjVpWF9SOVdqTXladW54dndxaWJPamVyYmVrWU0wME5kNmlmYlNxUHNsZkxGaHBTWXdwaklCR2JOYkZsSmpKazh6YW1RMmtJTTUwZmhrazlFREFlbw?oc=5"
   },
   {
+   "first_seen": "2026-12-20T12:38:33.055897+00:00",
+   "id": "c66537e5657e5feb",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Court ruling on EU review timing of Nvidia's Run:ai acquisition; the Run:ai name is the acquired business, not the tracked run-ai project's content."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-15T23:00:00+00:00",
+   "snippet": "",
+   "source": "Agence Europe",
+   "title": "Italian authority took too long to refer review of Nvidia\u2019s Run:ai acquisition to European Commission, EU General Court finds",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxano5Sk9QcThSOXZlRTNrR2NIODB0RndUOHd3Sy10ejh2MWZBSXhuVnltT0lCVW4ySFdRSzYtOXdRT1FIVDVjcF8yNWJtM1lxcmF6S0k4TGFpYnNkN3NwXw?oc=5"
+  },
+  {
    "first_seen": "2026-12-17T13:31:22.454198+00:00",
    "id": "60370d353abca2c9",
    "llm": {
@@ -1810,6 +1855,27 @@
    "source": "PR Newswire UK",
    "title": "Rafay Launches Runtime AI Security Ecosystem for Token Factory, Letting AI Operators Apply Trusted Third-Party Guardrails to Both Self-Hosted and Frontier Models",
    "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQYU10ZjZ2cEdkVGg4NlBuU1dwbHNEQlc0WVhLZ2UtZkhkWEZaWmJyTmpHM0VXeFpFMkg0OEhLRndmTDdkMHZEUU5kc1otNDdjdEpiV3hQVE9zeVcyTUU1TkVhNnRsQ3QwSENjbkQ1Y24tSzhaaXJsd0FJcVRVT3A5NTRaTVNiTXFBMHB6WHpnT1BlMF9zeFJWTjNzeXJHRWVibTRSMEpQZWJlaVRJYTVEeDZUT3YtZW94NVF5cC1xX0tIVllHTGFWNFZmVTZyOG1FcWw4cWRmQXlYeDFzLXFwNlV5OWVYZjd3MTVoTVJkeUp5Mnhubkg2QlVzaDEzalNaRjU1MXdTam9rcHZySzl0ZGJvc0hBaG80Z01zS1U2YU5oa09PNTFZa0k4dEdKSjV3NXhjOHlqSUk1MU9QUlRj?oc=5"
+  },
+  {
+   "first_seen": "2026-12-20T12:38:33.055897+00:00",
+   "id": "0acfd0ac5860235e",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Rafay launches a runtime AI security ecosystem; no tracked NVIDIA project is substantively involved."
+   },
+   "origin": "google:\"DSX OS\" NVIDIA",
+   "origins": [
+    "google:\"DSX OS\" NVIDIA"
+   ],
+   "published": "2026-12-15T12:26:00+00:00",
+   "snippet": "",
+   "source": "Yahoo! Finance Canada",
+   "title": "Rafay Launches Runtime AI Security Ecosystem for Token Factory, Letting AI Operators Apply Trusted Third-Party Guardrails to Both Self-Hosted and Frontier Models",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYng3S1hmMlZVNmdqUWdOYkRqOW00bXgteGt6TmtJTFBwWjJmZnpRMFZWd0d3N1FqeGtSdWx2TVpkb2p6OFB5a2dFWW1NYlpKWVRBUjlUZWc1NW1JOGZrZ01Sdlk1dXNob000TC0wV3ZSNWhVSzhTZDF5MnIzaVdXaGlwQ212QTFPYy1B?oc=5"
   },
   {
    "first_seen": "2026-12-16T02:37:23.892523+00:00",
@@ -2998,6 +3064,27 @@
    "source": "CEO Magazyn",
    "title": "Nvidia forms intelligence team as chip-location checks cover 100,000 GPUs",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lYzhqQWZncHFHd2lJX2E1b053dHhOZXJCWDV0NmR0M3k3WDFGX182UHAtcGRpQ2d6eVNBLWkwSGVLZm1SaGN6bkFnRmVnVURaWEJTc1l0M3M5dVljc1BLMExtVG94WTV3LWg4aXFqV0RlbThFdVhRczk1bjk3Zms?oc=5"
+  },
+  {
+   "first_seen": "2026-12-20T12:38:33.055897+00:00",
+   "id": "a512217dd941a9bc",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia reportedly shifts overseas AI systems to a rent-only model; general export policy news without a tracked project."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-10T08:00:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "Nvidia Shifts Overseas AI Systems to \"Rent-Only\" Model; Jensen Huang Says Keeping Ownership Prevents Chip Diversion",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqMjJVNTBGdmlnYm5WcF9STDAtendZOWVFTDY3a0h1Z3p0dUNXekNHVWYzMFNHRWZicDNaWDBwS0xGQnpPZG9oR3ZLcVVPdnY5R0lha1V0dVQzRjlZelBiX3hIdUtBYWlCcDcza0FrZzdqYTVPcWc?oc=5"
   },
   {
    "first_seen": "2026-12-10T23:07:38.224920+00:00",
@@ -4275,6 +4362,27 @@
    "source": "Hostinger",
    "title": "10 best GPUs for AI in 2026",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MeTNvdHpHNS1hb3ZJbGc5Ny1zdlcwQW45VzVFWmtTaGpBNUhEUDRWOTIxSWJDLXlsMFRreWFSNksxcGQ0cXAzbWc2MV9fZHFDaWNoSFE2TGFaN1h1eFJ1bjQ1aE1TQQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-20T12:38:33.055897+00:00",
+   "id": "a322e127db45497c",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Bitcoin price prediction article; unrelated to tracked projects."
+   },
+   "origin": "google:\"DSX Exchange\" NVIDIA",
+   "origins": [
+    "google:\"DSX Exchange\" NVIDIA"
+   ],
+   "published": "2026-12-04T08:00:00+00:00",
+   "snippet": "",
+   "source": "Blockchain News",
+   "title": "Bitcoin (BTC) Price Prediction: Bitcoin breaks below its 200-day trend as Citi cuts target to $99,532",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYWU2MmVqbTdiZDY0WjF4em9LWndxR0lkV1p0cnUxYy03MUxGOXlhOUJheHpvX1VzR0VqVmN3R1E0a3JmaWRYVklOZGVzVTNHXzZmNU9yaGI1bHdWYWJZV1Nwb2FUUm9BMkhFVGRJQ3lLcGVTTmVLSFpVV0RXNWtZcHZPSkNaNVZ4UXNvamlJRzZvQTFSSk10SzRvbzdHNTg?oc=5"
   },
   {
    "first_seen": "2026-12-07T19:59:02.611875+00:00",
@@ -5743,6 +5851,27 @@
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9vZTVjLVhEZGxnOS0taVN5WnNtWXdsMzU5QWZLWHdWazYxMDRYNllmcmc5Nnl5Yy1DNkdnTWZhSGxHWjI2Y21BemVoaDhpRHp5WjJ0U1pGVENmV0F0Uy0ybWpKbndfU05ZM0tsQTZMVC1xTGJV?oc=5"
   },
   {
+   "first_seen": "2026-12-20T12:38:33.055897+00:00",
+   "id": "462a6bc82484cb34",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Aible press release on cost-efficient AI agents built on NVIDIA; no tracked project named."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-02T08:00:00+00:00",
+   "snippet": "",
+   "source": "Corpus Christi Caller-Times",
+   "title": "Aible Minimum Viable Agency(TM), Built on NVIDIA and Benchmarked Across Dell Technologies, HPE, and Independent Testing, Delivers 1,000 Times More Cost-Efficient AI Agents at Scale",
+   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNaG1yT1loUzlpT3c0UTRRX3BWMGNhM2M1U1FYdVJ6T3V0WFpfMU5EeU83SVhCaUE0Mzh2YjUzZ2h0RkMzd2xxYnFsc3pzbFk4eXk3a1V6T3Jrd1liQmZlbnlacDlRSVU4MmlMVFdyeThHVmJJQk9qdjJ5cEdUTkEtRVVtdlYzbm94ZVVXUjM5Tmd2dXY1YWFON3dRb2pzSkZMNlZoelBNZmVwT2hLZGZsTmN3amVlVHBMRTZXa1dLb2h0djRmQnN3anlZX0JYcXRITWp6Sl9aN0ZDZjI1d1l1VW5zLW9pS3E5dzBkcDNnbk5QSER2dUhQS3pGU18waWNLZ0p5akI5MmpfNlpKMGlZMk1FN0FnLXgtZHMtaUhDWUI5Q25Fb0lfbElBR2dqYXpWVlV3MFE3WW1tU0hrUXhKbFU0UHg0YUE?oc=5"
+  },
+  {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
    "id": "1c9c972aa206ac9d",
    "llm": {
@@ -6057,7 +6186,8 @@
    },
    "origin": "google:\"NVIDIA DSX\"",
    "origins": [
-    "google:\"NVIDIA DSX\""
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX AI Factory\""
    ],
    "published": "2026-12-01T19:05:07+00:00",
    "snippet": "",
@@ -7915,6 +8045,69 @@
    "source": "Crypto Briefing",
    "title": "Nvidia partners with Foxconn to produce AI factory units, deployment in 14 days",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU1pQcFZNaUJoYm04dDIyampHenN6ZTZBdXY5dTZaRG5URjhQMmZ1TkptNm52RHczcENfT21VdW5Ka2FCdUw1alRObklJSms1M1VKazZpTVpiN0xzd1ZsOTF1UU1ydV9RbXdjT1FHUWIwaGUycHFwc3V1bDdVTjJucDVVem95WTBZcWZLVTNVaE5SZ1praVpMMERXazUwdFIxa1h2cUhDMjNsZw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-20T12:38:33.055897+00:00",
+   "id": "d5a1f0385c233f88",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Cerebras stock rises after an Nvidia deal; general market coverage without tracked projects."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "Invezz",
+   "title": "Cerebras stock jumps 21% on Nvidia deal: could it keep shares rising?",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjdTNllibzZBaDdxZk5XQ0EzdGlTaFlBUC1tUXpSNUhSLTBTYkk3clAwTmVHaGNPUjNPV2RuTTdwVF9KclM2MkxGcFNoWUROeVJTWUw2NFV2LWZIU0dXS3ZwRTNOSVg5RHVNMTlXZ04xdnVSYVFDVnVpY3FVWm5halIxQXB3OUZ5WTBPYnlRRUtCa1UtRndJREpwS0d3ZGJEeXBaUXZTUXV3SnVoM2dLZHln?oc=5"
+  },
+  {
+   "first_seen": "2026-12-20T12:38:33.055897+00:00",
+   "id": "7e4f01ecef0574d1",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia adds security safeguards before Jensen Huang's Congress interview; policy news not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "South China Morning Post",
+   "title": "Nvidia adds security safeguards ahead of Jensen Huang\u2019s US Congress interview",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbUxXV3hjOS0xSFlyQzNKbXVOX2pzenJHZTluZ3JqWnRyOW9CZ3FPWWF0Z3R0NExVR0F3dTNXRzNEYXptRkxwYkptd1lmV2VkMDliN0d3RXhTUXFteENrRGpCTjkzS0R4SGc0U3VtZWxrQXpGUzdHVFZHRzFlMHNnZ002VzVjQVZsLVVITWpYa2FMX1gtMHFMaHlrUXhMdlhsR2t2U2ptT2xsTllad0k3emRSY0VCLWRxTmJsVHBVMkcxQUdKaExxZkVpTXc5UkM4NWQxZ0VWTzF4dw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-20T12:38:33.055897+00:00",
+   "id": "680cbe2ccbcef98a",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia tightens AI chip export controls before Huang's testimony; general policy news, not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "Republic World",
+   "title": "Nvidia Tightens AI Chip Export Controls a Day Before Huang's Congress Testimony",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRm5XTXZUeVJXX0dyS0F5VFQtbGc3WU95S21ZN1dHT3JiUlB1ZGFQLUxBUUdWemdrdXlaVVFJWndnMWxyS3NNNlNoaHFzZnYyU21UQ3VKSUpObjNZQktpWjJXdzc0aTZ2WHV3cWJHQ0doQUV2VGl6T25RWEFCdDYzOWZSTzg2WkVueVJYYm5oNEN2c1VRUkdra1FHZlZSWC14MjZLMjlZLW15dWZiMUc5UWJKUl9tOVRWc3BHbzR6REt5d05CcU5MclI5TFhHWlNoQ3fSAdcBQVVfeXFMTl9QbFdQWGxNZDJUc1FENUFUanl6Q3FzRzlMbFRfSHNyTl9TdmNrTkgweGRMWWVpTnFXNllzZmdLNk1ZTHRpdk5FQldpaGJVd2tYblNjN2xFS01ENVNhMTdRMnlQS3lrb2Z1RTBNclByZEtPWUhFTl83bkZERDBLQklYVGQzNS04cHhaR05hdzJRYXZFMGFMTWxTbUVlM1hqZjRQZlhuWTZfUmI4alYzMnRCQUlaZWdOd1NRWHAwODZ5d1F4aElFR3laX2dnbzZ2WDNjWGtmcHM?oc=5"
   },
   {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
@@ -10391,6 +10584,27 @@
    "source": "VideoCardz.com",
    "title": "NVIDIA to tighten control over who can remotely access its AI GPUs",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdHZBamdEMjJwaUE0WEwxWGdOVUVFLWZRTEJjZVNyV3RtV2lIMnF3aHhsZ2hoRC00eWowU3Q5elVkckZ5OUZ1LV93aHNHZ1NySUFnSkE0MmNncGl3Q1NZd3dfdU9IMEdSUjdTWUtNaEwxRlJ3S0VBRzZvTVZ0UFptVHRIYnVtU2djR0g1bE9GMWNKRy0zTERZVnVR?oc=5"
+  },
+  {
+   "first_seen": "2026-12-20T12:38:33.055897+00:00",
+   "id": "3ddbb10fe01f718f",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia overhauls export compliance ahead of Huang's Congressional scrutiny; general policy news, not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T08:00:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "Nvidia Overhauls Export Compliance Ahead Of Jensen Huang's Congressional Scrutiny In Washington",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0pDTS1tYjQ1d0ZKT1QySzBHSFk3NkxoOUp6cjF0dlE1ZzBSR2dLclg0SEtqY2Faa0JtaEctZjVucDNpcl91ZGxfaGpGb3RibWNISzJLSnZhUng2VGVTYngtczhLZkxnTWhWeWloTkkwYWdFdHVNbl9Jdll5TFdFeWZpNEtLU0lZWGc3NGNPQ1pNdmM1U3ZVZGx4bGJYOFQxRkpaa0Zkcw?oc=5"
   },
   {
    "first_seen": "2026-12-08T18:51:37.914032+00:00",

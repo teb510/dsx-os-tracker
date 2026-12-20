@@ -1685,6 +1685,11 @@
    "name": "Ashish Bharath",
    "type": "User"
   },
+  "ModelEngine-Group": {
+   "blog": "",
+   "name": "ModelEngine-Group",
+   "type": "Organization"
+  },
   "ModelTC": {
    "blog": "",
    "name": "ModelTC",
@@ -2580,6 +2585,11 @@
    "name": "Trungsherlock",
    "type": "User"
   },
+  "Tusm11": {
+   "blog": "",
+   "name": "M V Abhiram",
+   "type": "User"
+  },
   "Twi-etn": {
    "blog": "",
    "name": "Twi-etn",
@@ -3035,6 +3045,11 @@
    "name": "aflock.ai",
    "type": "Organization"
   },
+  "afu6609": {
+   "blog": "",
+   "name": "afu6609",
+   "type": "User"
+  },
   "agama-project": {
    "blog": "https://agama-project.github.io/",
    "name": "Agama Project",
@@ -3310,6 +3325,11 @@
    "name": "THIS IS A TEST GROUND",
    "type": "Organization"
   },
+  "ansible-community": {
+   "blog": "https://ansible.com/",
+   "name": "Community managed Ansible repositories",
+   "type": "Organization"
+  },
   "antonlee59": {
    "blog": "",
    "name": "antonlee59",
@@ -3403,6 +3423,11 @@
   "arnaldosepulveda": {
    "blog": "https://arnaldosepulveda.com",
    "name": "Arnaldo Sepulveda",
+   "type": "User"
+  },
+  "arnodorian1337": {
+   "blog": "",
+   "name": "Arno Victor",
    "type": "User"
   },
   "artl93": {
@@ -5000,6 +5025,11 @@
    "name": "Ivan Fursov",
    "type": "User"
   },
+  "fwqzh": {
+   "blog": "",
+   "name": "fwqzh",
+   "type": "User"
+  },
   "fyf-buaa": {
    "blog": "",
    "name": "fyf-buaa",
@@ -5900,6 +5930,11 @@
    "name": "Jaedon Taylor",
    "type": "User"
   },
+  "jtbonhomme": {
+   "blog": "http://jtbonhomme.github.io",
+   "name": "Jean-Thierry BONHOMME",
+   "type": "User"
+  },
   "juicedata": {
    "blog": "https://juicefs.com",
    "name": "juicedata",
@@ -6304,6 +6339,11 @@
    "blog": "",
    "name": "Gary Ching-Pang Lin",
    "type": "User"
+  },
+  "lefttosolve2": {
+   "blog": "",
+   "name": "lefttosolve2",
+   "type": "Organization"
   },
   "lema017": {
    "blog": "",
@@ -6878,6 +6918,11 @@
   "moconnor-cni": {
    "blog": "",
    "name": "moconnor-cni",
+   "type": "User"
+  },
+  "moctezumagit": {
+   "blog": "",
+   "name": "moctezumagit",
    "type": "User"
   },
   "modelflare-ai": {
@@ -7515,6 +7560,11 @@
    "name": "orgTestCodacy11KRepos110MB",
    "type": "Organization"
   },
+  "orgsuitedev001": {
+   "blog": "https://workplace.pse-sent.com",
+   "name": "Org suite Forge",
+   "type": "User"
+  },
   "ori294": {
    "blog": "",
    "name": "ori294",
@@ -7990,6 +8040,11 @@
    "name": "Redis",
    "type": "Organization"
   },
+  "redmoon0x": {
+   "blog": "",
+   "name": "Deviprasad shetty",
+   "type": "User"
+  },
   "renoukhan39-bit": {
    "blog": "",
    "name": "renoukhan39-bit",
@@ -8250,6 +8305,11 @@
    "name": "Murat Guchetl",
    "type": "User"
   },
+  "saladjay": {
+   "blog": "",
+   "name": "saladjay",
+   "type": "User"
+  },
   "salhmed": {
    "blog": "",
    "name": "Mohamed SALH",
@@ -8304,6 +8364,11 @@
    "blog": "https://www.linkedin.com/in/oleg-filippov/",
    "name": "Oleg Filippov",
    "type": "User"
+  },
+  "scaleway": {
+   "blog": "https://scaleway.com",
+   "name": "Scaleway",
+   "type": "Organization"
   },
   "scapking": {
    "blog": "",
@@ -9459,6 +9524,11 @@
    "blog": "http://volcano.sh",
    "name": "Volcano",
    "type": "Organization"
+  },
+  "vomw": {
+   "blog": "",
+   "name": "vomw",
+   "type": "User"
   },
   "votal-ai-hq": {
    "blog": "https://votal.ai/",
@@ -10833,6 +10903,16 @@
    "org": "",
    "v": 2
   },
+  "FrogEye22": {
+   "checked_at": "2026-12-20T12:29:40.730735+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "No profile, org, or repo signals; only a personal 163.com email",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "GWQLike": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -10913,6 +10993,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "Gnoale": {
+   "checked_at": "2026-12-20T12:29:40.730735+00:00",
+   "confidence": "high",
+   "domain": "scaleway.com",
+   "evidence": "scaleway.com commit email and profile company Scaleway; 32 commits to scaleway repos",
+   "internal": false,
+   "method": "claude",
+   "org": "Scaleway",
    "v": 2
   },
   "GoldWaterFall": {
@@ -11149,6 +11239,16 @@
    "internal": false,
    "method": "claude",
    "org": "ByteDance",
+   "v": 2
+  },
+  "Jiapeng-Pei": {
+   "checked_at": "2026-12-20T12:29:40.730735+00:00",
+   "confidence": "medium",
+   "domain": "rice.edu",
+   "evidence": "Profile company lists Rice University; no commit or email signals",
+   "internal": false,
+   "method": "claude",
+   "org": "Rice University",
    "v": 2
   },
   "Jibbscript": {
@@ -12528,6 +12628,16 @@
    "internal": false,
    "method": "claude",
    "org": "ZeroOps",
+   "v": 2
+  },
+  "Zheyuan-Lin": {
+   "checked_at": "2026-12-20T12:29:40.730735+00:00",
+   "confidence": "medium",
+   "domain": "emory.edu",
+   "evidence": "Profile company lists Emory University and an Emory CS bio; no commit signals",
+   "internal": false,
+   "method": "claude",
+   "org": "Emory University",
    "v": 2
   },
   "aarochu": {
@@ -14331,6 +14441,16 @@
    "internal": false,
    "method": "claude",
    "org": "DVS Konsult",
+   "v": 2
+  },
+  "deepujain": {
+   "checked_at": "2026-12-20T12:29:40.730735+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Only gmail.com emails and a 5-commit personal-style repo; no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "delco225": {
@@ -20939,6 +21059,16 @@
    "org": "Meta",
    "v": 2
   },
+  "xujinheng": {
+   "checked_at": "2026-12-20T12:29:40.730735+00:00",
+   "confidence": "high",
+   "domain": "vmware.com",
+   "evidence": "vmware.com commit email and profile company VMware",
+   "internal": false,
+   "method": "claude",
+   "org": "VMware",
+   "v": 2
+  },
   "xwen90": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -21076,6 +21206,16 @@
    "internal": false,
    "method": "claude",
    "org": "Mirantis",
+   "v": 2
+  },
+  "ygr9237": {
+   "checked_at": "2026-12-20T12:29:40.730735+00:00",
+   "confidence": "low",
+   "domain": "tsinghua.edu.cn",
+   "evidence": "4 commits to kvcache-ai Mooncake repos, a Tsinghua lab project; qq.com email is personal",
+   "internal": false,
+   "method": "claude",
+   "org": "Tsinghua University",
    "v": 2
   },
   "yifeng-quek": {
