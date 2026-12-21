@@ -2795,6 +2795,11 @@
    "name": "Heiko Foschum",
    "type": "User"
   },
+  "XiandaGuo": {
+   "blog": "",
+   "name": "Xianda Guo",
+   "type": "User"
+  },
   "Xilinx": {
    "blog": "www.amd.com",
    "name": "Xilinx",
@@ -4679,6 +4684,11 @@
    "blog": "",
    "name": "enaml-ops",
    "type": "Organization"
+  },
+  "enescelep": {
+   "blog": "",
+   "name": "Enes",
+   "type": "User"
   },
   "enoodle": {
    "blog": "",
@@ -7225,6 +7235,11 @@
    "name": "nb",
    "type": "User"
   },
+  "ningjihang": {
+   "blog": "",
+   "name": "ningjihang",
+   "type": "User"
+  },
   "nirajmallik143-hub": {
    "blog": "@niraj mallik ",
    "name": "Niraj Mallik",
@@ -8490,6 +8505,11 @@
    "name": "Thura Ko Ko Tun",
    "type": "User"
   },
+  "shanselman": {
+   "blog": "https://hanselman.com",
+   "name": "Scott Hanselman",
+   "type": "User"
+  },
   "shareAI-lab": {
    "blog": "",
    "name": "shareAI",
@@ -8564,6 +8584,11 @@
    "blog": "",
    "name": "shy0526",
    "type": "User"
+  },
+  "sicoreai-com": {
+   "blog": "",
+   "name": "sicoreai-com",
+   "type": "Organization"
   },
   "sidequestd": {
    "blog": "",
@@ -9040,6 +9065,11 @@
    "name": "thebestkaggle",
    "type": "User"
   },
+  "thefirstparth": {
+   "blog": "https://bhatia.page/",
+   "name": "Parth Bhatia",
+   "type": "User"
+  },
   "theflashxx": {
    "blog": "",
    "name": "theflashxx",
@@ -9068,6 +9098,11 @@
   "thomascooper": {
    "blog": "www.red2.io",
    "name": "Thomas Cooper",
+   "type": "User"
+  },
+  "thotasuryatej": {
+   "blog": "https://suryatejpatel.in",
+   "name": "Suryatej Thota",
    "type": "User"
   },
   "threatgrid": {
@@ -9808,6 +9843,11 @@
   "yljh21328": {
    "blog": "http://yljh21328.github.io/",
    "name": "Chris Yang",
+   "type": "User"
+  },
+  "yo-sayantan": {
+   "blog": "https://sayantan-myportfolio.netlify.app/",
+   "name": "Sayantan Biswas",
    "type": "User"
   },
   "yogzblr": {
@@ -10736,6 +10776,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "commits only to small project orgs and up-for-grabs (community)",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "DillonnCN": {
+   "checked_at": "2026-12-21T15:38:19.058092+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile company, email domains, or org commits",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -12496,6 +12546,16 @@
    "org": "",
    "v": 2
   },
+  "Vuxpn": {
+   "checked_at": "2026-12-21T15:38:19.058092+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "personal gmail domain and no org activity; no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "WTFitsmemyself": {
    "checked_at": "2026-12-16T02:26:12.568000+00:00",
    "confidence": "high",
@@ -13908,6 +13968,16 @@
    "org": "Stanford University",
    "v": 2
   },
+  "calvincha": {
+   "checked_at": "2026-12-21T15:38:19.058092+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile company, email domains, or org commits",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "calvinx-sys": {
    "checked_at": "2026-12-04T14:58:03.163456+00:00",
    "confidence": "unknown",
@@ -15022,6 +15092,16 @@
    "internal": false,
    "method": "claude",
    "org": "Salesforce",
+   "v": 2
+  },
+  "ethanswang": {
+   "checked_at": "2026-12-21T15:38:19.058092+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "bio names UIUC as a student affiliation, which is not an employer; gmail domain only",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "eveningcafe": {
@@ -18092,6 +18172,16 @@
    "org": "",
    "v": 2
   },
+  "njh1205": {
+   "checked_at": "2026-12-21T15:38:19.058092+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only a qq.com personal email domain and one NVIDIA commit; no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "njhensley": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -18833,6 +18923,16 @@
    "org": "",
    "v": 2
   },
+  "rain-sicoreai": {
+   "checked_at": "2026-12-21T15:38:19.058092+00:00",
+   "confidence": "high",
+   "domain": "sicoreai.com",
+   "evidence": "sicoreai.com commit email domain and 17 commits to sicoreai-com org repos (Skills)",
+   "internal": false,
+   "method": "claude",
+   "org": "SicoreAI",
+   "v": 2
+  },
   "rainbay001-dotcom": {
    "checked_at": "2026-12-04T14:58:03.163456+00:00",
    "confidence": "medium",
@@ -19270,6 +19370,16 @@
    "internal": true,
    "method": "claude",
    "org": ""
+  },
+  "rynwang": {
+   "checked_at": "2026-12-21T15:38:19.058092+00:00",
+   "confidence": "high",
+   "domain": "tencent.com",
+   "evidence": "explicit profile company Tencent; location Shanghai; commit email is outlook.com so domain is inferred from profile only",
+   "internal": false,
+   "method": "claude",
+   "org": "Tencent",
+   "v": 2
   },
   "sachin-prabhakar": {
    "checked_at": "2026-12-16T02:26:12.568000+00:00",
@@ -20909,6 +21019,16 @@
    "org": "",
    "v": 2
   },
+  "wojiaobulu": {
+   "checked_at": "2026-12-21T15:38:19.058092+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "personal gmail domain and no org activity; no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "wongma7": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -21146,6 +21266,16 @@
    "internal": false,
    "method": "claude",
    "org": "SUSE",
+   "v": 2
+  },
+  "yashnib": {
+   "checked_at": "2026-12-21T15:38:19.058092+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only 3 commits to kubernetes-sigs (a community project, not an employer); bio shows UIUC alumni status",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "yasho191": {

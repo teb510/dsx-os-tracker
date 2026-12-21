@@ -1,6 +1,50 @@
 {
- "generated_at": "2026-12-20T12:38:33.055897+00:00",
+ "generated_at": "2026-12-21T15:49:34.114522+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "1d2e482dce6e7fa9",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Bernstein analysis says Nvidia could earn higher profits by renting out AI chips; no tracked project is involved."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-21T05:47:46+00:00",
+   "snippet": "",
+   "source": "South China Morning Post",
+   "title": "Nvidia could reap higher profits by renting out AI chips, Bernstein says",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORWhwNlFpUnhTei02Skt6bzJqRlRlOTJuUGRyZlNjSzJqM3VhX0hUNXBYR05FZGdkNkY0cW9Jenc5NmF6VnBNS0lpOFM2TjQ4YkdrSnBJOWFWMGlYYnVrSDRWaG42Z01UQTZSbzFyUVhxTmFRQUx1WWk1cVFLTG10VUxjS2NvTU5jN3VSaWpabENrUV83X2FHQ01GYkRXVm9tLVNJX25sZy02T19oeHJrY3ZMdmZDOTBSLWtWN2o1ZW80cXozbExhc0hjQy16Q01kbXfSAdIBQVVfeXFMTmNOUzN6QUVrR0ZpV0FDVmpDQUJSOERLMDNjWE1kME1iR0p2WDMyeEljY1lybDhtWHFSbnNyalUyWThvUGRtVW9wcWx1eWdZNmF1cThRQ2hKalJFVnRGVUxSXzZxZm9RT3ZtTUt1M1pGakJKWFBmeTMyQ1NSNUl0X24xMGlVZ1hnYm4wM0hqZ1M3blVSQ01zY2NsTU5zamJ2U25nYjBERmxuRi1oeUFxZnNzNHE0ai1vQUplMnRKTUNSdlJoMGs4S3ZDR3IwdlFPZHRB?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "a3cea85c56075ebd",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "An EU court annulled the EU review of Nvidia's Run:ai acquisition because the regulator's referral was made late."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-20T07:32:20+00:00",
+   "snippet": "",
+   "source": "TechnoSports Media Group",
+   "title": "EU Court Voids Nvidia Run:ai Review Over Late Referral",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FampGRlNtZEFjYUFyOV9KZ2RFa3ROQ1ZzMzQ4aEdSSGJwNjVjLUNvd1didU1RYTlOSXl6SWQ5bHJROGNkdm9wXzNPcTJ6dnk1eW83TlB1TkpPY3RDTWZzOWdNTkFHU0w3Z1o3NlNvNGM1clo4aVUtcQ?oc=5"
+  },
   {
    "first_seen": "2026-12-19T12:32:33.488953+00:00",
    "id": "a29f4f6f2e4245ec",
@@ -330,6 +374,27 @@
    "source": "CNET",
    "title": "This Powerful Lenovo Laptop Lets You Run AI Models Without Relying on the Cloud",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdklqTmctRDdESlNlS0ZDbEluNC1MS0hnbGloQzVfMjdnRGxXS25ZUWh4VDB0Wi1paFJ3dHpIQ1BZN2k3Q2pIdVBWODJpMWU1ekszYklkY1NRWExnLTdHQmJHcE9KUGdVOE1ua3RsS212R0QzMmxuUlZZZ25tNkFnS2I0TWxEbWdkaXJSREtGZmlWdlNlc3VxaUFYOGQ3bzNaM1lnN3hCZ0QyYW8yb3JUa0hZbDY?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "a99eaa310743a21b",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "LG Energy Solution is named among Nvidia's first battery energy storage partners; no tracked project is involved."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-17T17:25:25+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "LG Energy Solution Named Among Nvidia's First BESS Partners\u2014Only 3 Worldwide",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aN2VBQjhLbC1DQXV1SXJuZFJaNWRWRkUxeEk4T1ladG9DNTZVOXZMemlrVW9YVnhVUE81VzJ3TkJybnpYakZtb3p0V3dYZEpiTzZ1cnVjenBJb2N0T0J4TWxVeU0tdlpwWFNLaHVTcWFYVUZXVGc?oc=5"
   },
   {
    "first_seen": "2026-12-18T13:06:35.107207+00:00",
@@ -744,6 +809,29 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeEszLWp3YXRuSUd2NzlocDlhSDFOdXNpNmVERXVjZF9FWTdiRmxyaGI1R21CV1dEOFBBSk1WN1VBZGhmS29ZdFB4WDYtMzhIWjZoa1JWa0JpdHo3elJESGhwY2NKcFJ6MXFyX21YdWlSZFh4RGJxUHFVRmVNZ0plSm1GT3NpZ1VnQVg5VGN3cFotTVRCUDdWSjhHUE1rNjFU?oc=5"
   },
   {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "4101a0ed7caa9da9",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court backs Nvidia against antitrust scrutiny of its Run:ai deal, with regulators seeing broader implications."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T17:01:53+00:00",
+   "snippet": "",
+   "source": "Courthouse News",
+   "title": "Nvidia wins EU fight over AI startup, but regulators see a larger victory",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0hLYm9pRVc5ZkNNa1pzY1JjLWNRb2ZKOVJ4bDBGanBQeWRET2ZDd2FyMFlPbWNJcFVFYmNBREhXMlVTZDRuUlZtTU5RdjZBOHU4UnBRanpCSXFlTFAxMUZDUVpiMHg4a1ExcXZrekNkWFlNV3VDSGFBMEtqcUNsd3RTU2lWT3o2enM5VF9nLWloU2JYM2VMNkVpdDJKai05bWp6NkVvdw?oc=5"
+  },
+  {
    "first_seen": "2026-12-16T17:32:54.531899+00:00",
    "id": "74ed21c7a4f02c28",
    "llm": {
@@ -1037,6 +1125,29 @@
    "source": "Crisis Monitor",
    "title": "Nvidia wins EU court case over Run:ai deal, but with caveats",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbTlTTGMzc0REYlVYcHRXc242UnRrRi16QlF5VHNzTnN4RG1fNWIxblg0WkgtU0U2Vzk4SWEwQlhqZlFpQmUyZS11S1NzQzlvZXNncjA4bUQ3TUxySXQweVdUcjRWZ3dieURkbW5GOE94VkFPS1BRRE9VVi1teV9LN2tVTm1sbnhtNmxfQg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "36dd0195f8e69a34",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court sides with Nvidia in its fight against EU antitrust review of the Run:ai acquisition."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T12:30:37+00:00",
+   "snippet": "",
+   "source": "Business Reporter",
+   "title": "News - EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNWk0Q3oxX3I1U21MYnI3NlZaYmxPVF83Q0htT0hsaHNraHFxd0Q5Z0lBck5JVEN5cmxkUmxmVVFKVFlUYm1nbGFCVTU1QnM3RTA0ellHdnpldU9YNFFBeVBLUklxS2kxMlVNZGN2aURtSElGelhTNzdQU3J4bkZkZUhmc1VrbExORGozZGMzWnB2RTFibmlWM19uMS1rUHY4OFhicEtVUVVVeEJmd3I5RWk3bmRfcG11QzRHa2VR?oc=5"
   },
   {
    "first_seen": "2026-12-16T17:32:54.531899+00:00",
@@ -1518,6 +1629,29 @@
    "source": "MLex",
    "title": "Nvidia scores procedural win against EU regulator\u2019s Run:ai merger review",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT0NBOU95Q3ZyYW5WVkdyU3BsRDBicEdyTXBaeVV3THFqRHRzYWpUcE5LZHFQMnhZNHVzY0tIcm4wNndNWl9MckpYTjFMcmhra3hYeUZHazFSZTN3ZktZNEdnOTVsOHM1UUxPdWluOWJZdV9vSnhnVEJfeVVoQkN0SDhJVHl5c09PTkIwV3dnRXI1bno2cWRqQ1JGVUsxaDhUZ0hEMG9sbkJXLXlZcTlwYklZS1NaWlY1c0FicWNWalNHQdIBWkFVX3lxTFBkSDJrSzFjRjktR1U5LTFydzVVZTVkOWxZNjkzWm9WZ0pKc3VtaV91WnhPdUpfYTlzWi1Fa1JCcEl6aWYtOXZaM3RUaEotTjhfaDE1djduMnpqQQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "1fe661c38d55e6e5",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Nvidia wins a procedural ruling against the EU regulator's merger review of the Run:ai deal."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T08:51:17+00:00",
+   "snippet": "",
+   "source": "MLex",
+   "title": "Nvidia scores procedural win against EU regulator\u2019s Run:ai merger review",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMnd1eS0wNTdfU3FGZFpWQVJUQnU1QWVHbmU5dC1HMjBlM256anROQ280Uno1SFpwTl9ZUTdsZU4zTTR1MjFpUjladEQ4WVdFRlROQ1c2cE94VjMwUFc0aFQ0ZGk5THMwanhqcVBtUWZzejRHVkJJdUNPWWtQRnRxQ3o1enc2N3dnQW12X3VCZ04xNGtvSUdBeHZqNGEyUXBoR3lrUm5WcVJZWG5wT2N1bTg5QWNBUdIBWkFVX3lxTFBkSDJrSzFjRjktR1U5LTFydzVVZTVkOWxZNjkzWm9WZ0pKc3VtaV91WnhPdUpfYTlzWi1Fa1JCcEl6aWYtOXZaM3RUaEotTjhfaDE1djduMnpqQQ?oc=5"
   },
   {
    "first_seen": "2026-12-17T13:31:22.454198+00:00",
@@ -3087,6 +3221,48 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqMjJVNTBGdmlnYm5WcF9STDAtendZOWVFTDY3a0h1Z3p0dUNXekNHVWYzMFNHRWZicDNaWDBwS0xGQnpPZG9oR3ZLcVVPdnY5R0lha1V0dVQzRjlZelBiX3hIdUtBYWlCcDcza0FrZzdqYTVPcWc?oc=5"
   },
   {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "ba6d3057fc45d3a1",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Jensen Huang acknowledges Nvidia chips were diverted to China; coverage concerns export controls, not tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-10T08:00:00+00:00",
+   "snippet": "",
+   "source": "ClashReport",
+   "title": "Jensen Huang Admits Nvidia Chips Diverted to China, Cites Megaspeed",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3R0UU9qUDUwNnJMdUtxblZkYmVZbnFKeGlPTU4tdmVOZk1mMWYzTXRSLU1MU2lyejFwQWJPVkNZUl9wbVJRZHZ4QTJkTEl0cmRMU0prcE9jajhnWE1ZZFptekFsTXdMVXlydG5iR0NrV3oxMVI2T0FZVmxpbmlIV0VxMk92enY2X0VxTV9GamMxVHdmME5ocEtrYw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "278e254b959c12ec",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia CEO says the company will own computers sent to regional cloud customers; no tracked project is involved."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-10T08:00:00+00:00",
+   "snippet": "",
+   "source": "TipRanks",
+   "title": "Nvidia CEO says to own computers sent to regional cloud customers",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZTZtZWdvSTlycl9HMm5TcmRnd0YtR0xiTFRwMFZZcy1wNFozZFdiTkFHMzlVSHBFYXk5OXZobC1waExWdFVtRDJHUkVBYWNUNklESjBwb25sU1loeEp1a29xY0RiTVBjNGVUQTZJYjZtdnRUWkdlRlE2S1F5UFRSeEdnXzBpS3k3Rkh3QzJwQ281UUxUWHNuN1pQN0hCVXpZemdCbGtlSDllc0tORDdGNDJtU0R4Zw?oc=5"
+  },
+  {
    "first_seen": "2026-12-10T23:07:38.224920+00:00",
    "id": "9ddc5c048297118b",
    "llm": {
@@ -3557,6 +3733,27 @@
    "source": "KLSE Screener",
    "title": "Takeaways from Nvidia lawyer's testimony on China chip sales",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTlpMOGhuMHRrR0p6TUYtN3I1WEJRUjQyNm1MakNtWEdkSnVEVmtVdlREM1VZLW9MYmRzaHY3SUlKV2wwWWlWSkc3dnZDeEctQVNFSjNHbVVROWpCS0JzbmVWcTJhOFBpWVNQeGZRYnJSSF85aVliTVV4dkFiVUtqODJLZ05LZVR4N2hsLXNtS0dKWWZ1U0lnUzItVE5RVndqbWltUGxQeW9CZENqb1hJ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "68ee3e34f299c703",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Takeaways from an Nvidia lawyer's testimony on China chip sales; no tracked project is involved."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-08T01:34:02+00:00",
+   "snippet": "",
+   "source": "KLSE Screener",
+   "title": "Takeaways from Nvidia lawyer's testimony on China chip sales",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1FReUwxTXlpMU1aODNQT0xEby1VWjlnWEw2LWx3TzBfMGFaMFZ5UGlLN25UZU1iclZuYjNZcmZIZ2lTVElqNmZmc2hkLVZGLXVINTJPSnRicHdoVElVdG5tZnUyNHZ3VllfZFJmUXZ4ODg4aFFGNnptVG9zV2k5Zkdwd0xiY1Fub3JsallhclRZYjFWakh4ekhJcWxLSFRFdUkyVTlJVEVUUkJ3eG53?oc=5"
   },
   {
    "first_seen": "2026-12-08T18:51:37.914032+00:00",
@@ -4385,6 +4582,27 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYWU2MmVqbTdiZDY0WjF4em9LWndxR0lkV1p0cnUxYy03MUxGOXlhOUJheHpvX1VzR0VqVmN3R1E0a3JmaWRYVklOZGVzVTNHXzZmNU9yaGI1bHdWYWJZV1Nwb2FUUm9BMkhFVGRJQ3lLcGVTTmVLSFpVV0RXNWtZcHZPSkNaNVZ4UXNvamlJRzZvQTFSSk10SzRvbzdHNTg?oc=5"
   },
   {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "3945b47690115871",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Jensen Huang tells the Senate Nvidia chips are hard to track; no tracked project is involved."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-04T08:00:00+00:00",
+   "snippet": "",
+   "source": "Certified Strategic",
+   "title": "Jensen Huang tells Senate NVIDIA chips are hard to track",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGJ1Mm9SNzg3M1FjdGtXOWxkMzcwdnNiaWFpazdraHRidEhVaWhzU3MzTEp2ZnhXNE42ZEloMFBBbmtjblp4OVVOM2ZRejAwMVFIeWgwdGlWVmV2SWtDTzZ4cDBCNjNUV0k5S2loMUFSSXhpaUgzeDY0ZWRoc3VoM3JPRk5mUmI5cVgzZ3hkaVZfQ29tNHN0SnRMa24?oc=5"
+  },
+  {
    "first_seen": "2026-12-07T19:59:02.611875+00:00",
    "id": "f7e687da516c0045",
    "llm": {
@@ -4730,6 +4948,27 @@
    "source": "ET Datacenters",
    "title": "Synopsys, NVIDIA and Vertiv advance physics-based digital twins for AI data centers",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOYnpTY1g0TkxIRFRNS00zVnpvUXdqVE55YlhweHAtYWdSV2cyTGtfYU96elR6Q29qVFJQTnBCclY4Z2VqbnJqVnFPNmtjZW8tbVFnY054VG5KZ1otcHI1Wk1odjNwdGJQQnA0akZTNkUxc2doaXNRYTktUElsTFpqYkZGSzlMWEVDVm10OEJqT3pwUnZJTXQzQS16LTFUY0QwNUVvcWZLYTU5aENnSkxGZVdpOVpmQmZuc0tOZ1Voa1pBVE1aZlB0MllQTnhaMDV2NmRVUUx3ZzRiVGttdnFYRWVVckpueUx0X3FPcEY1NU1EUi1OSmVnYzlvNDRsTnpERzFzdDdyWdIBjAJBVV95cUxOU3hzXy1MNFpYMW5ONFlfUk5PRkdEMHBMMmFoX3ZzOGg1ZERLR0dPODZZTkZ1WTRTRjhUSGpfZWF3V05Uc2NUNVBCYUpFWkM3UG9MWXlKU3NRT21oVFVNalk2WHVfRU1YbDBxdzBsMlhJb045N3B4eEpFVHR0N2kyVkRtNElJV214ZExLRHp3Q0Z5bkplSmFXRGRCTXFKRXJsUG9NUWlCRDdNZVhpVDczUGVCVl95OEdFLVRYcWpGdWZtbW5aZHFhNTk4WS1uNGZLOHJ3NWlpRVJER2pnc0pHc3lGZDlsZmVfMW1za3pUNU9kb1dYT1ZLdDFQTXRNYm1fNTNnYUJJVndwbE1x?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "7f2ac6065b415c00",
+   "llm": {
+    "category": "partnership",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Siemens, NVIDIA and STULZ unveil an AI data center blueprint, relevant to the DSX AI Factory concept."
+   },
+   "origin": "google:\"DSX Exchange\" NVIDIA",
+   "origins": [
+    "google:\"DSX Exchange\" NVIDIA"
+   ],
+   "published": "2026-12-03T15:32:12+00:00",
+   "snippet": "",
+   "source": "Engineering.com",
+   "title": "Siemens, NVIDIA and STULZ unveil AI data center blueprint",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNENOeXJYcUJmUEtwODA3TlpzNUl6UFNmVXJyN01DelRicnlJMUtJOC1CTDBoV0hGbkVodUVoX05TbU9ld3UwU1RwSkxpWnNWNThLMFpMZ05qY3N2d1hyS3lNQldzRWxBYUZZQjRqbExISVhzcXZxeU5QM1FXX0VLNDFGYmRRbVhWVzRMd1RB?oc=5"
   },
   {
    "first_seen": "2026-12-06T15:53:36.937414+00:00",
@@ -5870,6 +6109,27 @@
    "source": "Corpus Christi Caller-Times",
    "title": "Aible Minimum Viable Agency(TM), Built on NVIDIA and Benchmarked Across Dell Technologies, HPE, and Independent Testing, Delivers 1,000 Times More Cost-Efficient AI Agents at Scale",
    "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNaG1yT1loUzlpT3c0UTRRX3BWMGNhM2M1U1FYdVJ6T3V0WFpfMU5EeU83SVhCaUE0Mzh2YjUzZ2h0RkMzd2xxYnFsc3pzbFk4eXk3a1V6T3Jrd1liQmZlbnlacDlRSVU4MmlMVFdyeThHVmJJQk9qdjJ5cEdUTkEtRVVtdlYzbm94ZVVXUjM5Tmd2dXY1YWFON3dRb2pzSkZMNlZoelBNZmVwT2hLZGZsTmN3amVlVHBMRTZXa1dLb2h0djRmQnN3anlZX0JYcXRITWp6Sl9aN0ZDZjI1d1l1VW5zLW9pS3E5dzBkcDNnbk5QSER2dUhQS3pGU18waWNLZ0p5akI5MmpfNlpKMGlZMk1FN0FnLXgtZHMtaUhDWUI5Q25Fb0lfbElBR2dqYXpWVlV3MFE3WW1tU0hrUXhKbFU0UHg0YUE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "92778e5b4898365c",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Lawmaker links Nvidia's White House ballroom donation to H200 China export approval; no tracked project is involved."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-02T08:00:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "Nvidia's $25M White House Ballroom Donation Preceded H200 China Export Approval, Rep. Meeks Says After Huang Testimony",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Qbm0yMm9hbHN0NTFoQ3B6V24wTkNFbUFrazF2LWxRR1VTRXQ5cGRzUjR5SDI2NkNjX25VT1cxQV9vZFJ2OUpUbW9UNXNYRFBqRjBpYW4weVVfRUdiWlp2RHJFbW4wS3owdUpzUHEzU3JnVlVRM2c?oc=5"
   },
   {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
@@ -7487,7 +7747,8 @@
    },
    "origin": "google:\"NVIDIA DSX\"",
    "origins": [
-    "google:\"NVIDIA DSX\""
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX AI Factory\""
    ],
    "published": "2026-12-01T10:00:30+00:00",
    "snippet": "",
@@ -8108,6 +8369,27 @@
    "source": "Republic World",
    "title": "Nvidia Tightens AI Chip Export Controls a Day Before Huang's Congress Testimony",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRm5XTXZUeVJXX0dyS0F5VFQtbGc3WU95S21ZN1dHT3JiUlB1ZGFQLUxBUUdWemdrdXlaVVFJWndnMWxyS3NNNlNoaHFzZnYyU21UQ3VKSUpObjNZQktpWjJXdzc0aTZ2WHV3cWJHQ0doQUV2VGl6T25RWEFCdDYzOWZSTzg2WkVueVJYYm5oNEN2c1VRUkdra1FHZlZSWC14MjZLMjlZLW15dWZiMUc5UWJKUl9tOVRWc3BHbzR6REt5d05CcU5MclI5TFhHWlNoQ3fSAdcBQVVfeXFMTl9QbFdQWGxNZDJUc1FENUFUanl6Q3FzRzlMbFRfSHNyTl9TdmNrTkgweGRMWWVpTnFXNllzZmdLNk1ZTHRpdk5FQldpaGJVd2tYblNjN2xFS01ENVNhMTdRMnlQS3lrb2Z1RTBNclByZEtPWUhFTl83bkZERDBLQklYVGQzNS04cHhaR05hdzJRYXZFMGFMTWxTbUVlM1hqZjRQZlhuWTZfUmI4alYzMnRCQUlaZWdOd1NRWHAwODZ5d1F4aElFR3laX2dnbzZ2WDNjWGtmcHM?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "54eb0ab4e8167bd2",
+   "llm": {
+    "category": "launch",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Nvidia at GTC Washington D.C. announces partnerships with TSMC, Foxconn and Wistron for US-made AI infrastructure scale."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "mashdigi.com",
+   "title": "NVIDIA Goes All Out at GTC Washington, D.C.! Partnering with TSMC, Foxconn, Wistron, and More to Power a $500K-Million Made-in-America Scale",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRzN2M1k0WV9vYnkyMzlXX0RZTzZob05LYkFhbmNsOTNwa09HMDBBdFZQN21oWWZFMC1sdjFOMGg1bjZBcWlERGlzdGdRODh3YTZkVENCVF9DQ2t5dTVNeWlYbjBFY2VRM1h3WkVwZkZ2YzBGOHhadFpNSzhuMUp2MQ?oc=5"
   },
   {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
@@ -10605,6 +10887,27 @@
    "source": "Yahoo Finance",
    "title": "Nvidia Overhauls Export Compliance Ahead Of Jensen Huang's Congressional Scrutiny In Washington",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0pDTS1tYjQ1d0ZKT1QySzBHSFk3NkxoOUp6cjF0dlE1ZzBSR2dLclg0SEtqY2Faa0JtaEctZjVucDNpcl91ZGxfaGpGb3RibWNISzJLSnZhUng2VGVTYngtczhLZkxnTWhWeWloTkkwYWdFdHVNbl9Jdll5TFdFeWZpNEtLU0lZWGc3NGNPQ1pNdmM1U3ZVZGx4bGJYOFQxRkpaa0Zkcw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-21T15:49:34.114522+00:00",
+   "id": "b6d208a9fd4849dc",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia adds hardware controls to curb chip smuggling to China; no tracked project is involved."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T08:00:00+00:00",
+   "snippet": "",
+   "source": "Techzine Global",
+   "title": "Nvidia puts hardware brakes on Chinese chip smuggling",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSlNLajlqaGpnUTh6LXZNYnBrbDVXM05qajFOT3poT2FaQ3ZTTDVVV1lmOXhTWVhXb1Rmbnp0LVI4TjRJUzczX2l5UU51bVpLbHpkOXZieG9GaExrNlVPamVETlN2T0dhWi0yN1VqSlQtdk9hT0lXaWJJdjdmdVVMY290ZmZkNnNDZ1VVYTJxd0Z0bldpcWpEb1lmbW1kaFROdFBFTTZXTDFLTVY5R1RR?oc=5"
   },
   {
    "first_seen": "2026-12-08T18:51:37.914032+00:00",
