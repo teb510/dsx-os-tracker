@@ -1,110 +1,110 @@
 {
- "generated_at": "2026-12-21T15:55:17.470511+00:00",
+ "generated_at": "2026-12-22T14:33:52.668492+00:00",
  "repos": {
   "ai-dynamo/dynamo": {
-   "classified_at": "2026-12-15T02:11:52.785892+00:00",
+   "classified_at": "2026-12-22T14:33:52.668492+00:00",
    "features": [
     {
      "id": "global-multi-cluster-routing",
-     "last_activity": "2026-12-15",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 17633,
+       "number": 20867,
        "state": "open",
+       "title": "feat(global-router): implement product neutral MCS discovery"
+      },
+      {
+       "kind": "pr",
+       "number": 20205,
+       "state": "open",
+       "title": "feat(global-router): take pool models from state streams; do not use the registrations API with MCS"
+      },
+      {
+       "kind": "pr",
+       "number": 20548,
+       "state": "open",
+       "title": "feat(global-router): add Redis storage for discovery and session affinity"
+      },
+      {
+       "kind": "pr",
+       "number": 20295,
+       "state": "open",
+       "title": "feat(global-frontend): export affinity pool occupancy metrics"
+      },
+      {
+       "kind": "pr",
+       "number": 17632,
+       "state": "merged",
+       "title": "feat(global-router): add the MCS registry Go client and fake registry"
+      },
+      {
+       "kind": "pr",
+       "number": 17633,
+       "state": "merged",
        "title": "feat(global-router): add mcs-controller"
       },
       {
        "kind": "pr",
-       "number": 20867,
-       "state": "open",
-       "title": "feat(global-router): export and discover pools through MCS without naming the implementation"
-      },
-      {
-       "kind": "pr",
-       "number": 18371,
+       "number": 17634,
        "state": "merged",
-       "title": "feat(global-frontend): fail over to another pool on connect failure or overload"
+       "title": "feat(global-router): add the global-discovery-mcs Helm chart"
       },
       {
        "kind": "pr",
-       "number": 20137,
-       "state": "merged",
-       "title": "feat(global-router): add active_prefill_tokens tie-breaker"
-      },
-      {
-       "kind": "pr",
-       "number": 20044,
+       "number": 17635,
        "state": "open",
-       "title": "feat(global-router): drop unused registration fields"
+       "title": "docs(global-router): document Multi-Cluster Services for the Global Router"
       }
      ],
      "size": "XXL",
      "started": "2026-10-29",
      "status": "in_progress",
-     "summary": "Lets a global router export, discover, and fail over between serving pools in several clusters, so one endpoint can span capacity across sites.",
-     "theme": "Networking",
+     "summary": "Routes requests across many serving pools in several clusters, with shared discovery, Redis-backed state, and MCS-based discovery, so one endpoint can serve a model fleet.",
+     "theme": "Multi-cluster",
      "title": "Multi-cluster global frontend and router across pools"
     },
     {
      "id": "direct-engine-serving",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 20141,
-       "state": "merged",
-       "title": "feat(backend-common): host experimental action engines in direct mode"
+       "number": 21229,
+       "state": "open",
+       "title": "feat(backends): add generic OpenEngine backend, share it with LPX and TensorRT-LLM, report engine capabilities"
       },
       {
        "kind": "pr",
-       "number": 20261,
-       "state": "merged",
-       "title": "feat(backend-common): experimental engine plugins"
+       "number": 21151,
+       "state": "open",
+       "title": "feat(backend-common): add the experimental engine connection interface"
       },
       {
-       "kind": "issue",
-       "number": 20837,
+       "kind": "pr",
+       "number": 21347,
        "state": "open",
-       "title": "Support RawEngine dispatch in the direct frontend"
-      },
-      {
-       "kind": "issue",
-       "number": 20841,
-       "state": "open",
-       "title": "Add an OpenAI-compatible HTTP engine for direct mode"
-      },
-      {
-       "kind": "issue",
-       "number": 20847,
-       "state": "open",
-       "title": "Expose the direct OpenAI backend in the Dynamo frontend CLI"
-      },
-      {
-       "kind": "issue",
-       "number": 20831,
-       "state": "open",
-       "title": "DEP (light): Serve realtime and Omni workloads through a direct OpenAI backend"
+       "title": "feat: add experimental GCPU chat backend"
       }
      ],
      "size": "XL",
-     "started": "2026-12-05",
+     "started": "2026-12-17",
      "status": "in_progress",
-     "summary": "Lets the frontend host engines directly through pluggable backends, removing a worker hop and enabling OpenAI-compatible and action engines.",
-     "theme": "Serving",
-     "title": "Serve engines directly from the frontend without a worker runtime"
+     "summary": "Adds a generic OpenEngine backend that runs under a Dynamo worker without engine-specific code, and reports each engine's supported features.",
+     "theme": "Engines",
+     "title": "Serve engines directly from the frontend without runtime"
     },
     {
      "id": "duru-fairness-policy",
-     "last_activity": "2026-12-15",
+     "last_activity": "2026-12-20",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
        "number": 20523,
-       "state": "open",
+       "state": "merged",
        "title": "feat(router): implement router-only Duru fairness policy"
       },
       {
@@ -112,43 +112,62 @@
        "number": 20521,
        "state": "merged",
        "title": "feat(router): support backend priority at dispatch"
-      },
-      {
-       "kind": "pr",
-       "number": 19115,
-       "state": "open",
-       "title": "feat(router): hold requests in the router until a worker has a free request slot"
-      },
-      {
-       "kind": "issue",
-       "number": 17137,
-       "state": "open",
-       "title": "DEP: Deadline-aware decode regulation for interactive requests under agent load"
       }
      ],
-     "size": "XXL",
-     "started": "2026-10-22",
-     "status": "in_progress",
-     "summary": "Orders waiting requests by agent-level slowdown and passes the chosen priority to the backend, so long-running agents do not starve others.",
+     "size": "XL",
+     "started": "2026-12-10",
+     "status": "shipped",
+     "summary": "Orders queued inference requests by agent-level slowdown and passes the chosen priority to the backend, so long-running agents do not starve interactive work.",
      "theme": "Scheduling",
      "title": "Agent-aware fair request ordering in the router"
     },
     {
      "id": "disagg-prefill-admission",
-     "last_activity": "2026-12-15",
+     "last_activity": "2026-12-16",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
        "number": 20531,
-       "state": "open",
+       "state": "merged",
        "title": "feat(router): install request classifier on prefill router in disagg mode"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-10",
+     "status": "shipped",
+     "summary": "Installs request classification on the prefill router, so load shedding and session gating run before prefill starts and KV blocks are staged.",
+     "theme": "Scheduling",
+     "title": "Run request classification before prefill in disaggregated routing"
+    },
+    {
+     "id": "router-plan-interface",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 21289,
+       "state": "open",
+       "title": "feat(router): support pluggable worker selection for dedicated encoders"
       },
       {
        "kind": "pr",
-       "number": 20654,
+       "number": 20813,
+       "state": "merged",
+       "title": "feat(router): export reusable SoftmaxPicker in plugins::worker_selection"
+      },
+      {
+       "kind": "pr",
+       "number": 20711,
        "state": "open",
-       "title": "feat(router): add prefill bucket routing"
+       "title": "feat(router): default --router-mode kv to two-tier cost function"
+      },
+      {
+       "kind": "issue",
+       "number": 21374,
+       "state": "open",
+       "title": "[FEATURE]: Expose pre-overload Prefill ranks and typed overload rejection"
       },
       {
        "kind": "issue",
@@ -157,202 +176,41 @@
        "title": "DEP: Prefill request buckets with capacity-aware overflow"
       }
      ],
-     "size": "XXL",
-     "started": "2026-12-10",
-     "status": "in_progress",
-     "summary": "Moves classification, load shedding, and admission ahead of prefill so requests no longer stage KV blocks before being gated, and buckets prefill by request type.",
-     "theme": "Scheduling",
-     "title": "Run request classification before prefill in disaggregated routing"
-    },
-    {
-     "id": "router-plan-interface",
-     "last_activity": "2026-12-15",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 17857,
-       "state": "open",
-       "title": "refactor(epp): select through the router stack's plan interface"
-      },
-      {
-       "kind": "pr",
-       "number": 17463,
-       "state": "open",
-       "title": "refactor(router): add StageRouter and build PrefillRouter::generate from plan and dispatch steps"
-      },
-      {
-       "kind": "pr",
-       "number": 17704,
-       "state": "open",
-       "title": "refactor(router): plan built-in routes before dispatch, like KV routes"
-      },
-      {
-       "kind": "pr",
-       "number": 20872,
-       "state": "open",
-       "title": "refactor(router): attach hints to the worker-selection picker"
-      },
-      {
-       "kind": "issue",
-       "number": 17901,
-       "state": "open",
-       "title": "[FEATURE]: Route the Runtime EPP through the router plan interface"
-      }
-     ],
      "size": "XL",
-     "started": "2026-10-27",
+     "started": "2026-12-11",
      "status": "in_progress",
-     "summary": "Splits worker selection into plan and dispatch steps shared by the frontend, KV routes, and the Runtime EPP, so every path picks workers the same way.",
+     "summary": "Shares one two-tier worker selector across live routing, replay, and planner retune, and lets dedicated encoders and prefill pickers plug into the same policy registry.",
      "theme": "Routing",
      "title": "Unified router plan interface for all worker selection"
     },
     {
-     "id": "ergo-model-support",
-     "last_activity": "2026-12-14",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 20265,
-       "state": "open",
-       "title": "feat: add Ergo model support"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-12-08",
-     "status": "in_progress",
-     "summary": "Adds native Ergo tokenizer, formatter, parser, and grammar support to the Rust frontend and the SGLang chat processor.",
-     "theme": "Models",
-     "title": "Ergo model support on vLLM and SGLang"
-    },
-    {
-     "id": "chat-processor-rust-response",
-     "last_activity": "2026-12-08",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 19427,
-       "state": "merged",
-       "title": "feat(frontend): build chat-processor response chunks in Rust from parsed steps"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-11-23",
-     "status": "shipped",
-     "summary": "Moves response chunk construction into Rust for chat processors, removing duplicated and drifting response logic from Python processors.",
-     "theme": "Frontend",
-     "title": "Build chat responses in Rust from parsed engine steps"
-    },
-    {
-     "id": "multimodal-kv-routing",
-     "last_activity": "2026-12-15",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 20279,
-       "state": "open",
-       "title": "refactor(mm-routing): move routing token math to dmm 0.2.46"
-      },
-      {
-       "kind": "issue",
-       "number": 20829,
-       "state": "open",
-       "title": "[CONTRIBUTION]: Match SGLang Mamba checkpoints to multimodal routing block IDs"
-      },
-      {
-       "kind": "pr",
-       "number": 20056,
-       "state": "merged",
-       "title": "feat(multimodal): image-aware KV routing for Generate content_parts"
-      },
-      {
-       "kind": "pr",
-       "number": 17082,
-       "state": "merged",
-       "title": "feat(mm-routing): restore SGLang multimodal KV routing with routing-label spans"
-      },
-      {
-       "kind": "pr",
-       "number": 19631,
-       "state": "merged",
-       "title": "feat(preprocessor): support Inkling 2 checkpoints in MM-aware KV routing"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-10-22",
-     "status": "in_progress",
-     "summary": "Routes multimodal requests to workers already holding their KV cache by matching image and video tokens across engines.",
-     "theme": "Multimodal",
-     "title": "Image-aware KV routing across vLLM and SGLang"
-    },
-    {
      "id": "replay-and-fleet-sim",
-     "last_activity": "2026-12-15",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 20173,
+       "number": 21342,
        "state": "open",
-       "title": "feat(replay): use the engines' prefill timing for the ais load model when no router perf model is given"
+       "title": "fix(mocker): credit cached blocks in replay when prefill tracking is off"
       },
       {
        "kind": "pr",
-       "number": 20107,
-       "state": "merged",
-       "title": "refactor(replay): bump the AISim pin and build replay workloads with its traffic builder"
-      },
-      {
-       "kind": "pr",
-       "number": 19951,
-       "state": "merged",
-       "title": "feat(planner-gym): add Autoscaling Gym, a 60-trace benchmark for autoscaling planners"
+       "number": 18839,
+       "state": "open",
+       "title": "fix(replay): refresh queued overlap before admission"
       }
      ],
      "size": "XL",
-     "started": "2026-12-03",
+     "started": "2026-11-16",
      "status": "in_progress",
-     "summary": "Replays production-like traffic through shared workload builders and simulated fleets so planners and routers can be compared before rollout.",
-     "theme": "Planning",
+     "summary": "Replays recorded workloads through the router to compare policies before rollout, with overlap scores refreshed as production would.",
+     "theme": "Simulation",
      "title": "Replay workloads and fleet simulation on AISim pools"
     },
     {
-     "id": "dynamo-mpc-agent-scaling",
-     "last_activity": "2026-12-14",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 20623,
-       "state": "open",
-       "title": "feat(planner): add Dynamo-MPC and Dynamo-Agent as planner scaling options"
-      },
-      {
-       "kind": "pr",
-       "number": 20533,
-       "state": "merged",
-       "title": "feat(planner-gym): rebuild Dynamo-MPC and publish its runs on the 60 traces"
-      },
-      {
-       "kind": "pr",
-       "number": 20376,
-       "state": "merged",
-       "title": "feat(planner): add opt-in burst scaling from frontend metrics"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-12-08",
-     "status": "in_progress",
-     "summary": "Adds experimental planner options that scale prefill and decode together, learning from completed request outcomes instead of fixed load loops.",
-     "theme": "Planning",
-     "title": "Dynamo-MPC and Dynamo-Agent planner scaling options"
-    },
-    {
      "id": "kvcr-sidecar-hints",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
@@ -363,92 +221,61 @@
       },
       {
        "kind": "pr",
-       "number": 19246,
+       "number": 21235,
        "state": "open",
-       "title": "feat(sglang): route multimodal requests to standalone encoder sidecars"
+       "title": "fix(sglang): report kv_cache_hit from the SGLang sidecar"
       }
      ],
      "size": "XL",
-     "started": "2026-11-20",
+     "started": "2026-12-10",
      "status": "in_progress",
-     "summary": "Gives native engine sidecars KV transfer hints so workers can fetch cached prefixes from peers instead of recomputing them.",
+     "summary": "Lets native sidecars share KV cache hints with peers, so workers can fetch cached prefixes instead of recomputing them.",
      "theme": "Routing",
      "title": "KV peer-fetch hints for native vLLM and SGLang sidecars"
     },
     {
      "id": "thunderagent-dispatch",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-21",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 19677,
+       "number": 20937,
        "state": "open",
-       "title": "feat(router): opt-in class-aware mode for the ThunderAgent dispatch gate"
+       "title": "fix(thunderagent): resume oversized paused programs on idle replicas"
       },
       {
        "kind": "pr",
-       "number": 20005,
+       "number": 20523,
        "state": "merged",
-       "title": "feat(router): shorten ThunderAgent retention after non-tool replies"
-      },
-      {
-       "kind": "pr",
-       "number": 20521,
-       "state": "merged",
-       "title": "feat(router): support backend priority at dispatch"
+       "title": "feat(router): implement router-only Duru fairness policy"
       }
      ],
      "size": "L",
-     "started": "2026-11-29",
+     "started": "2026-12-10",
      "status": "in_progress",
-     "summary": "Adds an opt-in mode where the dispatch gate honors policy classes, so priority turns are not rejected while idle sessions hold KV seats.",
+     "summary": "Dispatches agent requests by class and keeps paused programs resident, so oversized programs resume on idle replicas.",
      "theme": "Scheduling",
      "title": "Class-aware ThunderAgent dispatch and retention"
     },
     {
-     "id": "wide-ep-fault-recovery",
-     "last_activity": "2026-12-09",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 19593,
-       "state": "merged",
-       "title": "feat(fault-tolerance): add dynamo-ft-controller for vLLM rank-loss recovery"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-11-25",
-     "status": "shipped",
-     "summary": "Adds a controller that detects a failed vLLM rank and sends recovery orders so surviving ranks keep serving instead of forcing a full restart.",
-     "theme": "Fault tolerance",
-     "title": "Rebuild wide-EP engines after rank failure in seconds"
-    },
-    {
-     "id": "live-gpu-power-caps",
+     "id": "tilert-sidecar",
      "last_activity": "2026-12-14",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 17955,
+       "number": 18966,
        "state": "merged",
-       "title": "feat(operator): allow live worker GPU power cap updates"
-      },
-      {
-       "kind": "issue",
-       "number": 17919,
-       "state": "open",
-       "title": "DEP: GPU power caps for any Kubernetes workload (GPUPowerLimit)"
+       "title": "feat(sidecar): add an experimental TileRT sidecar"
       }
      ],
      "size": "XL",
-     "started": "2026-11-03",
+     "started": "2026-11-17",
      "status": "shipped",
-     "summary": "Lets operators change GPU power limits on running workers through a typed field, without recreating pods.",
-     "theme": "Operator",
-     "title": "Live GPU power cap updates for operator-managed workers"
+     "summary": "Serves TileRT generation behind the Dynamo frontend, with stock vLLM handling prefill and one worker registering both engines.",
+     "theme": "Backends",
+     "title": "TileRT decode server support through a sidecar"
     },
     {
      "id": "inkling-2-support",
@@ -463,33 +290,21 @@
       },
       {
        "kind": "pr",
-       "number": 19631,
-       "state": "merged",
-       "title": "feat(preprocessor): support Inkling 2 checkpoints in MM-aware KV routing"
-      },
-      {
-       "kind": "pr",
-       "number": 19629,
-       "state": "merged",
-       "title": "fix(vllm): adapt Inkling 2 image placeholders and alpha compositing"
-      },
-      {
-       "kind": "pr",
        "number": 20879,
        "state": "merged",
        "title": "feat(recipes): cherry-pick Inkling 2 Mini SGLang recipes (#19276)"
       }
      ],
      "size": "XL",
-     "started": "2026-11-26",
+     "started": "2026-12-10",
      "status": "shipped",
-     "summary": "Adds runtime image, placeholder handling, and multimodal routing for Inkling 2 Mini on vLLM and SGLang.",
+     "summary": "Ships runtime images and recipes that serve Inkling 2 Mini on Dynamo's SGLang and vLLM paths.",
      "theme": "Models",
      "title": "Inkling 2 model support across vLLM and SGLang"
     },
     {
      "id": "nemotron-3-5-decision-support",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-15",
      "milestone": null,
      "refs": [
       {
@@ -497,57 +312,32 @@
        "number": 20658,
        "state": "merged",
        "title": "feat: add Nemotron 3.5 Decision 8B model support"
+      },
+      {
+       "kind": "pr",
+       "number": 20939,
+       "state": "merged",
+       "title": "feat(recipes): cherry-pick Nemotron 3.5 Decision serving recipes (#20747)"
+      },
+      {
+       "kind": "pr",
+       "number": 20747,
+       "state": "merged",
+       "title": "feat(recipes): add Nemotron 3.5 Decision serving recipes"
       }
      ],
      "size": "XL",
      "started": "2026-12-11",
      "status": "shipped",
-     "summary": "Adds Nemotron 3.5 Decision 8B serving on a vLLM nightly base with upstream patches, including multimodal and frontend support.",
+     "summary": "Adds Nemotron 3.5 Decision 8B serving on the vLLM backend with the upstream patches and certified recipes.",
      "theme": "Models",
      "title": "Nemotron 3.5 Decision 8B model support"
     },
     {
-     "id": "tilert-sidecar",
-     "last_activity": "2026-12-14",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 19623,
-       "state": "open",
-       "title": "feat(sidecar): support the TileRT 0.2 decode server"
-      },
-      {
-       "kind": "pr",
-       "number": 18966,
-       "state": "merged",
-       "title": "feat(sidecar): add an experimental TileRT sidecar"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-11-17",
-     "status": "in_progress",
-     "summary": "Serves TileRT as the decode engine behind a stock vLLM prefill, so TileRT models run through Dynamo without router changes.",
-     "theme": "Models",
-     "title": "TileRT decode server support through a sidecar"
-    },
-    {
      "id": "multimodal-off-event-loop",
-     "last_activity": "2026-12-15",
+     "last_activity": "2026-12-18",
      "milestone": null,
      "refs": [
-      {
-       "kind": "pr",
-       "number": 15951,
-       "state": "open",
-       "title": "fix(trtllm): run multimodal preprocessing off the worker's event loop"
-      },
-      {
-       "kind": "pr",
-       "number": 20798,
-       "state": "open",
-       "title": "perf(multimodal): decode long inline data URIs off the worker event loop"
-      },
       {
        "kind": "pr",
        "number": 20123,
@@ -556,40 +346,27 @@
       },
       {
        "kind": "pr",
-       "number": 20089,
+       "number": 21145,
        "state": "merged",
-       "title": "perf(vllm): hash image UUIDs off the worker event loop"
+       "title": "perf(frontend): stop holding duplicate copies of inline media per request"
+      },
+      {
+       "kind": "pr",
+       "number": 21161,
+       "state": "merged",
+       "title": "perf(frontend): share inline media across a request's migration attempts"
       }
      ],
      "size": "L",
-     "started": "2026-10-09",
-     "status": "in_progress",
-     "summary": "Moves image and video decoding and hashing to threads or processes so one large request does not stall other requests on a worker.",
-     "theme": "Performance",
+     "started": "2026-12-05",
+     "status": "shipped",
+     "summary": "Hashes and decodes inline images off the event loop and releases duplicate media copies, which keeps request latency steady under image load.",
+     "theme": "Multimodal",
      "title": "Run multimodal preprocessing off the worker event loop"
     },
     {
-     "id": "request-inspection-hook",
-     "last_activity": "2026-12-14",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "issue",
-       "number": 19417,
-       "state": "open",
-       "title": "DEP: Pluggable request inspection hook in the HTTP frontend (content-safety callouts)"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-23",
-     "status": "proposed",
-     "summary": "Proposes an opt-in hook that sends request inputs, including media bytes, to an external service that can allow, modify, or block requests.",
-     "theme": "Security",
-     "title": "Pluggable request inspection hook in the HTTP frontend"
-    },
-    {
      "id": "pool-readiness-gate",
-     "last_activity": "2026-12-02",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
@@ -597,33 +374,32 @@
        "number": 19256,
        "state": "open",
        "title": "DEP (light): Operator-controlled Pod readiness gate for Kubernetes discovery"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-20",
-     "status": "planned",
-     "summary": "Lets the operator count a new worker pod as available only after every frontend can route to it, making rollouts safer.",
-     "theme": "Operator",
-     "title": "Pod readiness gate for Kubernetes worker discovery"
-    },
-    {
-     "id": "nvtx-request-profiling",
-     "last_activity": "2026-12-08",
-     "milestone": null,
-     "refs": [
+      },
       {
        "kind": "pr",
-       "number": 19834,
-       "state": "merged",
-       "title": "feat(sglang): keyed NVTX request ranges in the SGLang prefill and decode handlers"
+       "number": 20894,
+       "state": "open",
+       "title": "feat(frontend): add an opt-in readiness probe for any serving model"
+      },
+      {
+       "kind": "pr",
+       "number": 19601,
+       "state": "open",
+       "title": "feat(discovery): discover a registered worker whose Pod is not ready as an unready instance"
+      },
+      {
+       "kind": "pr",
+       "number": 21353,
+       "state": "open",
+       "title": "fix(frontend): unify serving readiness for existing probes"
       }
      ],
-     "size": "M",
-     "started": "2026-12-02",
-     "status": "shipped",
-     "summary": "Adds per-request NVTX ranges in SGLang prefill and decode handlers, so Nsight Systems traces can be tied to individual requests.",
-     "theme": "Observability",
-     "title": "Request-keyed NVTX ranges for Nsight Systems profiles"
+     "size": "L",
+     "started": "2026-11-20",
+     "status": "in_progress",
+     "summary": "Lets rollouts count a new worker as available only after every frontend can route to it, and adds a readiness probe for any serving model.",
+     "theme": "Deployment",
+     "title": "Pod readiness gate for Kubernetes worker discovery"
     },
     {
      "id": "power-fenced-replicas",
@@ -640,65 +416,284 @@
      "size": "L",
      "started": "2026-08-14",
      "status": "proposed",
-     "summary": "Proposes serializing replica changes through one status object so power budgets are never exceeded during scaling.",
-     "theme": "Operator",
+     "summary": "Proposes committing a complete replica vector through one status object, so power-limited planning never authorizes an unsafe replica count.",
+     "theme": "Planner",
      "title": "Transactional replica fencing for power-aware planning"
     },
     {
-     "id": "mocker-engine-parity",
-     "last_activity": "2026-12-08",
+     "id": "responses-api-storage",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 19099,
-       "state": "merged",
-       "title": "fix(mocker): align mockers with pinned engines and check parity in CI"
+       "number": 21223,
+       "state": "open",
+       "title": "feat(frontend): serve, list and delete stored Responses objects"
+      },
+      {
+       "kind": "pr",
+       "number": 21222,
+       "state": "open",
+       "title": "feat(frontend): store Responses objects and continue them with previous_response_id"
       }
      ],
-     "size": "L",
-     "started": "2026-11-18",
-     "status": "shipped",
-     "summary": "Aligns mock engines with pinned vLLM and SGLang versions and checks parity in CI, so simulated results track real engine behavior.",
-     "theme": "Testing",
-     "title": "Check mock engines against pinned real engines in CI"
+     "size": "XL",
+     "started": "2026-12-19",
+     "status": "in_progress",
+     "summary": "Stores Responses objects in memory and continues them with previous_response_id, so clients can use the API without resending history.",
+     "theme": "Frontend",
+     "title": "Responses object storage and previous_response_id continuation"
     },
     {
-     "id": "dgd-admission-validation",
-     "last_activity": "2026-12-15",
+     "id": "return-token-ids",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 18368,
+       "number": 20454,
        "state": "open",
-       "title": "fix(operator): bound the selector label for long component deployment names"
+       "title": "feat(frontend): serve vLLM's return_token_ids on chat and completions"
       },
       {
        "kind": "pr",
-       "number": 20567,
+       "number": 20463,
        "state": "open",
-       "title": "fix(operator): clear stale Grove topology conditions"
-      },
+       "title": "feat(vllm): report the engine's prompt token ids for return_token_ids"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-09",
+     "status": "in_progress",
+     "summary": "Serves vLLM's return_token_ids on chat and completions endpoints, so clients can see the exact token sequence the engine used.",
+     "theme": "Frontend",
+     "title": "Return prompt and output token ids on chat and completions"
+    },
+    {
+     "id": "kv-wait-for-recovery",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
       {
        "kind": "pr",
-       "number": 20111,
+       "number": 20387,
        "state": "open",
-       "title": "fix(operator): record DCD replica status when a reconcile fails after the workload syncs"
+       "title": "feat(kv-router): optionally wait for each initial recovery attempt before readiness"
       }
      ],
      "size": "L",
-     "started": "2026-11-07",
+     "started": "2026-12-09",
      "status": "in_progress",
-     "summary": "Validates deployment names and component settings at admission and fixes stale status and topology conditions that block launches.",
-     "theme": "Operator",
-     "title": "Reject invalid DGD resource names and restore launches at admission"
+     "summary": "Optionally warms the local KV index from each recoverable worker before the model is ready, so rollouts do not begin with a cold router.",
+     "theme": "Routing",
+     "title": "Wait for initial KV recovery before frontend readiness"
+    },
+    {
+     "id": "sliding-window-prefix-credit",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 20564,
+       "state": "open",
+       "title": "feat(kv-router): credit sliding-window prefixes only up to a cached window"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-10",
+     "status": "in_progress",
+     "summary": "Stops the router from over-crediting sliding-window models once the engine evicts window KV, so routing no longer books prefill that cannot be saved.",
+     "theme": "Routing",
+     "title": "Credit sliding-window prefixes only up to a cached window"
+    },
+    {
+     "id": "engine-error-classes",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 16644,
+       "state": "open",
+       "title": "fix(frontend): preserve engine error classes and configure HTTP statuses"
+      },
+      {
+       "kind": "issue",
+       "number": 16531,
+       "state": "open",
+       "title": "[FEATURE]: Preserve engine error classes end to end and let operators override the class -> HTTP status table"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-10-15",
+     "status": "in_progress",
+     "summary": "Keeps engine error classes intact across Python and Rust boundaries, so capacity and invalid-request failures return correct HTTP statuses instead of internal errors.",
+     "theme": "Frontend",
+     "title": "Preserve engine error classes and map them to HTTP statuses"
+    },
+    {
+     "id": "operator-inplace-sidecar-updates",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 21304,
+       "state": "open",
+       "title": "feat(operator): stage in-place runtime sidecar updates with Grove"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-21",
+     "status": "in_progress",
+     "summary": "Stages compatible runtime fixes for new Pods and rolls them one drained Pod at a time, avoiding full worker replacement and model reloads.",
+     "theme": "Deployment",
+     "title": "In-place runtime sidecar updates with Grove"
+    },
+    {
+     "id": "kimi-k3-support",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 20910,
+       "state": "open",
+       "title": "fix(frontend): preserve reasoning order behind buffered Kimi K3 calls"
+      },
+      {
+       "kind": "pr",
+       "number": 20750,
+       "state": "open",
+       "title": "fix(frontend): ignore user stop strings inside Kimi K3 reasoning"
+      },
+      {
+       "kind": "pr",
+       "number": 21364,
+       "state": "open",
+       "title": "fix(frontend): accept uniqueItems in a Kimi K3 response_format schema"
+      },
+      {
+       "kind": "pr",
+       "number": 20850,
+       "state": "merged",
+       "title": "fix(frontend): preserve Kimi K3 tool result call indices"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-13",
+     "status": "in_progress",
+     "summary": "Fixes Kimi K3 reasoning, tool-call ordering, stop strings, and schema handling so its responses match what clients request.",
+     "theme": "Models",
+     "title": "Kimi K3 model support across frontend and backends"
+    },
+    {
+     "id": "disagg-decode-migration",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 20443,
+       "state": "open",
+       "title": "fix(migration): migrate disaggregated decode requests whose KV load fails"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-09",
+     "status": "in_progress",
+     "summary": "Moves a request to another decode worker when KV cache loading fails, instead of returning HTTP 500 after a prefill worker restarts.",
+     "theme": "Fault tolerance",
+     "title": "Migrate disaggregated decode requests whose KV load fails"
+    },
+    {
+     "id": "native-decision-endpoints",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 19846,
+       "state": "open",
+       "title": "feat(vllm): add native sidecar decision scoring"
+      },
+      {
+       "kind": "issue",
+       "number": 15274,
+       "state": "open",
+       "title": "DEP: Native decision endpoints (`/v1/systemone`, `/v1/decisions`)"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-09-25",
+     "status": "in_progress",
+     "summary": "Adds native gRPC candidate-token scoring through the vLLM sidecar behind the decision endpoints, for causal decisions on text-only requests.",
+     "theme": "Frontend",
+     "title": "Native sidecar decision scoring and decision endpoints"
+    },
+    {
+     "id": "deepseek-v4-recipes",
+     "last_activity": "2026-12-16",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 18636,
+       "state": "merged",
+       "title": "feat(recipes): add DeepSeek-V4.1-Flash-1017 vLLM recipes for H200, B200 and GB300"
+      },
+      {
+       "kind": "pr",
+       "number": 20942,
+       "state": "merged",
+       "title": "feat(recipes): add DeepSeek-V4.1-Flash vLLM GB300 disaggregated sidecar recipe"
+      },
+      {
+       "kind": "pr",
+       "number": 20959,
+       "state": "merged",
+       "title": "feat(recipes): add DeepSeek-V4.1-Flash SGLang GB300 disaggregated sidecar recipe"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-12",
+     "status": "in_progress",
+     "summary": "Provides certified GB300 disaggregated sidecar recipes for DeepSeek-V4.1-Flash, with H200 and B200 vLLM recipes still open.",
+     "theme": "Recipes",
+     "title": "DeepSeek-V4.1-Flash vLLM and SGLang GB300 sidecar recipes"
+    },
+    {
+     "id": "sglang-weight-checksums",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 21003,
+       "state": "open",
+       "title": "feat(sglang): expose read-only weight checksums on the worker control API"
+      },
+      {
+       "kind": "pr",
+       "number": 21349,
+       "state": "open",
+       "title": "feat(sglang): expose weight checksums on the sidecar"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-16",
+     "status": "in_progress",
+     "summary": "Exposes read-only weight checksums from SGLang workers and the sidecar, so operators can compare checkpoint loads during migration.",
+     "theme": "Engines",
+     "title": "SGLang weight checksums on the worker control API"
     }
    ],
-   "input_hash": "0c89f0c07b875836",
+   "input_hash": "1374d5e3dee2fcf4",
    "model": "claude-haiku-5-5",
    "name": "dynamo",
-   "summary": "Dynamo is moving toward a router that plans and schedules requests across engines, pools, and clusters, with the frontend serving engines more directly. The largest open efforts are multi-cluster global routing, direct engine serving, fairness-aware dispatch, and prefill admission in disaggregated serving."
+   "summary": "Dynamo is moving toward multi-cluster serving, with a global frontend and router across pools and a Kubernetes control plane for them. It is also widening the engine surface: direct engine serving, generic OpenEngine backends, and stateful Responses and decision APIs."
   },
   "dsx-ai-factory/NVIDIA-Recovery": {
    "classified_at": "2026-12-19T12:34:51.010315+00:00",
@@ -7611,11 +7606,11 @@
    "summary": "The project is moving toward multitenant networking that matches cloud expectations: public IPs, overlapping address space, service VPCs, and IPv6 for managed hosts. Firmware and host lifecycle work is maturing around NIC updates, baselines, and NVLink Domains, while SPDM attestation events and the REST API are being widened for provider automation."
   },
   "dsx-ai-factory/model-streamer": {
-   "classified_at": "2026-12-15T02:11:52.785892+00:00",
+   "classified_at": "2026-12-22T14:33:52.668492+00:00",
    "features": [
     {
      "id": "distributed-process-group-scope",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-15",
      "milestone": "0.19",
      "refs": [
       {
@@ -7640,21 +7635,15 @@
      "size": "L",
      "started": "2026-08-06",
      "status": "in_progress",
-     "summary": "Lets vLLM and other frameworks reuse their existing NCCL communicator and rank layout for distributed model loads.",
+     "summary": "Lets an integrating framework limit distributed streaming to its existing model-parallel process group instead of the default global group.",
      "theme": "Distributed",
      "title": "Scope distributed streaming to caller-owned process groups"
     },
     {
      "id": "s3-write-from-gpu",
-     "last_activity": "2026-12-14",
-     "milestone": "0.19",
+     "last_activity": "2026-12-01",
+     "milestone": null,
      "refs": [
-      {
-       "kind": "issue",
-       "number": 316,
-       "state": "open",
-       "title": "ModelStreamer SDK: Support streaming tensors from GPU memory to Object Storage"
-      },
       {
        "kind": "pr",
        "number": 415,
@@ -7663,15 +7652,15 @@
       }
      ],
      "size": "XL",
-     "started": "2026-11-02",
+     "started": "2026-12-01",
      "status": "in_progress",
-     "summary": "Adds the reverse path, saving host or GPU tensors to object storage so checkpoints can be written without staging files.",
-     "theme": "Storage",
+     "summary": "Proof of concept that writes S3 objects directly from host or GPU memory, so checkpoints can be saved without a CPU staging copy.",
+     "theme": "Object storage",
      "title": "Write model tensors from GPU memory to S3"
     },
     {
      "id": "s3-rdma-nixl-gpu",
-     "last_activity": "2026-11-30",
+     "last_activity": "2026-12-21",
      "milestone": "0.19",
      "refs": [
       {
@@ -7684,13 +7673,13 @@
      "size": "XL",
      "started": "2026-11-02",
      "status": "planned",
-     "summary": "Uses NIXL to move S3 data straight into GPU memory on RDMA-capable storage, skipping host staging.",
-     "theme": "Networking",
+     "summary": "Adds a NIXL-backed S3-over-RDMA read path that moves model weights straight into GPU memory on compatible storage systems.",
+     "theme": "Object storage",
      "title": "Stream from S3 to GPU memory over RDMA"
     },
     {
      "id": "gpudirect-storage-backend",
-     "last_activity": "2026-11-10",
+     "last_activity": "2026-12-16",
      "milestone": "0.20",
      "refs": [
       {
@@ -7703,7 +7692,7 @@
      "size": "XL",
      "started": "2026-11-02",
      "status": "planned",
-     "summary": "Adds a cuFile backend so weights move from storage to GPU memory without CPU staging, reducing CPU overhead.",
+     "summary": "Adds a cuFile-based backend that moves weights from storage to GPU memory without staging them through CPU memory, reducing host overhead.",
      "theme": "Storage",
      "title": "Stream model weights to GPU via GPUDirect Storage"
     },
@@ -7740,45 +7729,20 @@
      "size": "L",
      "started": "2026-10-21",
      "status": "shipped",
-     "summary": "Reads land in a device-side ring and tensors come out in file order, removing per-range host-to-device copies.",
-     "theme": "Performance",
+     "summary": "Reads tensors into a ring in device memory and yields them in file order, avoiding a per-range host-to-device copy on the critical path.",
+     "theme": "Loading",
      "title": "Read tensors directly into device memory"
     },
     {
-     "id": "multi-nic-s3",
-     "last_activity": "2026-12-14",
-     "milestone": "0.19",
-     "refs": [
-      {
-       "kind": "issue",
-       "number": 327,
-       "state": "open",
-       "title": "Support multiple physical NICs for S3-compatible storage downloads"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-04",
-     "status": "planned",
-     "summary": "Spreads S3 downloads across several physical network interfaces to use their combined bandwidth on suitable instances.",
-     "theme": "Networking",
-     "title": "Use multiple NICs for S3 downloads"
-    },
-    {
      "id": "azure-blob-support",
-     "last_activity": "2026-12-15",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 451,
-       "state": "merged",
-       "title": "feat(azure): support az:// URIs in StreamerPatcher"
-      },
-      {
-       "kind": "pr",
-       "number": 449,
+       "number": 514,
        "state": "open",
-       "title": "feat(azure): export SI_streamingChunkSize when Azure cache is enabled"
+       "title": "perf(azure): download pull_files blobs concurrently"
       },
       {
        "kind": "pr",
@@ -7788,21 +7752,27 @@
       },
       {
        "kind": "pr",
-       "number": 159,
-       "state": "merged",
-       "title": "Renamed azure cache client package"
+       "number": 523,
+       "state": "open",
+       "title": "test(azure): add unit tests for the Azure credentials module"
+      },
+      {
+       "kind": "issue",
+       "number": 476,
+       "state": "open",
+       "title": "Unit tests for the Azure credentials module"
       }
      ],
      "size": "L",
-     "started": "2026-07-14",
+     "started": "2026-12-13",
      "status": "in_progress",
-     "summary": "Adds az:// URIs, Azure cache chunk-size alignment and Azure ceiling calibration so Azure users can load and benchmark models.",
-     "theme": "Storage",
+     "summary": "Adds az:// URI support, concurrent blob downloads, and calibration tooling so Azure users get the same streaming path as S3 and GCS.",
+     "theme": "Object storage",
      "title": "Support Azure Blob Storage for model streaming"
     },
     {
      "id": "nfs-io-uring-reads",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
@@ -7813,27 +7783,39 @@
       },
       {
        "kind": "pr",
+       "number": 392,
+       "state": "merged",
+       "title": "Several readers per mount, and a device ring sized for the storage behind it"
+      },
+      {
+       "kind": "pr",
        "number": 349,
        "state": "merged",
        "title": "perf(io_uring): issue direct reads via io-wq on block devices so page faults leave the worker"
       },
       {
        "kind": "pr",
-       "number": 392,
-       "state": "merged",
-       "title": "Several readers per mount, and a device ring sized for the storage behind it"
+       "number": 551,
+       "state": "open",
+       "title": "perf(cpp): make io-wq offload of direct reads opt-in"
+      },
+      {
+       "kind": "pr",
+       "number": 550,
+       "state": "open",
+       "title": "perf(cpp): read each mount with two readers per process by default"
       }
      ],
      "size": "L",
      "started": "2026-11-10",
      "status": "in_progress",
-     "summary": "Moves direct reads to io-wq and adds several readers per mount, so NFS loads keep more requests in flight.",
-     "theme": "Performance",
+     "summary": "Sends direct reads on NFS and block devices through io-wq and spreads each file across several readers to raise in-flight I/O.",
+     "theme": "Storage",
      "title": "Faster NFS and file system reads with io_uring"
     },
     {
      "id": "windows-support",
-     "last_activity": "2026-12-13",
+     "last_activity": "2026-12-17",
      "milestone": null,
      "refs": [
       {
@@ -7841,37 +7823,25 @@
        "number": 440,
        "state": "open",
        "title": "Add windows support"
-      },
-      {
-       "kind": "issue",
-       "number": 441,
-       "state": "open",
-       "title": "Support native Windows x64 and ARM64 for local model streaming"
       }
      ],
      "size": "L",
      "started": "2026-12-08",
      "status": "in_progress",
-     "summary": "Builds and packages Windows x64 and ARM64 wheels so native Python users can stream local weights without WSL.",
+     "summary": "Adds Windows x64 and ARM64 core wheels and CI builds alongside the existing Linux packages, contributed by Microsoft.",
      "theme": "Platform",
      "title": "Native Windows support for local model streaming"
     },
     {
      "id": "per-streamer-isolation",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
-       "kind": "issue",
-       "number": 427,
+       "kind": "pr",
+       "number": 543,
        "state": "open",
-       "title": "[feature] allow more than one streamer instance run in the same process"
-      },
-      {
-       "kind": "issue",
-       "number": 422,
-       "state": "open",
-       "title": "Ending one streamer cancels the S3 reads of every other streamer in the process"
+       "title": "fix(streamer)!: isolate object storage clients per streamer"
       },
       {
        "kind": "issue",
@@ -7881,27 +7851,27 @@
       },
       {
        "kind": "issue",
-       "number": 446,
+       "number": 427,
        "state": "open",
-       "title": "One backend handle per object storage plugin, not one per process"
+       "title": "[feature] allow more than one streamer instance run in the same process"
       },
       {
-       "kind": "issue",
-       "number": 448,
-       "state": "open",
-       "title": "S3 event loop group per streamer"
+       "kind": "pr",
+       "number": 456,
+       "state": "merged",
+       "title": "fix(s3): one plugin library per object storage type, one backend context per streamer"
       }
      ],
      "size": "L",
-     "started": "2026-12-02",
-     "status": "planned",
-     "summary": "Removes process-wide S3 client state so each streamer has its own clients and ending one no longer cancels others.",
-     "theme": "Architecture",
+     "started": "2026-12-03",
+     "status": "in_progress",
+     "summary": "Gives each streamer its own client and backend state so one streamer stopping or reconfiguring does not affect another in the same process.",
+     "theme": "Core",
      "title": "Run multiple streamers safely in one process"
     },
     {
      "id": "safetensors-tensor-controls",
-     "last_activity": "2026-12-15",
+     "last_activity": "2026-12-21",
      "milestone": null,
      "refs": [
       {
@@ -7915,24 +7885,18 @@
        "number": 411,
        "state": "merged",
        "title": "Add a per-process memory_limit to SafetensorsStreamer and DistributedStreamer.stream_files"
-      },
-      {
-       "kind": "pr",
-       "number": 410,
-       "state": "open",
-       "title": "perf(safetensors): shard header reads across ranks in distributed mode"
       }
      ],
      "size": "M",
      "started": "2026-12-01",
      "status": "in_progress",
-     "summary": "Adds tensor exclusion, slices, destinations and a per-process memory limit for Safetensors streaming of large checkpoints.",
-     "theme": "API",
+     "summary": "Lets callers exclude tensors, select slices, and set a per-process memory limit when streaming safetensors files.",
+     "theme": "Safetensors",
      "title": "Per-call tensor selection and memory limit for safetensors"
     },
     {
      "id": "s3-compatible-endpoints",
-     "last_activity": "2026-12-07",
+     "last_activity": "2026-12-06",
      "milestone": null,
      "refs": [
       {
@@ -7943,27 +7907,15 @@
       },
       {
        "kind": "pr",
-       "number": 430,
-       "state": "merged",
-       "title": "feat(s3): set the addressing style for each streamer (#426)"
-      },
-      {
-       "kind": "pr",
        "number": 426,
        "state": "merged",
        "title": "feat(s3): set the addressing style for each streamer"
       },
       {
        "kind": "pr",
-       "number": 434,
+       "number": 430,
        "state": "merged",
-       "title": "fix(s3): give the CA file to the HTTP clients that the AWS SDK builds\u2026"
-      },
-      {
-       "kind": "pr",
-       "number": 431,
-       "state": "merged",
-       "title": "fix(s3): give the CA file to the HTTP clients that the AWS SDK builds"
+       "title": "feat(s3): set the addressing style for each streamer (#426)"
       },
       {
        "kind": "pr",
@@ -7975,8 +7927,8 @@
      "size": "M",
      "started": "2026-11-03",
      "status": "shipped",
-     "summary": "Honors AWS_ENDPOINT_URL_S3, per-streamer addressing style and CA bundles so S3-compatible stores work.",
-     "theme": "Storage",
+     "summary": "Supports endpoint overrides and per-streamer addressing style, so models load from S3-compatible stores such as SeaweedFS.",
+     "theme": "Object storage",
      "title": "Support S3-compatible endpoints and addressing styles"
     },
     {
@@ -7994,7 +7946,7 @@
      "size": "M",
      "started": "2026-09-29",
      "status": "shipped",
-     "summary": "Lets the streamer load weights onto Intel XPU devices alongside existing NVIDIA CUDA support.",
+     "summary": "Adds Intel XPU as a device target so models can stream to Intel GPUs in addition to CUDA devices.",
      "theme": "Hardware",
      "title": "Add Intel XPU device support"
     },
@@ -8017,21 +7969,21 @@
       },
       {
        "kind": "pr",
-       "number": 416,
+       "number": 412,
        "state": "merged",
-       "title": "docs: show throughput against the storage ceiling in the README"
+       "title": "docs: backport the benchmarks page to release/0.18"
       }
      ],
      "size": "M",
      "started": "2026-11-18",
      "status": "shipped",
-     "summary": "Adds a reproducible load benchmark and published B200 results comparing the streamer with safetensors and InstantTensor.",
-     "theme": "Observability",
+     "summary": "Adds a benchmark tool and published results comparing streamer load time with safetensors and InstantTensor, with and without vLLM.",
+     "theme": "Benchmarks",
      "title": "Load benchmark against safetensors and InstantTensor"
     },
     {
      "id": "config-sweep-tool",
-     "last_activity": "2026-12-02",
+     "last_activity": "2026-12-22",
      "milestone": "0.20",
      "refs": [
       {
@@ -8039,12 +7991,54 @@
        "number": 419,
        "state": "open",
        "title": "Configuration sweep tool"
+      },
+      {
+       "kind": "issue",
+       "number": 497,
+       "state": "open",
+       "title": "benchmarks: sweep.py grid definition (--vary KEY=VALUE, expand, validate)"
+      },
+      {
+       "kind": "issue",
+       "number": 498,
+       "state": "open",
+       "title": "benchmarks: sweep.py runs every point through bench.py, with a timeout and failure records"
+      },
+      {
+       "kind": "pr",
+       "number": 516,
+       "state": "open",
+       "title": "feat(benchmarks): add sweep.py with the settings grid and --dry-run"
+      },
+      {
+       "kind": "pr",
+       "number": 519,
+       "state": "open",
+       "title": "feat(benchmarks): run sweep points through bench.py"
+      },
+      {
+       "kind": "pr",
+       "number": 518,
+       "state": "open",
+       "title": "feat: add json, csv sweep export to benchmark"
+      },
+      {
+       "kind": "issue",
+       "number": 500,
+       "state": "open",
+       "title": "benchmarks: write a sweep summary as JSON and CSV (benchmark/export.py)"
+      },
+      {
+       "kind": "issue",
+       "number": 499,
+       "state": "open",
+       "title": "benchmarks: rank sweep points from their results files (benchmark/rank.py)"
       }
      ],
      "size": "M",
      "started": "2026-12-01",
-     "status": "planned",
-     "summary": "Sweeps configuration settings on a user's hardware and recommends the best one, since many settings affect speed.",
+     "status": "in_progress",
+     "summary": "A sweep tool that runs settings grids through the benchmark and ranks results, so users can find the best configuration for their hardware.",
      "theme": "Performance",
      "title": "Recommend streamer configuration for user hardware"
     },
@@ -8063,13 +8057,13 @@
      "size": "M",
      "started": "2025-05-16",
      "status": "proposed",
-     "summary": "Proposes reading model weights with HTTP Range requests so users can load models directly from web URLs.",
-     "theme": "Storage",
+     "summary": "Proposes loading models directly from HTTP or HTTPS URLs using range requests, without a separate download step.",
+     "theme": "Object storage",
      "title": "Load models from HTTP and HTTPS URLs"
     },
     {
      "id": "shared-model-cache",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-16",
      "milestone": null,
      "refs": [
       {
@@ -8082,8 +8076,8 @@
      "size": "M",
      "started": "2026-06-25",
      "status": "proposed",
-     "summary": "Proposes a node-level model cache so pods on one host load weights from local disk instead of re-downloading.",
-     "theme": "Performance",
+     "summary": "Proposes a node-level model cache so pods on the same node reuse one download instead of fetching the same model again.",
+     "theme": "Caching",
      "title": "Use a shared local cache for object storage models"
     },
     {
@@ -8101,7 +8095,7 @@
      "size": "S",
      "started": "2026-11-04",
      "status": "shipped",
-     "summary": "Logs the underlying cause and credential source for GCS failures, which previously showed only generic errors.",
+     "summary": "Logs the underlying cause of GCS failures and which credential source was used, so errors no longer need manual tracing to diagnose.",
      "theme": "Observability",
      "title": "Explain GCS failures and credential sources in logs"
     },
@@ -8112,27 +8106,21 @@
      "refs": [
       {
        "kind": "pr",
-       "number": 285,
-       "state": "merged",
-       "title": "fix: load packed F4 tensors and fix C++ test lifetime and portability"
-      },
-      {
-       "kind": "pr",
        "number": 386,
        "state": "merged",
        "title": "fix(py): support the F8_E4M3FNUZ and F8_E5M2FNUZ dtypes"
       }
      ],
      "size": "S",
-     "started": "2026-10-21",
+     "started": "2026-11-24",
      "status": "shipped",
-     "summary": "Reads packed F4 tensors and F8 FNUZ dtypes that the reader previously rejected as corrupted.",
-     "theme": "Compatibility",
+     "summary": "Adds support for the F8_E4M3FNUZ and F8_E5M2FNUZ float dtypes so those checkpoints load without errors.",
+     "theme": "Safetensors",
      "title": "Load packed F4 and FNUZ float tensors"
     },
     {
      "id": "osrb-source-delivery",
-     "last_activity": "2026-12-10",
+     "last_activity": "2026-11-25",
      "milestone": null,
      "refs": [
       {
@@ -8149,23 +8137,189 @@
       },
       {
        "kind": "pr",
-       "number": 445,
+       "number": 347,
        "state": "merged",
-       "title": "feat(release): ship a source offer for the LGPL components in wheels and SDK archives"
+       "title": "docs: document native dependency rebuilding and source delivery"
       }
      ],
      "size": "M",
-     "started": "2026-11-23",
+     "started": "2026-11-09",
      "status": "shipped",
-     "summary": "Adds corresponding source archives and copyright headers required by open source review for shipped LGPL components.",
-     "theme": "Compliance",
+     "summary": "Adds source archives and rebuild guidance for LGPL components in wheels, meeting open source review requirements.",
+     "theme": "Licensing",
      "title": "Ship license notices and source offers for LGPL parts"
+    },
+    {
+     "id": "typed-native-errors",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 538,
+       "state": "open",
+       "title": "feat(py): raise RunaiStreamerError with the native response code"
+      },
+      {
+       "kind": "issue",
+       "number": 463,
+       "state": "open",
+       "title": "A typed exception that carries the native response code"
+      },
+      {
+       "kind": "issue",
+       "number": 462,
+       "state": "open",
+       "title": "Native error messages print as b'File access error' and do not point to the engine log"
+      },
+      {
+       "kind": "pr",
+       "number": 536,
+       "state": "open",
+       "title": "fix(config): name the variable when the streamer configuration is rejected"
+      },
+      {
+       "kind": "issue",
+       "number": 492,
+       "state": "open",
+       "title": "A bad configuration variable makes runai_file_streamer_start fail without saying which one"
+      }
+     ],
+     "size": "S",
+     "started": "2026-12-15",
+     "status": "in_progress",
+     "summary": "Adds a RunaiStreamerError with the native response code and clearer messages, so callers can tell a missing file from a timeout.",
+     "theme": "Errors",
+     "title": "Raise typed errors that carry the native response code"
+    },
+    {
+     "id": "pull-files-parallel",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 520,
+       "state": "open",
+       "title": "perf(s3): download pull_files objects in parallel"
+      },
+      {
+       "kind": "pr",
+       "number": 511,
+       "state": "open",
+       "title": "perf(gcs): download pull_files blobs concurrently"
+      },
+      {
+       "kind": "pr",
+       "number": 514,
+       "state": "open",
+       "title": "perf(azure): download pull_files blobs concurrently"
+      },
+      {
+       "kind": "issue",
+       "number": 478,
+       "state": "open",
+       "title": "pull_files downloads one file at a time: S3"
+      },
+      {
+       "kind": "issue",
+       "number": 479,
+       "state": "open",
+       "title": "pull_files downloads one file at a time: GCS"
+      },
+      {
+       "kind": "issue",
+       "number": 480,
+       "state": "open",
+       "title": "pull_files downloads one file at a time: Azure"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-15",
+     "status": "in_progress",
+     "summary": "Downloads matching files in parallel for S3, GCS, and Azure instead of one at a time, cutting time for models with many shards.",
+     "theme": "Object storage",
+     "title": "Download model files concurrently from object storage"
+    },
+    {
+     "id": "distributed-group-background",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 531,
+       "state": "open",
+       "title": "perf(py): build the distribution group in the background while reading"
+      },
+      {
+       "kind": "pr",
+       "number": 554,
+       "state": "open",
+       "title": "perf(py): overlap distribution group setup with safetensors header reads"
+      },
+      {
+       "kind": "issue",
+       "number": 455,
+       "state": "open",
+       "title": "[perf] Distributed streaming: reads wait for the distribution group and NCCL communicator to be built"
+      },
+      {
+       "kind": "issue",
+       "number": 336,
+       "state": "open",
+       "title": "Distributed streaming: creating the broadcast group and NCCL's first collective delay the first tensor of every load"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-06",
+     "status": "in_progress",
+     "summary": "Creates the distribution group and NCCL communicator during header reads, so weight reads do not wait for setup at the start of a load.",
+     "theme": "Distributed",
+     "title": "Build the distribution group in the background while reading"
+    },
+    {
+     "id": "numa-aware-io",
+     "last_activity": "2026-12-22",
+     "milestone": "0.19",
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 553,
+       "state": "open",
+       "title": "perf(cpp): bind worker threads to GPU-local NUMA CPUs"
+      },
+      {
+       "kind": "pr",
+       "number": 552,
+       "state": "open",
+       "title": "perf(py): default the device staging ring to eight slots"
+      },
+      {
+       "kind": "pr",
+       "number": 550,
+       "state": "open",
+       "title": "perf(cpp): read each mount with two readers per process by default"
+      },
+      {
+       "kind": "pr",
+       "number": 551,
+       "state": "open",
+       "title": "perf(cpp): make io-wq offload of direct reads opt-in"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-22",
+     "status": "in_progress",
+     "summary": "Keeps reader threads and staging memory on the CPUs local to the destination GPU, reducing cross-socket traffic during loads.",
+     "theme": "Performance",
+     "title": "Bind worker threads and reads to GPU-local NUMA CPUs"
     }
    ],
-   "input_hash": "d9f2d844bccaf26a",
+   "input_hash": "de1dea256f1a4762",
    "model": "claude-haiku-5-5",
    "name": "model-streamer",
-   "summary": "The project is moving toward streaming weights straight into GPU memory, including over RDMA and GPUDirect Storage, and writing checkpoints back to object storage. Distributed loading, Azure support, file system throughput, and Windows support are in progress now."
+   "summary": "The project is moving toward GPU-direct model loading: direct-to-device reads and RDMA or GPUDirect Storage paths, alongside per-streamer isolation and distributed loading. Object storage throughput work, including parallel downloads and NUMA-aware I/O, is also in progress."
   },
   "dsx-ai-factory/nv-config-manager": {
    "classified_at": "2026-12-19T12:34:51.010315+00:00",
@@ -13911,42 +14065,24 @@
    "summary": "NVKR is moving from building individual node-image artifacts toward one composite, multi-platform Release for the NVKE GPU site, with validation and hosted acceptance proving each output. Next steps center on signed, scoped Release groups, portable catalog inputs and independent consumer verification."
   },
   "dsx-ai-factory/remediation-orchestrator": {
-   "classified_at": "2026-12-15T02:11:52.785892+00:00",
+   "classified_at": "2026-12-22T14:33:52.668492+00:00",
    "features": [
     {
      "id": "screentest-spec-pipelines",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-21",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
        "number": 369,
        "state": "open",
-       "title": "refactor(screentest): read the pipeline registry instead of the static catalog and deprecate the catalog"
-      },
-      {
-       "kind": "pr",
-       "number": 169,
-       "state": "open",
-       "title": "feat(screentest): drive topology views from registered specs"
+       "title": "refactor(screentest): read the pipeline registry and remove the static pipeline catalog"
       },
       {
        "kind": "pr",
        "number": 250,
        "state": "merged",
        "title": "feat(screentest): render the touchless pipeline page from the spec"
-      },
-      {
-       "kind": "pr",
-       "number": 305,
-       "state": "merged",
-       "title": "refactor(touchless): carry one suite per phase through the engine"
-      },
-      {
-       "kind": "pr",
-       "number": 275,
-       "state": "merged",
-       "title": "feat(touchless): run exactly one suite per phase"
       },
       {
        "kind": "pr",
@@ -13962,21 +14098,33 @@
       },
       {
        "kind": "pr",
+       "number": 199,
+       "state": "merged",
+       "title": "feat(screentest): select results views from the pipeline registry"
+      },
+      {
+       "kind": "pr",
        "number": 75,
        "state": "merged",
        "title": "feat(screentest): register spec pipelines at tick start"
+      },
+      {
+       "kind": "pr",
+       "number": 261,
+       "state": "merged",
+       "title": "feat(screentest): look up registered pipelines from Starlark"
       }
      ],
      "size": "XL",
      "started": "2026-11-16",
      "status": "in_progress",
-     "summary": "Pipeline views, phase placement, and launches read the registered spec instead of hard-coded phase tables, so tenants can define their own pipelines.",
-     "theme": "Screen testing",
+     "summary": "Pipelines are now defined by registered specs rather than hard-coded phase tables, so tenants can change phases without code changes.",
+     "theme": "Screening",
      "title": "Drive screentest pipelines from registered specs"
     },
     {
      "id": "nvsentinel-validation-handoff",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-19",
      "milestone": null,
      "refs": [
       {
@@ -13987,39 +14135,51 @@
       },
       {
        "kind": "pr",
-       "number": 140,
-       "state": "merged",
-       "title": "fix(kubernetes): discover native requests and guard acknowledgments"
-      },
-      {
-       "kind": "pr",
        "number": 79,
        "state": "merged",
        "title": "fix(kubernetes): harden NVSentinel remediation dispatch"
       },
       {
        "kind": "pr",
-       "number": 72,
+       "number": 140,
        "state": "merged",
-       "title": "feat(screentest): hand kubernetes failures to breakfix by maintenance request"
+       "title": "fix(kubernetes): discover native requests and guard acknowledgments"
       },
       {
        "kind": "pr",
-       "number": 270,
+       "number": 376,
+       "state": "merged",
+       "title": "feat(mcp): validation metrics tools"
+      },
+      {
+       "kind": "pr",
+       "number": 398,
+       "state": "merged",
+       "title": "feat(mcp): new tools validation_artifacts and validation_artifact_download_url"
+      },
+      {
+       "kind": "pr",
+       "number": 420,
        "state": "open",
-       "title": "fix(kubernetes): report the bound node for native MaintenanceRequests"
+       "title": "feat(mcp): new tool validation_node_health_history"
+      },
+      {
+       "kind": "pr",
+       "number": 338,
+       "state": "merged",
+       "title": "feat(mcp): validation run and result tools"
       }
      ],
      "size": "XL",
      "started": "2026-11-14",
      "status": "in_progress",
-     "summary": "Starts repairs from NVSentinel health events and completes suspended validation jobs, so repaired nodes are checked before returning to service.",
-     "theme": "Remediation",
+     "summary": "Starts repairs from NVSentinel health requests and uses validation verdicts to decide when a node returns to service.",
+     "theme": "Health Signals",
      "title": "Connect NVSentinel events and validation verdicts to repairs"
     },
     {
      "id": "orchestration-on-fact",
-     "last_activity": "2026-12-15",
+     "last_activity": "2026-12-16",
      "milestone": null,
      "refs": [
       {
@@ -14036,40 +14196,40 @@
       },
       {
        "kind": "pr",
-       "number": 370,
-       "state": "open",
-       "title": "feat(breakfix): breakfix module"
-      },
-      {
-       "kind": "pr",
        "number": 356,
        "state": "merged",
        "title": "feat: add screentestfact module for fact-triggered screen tests"
+      },
+      {
+       "kind": "pr",
+       "number": 370,
+       "state": "merged",
+       "title": "feat(breakfix): breakfix module"
       }
      ],
      "size": "XL",
      "started": "2026-11-17",
      "status": "in_progress",
-     "summary": "A shared controller launches workflows when knowledge graph facts match, with explicit accept or skip decisions, so break-fix and screen tests share one trigger model.",
+     "summary": "A shared controller polls for knowledge facts, deduplicates launches, and records ingestion decisions for fact-triggered workflows like break-fix and screen tests.",
      "theme": "Orchestration",
      "title": "Fact-triggered workflows through a shared controller"
     },
     {
      "id": "breakfix-module",
-     "last_activity": "2026-12-15",
+     "last_activity": "2026-12-16",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
        "number": 370,
-       "state": "open",
+       "state": "merged",
        "title": "feat(breakfix): breakfix module"
       },
       {
-       "kind": "issue",
-       "number": 252,
-       "state": "open",
-       "title": "Guarded retirement of obsolete Node History episodes"
+       "kind": "pr",
+       "number": 72,
+       "state": "merged",
+       "title": "feat(screentest): hand kubernetes failures to breakfix by maintenance request"
       },
       {
        "kind": "pr",
@@ -14078,30 +14238,24 @@
        "title": "fix(history): retire resolved episodes by exact entry"
       },
       {
-       "kind": "pr",
-       "number": 248,
-       "state": "merged",
-       "title": "fix(history): close reviews opened after episode exit"
+       "kind": "issue",
+       "number": 252,
+       "state": "open",
+       "title": "Guarded retirement of obsolete Node History episodes"
       }
      ],
      "size": "L",
-     "started": "2026-12-03",
+     "started": "2026-11-16",
      "status": "in_progress",
-     "summary": "An experimental module runs repair workflows from provider observations and retires resolved node history episodes, so repeated faults are tracked accurately.",
+     "summary": "Lets workflows accept or skip provider observations and hand failed Kubernetes nodes to maintenance requests, with history cleanup for resolved episodes.",
      "theme": "Remediation",
      "title": "Break-fix workflows for provider observations"
     },
     {
      "id": "agent-approval-policy",
-     "last_activity": "2026-12-11",
+     "last_activity": "2026-12-15",
      "milestone": null,
      "refs": [
-      {
-       "kind": "pr",
-       "number": 345,
-       "state": "open",
-       "title": "feat(agent): add opt-in diagnostic tool policy"
-      },
       {
        "kind": "pr",
        "number": 330,
@@ -14119,18 +14273,36 @@
        "number": 78,
        "state": "merged",
        "title": "fix(agent): bind approvals to individual calls"
+      },
+      {
+       "kind": "pr",
+       "number": 308,
+       "state": "open",
+       "title": "fix(agent): fail fast on invalid Starlark response format"
+      },
+      {
+       "kind": "pr",
+       "number": 366,
+       "state": "open",
+       "title": "fix(agent): scope run reflection reads and writes to the tenant"
+      },
+      {
+       "kind": "pr",
+       "number": 368,
+       "state": "merged",
+       "title": "fix(agent): limit dashboard time series to 5,000 buckets"
       }
      ],
      "size": "L",
      "started": "2026-11-16",
      "status": "in_progress",
-     "summary": "Agent tool calls are recorded, checked by policy, and can run in a read-only diagnostic mode, so people keep control of mutating actions.",
+     "summary": "Records each approval of an agent tool call, checks it against policy, and binds approvals to individual calls so stale decisions cannot run.",
      "theme": "Agents",
      "title": "Agent tool approvals, policy checks, and diagnostic mode"
     },
     {
      "id": "lakehouse-agent-operations",
-     "last_activity": "2026-12-10",
+     "last_activity": "2026-12-15",
      "milestone": null,
      "refs": [
       {
@@ -14161,8 +14333,8 @@
      "size": "L",
      "started": "2026-11-17",
      "status": "in_progress",
-     "summary": "Agent programs read the CDC pipeline and act only under recorded approval and policy decisions, with a script API for resuming and operating the pipeline.",
-     "theme": "Data pipelines",
+     "summary": "Lets agent programs read and operate the lakehouse CDC pipeline, acting only under recorded approval and policy decisions.",
+     "theme": "Data Pipelines",
      "title": "Agent-operated lakehouse CDC under approval"
     },
     {
@@ -14216,19 +14388,19 @@
      "size": "L",
      "started": "2026-11-17",
      "status": "shipped",
-     "summary": "Module configuration forms are generated from config structs, so tenants can set up most public modules without writing raw TOML.",
+     "summary": "Onboarding forms for most public modules are generated from their config structs, so setup no longer relies on hand-written TOML.",
      "theme": "Onboarding",
      "title": "Generate tenant onboarding forms from module configs"
     },
     {
      "id": "launchlayer-resources",
-     "last_activity": "2026-12-09",
+     "last_activity": "2026-12-18",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
        "number": 326,
-       "state": "open",
+       "state": "merged",
        "title": "feat(launchlayer): add Compute API provider"
       },
       {
@@ -14247,7 +14419,7 @@
      "size": "L",
      "started": "2026-11-17",
      "status": "in_progress",
-     "summary": "Workflows manage VPCs and compute lifecycle operations through LaunchLayer, so remediation can use isolated resources the platform allocates.",
+     "summary": "Workflows can manage VPCs and compute instances through LaunchLayer, including health reads and restart or power-cycle operations.",
      "theme": "Infrastructure",
      "title": "Provision VPCs and compute through LaunchLayer"
     },
@@ -14266,19 +14438,19 @@
      "size": "L",
      "started": "2026-12-01",
      "status": "in_progress",
-     "summary": "A resizable sidebar with per-user pins lets navigation grow with enabled modules, and it works across browsers and tenants.",
-     "theme": "Navigation",
+     "summary": "A resizable sidebar lets users pin pages, with pins saved per user across tenants and a responsive top-navigation More menu.",
+     "theme": "Interface",
      "title": "Configurable sidebar with persistent pins"
     },
     {
      "id": "screentest-report-v2",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-15",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
        "number": 297,
-       "state": "open",
+       "state": "merged",
        "title": "feat(screentest): \u2728 add phase cards and shareable report state"
       },
       {
@@ -14297,8 +14469,8 @@
      "size": "L",
      "started": "2026-11-18",
      "status": "in_progress",
-     "summary": "The screen-test report shows phase cards with verdicts and test counts from stored summaries, with shareable URL state for reviewers.",
-     "theme": "Screen testing",
+     "summary": "The screentest report groups summaries into phase cards with verdicts and test counts, and its state can be shared by URL.",
+     "theme": "Screening",
      "title": "Rewrite the screentest report"
     },
     {
@@ -14316,8 +14488,8 @@
      "size": "L",
      "started": "2026-11-16",
      "status": "shipped",
-     "summary": "Workflows call satellite services outside the orchestrator through Nexus, with timeouts, cancellation, and bounded concurrency, opt-in per tenant.",
-     "theme": "Integration",
+     "summary": "Workflows can call services outside the orchestrator through Temporal Nexus, with caller identity, timeouts, cancellation, and bounded concurrency.",
+     "theme": "Integrations",
      "title": "Call external services through Temporal Nexus"
     },
     {
@@ -14335,8 +14507,8 @@
      "size": "L",
      "started": "2026-11-14",
      "status": "shipped",
-     "summary": "MCS loads trusted Starlark renderers for application protocols over its SSH bridge while it keeps ownership of shell execution.",
-     "theme": "Operations UI",
+     "summary": "MCS can load trusted local Starlark renderers that supply application protocols while MCS keeps control of shell execution.",
+     "theme": "Shell Access",
      "title": "Load external Starlark renderers in MCS"
     },
     {
@@ -14360,13 +14532,13 @@
      "size": "L",
      "started": "2026-11-30",
      "status": "shipped",
-     "summary": "One activity gates and starts a phase's screen tests, which cuts per-test workflow history and child workflow load on large fleets.",
-     "theme": "Screen testing",
+     "summary": "A phase launches its screen tests from one activity instead of one child workflow per test, cutting history growth on large runs.",
+     "theme": "Screening",
      "title": "Launch screentest phases at scale"
     },
     {
      "id": "claim-nico-machines",
-     "last_activity": "2026-12-11",
+     "last_activity": "2026-12-19",
      "milestone": null,
      "refs": [
       {
@@ -14374,32 +14546,56 @@
        "number": 263,
        "state": "open",
        "title": "feat(screentest): claim NICo machines for screening from the REPL"
+      },
+      {
+       "kind": "pr",
+       "number": 397,
+       "state": "open",
+       "title": "feat(nico): let callers name the instance, read a VPC, and let NICo pick the prefix"
+      },
+      {
+       "kind": "pr",
+       "number": 264,
+       "state": "merged",
+       "title": "refactor(screentest): resolve claimed-node identity from the node registry by NICo machine ID"
       }
      ],
      "size": "M",
      "started": "2026-12-04",
      "status": "in_progress",
-     "summary": "Operators claim a list of NICo machines in one REPL call, and each machine boots the screening OS inside a break-fix network for testing.",
-     "theme": "Screen testing",
+     "summary": "Operators can claim machines for screening with one REPL call, and retried creates now reuse existing instances.",
+     "theme": "Screening",
      "title": "Claim NICo machines for screening from the REPL"
     },
     {
      "id": "reset-screentest-hosts",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 208,
+       "number": 380,
        "state": "open",
-       "title": "feat(screentest): reset selected hosts from a pipeline phase"
+       "title": "feat(screentest): serialize phase reset requests with pipeline ticks"
+      },
+      {
+       "kind": "pr",
+       "number": 208,
+       "state": "merged",
+       "title": "feat(screentest): add transactional support for phase resets"
+      },
+      {
+       "kind": "pr",
+       "number": 418,
+       "state": "open",
+       "title": "feat(screentest): launch a registered pipeline phase on selected hosts"
       }
      ],
      "size": "M",
      "started": "2026-12-01",
      "status": "in_progress",
-     "summary": "Operators rerun a phase and its successors for chosen hosts while keeping credit from earlier phases, without restarting whole pipelines.",
-     "theme": "Screen testing",
+     "summary": "Phase resets are queued in order with pipeline ticks, so a tick no longer acts on stale evidence after a reset.",
+     "theme": "Screening",
      "title": "Reset selected hosts to a pipeline phase"
     },
     {
@@ -14423,19 +14619,19 @@
      "size": "M",
      "started": "2026-12-02",
      "status": "in_progress",
-     "summary": "Starlark scripts can send multipart bodies with JSON and file parts that stream inside the activity, which supports firmware upload endpoints.",
-     "theme": "Integration",
+     "summary": "Large file uploads can stream as multipart parts without buffering the full body, which matters for firmware endpoints.",
+     "theme": "Integrations",
      "title": "Stream multipart request bodies in HTTP"
     },
     {
      "id": "objectstore-results-and-identity",
-     "last_activity": "2026-12-15",
+     "last_activity": "2026-12-17",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
        "number": 249,
-       "state": "open",
+       "state": "merged",
        "title": "feat(screentest): publish results through objectstore"
       },
       {
@@ -14448,8 +14644,8 @@
      "size": "M",
      "started": "2026-12-02",
      "status": "in_progress",
-     "summary": "Screen-test results can publish to object storage, and object storage access accepts web identity credentials for cloud deployments.",
-     "theme": "Integration",
+     "summary": "Screentest results can be published to object storage, and the storage module supports web identity credentials.",
+     "theme": "Storage",
      "title": "Publish results to object storage with web identity"
     },
     {
@@ -14465,22 +14661,22 @@
       },
       {
        "kind": "pr",
-       "number": 220,
-       "state": "merged",
-       "title": "feat(frontend): support shared application extensions"
-      },
-      {
-       "kind": "pr",
        "number": 183,
        "state": "open",
        "title": "feat(frontend): expose reusable component source package"
+      },
+      {
+       "kind": "pr",
+       "number": 220,
+       "state": "merged",
+       "title": "feat(frontend): support shared application extensions"
       }
      ],
      "size": "M",
      "started": "2026-11-24",
      "status": "shipped",
-     "summary": "Shared UI components and application extensions can be consumed by other apps without loading the full Maestro page bootstrap.",
-     "theme": "Frontend",
+     "summary": "Shared UI components and application extensions are published as packages that other applications can use without the full page bootstrap.",
+     "theme": "Interface",
      "title": "Reusable frontend component and extension packages"
     },
     {
@@ -14510,7 +14706,7 @@
      "size": "M",
      "started": "2026-11-17",
      "status": "shipped",
-     "summary": "Operators map identity-provider roles to site-wide permissions from Helm values and configuration, so access is managed in one place.",
+     "summary": "Site-wide role mappings can be rendered from Helm values, so access rules apply across tenants without per-tenant setup.",
      "theme": "Security",
      "title": "Site-wide RBAC role mappings"
     },
@@ -14529,32 +14725,13 @@
      "size": "M",
      "started": "2026-11-14",
      "status": "in_progress",
-     "summary": "An opt-in module exposes the generated NICo admin gRPC catalog, so scripts can reach older Forge sites that lack the REST endpoints.",
-     "theme": "Integration",
+     "summary": "An opt-in module exposes the NICo admin gRPC catalog for sites whose NICo version lacks the REST endpoints.",
+     "theme": "Integrations",
      "title": "Admin gRPC access for older NICo sites"
     },
     {
-     "id": "firmware-dispatch-snapshots",
-     "last_activity": "2026-12-04",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 260,
-       "state": "merged",
-       "title": "feat(schemas): add firmware and metadata snapshots to 3.0.0"
-      }
-     ],
-     "size": "M",
-     "started": "2026-12-04",
-     "status": "shipped",
-     "summary": "Schema version 3.0.0 adds firmware and metadata snapshots, which let test dispatch record the state of each node it examined.",
-     "theme": "Schemas",
-     "title": "Firmware and metadata snapshots in test dispatch"
-    },
-    {
      "id": "relay-agent-helm",
-     "last_activity": "2026-11-21",
+     "last_activity": "2026-12-21",
      "milestone": null,
      "refs": [
       {
@@ -14562,6 +14739,12 @@
        "number": 157,
        "state": "merged",
        "title": "feat(helm): add the relay Agent chart"
+      },
+      {
+       "kind": "pr",
+       "number": 431,
+       "state": "merged",
+       "title": "fix(helm): backport optional relay SSH tunnels to 0.13.0"
       },
       {
        "kind": "pr",
@@ -14573,26 +14756,32 @@
      "size": "M",
      "started": "2026-11-20",
      "status": "shipped",
-     "summary": "A dedicated chart deploys the relay agent with NICo credentials, mTLS, and optional call-home tunnels, so it installs without custom manifests.",
+     "summary": "A Helm chart deploys the relay agent with NICo credentials, mTLS, and optional call-home tunnels, simplifying first deployment.",
      "theme": "Deployment",
      "title": "Helm chart for the relay agent"
     },
     {
      "id": "simulator-end-to-end",
-     "last_activity": "2026-12-08",
+     "last_activity": "2026-12-03",
      "milestone": null,
      "refs": [
-      {
-       "kind": "pr",
-       "number": 121,
-       "state": "open",
-       "title": "refactor(rocs)!: rename the cluster simulator from MCS to ROCS"
-      },
       {
        "kind": "pr",
        "number": 134,
        "state": "merged",
        "title": "test: Add the integration test helpers and simulators"
+      },
+      {
+       "kind": "pr",
+       "number": 232,
+       "state": "merged",
+       "title": "test: Add the integration tests"
+      },
+      {
+       "kind": "pr",
+       "number": 224,
+       "state": "merged",
+       "title": "test: Restore the integration test helpers and simulators"
       },
       {
        "kind": "pr",
@@ -14604,9 +14793,9 @@
      "size": "M",
      "started": "2026-11-18",
      "status": "shipped",
-     "summary": "The renamed ROCS simulator and integration helpers let operators test a full remediation workflow before running it on a production cluster.",
+     "summary": "Integration tests run workflows against built-in simulators of clusters, MQTT, Nautobot, and other services before production deployment.",
      "theme": "Testing",
-     "title": "Built-in cluster simulator for end-to-end tests"
+     "title": "Built-in simulators for end-to-end workflow tests"
     },
     {
      "id": "kubernetes-diagnostic-reads",
@@ -14624,18 +14813,73 @@
        "number": 70,
        "state": "merged",
        "title": "feat(kubernetes): DCA-10965 close exec_in_pod's parity gaps with ssh.bash"
+      },
+      {
+       "kind": "pr",
+       "number": 94,
+       "state": "merged",
+       "title": "feat(kubernetes): report pod readiness and deletion in list_pods"
       }
      ],
      "size": "M",
      "started": "2026-11-15",
      "status": "shipped",
-     "summary": "Diagnostic workflows export pods, nodes, events, and container logs as lazy files, so evidence is available without storing contents in history.",
+     "summary": "Workflows can export pods, nodes, events, and container logs as files for diagnosis without storing their contents in history.",
      "theme": "Kubernetes",
      "title": "Read Kubernetes resources and logs for diagnostics"
     },
     {
+     "id": "mcp-validation-tools",
+     "last_activity": "2026-12-19",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 408,
+       "state": "merged",
+       "title": "feat(mcp): new tool node_registry_list and the node list API"
+      },
+      {
+       "kind": "pr",
+       "number": 398,
+       "state": "merged",
+       "title": "feat(mcp): new tools validation_artifacts and validation_artifact_download_url"
+      },
+      {
+       "kind": "pr",
+       "number": 376,
+       "state": "merged",
+       "title": "feat(mcp): validation metrics tools"
+      },
+      {
+       "kind": "pr",
+       "number": 338,
+       "state": "merged",
+       "title": "feat(mcp): validation run and result tools"
+      },
+      {
+       "kind": "pr",
+       "number": 360,
+       "state": "merged",
+       "title": "feat(mcp): expose tenant-scoped node registry lookup"
+      },
+      {
+       "kind": "pr",
+       "number": 420,
+       "state": "open",
+       "title": "feat(mcp): new tool validation_node_health_history"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-10",
+     "status": "shipped",
+     "summary": "MCP tools expose validation runs, results, artifacts, node registry, and node health history to assistants and operators.",
+     "theme": "Agents",
+     "title": "MCP tools for validation runs and node state"
+    },
+    {
      "id": "module-lifecycle-catalog",
-     "last_activity": "2026-11-19",
+     "last_activity": "2026-11-23",
      "milestone": null,
      "refs": [
       {
@@ -14646,197 +14890,308 @@
       },
       {
        "kind": "pr",
-       "number": 127,
+       "number": 163,
        "state": "merged",
-       "title": "docs: Update community documentation per NVIDIA OSS policy"
+       "title": "docs: add ROADMAP.md"
+      },
+      {
+       "kind": "pr",
+       "number": 86,
+       "state": "merged",
+       "title": "docs: document module prerequisites and minimal setup"
       }
      ],
      "size": "S",
-     "started": "2026-11-18",
+     "started": "2026-11-16",
      "status": "shipped",
-     "summary": "Every module now has a published designation of Experimental, Stable, or Deprecated, so users know which modules are safe for new workflows.",
+     "summary": "Each module now has a published lifecycle designation and catalog entry, so operators can see what is stable and what is experimental.",
      "theme": "Documentation",
      "title": "Module lifecycle designations and catalog"
     }
    ],
-   "input_hash": "e574f1a3d758303a",
+   "input_hash": "fbbc39fed18f27cd",
    "model": "claude-haiku-5-5",
    "name": "remediation-orchestrator",
-   "summary": "The project is moving toward spec-driven screen testing and remediation workflows that react to NVSentinel events, fact-triggered break-fix, and validation verdicts before nodes return to service. Agent-operated repairs under approval and policy are also in active development."
+   "summary": "The project is moving from building screentest and fact-triggered orchestration toward connecting NVSentinel health events and validation verdicts to automated repairs, as the roadmap describes. Most recent merged work hardens the platform, adds agent operations under approval, and extends providers and MCP tools."
   },
   "dsx-ai-factory/run-ai": {
-   "classified_at": "2026-12-15T02:11:52.785892+00:00",
+   "classified_at": "2026-12-22T14:33:52.668492+00:00",
    "features": [
     {
-     "id": "load-aware-inference-routing",
-     "last_activity": "2026-12-14",
-     "milestone": "3.1",
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 6240,
-       "state": "open",
-       "title": "feat(inference): loadAwareRouting API for load-aware routing (profiles, weights, model server)"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-11-30",
-     "status": "in_progress",
-     "summary": "Adds a public loadAwareRouting API so distributed inference and NIM services route requests by load and model server state.",
-     "theme": "Inference",
-     "title": "Load-aware routing for inference endpoints"
-    },
-    {
-     "id": "snapshot-inference-startup",
-     "last_activity": "2026-12-14",
-     "milestone": "3.1",
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 7539,
-       "state": "open",
-       "title": "feat(workloads): support HTTP checkpoint signals in snapshots part 1"
-      },
-      {
-       "kind": "pr",
-       "number": 7704,
-       "state": "open",
-       "title": "feat(workloads): add snapshots profiles"
-      },
-      {
-       "kind": "pr",
-       "number": 7527,
-       "state": "open",
-       "title": "docs: add Snapshot installation and fast inference replica startup"
-      },
-      {
-       "kind": "issue",
-       "number": 7225,
-       "state": "open",
-       "title": "[feature] Snapshot for inference: engine profiles for checkpoint and restore signals"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-12-09",
-     "status": "in_progress",
-     "summary": "Restores inference replicas from snapshots to start faster, with HTTP checkpoint signals and engine profiles in progress.",
-     "theme": "Inference",
-     "title": "Faster inference replica startup with Snapshot"
-    },
-    {
      "id": "native-workflows",
-     "last_activity": "2026-12-14",
-     "milestone": null,
+     "last_activity": "2026-12-22",
+     "milestone": "3.1",
      "refs": [
       {
        "kind": "pr",
-       "number": 7689,
+       "number": 8436,
        "state": "open",
-       "title": "Workflows wrapper"
+       "title": "feat(workflows): add native workflow cancellation API and UI"
       },
       {
        "kind": "pr",
-       "number": 7538,
+       "number": 8882,
        "state": "open",
-       "title": "Install and execute the wrapper for native workflows"
+       "title": "workflows-sync-start-impl"
       },
       {
        "kind": "pr",
-       "number": 6898,
+       "number": 8858,
        "state": "merged",
-       "title": "Add release-managed workflow wrapper image and cluster reporting"
+       "title": "workflows-group-port"
+      },
+      {
+       "kind": "pr",
+       "number": 8422,
+       "state": "merged",
+       "title": "workflows-leader"
+      },
+      {
+       "kind": "pr",
+       "number": 8684,
+       "state": "open",
+       "title": "docs: add native workflows documentation"
+      },
+      {
+       "kind": "pr",
+       "number": 8696,
+       "state": "merged",
+       "title": "chore(e2e): regenerate workloads and authorization API clients for native workflows"
       },
       {
        "kind": "issue",
-       "number": 7694,
+       "number": 8864,
        "state": "open",
-       "title": "[feature] Run workflow tasks under the Run:ai task wrapper"
+       "title": "[feature] Native workflow cancellation APIs, batching and workload-page integration"
       },
       {
        "kind": "issue",
-       "number": 7522,
+       "number": 8883,
        "state": "open",
-       "title": "[feature] Native workflow support"
+       "title": "[feature] Add runai workflow submit"
       }
      ],
      "size": "XL",
-     "started": "2026-12-07",
+     "started": "2026-12-20",
      "status": "in_progress",
-     "summary": "Lets users chain dependent CPU and GPU tasks as workflows, with a release-managed wrapper that runs each task.",
+     "summary": "Lets users submit, run, cancel and inspect multi-task workflows through the API, CLI and UI as first-class Run:ai workloads.",
      "theme": "Workloads",
      "title": "Native workflows with a Run:ai task wrapper"
     },
     {
-     "id": "dynamo-support",
-     "last_activity": "2026-12-14",
+     "id": "node-pool-scheduling",
+     "last_activity": "2026-12-22",
      "milestone": "3.1",
      "refs": [
       {
-       "kind": "issue",
-       "number": 7695,
+       "kind": "pr",
+       "number": 8680,
        "state": "open",
-       "title": "[feature] Dynamo 1.7.x support"
-      },
-      {
-       "kind": "issue",
-       "number": 7696,
-       "state": "open",
-       "title": "[docs] Dynamo 1.7.x support on Run:ai"
+       "title": "Enable node pool scheduling modes and preserve Guaranteed Quota on upgrade"
       },
       {
        "kind": "pr",
-       "number": 7562,
+       "number": 8687,
        "state": "open",
-       "title": "Fix Dynamo role template extraction for MNNVL"
+       "title": "Enable Proportional and Ranked in the node pool wizard after migration"
+      },
+      {
+       "kind": "pr",
+       "number": 8402,
+       "state": "merged",
+       "title": "Remove the restricted scheduling warning and show Empty for missing GPU capacity"
+      },
+      {
+       "kind": "pr",
+       "number": 8873,
+       "state": "merged",
+       "title": "docs: existing node pools stay Guaranteed quota; add API steps to switch mode"
       },
       {
        "kind": "issue",
-       "number": 5509,
+       "number": 8675,
        "state": "open",
-       "title": "[bug] Extract Dynamo v1beta1 role templates in Karta for MNNVL"
+       "title": "[docs] Node pool scheduling modes"
+      },
+      {
+       "kind": "issue",
+       "number": 4271,
+       "state": "open",
+       "title": "[feature] Node pool flow: migrate scheduling capabilities and turn them on"
+      },
+      {
+       "kind": "issue",
+       "number": 8860,
+       "state": "open",
+       "title": "[feature] Switch an existing node pool from Guaranteed quota to Ranked or Proportional in the UI"
       }
      ],
      "size": "L",
-     "started": "2026-11-18",
+     "started": "2026-11-04",
      "status": "in_progress",
-     "summary": "Extends Karta and MNNVL handling so Dynamo role templates work on Run:ai, with docs for Dynamo 1.7.x planned.",
-     "theme": "Inference",
-     "title": "Dynamo 1.7 and v1beta1 role support"
+     "summary": "Adds Proportional, Ranked and Guaranteed quota modes per node pool, keeping existing pools on Guaranteed quota during upgrade.",
+     "theme": "Scheduling",
+     "title": "Node pool scheduling modes and guaranteed quota"
     },
     {
-     "id": "guided-cluster-install",
-     "last_activity": "2026-12-14",
+     "id": "quota-delegation",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 8089,
+       "state": "open",
+       "title": "Allow quota management to be delegated to worker cluster Kubernetes objects"
+      },
+      {
+       "kind": "issue",
+       "number": 5646,
+       "state": "open",
+       "title": "[feature]  Allow quota management to be delegated to Kubernetes worker clusters"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-20",
+     "status": "in_progress",
+     "summary": "Lets platform teams manage Project and Department quotas through Kubernetes resources on worker clusters while Run:ai keeps scheduling and visibility.",
+     "theme": "Resource management",
+     "title": "Delegate quota management to worker cluster Kubernetes objects"
+    },
+    {
+     "id": "snapshot-inference-startup",
+     "last_activity": "2026-12-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 8221,
+       "state": "merged",
+       "title": "feat(workloads): add snapshots custom profile - SGLang"
+      },
+      {
+       "kind": "pr",
+       "number": 8062,
+       "state": "open",
+       "title": "feat(workloads): add snapshots custom profile - triton"
+      },
+      {
+       "kind": "pr",
+       "number": 7527,
+       "state": "merged",
+       "title": "docs: add Snapshot installation and fast inference replica startup"
+      },
+      {
+       "kind": "issue",
+       "number": 2627,
+       "state": "open",
+       "title": "[feature] Snapshot: reusable snapshots across deployments"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-10-14",
+     "status": "in_progress",
+     "summary": "Restores inference replicas from snapshots to cut startup time, with custom snapshot profiles for SGLang and other engines.",
+     "theme": "Inference",
+     "title": "Faster inference replica startup with Snapshot"
+    },
+    {
+     "id": "load-aware-inference-routing",
+     "last_activity": "2026-12-22",
      "milestone": "3.1",
      "refs": [
       {
        "kind": "pr",
-       "number": 7533,
-       "state": "open",
-       "title": "feat(frontend): guided cluster installation in the new cluster wizard"
-      },
-      {
-       "kind": "pr",
-       "number": 7222,
+       "number": 8431,
        "state": "merged",
-       "title": "feat(cluster-service): return guided installation steps in cluster install info"
+       "title": "feat(workloads-manager): set the leastLoaded and cacheAffinity routing weights for the benchmark"
       },
       {
        "kind": "issue",
-       "number": 5313,
+       "number": 8401,
        "state": "open",
-       "title": "[feature] Cluster creation: version option for the guided installation path"
+       "title": "[docs] Inference-aware routing"
       }
      ],
-     "size": "L",
-     "started": "2026-11-16",
+     "size": "XL",
+     "started": "2026-12-20",
      "status": "in_progress",
-     "summary": "Lets admins pick guided or Helm installation in the cluster wizard, with commands tailored to the chosen type.",
-     "theme": "Installation",
-     "title": "Guided cluster installation with install type choice"
+     "summary": "Routes inference requests using least-loaded and cache-affinity weights, with documentation for how routing decisions are made.",
+     "theme": "Inference",
+     "title": "Load-aware routing for inference endpoints"
+    },
+    {
+     "id": "inference-timeout-policy",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 8567,
+       "state": "open",
+       "title": "feat(workloads): add response-start and idle timeouts to inference serving configuration"
+      },
+      {
+       "kind": "pr",
+       "number": 6991,
+       "state": "open",
+       "title": "fix(inference): serving proxy upstream timeout defaults to 300 s"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-07",
+     "status": "in_progress",
+     "summary": "Adds response-start and idle timeouts beside request timeouts so long streams can be told apart from hung requests.",
+     "theme": "Inference",
+     "title": "Policy-controlled inference request timeouts"
+    },
+    {
+     "id": "inference-autoscaling-window",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 8441,
+       "state": "open",
+       "title": "feat(workloads): add scaleWindowSeconds to inference autoscaling"
+      },
+      {
+       "kind": "pr",
+       "number": 7040,
+       "state": "open",
+       "title": "fix(composer): accept latency and custom metrics without minReplicas"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-07",
+     "status": "in_progress",
+     "summary": "Adds scaleWindowSeconds so bursty inference traffic no longer scales replicas on the cluster default window.",
+     "theme": "Inference",
+     "title": "Configurable autoscaling window for standard inference"
+    },
+    {
+     "id": "inference-rolling-updates",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 8388,
+       "state": "open",
+       "title": "Expose rolling update settings for distributed inference"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-19",
+     "status": "in_progress",
+     "summary": "Lets users change the rollout strategy so one- and two-replica distributed inference updates do not drop serving capacity.",
+     "theme": "Inference",
+     "title": "Rolling update settings for distributed inference"
     },
     {
      "id": "kata-krab-gpu-stack",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-13",
      "milestone": null,
      "refs": [
       {
@@ -14844,93 +15199,160 @@
        "number": 7516,
        "state": "open",
        "title": "feat(kata): run Run:ai on a cluster whose GPU stack is KRAB, not the GPU operator"
-      },
-      {
-       "kind": "issue",
-       "number": 7567,
-       "state": "open",
-       "title": "Kata Sandboxing - LL Design"
       }
      ],
      "size": "XL",
      "started": "2026-12-11",
      "status": "in_progress",
-     "summary": "Lets Run:ai run on clusters without the GPU operator by replacing operator-dependent checks, so health and GPU totals stay accurate.",
-     "theme": "Platform",
-     "title": "Run on clusters whose GPU stack is KRAB"
+     "summary": "Lets Run:ai run on clusters that use KRAB instead of the NVIDIA GPU operator, so health and inventory checks no longer assume the operator.",
+     "theme": "Infrastructure",
+     "title": "Run on clusters whose GPU stack is KRAB, not the GPU operator"
     },
     {
-     "id": "v3-project-department-forms",
-     "last_activity": "2026-12-14",
+     "id": "dra-resource-accounting",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 7529,
-       "state": "merged",
-       "title": "Add the V3 department form"
-      },
-      {
-       "kind": "pr",
-       "number": 7541,
+       "number": 8677,
        "state": "open",
-       "title": "Add the V3 project form"
+       "title": "status-updater: read workload GPU memory from DRA ResourceSlices"
       },
       {
        "kind": "pr",
-       "number": 7528,
-       "state": "merged",
-       "title": "Skip the e2e tests that drive the V2 department form"
-      }
-     ],
-     "size": "L",
-     "started": "2026-12-13",
-     "status": "in_progress",
-     "summary": "Replaces the V2 quota steps with a wizard driven by node pool scheduling mode, and adds a V3 project form.",
-     "theme": "Organization",
-     "title": "V3 department and project forms"
-    },
-    {
-     "id": "gpu-type-and-sharing-selection",
-     "last_activity": "2026-12-13",
-     "milestone": "3.1",
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 6637,
-       "state": "merged",
-       "title": "Add GPU model and sharing-mode selection to workload forms"
+       "number": 8223,
+       "state": "open",
+       "title": "cluster-sync-resourceslice-watch"
       },
       {
        "kind": "pr",
-       "number": 7220,
+       "number": 8215,
        "state": "merged",
-       "title": "Support GPU type selection in compute assets"
+       "title": "read node GPU info from DRA ResourceSlices"
+      },
+      {
+       "kind": "pr",
+       "number": 7523,
+       "state": "open",
+       "title": "feat(workload-exporter): resolve CPU/memory from DRA claims"
+      },
+      {
+       "kind": "pr",
+       "number": 8690,
+       "state": "merged",
+       "title": "unite DRAParser and GpuInventoryReader"
+      },
+      {
+       "kind": "pr",
+       "number": 8418,
+       "state": "merged",
+       "title": "fix(go-operator): fall back to DCGM GPU count in resources_per_nodepool for DRA nodes"
       },
       {
        "kind": "issue",
-       "number": 3953,
+       "number": 6244,
        "state": "open",
-       "title": "[feature] Add a GPU type to compute resource assets"
+       "title": "cluster-sync add ResourceSlices to cache client watch"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-30",
+     "status": "in_progress",
+     "summary": "Reads GPU inventory and per-workload CPU, memory and GPU memory from DRA ResourceSlices and claims so usage metrics stay accurate.",
+     "theme": "Scheduling",
+     "title": "DRA-aware GPU, CPU and memory accounting"
+    },
+    {
+     "id": "dynamo-support",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 8688,
+       "state": "merged",
+       "title": "fix(ewi): report Running when a DynamoGraphDeployment becomes ready"
+      },
+      {
+       "kind": "issue",
+       "number": 7696,
+       "state": "open",
+       "title": "[docs] Dynamo 1.7.x support on Run:ai"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-14",
+     "status": "in_progress",
+     "summary": "Keeps Dynamo graph deployments on Run:ai in sync with their external workload status, including Dynamo 1.7 documentation.",
+     "theme": "Inference",
+     "title": "Dynamo 1.7 and v1beta1 role support"
+    },
+    {
+     "id": "guided-cluster-install",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 8040,
+       "state": "merged",
+       "title": "feat(frontend): cancel on the installation step of the New cluster flow"
+      },
+      {
+       "kind": "pr",
+       "number": 8861,
+       "state": "merged",
+       "title": "[release-3.0] Revert \"feat(frontend): cancel on the installation step of the New cluster flow\""
+      },
+      {
+       "kind": "pr",
+       "number": 8398,
+       "state": "merged",
+       "title": "[release-3.0] feat(frontend): cancel on the installation step of the New cluster flow (#8040)"
+      },
+      {
+       "kind": "issue",
+       "number": 3942,
+       "state": "open",
+       "title": "[feature] A setting to replace the New cluster wizard when clusters are installed by other tooling"
+      },
+      {
+       "kind": "pr",
+       "number": 8078,
+       "state": "open",
+       "title": "docs: guided and manual Helm installation in the cluster wizard"
       }
      ],
      "size": "L",
      "started": "2026-11-01",
-     "status": "shipped",
-     "summary": "Lets users pick GPU models and sharing modes in workload forms, and set GPU type on compute assets.",
-     "theme": "Scheduling",
-     "title": "GPU type and sharing mode in workload forms"
+     "status": "in_progress",
+     "summary": "Guides cluster creation with Helm or manual install steps and lets users cancel from the installation step, though the release-3.0 backport was reverted.",
+     "theme": "Installation",
+     "title": "Guided cluster installation with install type choice"
     },
     {
      "id": "gpu-fractions",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-22",
      "milestone": "3.1",
      "refs": [
       {
        "kind": "pr",
-       "number": 7531,
+       "number": 8686,
+       "state": "merged",
+       "title": "Validate GPU memory requests against per-device capacity"
+      },
+      {
+       "kind": "pr",
+       "number": 8425,
+       "state": "merged",
+       "title": "Preserve GPU device counts for multi-GPU memory requests"
+      },
+      {
+       "kind": "pr",
+       "number": 8426,
        "state": "open",
-       "title": "docs: GPU fractions enhancement for workload submission"
+       "title": "Validate gpuMemoryRequest even when no GPU memory limit is set"
       },
       {
        "kind": "pr",
@@ -14946,257 +15368,40 @@
       },
       {
        "kind": "pr",
-       "number": 6089,
+       "number": 8088,
        "state": "open",
-       "title": "Compose compute.extendedResources for inference workloads"
+       "title": "Fix GPU portion percentage display in compute resources"
       },
       {
        "kind": "issue",
-       "number": 3989,
+       "number": 8679,
        "state": "open",
-       "title": "[docs] GPU fractions enhancement: product documentation for 3.1"
+       "title": "[feature] GPU memory per device: show absolute memory with percentage, and limit memory requests to device memory"
       }
      ],
      "size": "M",
-     "started": "2026-11-02",
+     "started": "2026-12-03",
      "status": "in_progress",
-     "summary": "Adds renamed GPU memory fraction options and rejects invalid combinations at submission so workloads fail early with clear errors.",
-     "theme": "Scheduling",
+     "summary": "Validates GPU memory requests against per-device capacity and rejects invalid fractional requests before they reach the scheduler.",
+     "theme": "Workloads",
      "title": "GPU fractions with extended resource validation"
     },
     {
-     "id": "nim-gpu-recommendations",
-     "last_activity": "2026-12-14",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 7572,
-       "state": "open",
-       "title": "Show GPU recommendations for NIM models in compute resources"
-      },
-      {
-       "kind": "pr",
-       "number": 7530,
-       "state": "open",
-       "title": "docs: add GPU sizing recommendations for NVIDIA NIM"
-      }
-     ],
-     "size": "M",
-     "started": "2026-12-13",
-     "status": "in_progress",
-     "summary": "Shows the minimum compatible GPU allocation for a selected NIM model when creating an inference workload.",
-     "theme": "Inference",
-     "title": "GPU recommendations for NIM models"
-    },
-    {
-     "id": "dra-resource-accounting",
-     "last_activity": "2026-12-14",
-     "milestone": "3.1",
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 7523,
-       "state": "open",
-       "title": "feat(workload-exporter): resolve CPU/memory from DRA claims"
-      },
-      {
-       "kind": "issue",
-       "number": 2700,
-       "state": "open",
-       "title": "[feature] workload-exporter: Resolve CPU/memory count from DRA claims"
-      },
-      {
-       "kind": "issue",
-       "number": 2698,
-       "state": "open",
-       "title": "[feature] status-updater: Resolve GPU count from DRA claims"
-      },
-      {
-       "kind": "issue",
-       "number": 2696,
-       "state": "open",
-       "title": "[feature] DRA support in Run:ai metrics"
-      },
-      {
-       "kind": "pr",
-       "number": 6357,
-       "state": "open",
-       "title": "fix(cluster-sync): recognize DRA GPU components in node readiness check"
-      },
-      {
-       "kind": "issue",
-       "number": 5907,
-       "state": "open",
-       "title": "[feature] runai-cluster Add a ResourceSlice reader that derives GPU count, product and memory per node"
-      }
-     ],
-     "size": "L",
-     "started": "2026-10-15",
-     "status": "in_progress",
-     "summary": "Reads CPU, memory and GPU allocation from DRA claims and node readiness so metrics and status stay correct on DRA clusters.",
-     "theme": "Observability",
-     "title": "DRA-aware GPU, CPU and memory accounting"
-    },
-    {
-     "id": "yaml-workload-editing",
-     "last_activity": "2026-12-14",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 7690,
-       "state": "open",
-       "title": "Enable editing YAML workloads from the Workloads grid"
-      },
-      {
-       "kind": "pr",
-       "number": 6899,
-       "state": "merged",
-       "title": "Report YAML workload update results through workload sync"
-      }
-     ],
-     "size": "M",
-     "started": "2026-12-07",
-     "status": "in_progress",
-     "summary": "Lets users reopen a rejected YAML workload, correct it, and resubmit from the grid, with eligibility checks.",
-     "theme": "Workloads",
-     "title": "Edit YAML workloads from the Workloads grid"
-    },
-    {
-     "id": "inference-timeout-policy",
-     "last_activity": "2026-12-14",
-     "milestone": "3.1",
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 7692,
-       "state": "open",
-       "title": "feat(inference): use policy for request timeout limits"
-      },
-      {
-       "kind": "pr",
-       "number": 6991,
-       "state": "open",
-       "title": "fix(inference): serving proxy upstream timeout defaults to 300 s"
-      },
-      {
-       "kind": "issue",
-       "number": 4375,
-       "state": "open",
-       "title": "[feature] Allow inference request timeout beyond 10 minutes with a configurable maximum"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-05",
-     "status": "in_progress",
-     "summary": "Moves the default request timeout into system policy so administrators can allow longer inference requests.",
-     "theme": "Policies",
-     "title": "Policy-controlled inference request timeouts"
-    },
-    {
-     "id": "authorized-workload-endpoints",
-     "last_activity": "2026-12-14",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 6514,
-       "state": "merged",
-       "title": "fix(inference): protected DistributedInference without external access, and the standalone auth proxy only on clusters that support it"
-      },
-      {
-       "kind": "pr",
-       "number": 7224,
-       "state": "merged",
-       "title": "fix(workloads): authorize event reads by workload ID"
-      },
-      {
-       "kind": "pr",
-       "number": 7438,
-       "state": "merged",
-       "title": "fix(workloads): authorize endpoint reads by workload ID"
-      },
-      {
-       "kind": "pr",
-       "number": 7446,
-       "state": "open",
-       "title": "docs: add tutorial for workload endpoint authorization (Workloads v2)"
-      }
-     ],
-     "size": "M",
-     "started": "2026-12-02",
-     "status": "shipped",
-     "summary": "Restricts access to published workload endpoints using the Workloads v2 API, with a tutorial in progress.",
-     "theme": "Security",
-     "title": "Authorized workload endpoints for Workloads v2"
-    },
-    {
-     "id": "control-plane-default-deny",
-     "last_activity": "2026-12-10",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 7072,
-       "state": "merged",
-       "title": "control-plane chart: default-deny ingress NetworkPolicy for CP namespace"
-      }
-     ],
-     "size": "M",
-     "started": "2026-12-08",
-     "status": "shipped",
-     "summary": "Blocks direct unauthenticated access to internal control plane services, allowing only same-namespace and Traefik HTTP traffic.",
-     "theme": "Security",
-     "title": "Default-deny ingress for the control plane namespace"
-    },
-    {
-     "id": "ipv6-support",
-     "last_activity": "2026-12-14",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 7682,
-       "state": "open",
-       "title": "fix(ipv6): make workload endpoints and CLI login work with IPv6 addresses"
-      },
-      {
-       "kind": "pr",
-       "number": 5428,
-       "state": "open",
-       "title": "fix(ipv6): map and fix IPv6-only address handling"
-      },
-      {
-       "kind": "issue",
-       "number": 6377,
-       "state": "open",
-       "title": "Make UI, API, CLI and workload endpoints reachable over IPv6"
-      },
-      {
-       "kind": "pr",
-       "number": 7683,
-       "state": "merged",
-       "title": "fix(control-plane-chart): support Keycloak reach dual-record hosts on IPv6-only clusters"
-      }
-     ],
-     "size": "M",
-     "started": "2026-11-17",
-     "status": "in_progress",
-     "summary": "Fixes address handling so UI, API, CLI and workload endpoints work on IPv6-only clusters.",
-     "theme": "Networking",
-     "title": "IPv6 support for endpoints, CLI and frontend"
-    },
-    {
      "id": "inference-token-metrics",
-     "last_activity": "2026-12-13",
-     "milestone": "3.1",
+     "last_activity": "2026-12-22",
+     "milestone": null,
      "refs": [
       {
-       "kind": "issue",
-       "number": 3756,
+       "kind": "pr",
+       "number": 8568,
        "state": "open",
-       "title": "[feature] Display input and output token counts for inference models"
+       "title": "feat(metrics): p50, p95 and p99 latency for standard inference workloads"
+      },
+      {
+       "kind": "pr",
+       "number": 8566,
+       "state": "open",
+       "title": "feat(workloads): expose the vLLM request failure rate as a workload and pod metric"
       },
       {
        "kind": "pr",
@@ -15206,84 +15411,114 @@
       },
       {
        "kind": "issue",
+       "number": 3756,
+       "state": "open",
+       "title": "[feature] Display input and output token counts for inference models"
+      },
+      {
+       "kind": "issue",
        "number": 6058,
        "state": "open",
        "title": "[test] E2E validation of vLLM workload token totals in a real Run:ai environment"
+      },
+      {
+       "kind": "issue",
+       "number": 7550,
+       "state": "open",
+       "title": "[feature] Add latency percentiles (p50, p95, p99) to the inference workload metrics"
       }
      ],
      "size": "M",
      "started": "2026-10-29",
      "status": "in_progress",
-     "summary": "Reports vLLM input and output token totals per workload, with end-to-end validation against a real engine in progress.",
+     "summary": "Exposes token totals, p50/p95/p99 latency and vLLM request failure rate for inference workloads and pods.",
      "theme": "Observability",
-     "title": "Input and output token totals for inference"
+     "title": "Inference latency, token and failure metrics"
     },
     {
-     "id": "node-pool-scheduling",
-     "last_activity": "2026-12-13",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "issue",
-       "number": 4271,
-       "state": "open",
-       "title": "[feature] Node pool flow: migrate scheduling capabilities and turn them on"
-      },
-      {
-       "kind": "pr",
-       "number": 6647,
-       "state": "merged",
-       "title": "Reset node pool weights from quota when custom weights turn on"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-04",
-     "status": "in_progress",
-     "summary": "Turns on per-node-pool scheduling capabilities and resets weights from quota so over-quota splits do not change unexpectedly.",
-     "theme": "Scheduling",
-     "title": "Node pool weights and scheduling capabilities"
-    },
-    {
-     "id": "mig-mixed-accounting",
-     "last_activity": "2026-12-07",
+     "id": "ipv6-support",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 4932,
+       "number": 8692,
        "state": "open",
-       "title": "fix(status-updater): account MIG slices requested via extendedResources on mixed nodes"
+       "title": "docs: document IPv6-only cluster support"
       },
       {
        "kind": "issue",
-       "number": 4928,
+       "number": 6383,
        "state": "open",
-       "title": "[bug] MIG slices requested via extendedResources on a mig.strategy=mixed node are not accounted (allocatedResources empty, runningPods 0)"
-      },
-      {
-       "kind": "issue",
-       "number": 5104,
-       "state": "open",
-       "title": "[feature] First-class MIG profile request for native workloads on mig.strategy=mixed nodes"
+       "title": "Document IPv6 in Run:ai's docs"
       }
      ],
      "size": "M",
-     "started": "2026-11-11",
+     "started": "2026-12-01",
      "status": "in_progress",
-     "summary": "Counts MIG slices requested via extended resources on mixed nodes so running pods show correct allocation.",
-     "theme": "Scheduling",
-     "title": "MIG accounting on mixed-strategy nodes"
+     "summary": "Documents and supports IPv6-only clusters with the same charts, so IPv6 users get working endpoints and CLI output.",
+     "theme": "Networking",
+     "title": "IPv6 support for endpoints, CLI and frontend"
     },
     {
-     "id": "amd-gpu-support",
-     "last_activity": "2026-12-02",
+     "id": "node-pool-tuning-guard",
+     "last_activity": "2026-12-21",
      "milestone": null,
      "refs": [
       {
-       "kind": "pr",
-       "number": 3950,
+       "kind": "issue",
+       "number": 8415,
        "state": "open",
-       "title": "cluster-sync: count AMD GPUs (amd.com/gpu) in the node inventory"
+       "title": "Move the USE_MOCKS switch to a build flag in tenants-manager"
+      },
+      {
+       "kind": "issue",
+       "number": 8414,
+       "state": "open",
+       "title": "Move the USE_MOCKS switch to a build flag in notifications-proxy"
+      },
+      {
+       "kind": "issue",
+       "number": 8413,
+       "state": "open",
+       "title": "Move the USE_MOCKS switch to a build flag in metrics-service"
+      },
+      {
+       "kind": "issue",
+       "number": 8412,
+       "state": "open",
+       "title": "Move the USE_MOCKS switch to a build flag in identity-manager"
+      },
+      {
+       "kind": "issue",
+       "number": 8411,
+       "state": "open",
+       "title": "Move the USE_MOCKS switch to a build flag in bff-service"
+      },
+      {
+       "kind": "issue",
+       "number": 8410,
+       "state": "open",
+       "title": "Move the USE_MOCKS switch to a build flag in audit-service"
+      }
+     ],
+     "size": "S",
+     "started": "2026-12-20",
+     "status": "in_progress",
+     "summary": "Moves the USE_MOCKS switch to a build flag in several services so a deployed binary cannot enable mock backends.",
+     "theme": "Security",
+     "title": "Build-time flags for compile-time configuration"
+    },
+    {
+     "id": "amd-gpu-support",
+     "last_activity": "2026-12-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 4274,
+       "state": "open",
+       "title": "[feature] AMD GPU metrics from the AMD GPU Operator's Device Metrics Exporter"
       },
       {
        "kind": "issue",
@@ -15292,17 +15527,17 @@
        "title": "[bug] cluster-sync: AMD GPUs missing from the node inventory (type, count) and from the Overview GPU total"
       },
       {
-       "kind": "issue",
-       "number": 4274,
+       "kind": "pr",
+       "number": 3950,
        "state": "open",
-       "title": "[feature] AMD GPU metrics from the AMD GPU Operator's Device Metrics Exporter"
+       "title": "cluster-sync: count AMD GPUs (amd.com/gpu) in the node inventory"
       }
      ],
      "size": "M",
      "started": "2026-11-01",
      "status": "in_progress",
-     "summary": "Counts AMD GPUs in node inventory and measures them, so totals and utilization include AMD hardware.",
-     "theme": "Observability",
+     "summary": "Counts AMD GPUs in node inventory and exports Device Metrics Exporter data so AMD totals appear in Overview and Analytics.",
+     "theme": "Resource management",
      "title": "AMD GPU inventory and metrics"
     },
     {
@@ -15320,47 +15555,34 @@
      "size": "M",
      "started": "2026-12-02",
      "status": "in_progress",
-     "summary": "Adds an optional size limit to the git-sync volume so policies can cap disk use and prevent node disk pressure.",
+     "summary": "Adds an optional size limit to the git-sync emptyDir so one workload cannot fill the node disk and trigger evictions.",
      "theme": "Storage",
      "title": "Size limit for git-sync data sources"
     },
     {
-     "id": "node-pool-tuning-guard",
-     "last_activity": "2026-12-14",
+     "id": "mig-mixed-accounting",
+     "last_activity": "2026-12-16",
      "milestone": null,
      "refs": [
       {
-       "kind": "pr",
-       "number": 6641,
+       "kind": "issue",
+       "number": 5104,
        "state": "open",
-       "title": "feat(config): add bflags package for compile-time flags"
-      }
-     ],
-     "size": "S",
-     "started": "2026-12-03",
-     "status": "in_progress",
-     "summary": "Adds a bflag config tag so selected settings are fixed at build time and cannot be changed at runtime.",
-     "theme": "Platform",
-     "title": "Build-time flags for compile-time configuration"
-    },
-    {
-     "id": "policy-availability-details",
-     "last_activity": "2026-12-13",
-     "milestone": null,
-     "refs": [
+       "title": "[feature] First-class MIG profile request for native workloads on mig.strategy=mixed nodes"
+      },
       {
        "kind": "pr",
-       "number": 7068,
-       "state": "merged",
-       "title": "Show availability details in policy statuses"
+       "number": 7038,
+       "state": "open",
+       "title": "docs: request MIG profiles in mixed strategy as a nvidia.com/mig-<profile> resource"
       }
      ],
-     "size": "S",
-     "started": "2026-12-08",
-     "status": "shipped",
-     "summary": "Shows GVK availability and mapping details in the Policies list so admins can see why a policy is not applied.",
-     "theme": "Policies",
-     "title": "Policy availability details in policy statuses"
+     "size": "M",
+     "started": "2026-11-12",
+     "status": "planned",
+     "summary": "Lets practitioners request a specific MIG profile on nodes using the mixed MIG strategy instead of a generic GPU count.",
+     "theme": "Resource management",
+     "title": "MIG accounting on mixed-strategy nodes"
     },
     {
      "id": "confidential-computing",
@@ -15377,76 +15599,814 @@
      "size": "XL",
      "started": "2026-10-22",
      "status": "planned",
-     "summary": "Would let Run:ai run on confidential computing clusters so workload data stays protected in CPU and GPU memory.",
+     "summary": "Adds whole-cluster confidential computing so workload data stays protected in CPU and GPU memory from privileged infrastructure access.",
      "theme": "Security",
      "title": "Confidential computing for whole clusters"
     },
     {
-     "id": "community-cli-api-gaps",
-     "last_activity": "2026-12-13",
+     "id": "control-plane-default-deny",
+     "last_activity": "2026-12-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 7839,
+       "state": "merged",
+       "title": "control-plane chart: default-deny ingress NetworkPolicy for CP namespace"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-15",
+     "status": "shipped",
+     "summary": "Blocks direct access to internal control plane services by default, allowing only same-namespace and Traefik HTTP traffic.",
+     "theme": "Security",
+     "title": "Default-deny ingress for the control plane namespace"
+    },
+    {
+     "id": "authorized-workload-endpoints",
+     "last_activity": "2026-12-22",
+     "milestone": "3.1",
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 8685,
+       "state": "open",
+       "title": "Include missing Ingress and serving URLs in workload endpoints"
+      },
+      {
+       "kind": "issue",
+       "number": 8877,
+       "state": "open",
+       "title": "[docs] Explain how to view discovered workload endpoint URLs"
+      },
+      {
+       "kind": "issue",
+       "number": 8878,
+       "state": "open",
+       "title": "[bug] Formatted workload list omits discovered endpoint URLs"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-21",
+     "status": "in_progress",
+     "summary": "Ensures workload endpoints include usable serving and Ingress URLs, and documents how to view discovered endpoints.",
+     "theme": "Workloads",
+     "title": "Authorized workload endpoints for Workloads v2"
+    },
+    {
+     "id": "control-plane-api-hardening",
+     "last_activity": "2026-12-21",
      "milestone": null,
      "refs": [
       {
        "kind": "issue",
-       "number": 7559,
+       "number": 5769,
        "state": "open",
-       "title": "[feature] Add `runai node describe` and `runai nodepool describe` backed by the get-by-id and metrics endpoints"
+       "title": "Control-plane internal (authorization) API hardening"
+      },
+      {
+       "kind": "pr",
+       "number": 7839,
+       "state": "merged",
+       "title": "control-plane chart: default-deny ingress NetworkPolicy for CP namespace"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-23",
+     "status": "proposed",
+     "summary": "Proposes tighter isolation of internal control plane APIs so workloads in shared clusters cannot reach them directly.",
+     "theme": "Security",
+     "title": "Control-plane internal API hardening"
+    },
+    {
+     "id": "kserve-llm-inference-type",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 8387,
+       "state": "open",
+       "title": "Add a built-in workload type for KServe LLMInferenceService"
       },
       {
        "kind": "issue",
-       "number": 7558,
+       "number": 7561,
        "state": "open",
-       "title": "[feature] Add describe and delete commands for projects and a describe command for departments"
-      },
-      {
-       "kind": "issue",
-       "number": 7557,
-       "state": "open",
-       "title": "[feature] Add `runai datavolume describe` and `runai datavolume delete` commands"
-      },
-      {
-       "kind": "issue",
-       "number": 7551,
-       "state": "open",
-       "title": "[feature] Show revisions in `runai inference describe`"
-      },
-      {
-       "kind": "issue",
-       "number": 7548,
-       "state": "open",
-       "title": "[feature] Add pagination, sorting and filtering to revision pods, and a revision pods count endpoint"
-      },
-      {
-       "kind": "issue",
-       "number": 7547,
-       "state": "open",
-       "title": "[feature] Add pagination, sorting, filtering and search to the inference revisions list"
-      },
-      {
-       "kind": "issue",
-       "number": 7555,
-       "state": "open",
-       "title": "[feature] Return project and department telemetry as CSV when the request has Accept: text/csv"
-      },
-      {
-       "kind": "issue",
-       "number": 7554,
-       "state": "open",
-       "title": "[feature] Implement GET /api/v1/org-unit/departments/telemetry (currently panics with \"implement me\")"
+       "title": "[feature] Add a built-in workload type for KServe LLMInferenceService so its manifest can be submitted through the Workloads V2 API"
       }
      ],
      "size": "M",
      "started": "2026-12-13",
-     "status": "planned",
-     "summary": "Adds describe and delete commands, pagination, CSV telemetry and missing endpoints that community contributors have proposed.",
-     "theme": "CLI",
-     "title": "CLI and API gaps for describe, paging and telemetry"
+     "status": "in_progress",
+     "summary": "Adds a built-in workload type so KServe LLMInferenceService manifests can be submitted through the Workloads v2 API.",
+     "theme": "Inference",
+     "title": "Built-in workload type for KServe LLMInferenceService"
+    },
+    {
+     "id": "synchronized-task-start",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 8882,
+       "state": "open",
+       "title": "workflows-sync-start-impl"
+      },
+      {
+       "kind": "issue",
+       "number": 8879,
+       "state": "open",
+       "title": "[feature] Group stop and synchronized start for tasks that use the host network"
+      },
+      {
+       "kind": "pr",
+       "number": 8422,
+       "state": "merged",
+       "title": "workflows-leader"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-20",
+     "status": "in_progress",
+     "summary": "Starts and stops grouped workflow tasks together, so host-network distributed jobs begin at the same time.",
+     "theme": "Workflows",
+     "title": "Group stop and synchronized start for workflow tasks"
     }
    ],
-   "input_hash": "cb0a63ba03554286",
+   "input_hash": "ea055dd2146ed1ad",
    "model": "claude-haiku-5-5",
    "name": "run-ai",
-   "summary": "The project is heading toward broader inference serving, with load-aware routing, Snapshot fast starts, and Dynamo support, plus native workflows and GPU scheduling across NVIDIA and AMD hardware. Most work targets release 3.1, while confidential computing is planned for 3.2."
+   "summary": "The roadmap centers on native workflows, node pool scheduling modes, and delegating quota management to worker clusters, all heading into the 3.1 milestone. Inference serving work (routing, autoscaling, timeouts, rollouts, and metrics) and DRA-aware accounting continue alongside them."
+  },
+  "dsx-ai-factory/topograph": {
+   "classified_at": "2026-12-22T14:33:52.668492+00:00",
+   "features": [
+    {
+     "id": "generic-http-topology-provider",
+     "last_activity": "2026-12-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 706,
+       "state": "merged",
+       "title": "feat(providers): add generic HTTP API provider"
+      },
+      {
+       "kind": "pr",
+       "number": 698,
+       "state": "merged",
+       "title": "docs: add design proposal for generic HTTP API provider"
+      },
+      {
+       "kind": "pr",
+       "number": 700,
+       "state": "merged",
+       "title": "feat(auth): add shared HTTP authentication helpers"
+      },
+      {
+       "kind": "pr",
+       "number": 782,
+       "state": "merged",
+       "title": "feat(provider/http): add http-sim simulation variant"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-18",
+     "status": "shipped",
+     "summary": "Lets any cloud expose one HTTPS JSON endpoint to onboard topology, using shared authentication helpers and an http-sim simulator for testing.",
+     "theme": "Providers",
+     "title": "Generic HTTP API topology provider"
+    },
+    {
+     "id": "akamai-gpu-fabric-provider",
+     "last_activity": "2026-12-10",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 654,
+       "state": "merged",
+       "title": "feat(provider/akamai): add topology provider and simulator"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-29",
+     "status": "shipped",
+     "summary": "Discovers region-scoped GPU fabric topology from the Akamai Cloud API, following switch uplinks into a validated tree, with a simulator.",
+     "theme": "Providers",
+     "title": "Akamai Cloud GPU fabric topology provider"
+    },
+    {
+     "id": "vultr-dgxc-fabric-provider",
+     "last_activity": "2026-12-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 793,
+       "state": "open",
+       "title": "feat(provider/vultr): add DGXC fabric topology discovery"
+      },
+      {
+       "kind": "issue",
+       "number": 789,
+       "state": "open",
+       "title": "[FEA]: Add Vultr DGXC provider and simulation variant"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-18",
+     "status": "in_progress",
+     "summary": "Adds Vultr DGXC discovery that groups switch sets into fabric tiers and maps NVLink domains, pending review of a draft PR and a planned simulator.",
+     "theme": "Providers",
+     "title": "Vultr DGXC fabric topology discovery"
+    },
+    {
+     "id": "nautobot-topology-provider",
+     "last_activity": "2026-10-27",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 587,
+       "state": "merged",
+       "title": "feat(provider/nautobot): add nautobot topology provider"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-21",
+     "status": "shipped",
+     "summary": "Discovers switch connections from Nautobot cabling data and infers fabric tiers, so sites managed in Nautobot can use Topograph.",
+     "theme": "Providers",
+     "title": "Nautobot topology provider"
+    },
+    {
+     "id": "firebird-topology-provider",
+     "last_activity": "2026-10-23",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 579,
+       "state": "merged",
+       "title": "feat(providers): add Firebird topology provider and simulation"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-14",
+     "status": "shipped",
+     "summary": "Reads fabric topology from Firebird's paginated API with retries for rate limits, plus a model-based simulator for testing.",
+     "theme": "Providers",
+     "title": "Firebird topology provider and simulation"
+    },
+    {
+     "id": "minerva-topology-provider",
+     "last_activity": "2026-11-19",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 502,
+       "state": "merged",
+       "title": "feat(minerva): Initial provider implementation"
+      }
+     ],
+     "size": "L",
+     "started": "2026-09-02",
+     "status": "shipped",
+     "summary": "Adds the Minerva provider, extending Topograph's set of supported fabric sources for cluster scheduling.",
+     "theme": "Providers",
+     "title": "Minerva topology provider"
+    },
+    {
+     "id": "k8s-node-label-topology",
+     "last_activity": "2026-11-05",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 558,
+       "state": "merged",
+       "title": "feat(k8s-node-labels): discover topology from node labels"
+      }
+     ],
+     "size": "L",
+     "started": "2026-09-29",
+     "status": "shipped",
+     "summary": "Builds fabric topology from operator-chosen Node labels, closest tier first, so Kubernetes clusters without a vendor API can still be mapped.",
+     "theme": "Providers",
+     "title": "Topology discovery from Kubernetes node labels"
+    },
+    {
+     "id": "dsx-provider",
+     "last_activity": "2026-12-16",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 452,
+       "state": "merged",
+       "title": "feat(dsx): provider implementation"
+      }
+     ],
+     "size": "L",
+     "started": "2026-08-07",
+     "status": "shipped",
+     "summary": "Adds a DSX provider so topology from DSX AI Factory deployments can be discovered and published through Topograph.",
+     "theme": "Providers",
+     "title": "DSX topology provider"
+    },
+    {
+     "id": "ethernet-roce-lldp-discovery",
+     "last_activity": "2026-12-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 567,
+       "state": "open",
+       "title": "[FEA]: Ethernet/RoCE fabric discovery from LLDP for on-premises Kubernetes clusters"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-10-03",
+     "status": "proposed",
+     "summary": "Proposes a provider that builds the switch tree for non-InfiniBand on-premises fabrics from LLDP neighbor data.",
+     "theme": "Providers",
+     "title": "Ethernet and RoCE fabric discovery from LLDP"
+    },
+    {
+     "id": "vsphere-provider",
+     "last_activity": "2026-11-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 696,
+       "state": "open",
+       "title": "[FEA]: Add a vSphere / VMware provider"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-16",
+     "status": "proposed",
+     "summary": "Proposes a vSphere provider and simulator to discover topology for Kubernetes or Slurm clusters running on VMware.",
+     "theme": "Providers",
+     "title": "vSphere topology provider"
+    },
+    {
+     "id": "plugin-only-provider-none",
+     "last_activity": "2026-12-17",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 756,
+       "state": "open",
+       "title": "feat: support provider none to run without topology discovery"
+      },
+      {
+       "kind": "pr",
+       "number": 747,
+       "state": "open",
+       "title": "feat(helm): make the Node Observer optional"
+      },
+      {
+       "kind": "issue",
+       "number": 677,
+       "state": "open",
+       "title": "[FEA]: Support plugin-only operation with provider none"
+      },
+      {
+       "kind": "issue",
+       "number": 746,
+       "state": "open",
+       "title": "[FEA]: Allow disabling the Node Observer for request-driven Topograph deployments"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-05",
+     "status": "in_progress",
+     "summary": "Adds provider none so node-metadata addons can run without the API server or discovery, and lets the Node Observer be turned off.",
+     "theme": "Deployment",
+     "title": "Run node metadata plugins without topology discovery"
+    },
+    {
+     "id": "gpu-nic-locality-metadata",
+     "last_activity": "2026-12-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 676,
+       "state": "merged",
+       "title": "feat(gpunic): publish GPU/NIC locality and switch names per node"
+      },
+      {
+       "kind": "pr",
+       "number": 443,
+       "state": "merged",
+       "title": "docs(design): specify provider-independent GPU-to-NIC rail mapping"
+      },
+      {
+       "kind": "issue",
+       "number": 795,
+       "state": "open",
+       "title": "[FEA]: nic-topology: publish NodeNICTopology for nodes without GPUs"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-08-02",
+     "status": "shipped",
+     "summary": "Publishes per-node NodeNICTopology records with PCIe-closest GPUs and LLDP switch names, so resource drivers can schedule by locality.",
+     "theme": "Node metadata",
+     "title": "Publish GPU and NIC locality per node"
+    },
+    {
+     "id": "slurm-topology-output-validity",
+     "last_activity": "2026-12-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 726,
+       "state": "open",
+       "title": "fix(translate): split direct nodes off switches that also have child switches"
+      },
+      {
+       "kind": "pr",
+       "number": 763,
+       "state": "merged",
+       "title": "fix(slurm): reject switch, node and block names Slurm cannot read"
+      },
+      {
+       "kind": "issue",
+       "number": 725,
+       "state": "open",
+       "title": "[BUG]: slurmctld fails with \"Switch has already been defined\" when nodes and switches share a switch"
+      },
+      {
+       "kind": "issue",
+       "number": 645,
+       "state": "open",
+       "title": "[BUG]: Slinky tree spec uses switch IDs while topology.conf uses switch names (OCI, nautobot)"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-28",
+     "status": "in_progress",
+     "summary": "Keeps Slurm topology.conf and topology.yaml loadable by rejecting unreadable names and splitting nodes from switches with child switches.",
+     "theme": "Scheduling",
+     "title": "Slurm topology output that slurmctld accepts"
+    },
+    {
+     "id": "request-or-server-topology-config",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 727,
+       "state": "merged",
+       "title": "fix: select topology configuration entirely from request or server config"
+      },
+      {
+       "kind": "pr",
+       "number": 730,
+       "state": "merged",
+       "title": "feat: align config provider and engine structure with topology requests"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-03",
+     "status": "shipped",
+     "summary": "Takes provider and engine settings entirely from the request or the server config, preventing mixed sources and clarifying behavior.",
+     "theme": "Configuration",
+     "title": "Select topology configuration from request or server"
+    },
+    {
+     "id": "infiniband-switch-name-filters",
+     "last_activity": "2026-11-30",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 560,
+       "state": "open",
+       "title": "feat(infiniband): select compute fabric with switch name filters"
+      },
+      {
+       "kind": "issue",
+       "number": 488,
+       "state": "open",
+       "title": "[FEA] Support Separate Topology Groups for Compute and Storage IB Interfaces"
+      }
+     ],
+     "size": "L",
+     "started": "2026-08-28",
+     "status": "in_progress",
+     "summary": "Adds include and exclude regex filters for InfiniBand switches, so a storage subnet does not hide the compute fabric.",
+     "theme": "Topology",
+     "title": "Select compute fabric with switch name filters"
+    },
+    {
+     "id": "signed-release-artifacts",
+     "last_activity": "2026-10-28",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 614,
+       "state": "open",
+       "title": "ci(release): sign the NGC image and attest SBOM and OpenVEX with cosign"
+      },
+      {
+       "kind": "issue",
+       "number": 595,
+       "state": "open",
+       "title": "[FEA]: Sign the container image with cosign and attest SBOM and OpenVEX"
+      },
+      {
+       "kind": "issue",
+       "number": 596,
+       "state": "open",
+       "title": "[FEA]: Publish the Helm chart to GHCR as an OCI artifact and sign it with cosign"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-22",
+     "status": "in_progress",
+     "summary": "Signs release images with keyless cosign and attaches SBOM and OpenVEX attestations, and plans signed OCI Helm charts.",
+     "theme": "Supply chain",
+     "title": "Signed release images with SBOM and VEX attestations"
+    },
+    {
+     "id": "automated-security-scanning",
+     "last_activity": "2026-12-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 608,
+       "state": "merged",
+       "title": "ci(security): scan the container image with Grype and OpenVEX"
+      },
+      {
+       "kind": "pr",
+       "number": 610,
+       "state": "merged",
+       "title": "ci(chart): scan the rendered Helm chart with Checkov"
+      },
+      {
+       "kind": "pr",
+       "number": 602,
+       "state": "merged",
+       "title": "ci(codeql): add CodeQL analysis for Go"
+      },
+      {
+       "kind": "pr",
+       "number": 781,
+       "state": "merged",
+       "title": "build(chart-scan): inject per-resource Checkov skips in CI"
+      },
+      {
+       "kind": "pr",
+       "number": 783,
+       "state": "merged",
+       "title": "ci(chart-scan): fail the build on Checkov findings"
+      },
+      {
+       "kind": "pr",
+       "number": 794,
+       "state": "merged",
+       "title": "ci: report Grype and zizmor results on every pull request"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-22",
+     "status": "shipped",
+     "summary": "Runs Grype image scans, CodeQL, and Checkov chart checks in CI and reports results to code scanning on each change.",
+     "theme": "Security",
+     "title": "Automated image, chart and code security scanning"
+    },
+    {
+     "id": "pr-triage-automation",
+     "last_activity": "2026-12-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 626,
+       "state": "open",
+       "title": "GitHub governance: PR template and check, reviewer routing, triage and lifecycle automation"
+      },
+      {
+       "kind": "pr",
+       "number": 672,
+       "state": "open",
+       "title": "fix(workflows): check only main PRs and retry null mergeability and failed comments in conflict-check"
+      },
+      {
+       "kind": "pr",
+       "number": 671,
+       "state": "merged",
+       "title": "ci(workflows): check that pull request descriptions follow the template"
+      },
+      {
+       "kind": "pr",
+       "number": 643,
+       "state": "merged",
+       "title": "ci(workflows): nudge idle pull requests and close idle questions"
+      },
+      {
+       "kind": "pr",
+       "number": 641,
+       "state": "merged",
+       "title": "ci(workflows): label pull requests by area and size"
+      },
+      {
+       "kind": "pr",
+       "number": 642,
+       "state": "merged",
+       "title": "ci(workflows): welcome first-time issue and pull request authors"
+      },
+      {
+       "kind": "pr",
+       "number": 640,
+       "state": "merged",
+       "title": "ci(workflows): label pull requests that no longer merge cleanly"
+      },
+      {
+       "kind": "pr",
+       "number": 622,
+       "state": "merged",
+       "title": "ci(workflows): check that pull request titles follow Conventional Commits"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-23",
+     "status": "in_progress",
+     "summary": "Adds PR labeling, template and title checks, conflict detection, and stale nudges so reviews are routed and quiet PRs do not stall.",
+     "theme": "Governance",
+     "title": "Automate pull request triage and review routing"
+    },
+    {
+     "id": "helm-chart-openshift-hardening",
+     "last_activity": "2026-12-15",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 738,
+       "state": "merged",
+       "title": "fix(helm): add OpenShift restricted-v2 values"
+      },
+      {
+       "kind": "pr",
+       "number": 761,
+       "state": "merged",
+       "title": "fix(chart): set service account token mounting explicitly"
+      },
+      {
+       "kind": "pr",
+       "number": 757,
+       "state": "merged",
+       "title": "fix(chart): skip liveness and readiness checks on helm test pods"
+      },
+      {
+       "kind": "pr",
+       "number": 613,
+       "state": "merged",
+       "title": "fix(chart): set resources and disable token automount on helm test pods"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-22",
+     "status": "shipped",
+     "summary": "Adds OpenShift restricted values, explicit token mounting, and safer test pods so the chart passes Kubernetes security checks.",
+     "theme": "Deployment",
+     "title": "Helm chart hardening for OpenShift and Kubernetes"
+    },
+    {
+     "id": "real-cluster-qualification-test",
+     "last_activity": "2026-12-09",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 710,
+       "state": "merged",
+       "title": "test(qualification): real-provider qualification test"
+      },
+      {
+       "kind": "issue",
+       "number": 755,
+       "state": "open",
+       "title": "test(qualification): detect Topograph installs that have no Helm release before touching node labels"
+      },
+      {
+       "kind": "pr",
+       "number": 753,
+       "state": "merged",
+       "title": "test(qualification): pin the image under test to the main build 3853dbc"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-30",
+     "status": "shipped",
+     "summary": "Installs a pinned chart and image on a real cluster, verifies that GPU nodes get topology labels, and cleans up afterward.",
+     "theme": "Testing",
+     "title": "Real-cluster qualification test for topology labels"
+    },
+    {
+     "id": "topology-label-ownership",
+     "last_activity": "2026-12-14",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 741,
+       "state": "open",
+       "title": "Define ownership and cleanup for generated Node topology labels"
+      },
+      {
+       "kind": "pr",
+       "number": 744,
+       "state": "merged",
+       "title": "docs(k8s): document safe retirement of topology labels"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-07",
+     "status": "planned",
+     "summary": "Defines which component owns generated Node topology labels and how stale labels are removed when nodes leave a selector.",
+     "theme": "Kubernetes",
+     "title": "Define ownership and cleanup of topology labels"
+    },
+    {
+     "id": "node-observer-controller",
+     "last_activity": "2026-12-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 751,
+       "state": "open",
+       "title": "[FEA]: Run the Node Observer as a controller with leader election"
+      },
+      {
+       "kind": "pr",
+       "number": 762,
+       "state": "open",
+       "title": "docs(design): add design for Node Observer as a leader-elected contro\u2026"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-08",
+     "status": "proposed",
+     "summary": "Proposes reimplementing the Node Observer as a controller-runtime controller with leader election to remove the replica constraint.",
+     "theme": "Node Observer",
+     "title": "Run Node Observer as leader-elected controller"
+    },
+    {
+     "id": "api-input-hardening",
+     "last_activity": "2026-12-16",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 776,
+       "state": "open",
+       "title": "test: add Go fuzz tests for parsers and request handlers"
+      },
+      {
+       "kind": "pr",
+       "number": 774,
+       "state": "merged",
+       "title": "fix(server): quote client-supplied values in log messages"
+      },
+      {
+       "kind": "pr",
+       "number": 644,
+       "state": "merged",
+       "title": "fix(server): harden result responses, request logging and int config parsing"
+      }
+     ],
+     "size": "M",
+     "started": "2026-10-28",
+     "status": "in_progress",
+     "summary": "Adds fuzz tests for request handlers and quotes client-supplied values in logs to reduce risk from untrusted input.",
+     "theme": "Security",
+     "title": "Harden API server input handling and logging"
+    }
+   ],
+   "input_hash": "507fb95d1f74a346",
+   "model": "claude-haiku-5-5",
+   "name": "topograph",
+   "summary": "Topograph is widening its reach from a few fixed providers to generic HTTP and cloud-specific fabric discovery, while making its Slurm and Kubernetes outputs more reliable and easier to run in different deployment modes. Its release and CI security work is maturing, and open proposals point toward Ethernet/RoCE and vSphere fabric support."
   },
   "dsx-ai-factory/vmctl": {
    "classified_at": "2026-12-17T13:39:00.440214+00:00",

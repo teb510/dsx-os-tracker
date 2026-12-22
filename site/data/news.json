@@ -1,6 +1,90 @@
 {
- "generated_at": "2026-12-21T15:49:34.114522+00:00",
+ "generated_at": "2026-12-22T14:28:00.672296+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-22T14:28:00.672296+00:00",
+   "id": "3b5d17715ada7125",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Unrelated corporate appointment at YYForce, with no connection to tracked NVIDIA projects."
+   },
+   "origin": "google:\"DSX OS\" NVIDIA",
+   "origins": [
+    "google:\"DSX OS\" NVIDIA"
+   ],
+   "published": "2026-12-22T12:35:00+00:00",
+   "snippet": "",
+   "source": "Yahoo! Finance Canada",
+   "title": "YYForce (NASDAQ: YFOR) Appoints Dr. Ren Diao as Chief Architecture Officer to Accelerate Group-Wide AI Transformation",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTks5VllUNWtieS1seHgwUWdZQTl3NzJwdGtjNmc0dnlHMHlRWVJ5aDZ0WGhnR1JYQk9zd1hDck1iTi0yNDRSaFdhRnFnTVY1cGJ0NGlxeEtaaFU0WEpnbXdhSHpJZ09rS3Nncnprck95cjNlMmFlaEtxVi12MkY5WFNScW5lZnc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-22T14:28:00.672296+00:00",
+   "id": "ff7f107d67255486",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "General report on NVIDIA's GPU rental business model, not about any tracked project."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-22T10:45:37+00:00",
+   "snippet": "",
+   "source": "\u0639\u0631\u0628 \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
+   "title": "Report: Nvidia wants to rent GPUs, not sell",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IdWV3bHBtbnVmdHliMFc5LS0xcC1TRjNGMWZPWlZpd2pDckdqUENXOTktS1FaR1Nid1JqYVdZUEticU9wbDNVX3FWSkhMU0E3ZjZxNFducFRnY3BrMGlncWk0NWUzWE9CRkZXMkJVXzMwczVrMUd0TFc0UnA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-22T14:28:00.672296+00:00",
+   "id": "46c08039aa1de76b",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Covers Moonshot AI's model running on domestic Chinese chips, unrelated to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-22T03:41:09+00:00",
+   "snippet": "",
+   "source": "Free Malaysia Today",
+   "title": "China\u2019s Moonshot AI says new model can run on domestic chips",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZG1nX1cxcF9GLUtNWFIyVGpmazd6WXFtRTN6SHZrZ1h2WUQ0WS00Z2c5XzhHUE9reTk5cExDTkx2c2RXOVNjUVMxeWFqZ09oTW1wZVhSTmlrY195ajlhZlNFXzF3Z1o5bVpTTTFZcmh5MGpCMVp2R2pETnRvbi1YRjZKZC1GZFIzQVR5aU9kTGZxVEhUTTNNbkNYVlRnV2Ffd0ZDRHhsWTFrTkEtX3VqbU9US0pMdGRqNnZGdUtzSHA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-22T14:28:00.672296+00:00",
+   "id": "faa40b9744c89335",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Local community foundation grants for Camp Fire recovery, unrelated to the tracked projects."
+   },
+   "origin": "google:\"NVIDIA Cloud Functions\" OR NVCF",
+   "origins": [
+    "google:\"NVIDIA Cloud Functions\" OR NVCF"
+   ],
+   "published": "2026-12-21T22:13:21+00:00",
+   "snippet": "",
+   "source": "Chico Enterprise-Record",
+   "title": "North Valley Community Foundation awards over $250,000 for Camp Fire recovery",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTdiaUluLVRZQnBhdE1KUlJueWZMa3E3bGNaU1U0Rnh2MTRubUNoYmpxc2NqTEE1dkhobmR0VG5nT3V1bFNWX0txdVFsT1hBQTZ0VEVBSnlSMFNjOGNuR2ltaXJ6c3VMTklUUG1feFZJczF0Q3ZMN0xTbUVsMTN4dEV0ZVhfUk9DWHRvVWh2VXZyWGN2Qk1ld2c5VFd4RXlhUHdkajdsa1NnamxqWjRuNg?oc=5"
+  },
   {
    "first_seen": "2026-12-21T15:49:34.114522+00:00",
    "id": "1d2e482dce6e7fa9",
@@ -21,6 +105,28 @@
    "source": "South China Morning Post",
    "title": "Nvidia could reap higher profits by renting out AI chips, Bernstein says",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORWhwNlFpUnhTei02Skt6bzJqRlRlOTJuUGRyZlNjSzJqM3VhX0hUNXBYR05FZGdkNkY0cW9Jenc5NmF6VnBNS0lpOFM2TjQ4YkdrSnBJOWFWMGlYYnVrSDRWaG42Z01UQTZSbzFyUVhxTmFRQUx1WWk1cVFLTG10VUxjS2NvTU5jN3VSaWpabENrUV83X2FHQ01GYkRXVm9tLVNJX25sZy02T19oeHJrY3ZMdmZDOTBSLWtWN2o1ZW80cXozbExhc0hjQy16Q01kbXfSAdIBQVVfeXFMTmNOUzN6QUVrR0ZpV0FDVmpDQUJSOERLMDNjWE1kME1iR0p2WDMyeEljY1lybDhtWHFSbnNyalUyWThvUGRtVW9wcWx1eWdZNmF1cThRQ2hKalJFVnRGVUxSXzZxZm9RT3ZtTUt1M1pGakJKWFBmeTMyQ1NSNUl0X24xMGlVZ1hnYm4wM0hqZ1M3blVSQ01zY2NsTU5zamJ2U25nYjBERmxuRi1oeUFxZnNzNHE0ai1vQUplMnRKTUNSdlJoMGs4S3ZDR3IwdlFPZHRB?oc=5"
+  },
+  {
+   "first_seen": "2026-12-22T14:28:00.672296+00:00",
+   "id": "93b59e028fef07e6",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Ooredoo investment in Indonesian AI cloud startup Zankore, with no link to tracked projects."
+   },
+   "origin": "google:\"DSX AI Factory\"",
+   "origins": [
+    "google:\"DSX AI Factory\"",
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-20T14:42:14+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "Ooredoo Pours $800 Million Into Indonesia AI Cloud Startup Zankore",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aUUVpN2JYY2VDVTFudlN0dzFKMk1aS1RYZTRMUXNySi1OOVVIeWdrU1FSUVdQNGxfVU5zVGRXWkhnWWZYM2hNY1BYcHpuVTljVmlLMWNfRWVkTEtaVko0YmQ2MkhUSlFrY0xlbl9zLXJDOEVqWmc?oc=5"
   },
   {
    "first_seen": "2026-12-21T15:49:34.114522+00:00",
@@ -243,6 +349,27 @@
    "source": "AI Weekly",
    "title": "Mistral, NVIDIA co-pretrain NemoChonk Nano: 95B MoE, 6.7B active",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS25NdllJLVBOZmFibzBTTkp3dEtQRWgtbnp1TEdUbTJGelp5RXU5dWNWaS1fYk8zTzI0czBobzVyRnJfWERwSzhOa3lFX3A0Z016aFROaWRORkxndGFRZjdrdWtCQ2FsZDFqcHQ0OE1DMHZKVmYwVFhUNUV5M0NSbUdfbzJzZExUMGwwM3VLVW8?oc=5"
+  },
+  {
+   "first_seen": "2026-12-22T14:28:00.672296+00:00",
+   "id": "cff2943bc02f70f5",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "SUSE article on hardware choice for sovereign AI, not about tracked NVIDIA projects."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-12-18T08:00:00+00:00",
+   "snippet": "",
+   "source": "EE Times",
+   "title": "SUSE Positions Hardware Choice as a Core Part of Sovereign AI",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRWliWXNFMVoyQTE1elFFNTJjR2Q5VEJXdVczT0k1c2hOMU5TM0RrcERoYUNhSG5mODNVb0lyTkRDM1l0MmZBd05ObmlVMERIbC1XTmhFOWxMQXFhLUZpcllqTkpMaFNPZ0p4TllWaHRFa3hraHE5ZndkQmx6VDM3X0hXWUl0RUJMMHZCWFFPUQ?oc=5"
   },
   {
    "first_seen": "2026-12-18T13:06:35.107207+00:00",
@@ -987,6 +1114,27 @@
    "source": "MLex",
    "title": "Nvidia scores procedural win against EU regulator\u2019s Run:ai merger review",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN2JZUFdLZ2RMakdjX0pYZ0wtQndqM3dmYVdKcEJkZ2NxWF9KMnJCZHNQb1NiUlRCU3RTV2lCOVVGNHd5enhDczZNYzhSLVcwX1dfSVN4RjY2cFBIVEViV0NJYjc4RmdzbS1TYktvbzc1UWtwQ0xmcFRicVNCdE1RNVhucmxNOEdTTXBJRF9VMnZQN0E5ekwwNmlSQnBWRDVyYUxwOEl2OHJqNVdEUElzQ2ZIS1paRzdicVlGUjVPbkt4aWhmdUNaZkJsM3pEbUxwMGYxMVNn0gFaQVVfeXFMUGRIMmtLMWNGOS1HVTktMXJ3NVVlNWQ5bFk2OTNab1ZnSkpzdW1pX3VaeE91Sl9hOXNaLUVrUkJwSXppZi05dlozdFRoSi1OOF9oMTV2N24yempB?oc=5"
+  },
+  {
+   "first_seen": "2026-12-22T14:28:00.672296+00:00",
+   "id": "745bc8eb3b6e02d1",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Consumer water heater product using RTX 4090 GPUs, unrelated to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T14:34:00+00:00",
+   "snippet": "",
+   "source": "TechSpot",
+   "title": "This $799-a-month water heater uses two RTX 4090s to heat your shower and run AI workloads",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLURudW0zUDMyZXBSN21FbkhXQVViY0RWUnV3T1NtNGNHNDM2ZVdMTjBUNEloWGRza0oxZ0R3MjFfOHVPc19fQ1YweVJaN2hiYkxmTFI5dE10OFlsS1JmdHBvYTR0NXpHU0pnT2lUT1ZIcXZUUGk3eS1KbWpHbTRKTENYRVVGV0pmSjhV?oc=5"
   },
   {
    "first_seen": "2026-12-16T17:32:54.531899+00:00",
@@ -1790,6 +1938,29 @@
    "source": "MLex",
    "title": "Review of Nvidia-Run:ai deal was out of time, EU court rules",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOVAxcHptUzBPSGtpSzA1M0dpakw0ODNzX3plb3N1RUE5OXphSHdld21DWWdvMG1MajZCVlp4cVBUV1hYVlphdWVSMEZBNS1rTm5EZHRvNmFQWjB3T2ZiVFlHanhIT1lqQWQ1UlhiTFViSUtNaXZuR2RiOU9WMkwtcFVvUGRrSkh5MnVaTzZxLXdsNktPNFVfLWZ4Wnhpbjd3cHdBZl80N21McFQ2Y1B4OdIBWkFVX3lxTFBVbmNtNTJVZ29uREtOVE1vSzFONjJhNWtuemNWbmcwMjZQVmVtUUFXZklZaHNZRVFsVUJyOEVIWUN1eEhDZ1N2ZTFEemZWaWN1eEpELWxxYzQ4UQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-22T14:28:00.672296+00:00",
+   "id": "5d79cc4ca5e4097f",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "EU court rules the review of NVIDIA's Run:ai acquisition was out of time, a legal development for the Run:ai product."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T08:41:49+00:00",
+   "snippet": "",
+   "source": "MLex",
+   "title": "Review of Nvidia-Run:ai deal was out of time, EU court rules",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWV9DbjZkdElNV0FUZkk5WU9PU2tDS0ZJbW9BdnFlcnJiREV5V3lYd0F0aC1qSkxZRFZMTlR6TkZxdE5EcFg2Z0ZmQk0zSTI5MVVOenVYdlJONVNTdmJrQW9Fb2lSdl9IUk0zbGZIbjJxb0pTa1ktcUxzamFkWnVyWERWdlJGdldOekhvazcyQTFjeVhEM092Y2FKODFHSmRiYi1CdNIBWkFVX3lxTFBVbmNtNTJVZ29uREtOVE1vSzFONjJhNWtuemNWbmcwMjZQVmVtUUFXZklZaHNZRVFsVUJyOEVIWUN1eEhDZ1N2ZTFEemZWaWN1eEpELWxxYzQ4UQ?oc=5"
   },
   {
    "first_seen": "2026-12-16T17:32:54.531899+00:00",
@@ -5310,6 +5481,27 @@
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdnZsSk53U2FLX2dReFBHY04xQm00ZkNaQlhNMDJ3aHJta2RxeEp0dk5Va0VTa2Q5UU5PQ1RqZ0NGTmJ0aHRIRFgydERBdEVnQ0pmcVQzek5vUzF2NlJvell4ZUZWWmY4bWQ1SUFEcHZDcjJqWHdkMHRWQzlzaVNPM0ZucS0weGFHNjlOdUxXWFhYMUJDMjZheV8yWDBMSVlpY09vak9KU0wxVG5lZDg1aE1KQXpnbXl3ZFc4Tm1ySC1YR3pURFg4OC0xOGNCZ3lpS2Qtb3B6d1pCUmxuZ3FJaGNfWDFrRF96LU1z0gHwAUFVX3lxTE9LZHVtSF9FenV5SUVVbHVwNnBpRTVGVURIaEpwVnJJN0dfMW1Fb19QRTgydVZjR1NKVV9MdVdabW5ndHZiUGxGZXR5ZzlkVUhwU256ZC1qQ29wT3Ewb2ZqMTBlUHRyNlMtLVpQcFJrZTR4MkhabUpIemJna1hmNzBXM3U2UHA0ZXZXd29sa0lCb1JvNW5yTVRzQmRaRU16YklwMlAtRmM1ZTB1aWJETDB1ZmVxNVQwZVpnYi0xb1lOT216YUVOeDk2MDREMkhaQUxMS1kzZFJfSUxJTG5aY2xuN1Q3c0hKNDJrbDFZMUZUWA?oc=5"
   },
   {
+   "first_seen": "2026-12-22T14:28:00.672296+00:00",
+   "id": "b72be9199effa882",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "General NVIDIA coverage of chip supply chain security, not specific to tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-03T08:00:00+00:00",
+   "snippet": "",
+   "source": "Sky News",
+   "title": "Jensen Huang latest: Nvidia says it's 'created new tech' to tackle chip supply chain security risks",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUkNTeG5Xa3JjekhHWjE2ejFUN0tWcmJKYnBWaXM5VVBTdWFUS1MzTDlFazVJdDVRblo3MkVsTWRsSGZZWVdMdlFEZTNqTEtpLXRBak1SSXZ1UUM1Rjh0b0NUS0w4X0dZRlVhLWpCNjBnTGlBZkhtWWJCeWJsNWctc3pWZk5zRkFPeE90RVVKZEhXR1lGN3JGYlM4NmlKXzNFa2Z5dU1BR0N6NmQxWW9oclJUVmU2bGFaTGVOOUNReHlsV2ZHRjZDUjRR?oc=5"
+  },
+  {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
    "id": "52b70a00129185aa",
    "llm": {
@@ -8392,6 +8584,27 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRzN2M1k0WV9vYnkyMzlXX0RZTzZob05LYkFhbmNsOTNwa09HMDBBdFZQN21oWWZFMC1sdjFOMGg1bjZBcWlERGlzdGdRODh3YTZkVENCVF9DQ2t5dTVNeWlYbjBFY2VRM1h3WkVwZkZ2YzBGOHhadFpNSzhuMUp2MQ?oc=5"
   },
   {
+   "first_seen": "2026-12-22T14:28:00.672296+00:00",
+   "id": "ce7555e1fac10ab5",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Report on NVIDIA executive compliance and security appointments, not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "MLQ.ai",
+   "title": "Nvidia puts 3 compliance and security posts under Huang before hearing",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzZ3TUo0UndQMWZhUHh3VGRRUHdEYmw3eXhiS1dJbFBKSG9KTEdMb3VRcmJ6UWtTWmY3LVlTVE5LMVBPQUh3Z240MXRPNmwyYVQyYXFjbUlwenpmTEF1NExKLVNKdDdfVUJhOTFPemJ3bmZUT3ZZbUlzVFFhdDBPTXZqX2lhVTVLMmhMcEQwVzc2ZWFER1E?oc=5"
+  },
+  {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
    "id": "d5a4b38229890102",
    "llm": {
@@ -10910,6 +11123,27 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSlNLajlqaGpnUTh6LXZNYnBrbDVXM05qajFOT3poT2FaQ3ZTTDVVV1lmOXhTWVhXb1Rmbnp0LVI4TjRJUzczX2l5UU51bVpLbHpkOXZieG9GaExrNlVPamVETlN2T0dhWi0yN1VqSlQtdk9hT0lXaWJJdjdmdVVMY290ZmZkNnNDZ1VVYTJxd0Z0bldpcWpEb1lmbW1kaFROdFBFTTZXTDFLTVY5R1RR?oc=5"
   },
   {
+   "first_seen": "2026-12-22T14:28:00.672296+00:00",
+   "id": "8ccc58c6675596f2",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Analysis of NVIDIA AI chip tracking and kill switch policy, not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-11-30T08:00:00+00:00",
+   "snippet": "",
+   "source": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
+   "title": "Nvidia Can Now Track Its AI Chips \u2014 But It Still Needs a Kill Switch",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0pYaUdqZndTU016VFJ3dS1La2lvdF9yYmNEU0VCWXg5OU5WQmk4WC1kVlhuOHN6X0NOSlpPbXdILWtia3FjeGhkaVJUVnkyRjU3S04yLTU2Y1Z2czdQS08wMVFUYnJIX1lmaTZtZU1odWFjQnhuc2ZJWElMMGE2SA?oc=5"
+  },
+  {
    "first_seen": "2026-12-08T18:51:37.914032+00:00",
    "id": "41f866e48a8a523c",
    "llm": {
@@ -11334,6 +11568,27 @@
    "source": "Wisevoter",
    "title": "Nvidia Expects $25 Billion Physical AI Revenue",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMEVGX2NFZFpLYWY1WTZmWDlsLU5UZXJyNTlxN1oyMzdOSXV3ZnlSR0JKVkljQlZXZEhDc0JxTGxzQjF3dE1kTi0ybHRGRmNxUkx4cEg2Zk1hSUFDN3E4ZEFIQTh2dVQ0cW00YkR2SWQ5Qkp0d0RFRC0yMi0zd1g4M1puQ2tyeGM1MTh4di1CYWdWSWN2NGc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-22T14:28:00.672296+00:00",
+   "id": "e9360b218d8cd9d0",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Celebrity real estate and grants story, unrelated to tracked projects."
+   },
+   "origin": "google:\"NVIDIA Cloud Functions\" OR NVCF",
+   "origins": [
+    "google:\"NVIDIA Cloud Functions\" OR NVCF"
+   ],
+   "published": "2026-11-26T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Times of India",
+   "title": "Aaron Rodgers\u2019 $58.2M luxury property listings and $1.6M in small-business grants highlight his real esta",
+   "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOdWZGQnVfSlFPX21WOGdtbDAtWHpOQ1JGRXNsazlXZHowSXVnQUJKVVhfR0NYRlFnRGdDUGFKaVpoaDJsRVJSa1hIbnczT1RMTEtEVWpFalhleFpISTVSSEtmdWFJYWVUeWhTTzdIUEowd3lTOEFvUHlRXzl0RHZLM256cXZDcGZ2U09CblBWaWJqNEkzM2RfLUNsaFVFVjg4WTlHUE1lNUpJd0FoZEU1Wk5FLUxCYXotekUxZUxJbWtmYmZFNmFNWnE4NS1VclhnSExEWkpBWEthdWdiejhZR2N6U3lPM2taNzk5UlZNa2xUQVhQVWpzZEdsMGM4OXVuWXA3QXZITW9oZnRsU01YR3JyRGUzejJ0WnhZeHQ0ckJGTjFWSTZkRlM1LS1OS2loYmYzdjNBaE5YUVJjU3ZtaUVTWEFzaWhNU3ZHZ0FuMXFGVzY4UXJMLXNQaW40bUps0gHmAkFVX3lxTE92QnFaY05DR0x4SHJHSy1tMnVmTHBIcVdxY2RYczg2UG55ODQ4alhaaTZUUFZrcGFFc3Y2R1NsakxqazlsLWZJY1U0a3FiMWJFUl9zbC1TY1FXNlQxYjNXQ1c0Q0dPd25sOVZycVNRQzZnUnhwbVBSb1ZuSWZGWkpMclpHV1ZHbnNoZWFSMnlRYm9XakV5cUhzZ0V0Rk9RLURoNU1qbHFWMkZOM3RvT3JfMGNHajRyblA5bGl1V0xuNHhrSmNFNF84d2pPWUxBU0JKVUdiR3V0T2RUNTFMQ19iS2ZibXVBMmxYaXAtcFE1RkRGX2JDX3V4ekstOE1ncklpMWw3b1NJd3RrTmg2VmprWnlILWZEX0czTGVySWJGNDBWSVdmS05aUzZyU0lZR1o3RGlUOUk4MWJkenRPdkwyU3VWTEw3alhnZFY0UzVpcmRaM1lUd0VPSF8xRzZEY3ZSZlJuN2c?oc=5"
   },
   {
    "first_seen": "2026-11-26T00:14:47.750228+00:00",

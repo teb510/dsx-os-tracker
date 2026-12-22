@@ -345,6 +345,11 @@
    "name": "Ian Tyler Applebaum",
    "type": "User"
   },
+  "Arasaka-JS": {
+   "blog": "",
+   "name": "Arasaka-JS",
+   "type": "User"
+  },
   "ArcanionRealms": {
    "blog": "https://bit.ly/3ZAy4HA",
    "name": "Arcanion",
@@ -569,6 +574,11 @@
    "blog": "https://blog.casen.cc/",
    "name": "Casen",
    "type": "User"
+  },
+  "CentificProduct": {
+   "blog": "",
+   "name": "CentificProduct",
+   "type": "Organization"
   },
   "Cepcanto": {
    "blog": "www.propus.ai",
@@ -1155,6 +1165,11 @@
    "name": "Hech",
    "type": "User"
   },
+  "Hiten-dev-ai": {
+   "blog": "",
+   "name": "Hiten ",
+   "type": "User"
+  },
   "Hoblayerta": {
    "blog": "",
    "name": "0xScarf",
@@ -1414,6 +1429,11 @@
    "blog": "",
    "name": "Xukai Wang",
    "type": "User"
+  },
+  "KopenSDI": {
+   "blog": "",
+   "name": "KopenSDI",
+   "type": "Organization"
   },
   "KouriVar": {
    "blog": "",
@@ -1960,6 +1980,11 @@
    "name": "OpenNMT",
    "type": "Organization"
   },
+  "OpenOn-EdgeX": {
+   "blog": "",
+   "name": "OpenOn-EdgeX",
+   "type": "Organization"
+  },
   "OpenSourcePolitics": {
    "blog": "http://www.govocal.com",
    "name": "OSP",
@@ -2225,6 +2250,11 @@
    "name": "SangWooClimbing",
    "type": "Organization"
   },
+  "SanjayDevTech": {
+   "blog": "",
+   "name": "sanjay",
+   "type": "User"
+  },
   "Santurce-Software-LLC": {
    "blog": "https://santurcesoftware.com/",
    "name": "Santurce Software",
@@ -2303,6 +2333,11 @@
   "Shivkumar13": {
    "blog": "",
    "name": "Shivkumar Anil Ople",
+   "type": "User"
+  },
+  "Showndarya": {
+   "blog": "https://www.linkedin.com/in/showndaryamadhavan",
+   "name": "Showndarya",
    "type": "User"
   },
   "ShreenivasHJ": {
@@ -2438,6 +2473,11 @@
   "Supercomputing-System-AI-Lab": {
    "blog": "",
    "name": "Supercomputing-System-AI-Lab",
+   "type": "User"
+  },
+  "Surajajaydwivedi": {
+   "blog": "",
+   "name": "Suraj Ajay Dwivedi",
    "type": "User"
   },
   "Susskind115": {
@@ -3500,6 +3540,11 @@
    "name": "Seriki Walter Yakub",
    "type": "User"
   },
+  "autodag-dev": {
+   "blog": "",
+   "name": "autodag-dev",
+   "type": "Organization"
+  },
   "autofit": {
    "blog": "",
    "name": "wolfcode",
@@ -4554,6 +4599,11 @@
    "blog": "",
    "name": "dtk",
    "type": "Organization"
+  },
+  "dtl2129": {
+   "blog": "",
+   "name": "dtl2129",
+   "type": "User"
   },
   "dunefro": {
    "blog": "",
@@ -6015,6 +6065,11 @@
    "name": "Kaiwalya R Joshi",
    "type": "User"
   },
+  "kaixarider": {
+   "blog": "",
+   "name": "Utopia",
+   "type": "User"
+  },
   "kalyan-vitwit": {
    "blog": "",
    "name": "kalyan-vitwit",
@@ -6095,6 +6150,11 @@
    "name": "Kestra",
    "type": "Organization"
   },
+  "kevinlian2it": {
+   "blog": "",
+   "name": "kevinlian2it",
+   "type": "User"
+  },
   "keziming": {
    "blog": "https://www.dri.edu/directory/ziming-ke/",
    "name": "Ziming Ke",
@@ -6169,6 +6229,11 @@
    "blog": "delcare.cn",
    "name": "\u65e0\u4eba\u751f\u8fd8\u522b\u6015",
    "type": "Organization"
+  },
+  "konnyakmannan": {
+   "blog": "",
+   "name": "Taiki Kanda",
+   "type": "User"
   },
   "konveyor": {
    "blog": "https://www.konveyor.io",
@@ -6348,6 +6413,11 @@
   "lcp": {
    "blog": "",
    "name": "Gary Ching-Pang Lin",
+   "type": "User"
+  },
+  "lcw729": {
+   "blog": "",
+   "name": "chaewon ",
    "type": "User"
   },
   "lefttosolve2": {
@@ -6554,6 +6624,11 @@
    "blog": "https://www.loopholeeditor.in",
    "name": "Loophole AI",
    "type": "Organization"
+  },
+  "looplj": {
+   "blog": "",
+   "name": "Loop",
+   "type": "User"
   },
   "lordingyazdan": {
    "blog": "",
@@ -7480,6 +7555,11 @@
    "name": "Open Inference Fabric",
    "type": "Organization"
   },
+  "openkcloud": {
+   "blog": "",
+   "name": "openkcloud",
+   "type": "Organization"
+  },
   "openpmix": {
    "blog": "https://pmix.org",
    "name": "OpenPMIx",
@@ -7640,6 +7720,11 @@
    "name": "paipaoso",
    "type": "User"
   },
+  "pandas-dev": {
+   "blog": "http://pandas.pydata.org",
+   "name": "pandas",
+   "type": "Organization"
+  },
   "pang-ey": {
    "blog": "",
    "name": "pang-ey",
@@ -7694,6 +7779,11 @@
    "blog": "https://sveltos.projectsveltos.io/",
    "name": "simone morellato",
    "type": "User"
+  },
+  "petasus-ai": {
+   "blog": "https://petasus.ai",
+   "name": "Petasus AI",
+   "type": "Organization"
   },
   "petl-developers": {
    "blog": "",
@@ -10425,6 +10515,16 @@
    "org": "",
    "v": 2
   },
+  "Ayobami-00": {
+   "checked_at": "2026-12-22T14:14:07.074655+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "bio 'AI INFERENCE' only; gmail.com commit domain and no org commits",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "BRIKIAchraf": {
    "checked_at": "2026-12-16T17:20:53.457950+00:00",
    "confidence": "high",
@@ -11583,6 +11683,16 @@
    "org": "",
    "v": 2
   },
+  "Maha-ait": {
+   "checked_at": "2026-12-22T14:14:07.074655+00:00",
+   "confidence": "low",
+   "domain": "",
+   "evidence": "commit email rmkcet.ac.in suggests academic affiliation (RMK College of Engineering) but no profile confirmation",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "ManasBhole": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -12606,6 +12716,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "YLlllllllllll": {
+   "checked_at": "2026-12-22T14:14:07.074655+00:00",
+   "confidence": "medium",
+   "domain": "bytedance.com",
+   "evidence": "24 commits to ByteDance-Seed repos (ByteDance-Seed, VeOmni); commit email is columbia.edu (academic, likely student)",
+   "internal": false,
+   "method": "claude",
+   "org": "ByteDance",
    "v": 2
   },
   "YaaniR17": {
@@ -14665,6 +14785,16 @@
    "org": "Block",
    "v": 2
   },
+  "divyanshsikarwar": {
+   "checked_at": "2026-12-22T14:14:07.074655+00:00",
+   "confidence": "high",
+   "domain": "attentive.ai",
+   "evidence": "explicit profile company 'Backend @ Attentive.ai'",
+   "internal": false,
+   "method": "claude",
+   "org": "Attentive.ai",
+   "v": 2
+  },
   "divyesh-khandhedia": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -14777,6 +14907,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "drmysore": {
+   "checked_at": "2026-12-22T14:14:07.074655+00:00",
+   "confidence": "high",
+   "domain": "centific.com",
+   "evidence": "corporate commit email centific.com plus 10 commits to CentificProduct repos",
+   "internal": false,
+   "method": "claude",
+   "org": "Centific",
    "v": 2
   },
   "dry923": {
@@ -16040,6 +16180,16 @@
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
   },
+  "jackgogo360": {
+   "checked_at": "2026-12-22T14:14:07.074655+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile company, no org commits, gmail.com only",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "jacobhinkle": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -16859,6 +17009,26 @@
    "org": "",
    "v": 2
   },
+  "kim-hangyeol": {
+   "checked_at": "2026-12-22T14:14:07.074655+00:00",
+   "confidence": "medium",
+   "domain": "keti.re.kr",
+   "evidence": "profile company KETI; commits to Open-AI-Factory, openkcloud, KopenSDI repos; commit email is naver.com (personal)",
+   "internal": false,
+   "method": "claude",
+   "org": "KETI",
+   "v": 2
+  },
+  "kim-tae-kyung": {
+   "checked_at": "2026-12-22T14:14:07.074655+00:00",
+   "confidence": "high",
+   "domain": "sktelecom.com",
+   "evidence": "explicit profile company 'SK Telecom' and sk.com commit email; commits to petasus-ai repos",
+   "internal": false,
+   "method": "claude",
+   "org": "SK Telecom",
+   "v": 2
+  },
   "kkeprios-nv": {
    "checked_at": "2026-12-04T14:58:03.163456+00:00",
    "confidence": "unknown",
@@ -16945,6 +17115,16 @@
    "domain": "",
    "evidence": "300 NVIDIA commits plus Triton repos",
    "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "kudavex": {
+   "checked_at": "2026-12-22T14:14:07.074655+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile info, no commit email domains, no org commits",
+   "internal": false,
    "method": "claude",
    "org": "",
    "v": 2
