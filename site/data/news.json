@@ -1,6 +1,50 @@
 {
- "generated_at": "2026-12-22T14:28:00.672296+00:00",
+ "generated_at": "2026-12-23T14:09:45.875850+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-23T14:09:45.875850+00:00",
+   "id": "832c8648cef78831",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Article about NVIDIA's Dory2.0 looped model, which is not a tracked project and lacks substantive detail here."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-23T07:59:03+00:00",
+   "snippet": "",
+   "source": "Pasquale Pillitteri",
+   "title": "NVIDIA releases Dory2.0, a 4B looped model you can run on your PC",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTFyRkVWSV9WVG1aZENDVVY1a29Oc25xTHhZVklFalpmZEcxRU1oRUNFenU4VHh4dThtMU1ENk5oMFpUVGJ1VnFTWnM5N1diWkkzU3hscFNOT2JxUTUtUjE5dnlPbnptYUg1eEpiUmhacmJGclJoM19oUUJ2SmlUcmpUOA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-23T14:09:45.875850+00:00",
+   "id": "4ee6b13f33977ef4",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "high",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "dynamo"
+    ],
+    "summary": "Security advisory reporting an unauthenticated deserialization RCE and related flaws in NVIDIA Dynamo, urging users to upgrade."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-23T02:09:36+00:00",
+   "snippet": "",
+   "source": "Rescana",
+   "title": "NVIDIA Dynamo Unauthenticated Deserialization RCE and 12 Companion Flaws (CVE-2026-67467): Upgrade Now",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW1jZS1NaWc4Z3ZpajdCYUZsRExwdUZPc2wzV0lRbnRLeHJoeEV5b29VN3RPbVRWZ1ZHNm5rWEdaY3lyRFVuSjFHQ2xfRXVCcmM4bnAyT0x0aVg2Y3lrY0lTZVhTX3dNYUtkVVJaSWljWUZfaHc3a05OWG5iRTYwQXdRSXlvRzZFMWJkc3dNd1FlOFp4YkN0UVZsVG9aYTNEcnRVbk9VR1Q?oc=5"
+  },
   {
    "first_seen": "2026-12-22T14:28:00.672296+00:00",
    "id": "3b5d17715ada7125",
@@ -150,6 +194,27 @@
    "source": "TechnoSports Media Group",
    "title": "EU Court Voids Nvidia Run:ai Review Over Late Referral",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FampGRlNtZEFjYUFyOV9KZ2RFa3ROQ1ZzMzQ4aEdSSGJwNjVjLUNvd1didU1RYTlOSXl6SWQ5bHJROGNkdm9wXzNPcTJ6dnk1eW83TlB1TkpPY3RDTWZzOWdNTkFHU0w3Z1o3NlNvNGM1clo4aVUtcQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-23T14:09:45.875850+00:00",
+   "id": "38fe38a940b85883",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "General explainer on NVIDIA's role in the AI industry and economy, with no tracked project content."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-19T05:49:21+00:00",
+   "snippet": "",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "title": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaFZ3R3pGZnEtS1JtamxzbVVGTmdKRlQtRGZxWlJQXzVUN0dZZmlfY21lSGtfN1QwMXNrcGxZU1NmVVdOMWlNMHF6SDJyYnJsNi1SbmV4MGdIUTRhTUJGYW1RVHpYeDZDYWExd1JmRG04Zjl1bnhTbTFxSG5wU2dQUlBGNjQyRm5mN3BwZGdFVnYzdUw40gGaAUFVX3lxTFA3Unp3ZDlYaHV2eHJQV0ZhNkcwYjlkbHFCSmNLcmQ0WERVWFl3Q3g1ZHFhTFF4N3dTRG1jXzluVUVlUjhjQ0xCWmFFQ1N0ZXpVWWVhRDFXNFlUNUN3RlkycjdJVk43aDFlaGFRNlozV1ZJZjZJQm1sZU1MU0VmYUFad2k0aHpITDMyVHNGekc2Q191LVRuQ21uX2c?oc=5"
   },
   {
    "first_seen": "2026-12-19T12:32:33.488953+00:00",
@@ -957,6 +1022,27 @@
    "source": "Courthouse News",
    "title": "Nvidia wins EU fight over AI startup, but regulators see a larger victory",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0hLYm9pRVc5ZkNNa1pzY1JjLWNRb2ZKOVJ4bDBGanBQeWRET2ZDd2FyMFlPbWNJcFVFYmNBREhXMlVTZDRuUlZtTU5RdjZBOHU4UnBRanpCSXFlTFAxMUZDUVpiMHg4a1ExcXZrekNkWFlNV3VDSGFBMEtqcUNsd3RTU2lWT3o2enM5VF9nLWloU2JYM2VMNkVpdDJKai05bWp6NkVvdw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-23T14:09:45.875850+00:00",
+   "id": "40c9a177d516b709",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Coverage of an EU regulatory case involving NVIDIA and an AI startup, unrelated to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T17:01:53+00:00",
+   "snippet": "",
+   "source": "Courthouse News",
+   "title": "Nvidia wins EU fight over AI startup, but regulators see a larger victory",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeHIyZkdWYVg0UnJ4TXBXQWMzQ0Z5dXNsRkd0M2hENVcxajR4elJ3RHRDbEpSSjNlYzA5TlpBT1diUHo0dC1OY2tqaV9KSjFkeGdlczR1eGp2UThNbEFmdElJNFk0MjI5ZmhjNF8yWEtUN2luUm16YXZ4ajBrT2l6TzJNMHZNSUVSTVZkYkdwcWlULVVqc3kzTU1xMnlHd1ZnazVWVDZn?oc=5"
   },
   {
    "first_seen": "2026-12-16T17:32:54.531899+00:00",
@@ -3539,6 +3625,27 @@
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOV2R2Q3BxdXcxdGtJXzJuZ0VIQ3NJSHdNNDE0YmdKUGRaaC1yQ3kzS3NvTFZ3bnNKZi1KamdRSjQwelFtckJtaWtXV0FJYkhqcVlUdU11bkpXS3RDZ2lLTnY2LUNjUlBuMXlHZHQ0d21NS0dyZzFJYjJ3S1VoekZfdlQxemZQdkZIUzgybUJ3MXluUGdheFhpeFhSRHlsdWZoR0s5cHBjX3ZWbnJseVNHX3hzZXppWTFTblM1dHB2aGFtMTdQYno1UUZyX3FYWHBoa0NOYzdkU2VLTlQ0Q0l0LVh5dmdQUWVWYjJjbXR3VEdETjNZajhrUi1Wc2pnNkxn?oc=5"
   },
   {
+   "first_seen": "2026-12-23T14:09:45.875850+00:00",
+   "id": "b60cc536499f145b",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Red Hat AI 3.6 release on agent sandboxing, a competing product not tied to tracked projects."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-12-09T08:00:00+00:00",
+   "snippet": "",
+   "source": "Techzine Global",
+   "title": "Red Hat AI 3.6 runs autonomous agents in a sandbox",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTlRaHY0Wm9LazQxcTVlTDFFcUZvVHowQWFHLW9rLXlGMXZ5bWw5VmZFSnhtVFJkQTVMdFJYbXhRYlhBdTZGTDRRck9jZVVWQlZ3RjQySWFJckNzdVpoY2VqUFJNRTFEZ3J1YXNHZUJkdXB4TlJXQmRuR0VmTUJScHRDXzFmemdTRDAxbWNGMGo4TUs3RllOM0xDUUthNU9JbDA1TzlR?oc=5"
+  },
+  {
    "first_seen": "2026-12-09T21:24:45.950447+00:00",
    "id": "3798e0b8e60a9a64",
    "llm": {
@@ -4772,6 +4879,27 @@
    "source": "Certified Strategic",
    "title": "Jensen Huang tells Senate NVIDIA chips are hard to track",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTGJ1Mm9SNzg3M1FjdGtXOWxkMzcwdnNiaWFpazdraHRidEhVaWhzU3MzTEp2ZnhXNE42ZEloMFBBbmtjblp4OVVOM2ZRejAwMVFIeWgwdGlWVmV2SWtDTzZ4cDBCNjNUV0k5S2loMUFSSXhpaUgzeDY0ZWRoc3VoM3JPRk5mUmI5cVgzZ3hkaVZfQ29tNHN0SnRMa24?oc=5"
+  },
+  {
+   "first_seen": "2026-12-23T14:09:45.875850+00:00",
+   "id": "d84c856870744c76",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Multiverse compresses a robot AI model to run on an 8GB board, with no tracked project involvement."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-04T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Next Web",
+   "title": "Multiverse shrinks a leading robot AI model to run on an 8GB board",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNW94RW0yQmRqRjRoR2lObnMzNmZQRmVhZ2N1WnhkSVYxQVdBcnRvRHB3SEtMOU9Nd1dULWdybGc0WEpMYmVXUWJGdTNYVXA1SHZOM2RPcElPSkVfclVpYUpvYkxOMWxvUkFQczFrcW84aGg4djFtQUJQVlVmcmZvQ2JXd3pWTUJFZWc?oc=5"
   },
   {
    "first_seen": "2026-12-07T19:59:02.611875+00:00",
@@ -8605,6 +8733,48 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzZ3TUo0UndQMWZhUHh3VGRRUHdEYmw3eXhiS1dJbFBKSG9KTEdMb3VRcmJ6UWtTWmY3LVlTVE5LMVBPQUh3Z240MXRPNmwyYVQyYXFjbUlwenpmTEF1NExKLVNKdDdfVUJhOTFPemJ3bmZUT3ZZbUlzVFFhdDBPTXZqX2lhVTVLMmhMcEQwVzc2ZWFER1E?oc=5"
   },
   {
+   "first_seen": "2026-12-23T14:09:45.875850+00:00",
+   "id": "7238fc128cd4f960",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "DataRobot product announcement for token governance, unrelated to NVIDIA tracked projects."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "DataRobot",
+   "title": "Introducing DataRobot TokenGrid: more agents, same GPUs, every token governed",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lUzY2VzFvTkRvaXFWQUdYSWkzaGxqOV9qWjhTT1FVeGZROUQ4REpEQk1GbkhoZUtRaUI4UTF5NGlZTXhYR3I3YnRYMV9RNGNFLXhLYm1ibnhzUlNYRmU1SS1qMA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-23T14:09:45.875850+00:00",
+   "id": "7d64687a26204585",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Report that NVIDIA will require GPU verification for non-US neoclouds, a policy item not tied to tracked repos."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "Channel Insider",
+   "title": "Nvidia to Require GPU Verification for Non-US Neoclouds",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS3hNa0RNSjE1My1VSXFTQzdWa2tZcnVuWnhtSWFEUHI3elJoamwxdGYtUU1HdFctc1RkTXBqNW1mRU5aR0t3dnFjUVU3Vm9udlpYZzdiQ0MwcUVpSEZnc3BheTdVR2pUQ2Q3c3JKUXF6RlpWM1ViU2JINWt4ZTNtWmVlaG5DY2QyTjRVTzJDZ0hiX3BYenc?oc=5"
+  },
+  {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
    "id": "d5a4b38229890102",
    "llm": {
@@ -11142,6 +11312,27 @@
    "source": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
    "title": "Nvidia Can Now Track Its AI Chips \u2014 But It Still Needs a Kill Switch",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd0pYaUdqZndTU016VFJ3dS1La2lvdF9yYmNEU0VCWXg5OU5WQmk4WC1kVlhuOHN6X0NOSlpPbXdILWtia3FjeGhkaVJUVnkyRjU3S04yLTU2Y1Z2czdQS08wMVFUYnJIX1lmaTZtZU1odWFjQnhuc2ZJWElMMGE2SA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-23T14:09:45.875850+00:00",
+   "id": "b7eb8d21e609beb2",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA and partners plan to deploy over 200,000 AI chips in Israel, a general infrastructure deal not tied to tracked projects."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-11-30T08:00:00+00:00",
+   "snippet": "",
+   "source": "A News",
+   "title": "Nvidia, partners to deploy more than 200,000 AI chips in Israel by 2030",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWFdjUWtzZzlscFFDaTRHUWlobkhueDI4TXVjR0RKcUVmU0YyVkMzVWxLR0szZVEzaXBKOUZEUzZCRmlya0xhb0kxUDNGa2pESVJLdUhKS1cyN1JxRTJoZWdoY0R3MGhia3RPUXd6WmVKU1IyOUhzdjdMMDZUYmRMRVpydVd5NjhadmRpQU1MeHZOenhYLXpTdTN6UXVQVW1RbXAyYmRTeE1FcTROelhGStIBtgFBVV95cUxNQ2JVMHFWWGE1ZldHb00zOUtIQzg5MXB1RTF2amhrOU9mcjJDb1J1MmxFdkZWNzF1QlNuZnNRa3g1ek5EWVBIUy1EeXk3YkhSSWpIRW1FTzZmU0ZsanhVUlNDZmtDV2d3cEVxM0tzalppWEJlZTg5dkl1dEJoS2EySDNBZ0VtX0ZVcm84bDR6S2k4b3JpQlE3RnJFbTM1TVNCeldCM21XU3MwbkhyQTJCQUcycDQzQQ?oc=5"
   },
   {
    "first_seen": "2026-12-08T18:51:37.914032+00:00",

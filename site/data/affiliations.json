@@ -20,6 +20,11 @@
    "name": "123abhin",
    "type": "User"
   },
+  "1982League": {
+   "blog": "",
+   "name": "adminSecurity1982",
+   "type": "User"
+  },
   "2016Dream": {
    "blog": "",
    "name": "2016Dream",
@@ -704,6 +709,11 @@
    "blog": "",
    "name": "Sports-Ai",
    "type": "User"
+  },
+  "CursorTouch": {
+   "blog": "",
+   "name": "CursorTouch",
+   "type": "Organization"
   },
   "CurvineIO": {
    "blog": "",
@@ -2500,6 +2510,11 @@
    "name": "Thecc4re",
    "type": "Organization"
   },
+  "TTLApp": {
+   "blog": "https://timetoleave.app/",
+   "name": "Time to Leave App",
+   "type": "Organization"
+  },
   "TamSuj": {
    "blog": "https://tammysujaritchai.vercel.app/",
    "name": "Tammy Sujaritchai",
@@ -3080,6 +3095,11 @@
    "name": "Aeraki Mesh",
    "type": "Organization"
   },
+  "aerleon": {
+   "blog": "",
+   "name": "aerleon",
+   "type": "Organization"
+  },
   "affanbinrashid28": {
    "blog": "",
    "name": "Affan Bin Rashid",
@@ -3178,6 +3198,11 @@
   "akuamr0273": {
    "blog": "",
    "name": "akuamr0273",
+   "type": "User"
+  },
+  "akumaburn": {
+   "blog": "www.amireslampanah.com",
+   "name": "Amir Eslampanah",
    "type": "User"
   },
   "alanbulan": {
@@ -3343,6 +3368,11 @@
   "anirudha": {
    "blog": "",
    "name": "Anirudha (Ani) Jadhav",
+   "type": "User"
+  },
+  "anjamjaved": {
+   "blog": "https://anjamjaved.com/",
+   "name": "Anjam Javed",
    "type": "User"
   },
   "ankitadubey2004": {
@@ -3680,6 +3710,11 @@
    "name": "binghu",
    "type": "User"
   },
+  "bhesaniaaarish": {
+   "blog": "https://www.linkedin.com/in/aarishbhesania",
+   "name": "Aarish Bhesania",
+   "type": "User"
+  },
   "bigcapitalhq": {
    "blog": "bigcapital.app",
    "name": "Bigcapital Technologies",
@@ -3734,6 +3769,11 @@
    "blog": "www.openwrt.org",
    "name": "John Crispin",
    "type": "User"
+  },
+  "bluebanquise": {
+   "blog": "https://bluebanquise.com",
+   "name": "BlueBanquise",
+   "type": "Organization"
   },
   "blueoptimaltd": {
    "blog": "www.blueoptima.com",
@@ -4028,6 +4068,11 @@
   "chrischdi": {
    "blog": "https://medium.com/@chrischdi",
    "name": "Christian Schlotter",
+   "type": "User"
+  },
+  "chrischrischristianyijin": {
+   "blog": "",
+   "name": "chrischrischristianyijin",
    "type": "User"
   },
   "chrisscherer": {
@@ -5230,6 +5275,11 @@
    "name": "Goodfire",
    "type": "Organization"
   },
+  "goodluck-hojae": {
+   "blog": "",
+   "name": "hojae",
+   "type": "User"
+  },
   "goodoid": {
    "blog": "",
    "name": "winger",
@@ -5319,6 +5369,11 @@
    "blog": "",
    "name": "gshaibi-org-4",
    "type": "Organization"
+  },
+  "gsmonni": {
+   "blog": "",
+   "name": "Gianstefano Monni - Personal Account",
+   "type": "User"
   },
   "gulnaz2211lko-boop": {
    "blog": "",
@@ -6520,6 +6575,11 @@
    "name": "Linux Mailinglist Archives",
    "type": "Organization"
   },
+  "linux-system-roles": {
+   "blog": "https://linux-system-roles.github.io",
+   "name": "linux-system-roles",
+   "type": "Organization"
+  },
   "linuxmahara": {
    "blog": "",
    "name": "linuxmahara",
@@ -7215,6 +7275,11 @@
    "name": "Partsakorn Jirasrisopa",
    "type": "User"
   },
+  "nashaofu": {
+   "blog": "",
+   "name": "nsf",
+   "type": "User"
+  },
   "nats-io": {
    "blog": "https://nats.io",
    "name": "NATS - The Edge & Cloud Native Messaging System",
@@ -7264,6 +7329,11 @@
    "blog": "https://mindflakes.com",
    "name": "Nelson Chen",
    "type": "User"
+  },
+  "netbox-community": {
+   "blog": "https://netboxlabs.com/oss/netbox/",
+   "name": "NetBox Community",
+   "type": "Organization"
   },
   "netguino": {
    "blog": "",
@@ -7403,6 +7473,11 @@
   "nuvolaris-extra": {
    "blog": "",
    "name": "nuvolaris-extra",
+   "type": "Organization"
+  },
+  "nvidia-riva": {
+   "blog": "https://developer.nvidia.com/riva",
+   "name": "NVIDIA Riva",
    "type": "Organization"
   },
   "nvyutwu": {
@@ -7568,6 +7643,11 @@
   "openrelayxyz": {
    "blog": "",
    "name": "OpenRelay",
+   "type": "Organization"
+  },
+  "opensandbox-group": {
+   "blog": "",
+   "name": "opensandbox-group",
    "type": "Organization"
   },
   "opensearch-project": {
@@ -8525,6 +8605,11 @@
    "name": "Sehyeon Lee",
    "type": "User"
   },
+  "senanurcetin": {
+   "blog": "https://senanur-cetin.vercel.app/",
+   "name": "Senanur \u00c7etin",
+   "type": "User"
+  },
   "sendgrid": {
    "blog": "https://sendgrid.com",
    "name": "Twilio SendGrid",
@@ -9025,6 +9110,11 @@
    "name": "syndicatefilms",
    "type": "User"
   },
+  "synnack": {
+   "blog": "",
+   "name": "Wilco Baan Hofman",
+   "type": "User"
+  },
   "synopackageland": {
    "blog": "",
    "name": "synopkgland",
@@ -9333,6 +9423,11 @@
   "trustlyplatform": {
    "blog": "",
    "name": "TrustlyPlatform",
+   "type": "Organization"
+  },
+  "trycua": {
+   "blog": "https://cua.ai",
+   "name": "Cua",
    "type": "Organization"
   },
   "tstromberg": {
@@ -10811,6 +10906,16 @@
    "org": "DingoDB",
    "v": 2
   },
+  "Damon1934": {
+   "checked_at": "2026-12-23T13:57:31.009668+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Only 3 commits to Cua repos on personal gmail.com address; no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "DanBrima": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -11360,6 +11465,16 @@
    "v": 2,
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
+  },
+  "JasonKeyiL": {
+   "checked_at": "2026-12-23T13:57:31.009668+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Bio says UC Berkeley engineering, but that is a university affiliation without corporate employer signal; 8 commits to nayukinet AI Lab",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
   },
   "Jay-Madden": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
@@ -12788,6 +12903,16 @@
    "org": "",
    "v": 2
   },
+  "Young-1231": {
+   "checked_at": "2026-12-23T13:57:31.009668+00:00",
+   "confidence": "medium",
+   "domain": "cuhk.edu.hk",
+   "evidence": "Profile company CUHK; commits are to vLLM and opensandbox-group community projects",
+   "internal": false,
+   "method": "claude",
+   "org": "CUHK",
+   "v": 2
+  },
   "Yuzu23": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -12952,6 +13077,16 @@
    "internal": false,
    "method": "claude",
    "org": "",
+   "v": 2
+  },
+  "aimerbhat": {
+   "checked_at": "2026-12-23T13:57:31.009668+00:00",
+   "confidence": "high",
+   "domain": "intel.com",
+   "evidence": "Explicit profile company Intel with matching bio on data center processors",
+   "internal": false,
+   "method": "claude",
+   "org": "Intel",
    "v": 2
   },
   "aistackdev": {
@@ -15262,6 +15397,16 @@
    "internal": false,
    "method": "claude",
    "org": "PTC",
+   "v": 2
+  },
+  "fabienarchambault": {
+   "checked_at": "2026-12-23T13:57:31.009668+00:00",
+   "confidence": "high",
+   "domain": "mistral.ai",
+   "evidence": "Corporate mistral.ai commit email domain; commits to BlueBanquise and linux-system-roles are community or project repos",
+   "internal": false,
+   "method": "claude",
+   "org": "Mistral AI",
    "v": 2
   },
   "fabiendupont": {
@@ -18730,6 +18875,16 @@
    "org": "",
    "v": 2
   },
+  "pazars": {
+   "checked_at": "2026-12-23T13:57:31.009668+00:00",
+   "confidence": "high",
+   "domain": "mikrotik.com",
+   "evidence": "Explicit profile company Mikrotik",
+   "internal": false,
+   "method": "claude",
+   "org": "MikroTik",
+   "v": 2
+  },
   "pbasov": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -18758,6 +18913,16 @@
    "internal": false,
    "method": "claude",
    "org": "IBM",
+   "v": 2
+  },
+  "pcastonguay": {
+   "checked_at": "2026-12-23T13:57:31.009668+00:00",
+   "confidence": "high",
+   "domain": "nvidia.com",
+   "evidence": "Corporate nvidia.com commit email domain; 45 commits to Inhere AI repos and 2 to NVIDIA Riva, but no NVIDIA org commits in the sample",
+   "internal": true,
+   "method": "claude",
+   "org": "NVIDIA",
    "v": 2
   },
   "pcbeingused33": {
@@ -19643,6 +19808,16 @@
    "org": "Adobe",
    "v": 2
   },
+  "samir-sarwar": {
+   "checked_at": "2026-12-23T13:57:31.009668+00:00",
+   "confidence": "low",
+   "domain": "",
+   "evidence": "Bio mentions uwaterloo computer engineering, a student affiliation; personal gmail.com email",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "samruddhichitnis02": {
    "checked_at": "2026-12-18T12:55:19.309422+00:00",
    "confidence": "medium",
@@ -20182,6 +20357,16 @@
    "org": "Think Evolve Consulting",
    "v": 2
   },
+  "sneakywombat": {
+   "checked_at": "2026-12-23T13:57:31.009668+00:00",
+   "confidence": "high",
+   "domain": "meta.com",
+   "evidence": "Profile company @facebook and fb.com commit email domain",
+   "internal": false,
+   "method": "claude",
+   "org": "Meta",
+   "v": 2
+  },
   "snivertynv": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -20436,6 +20621,16 @@
    "org": "Amazon Web Services",
    "v": 2
   },
+  "sulabhchaturvedi": {
+   "checked_at": "2026-12-23T13:57:31.009668+00:00",
+   "confidence": "high",
+   "domain": "nscale.com",
+   "evidence": "Explicit profile company Nscale",
+   "internal": false,
+   "method": "claude",
+   "org": "Nscale",
+   "v": 2
+  },
   "sumant-TT": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -20471,6 +20666,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "Only gmail.com",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "susheelg1197": {
+   "checked_at": "2026-12-23T13:57:31.009668+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Only 6 commits to own TTLApp project; no employer signal",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -21664,6 +21869,16 @@
    "internal": false,
    "method": "claude",
    "org": "Latitude.sh",
+   "v": 2
+  },
+  "yuancx2025": {
+   "checked_at": "2026-12-23T13:57:31.009668+00:00",
+   "confidence": "high",
+   "domain": "duke.edu",
+   "evidence": "Explicit profile company Duke University and duke.edu commit email",
+   "internal": false,
+   "method": "claude",
+   "org": "Duke University",
    "v": 2
   },
   "yueying-AIHorizon": {
