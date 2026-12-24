@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:09:45.875850+00:00",
+ "generated_at": "2026-12-24T14:10:07.357901+00:00",
  "items": [
   {
    "first_seen": "2026-12-23T14:09:45.875850+00:00",
@@ -44,6 +44,27 @@
    "source": "Rescana",
    "title": "NVIDIA Dynamo Unauthenticated Deserialization RCE and 12 Companion Flaws (CVE-2026-67467): Upgrade Now",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbW1jZS1NaWc4Z3ZpajdCYUZsRExwdUZPc2wzV0lRbnRLeHJoeEV5b29VN3RPbVRWZ1ZHNm5rWEdaY3lyRFVuSjFHQ2xfRXVCcmM4bnAyT0x0aVg2Y3lrY0lTZVhTX3dNYUtkVVJaSWljWUZfaHc3a05OWG5iRTYwQXdRSXlvRzZFMWJkc3dNd1FlOFp4YkN0UVZsVG9aYTNEcnRVbk9VR1Q?oc=5"
+  },
+  {
+   "first_seen": "2026-12-24T14:10:07.357901+00:00",
+   "id": "288bd2766612adfd",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Israel signs a NIS 2.6 billion deal with Nebius for Nvidia AI computing capacity; no tracked project is involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-22T17:01:43+00:00",
+   "snippet": "",
+   "source": "The Times of Israel",
+   "title": "Israel inks NIS 2.6 billion deal with Nebius for Nvidia AI computing power",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU003UlBJM2wtS28wcDhnNVRRVnVzUklmcDNWUWJqeEdiQ1diWF83bzhKaENzc3Blc0hlZW80SkxnT2lIU3A5OHJJR05vN0NTa3FYV1Azc0UzMy01MnJYbDJjcW03Z093OUFGU3QwaFFLUVJBU0hmV085R3EwcXFoZmk3bC1Cc2I0N2dtVHJaZ0o0cHZlb0NPd0lxZXMzNmVLWXkwaksxUVDSAa4BQVVfeXFMUFhDU2VETkhWVG1ycEE5VVVuZzdENi1PV2t5ZkRwVGR5SFcyelpkV0w4dUFsZmE5VE1OV2p4LVEzMnk1MHdYX3l0TEotaUo3ZVM4b2dGUmR2QUJKS3Z5Z05wb0Nua2FYcVBDSkxPNi04RGhZQlJCYlptcEhwT0lteVJSMDY5U0NJaEo5MHdaZUhYLXJMWTVlLUJEaWU3WTdqTnk4SklCaUgwVVNBdXF3?oc=5"
   },
   {
    "first_seen": "2026-12-22T14:28:00.672296+00:00",
@@ -1748,6 +1769,29 @@
    "source": "Dem\u00f3crata",
    "title": "The General Court annuls Brussels' decision to investigate the purchase of Run:ai by Nvidia",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdVFjd1ZpWDNGN2M0OUdMdURwYmxFLTdISFJlZXlyNllBZS1wSklEaUdiV1VDZ0hZWVd1NGpUSjcxS3p1Ylppekh4V2dVdEl1cEtxNkNFck5YalJVMEZOUVlxVzJ6azlQRC1BbDhLSFlMaGZNSTlIN0dlQUNqWk01T2U2OHRuSzVmbTFsaUtOemdGbW5ad0xDYURMbVJPaGM1QnNUOHY1S2FLRzRwWThFNndQRVdqNWZ6WTFYd3BGZXZUWFh1aHfSAcsBQVVfeXFMT3BxeWhycTZtVXZ4SFQtOGcxODlHelJtZHBsM25oNkQ0TWVYQXg2TUxpMmxxT28tTTlsLTZHaFpiTFhkTkZhUWpCSU5rcWN4S2dIeHVqTjI4b0xyTHZQeWwtRmpQYlN4b0hXUWpWZ0NJMm5IMzJpdzZYQ0VKeXpVZF9YbnF0aWFDVjlSNS1tY2h6WUpvVDI5Y1NuMkpnYlBIZjlNbzA1TmhZRi1xNlNGUHNfR2xSNTVMS1k3Z0I2WG96eWZyd2xUQjI0VWs?oc=5"
+  },
+  {
+   "first_seen": "2026-12-24T14:10:07.357901+00:00",
+   "id": "b99e06a6e50e90dc",
+   "llm": {
+    "category": "business",
+    "importance": "medium",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [
+     "run-ai"
+    ],
+    "summary": "Nvidia wins a court challenge against EU antitrust scrutiny of its Run:ai acquisition, which concerns the Run:ai platform."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T09:23:30+00:00",
+   "snippet": "",
+   "source": "Cryptonews.net",
+   "title": "Nvidia wins court challenge to EU antitrust scrutiny of Run:ai deal",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pY1ZMQVJiUWZrSzBtcU13QXJZODBxZnZuQlRfNDdpdmZrNDRSM1luUDF0THhFZDVXdk5OcENHblB0cDRBR2lkMzJiRXZPcGw3b0pNSi00Nzg?oc=5"
   },
   {
    "first_seen": "2026-12-16T17:32:54.531899+00:00",

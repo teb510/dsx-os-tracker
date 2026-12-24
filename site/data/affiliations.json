@@ -235,6 +235,11 @@
    "name": "Albert Zhao",
    "type": "User"
   },
+  "AleexCruuz": {
+   "blog": "",
+   "name": "AleexCruuz",
+   "type": "User"
+  },
   "AleksandrNull": {
    "blog": "",
    "name": "Alwex",
@@ -404,6 +409,11 @@
    "blog": "",
    "name": "Atlas Ascend Fork",
    "type": "Organization"
+  },
+  "Attendfov163com": {
+   "blog": "",
+   "name": "junhuang",
+   "type": "User"
   },
   "Avazbek2002": {
    "blog": "",
@@ -1790,6 +1800,11 @@
    "name": "ZuoZuo",
    "type": "User"
   },
+  "MusgoNato": {
+   "blog": "",
+   "name": "Hugo Josue lema das neves",
+   "type": "User"
+  },
   "MustacheCase": {
    "blog": "",
    "name": "MustacheCase",
@@ -2158,6 +2173,11 @@
   "ReeveWu": {
    "blog": "https://reevewu.com",
    "name": "Reeve Wu",
+   "type": "User"
+  },
+  "ReinaMacCredy": {
+   "blog": "https://maccredyreina.me",
+   "name": "Reina MacCredy",
    "type": "User"
   },
   "Rishabh0896": {
@@ -2625,6 +2645,11 @@
    "name": "TrellixVulnTeam",
    "type": "User"
   },
+  "Trigear-lab": {
+   "blog": "",
+   "name": "Trigear-lab",
+   "type": "Organization"
+  },
   "Trinity-Li": {
    "blog": "",
    "name": "Trinity Li",
@@ -2843,6 +2868,11 @@
   "WyvernTKC": {
    "blog": "",
    "name": "WyvernTKC",
+   "type": "User"
+  },
+  "X8Z-poker": {
+   "blog": "pokanymous.com",
+   "name": "X8Z",
    "type": "User"
   },
   "XargonoX": {
@@ -3123,6 +3153,11 @@
   "agent-substrate": {
    "blog": "http://ate.dev",
    "name": "Agent Substrate",
+   "type": "Organization"
+  },
+  "agentscope-ai": {
+   "blog": "",
+   "name": "AgentScope-AI",
    "type": "Organization"
   },
   "aggarmoksh": {
@@ -4465,6 +4500,11 @@
    "name": "nghiendev",
    "type": "User"
   },
+  "devtron-labs": {
+   "blog": "https://devtron.ai/",
+   "name": "Devtron Inc",
+   "type": "Organization"
+  },
   "dexterlohnes": {
    "blog": "",
    "name": "Dexter Lohnes",
@@ -4940,6 +4980,11 @@
    "name": "Victor Nogueira",
    "type": "User"
   },
+  "fengchenggang": {
+   "blog": "",
+   "name": "fengchenggang",
+   "type": "User"
+  },
   "ferdlcx": {
    "blog": "",
    "name": "ferdlcx",
@@ -4964,6 +5009,11 @@
    "blog": "",
    "name": "fiasqo-io",
    "type": "Organization"
+  },
+  "fighterqiao": {
+   "blog": "",
+   "name": "fighterqiao",
+   "type": "User"
   },
   "finalfusion": {
    "blog": "https://finalfusion.github.io/",
@@ -5098,6 +5148,11 @@
   "fuhao009": {
    "blog": "",
    "name": "fuhao009",
+   "type": "User"
+  },
+  "full777": {
+   "blog": "",
+   "name": "full",
    "type": "User"
   },
   "fullcontact": {
@@ -6305,6 +6360,11 @@
    "name": "Alessandro Costa",
    "type": "User"
   },
+  "koza-coder": {
+   "blog": "",
+   "name": "Koza",
+   "type": "User"
+  },
   "krb5": {
    "blog": "",
    "name": "krb5",
@@ -7273,6 +7333,11 @@
   "nanonz": {
    "blog": "",
    "name": "Partsakorn Jirasrisopa",
+   "type": "User"
+  },
+  "nareshbachina": {
+   "blog": "",
+   "name": "nareshbachina",
    "type": "User"
   },
   "nashaofu": {
@@ -9240,6 +9305,11 @@
    "name": "the-crypt-keeper",
    "type": "User"
   },
+  "the802603th": {
+   "blog": "",
+   "name": "the802603th",
+   "type": "User"
+  },
   "thebestkaggle": {
    "blog": "",
    "name": "thebestkaggle",
@@ -10153,6 +10223,11 @@
   "zacharyelston": {
    "blog": "",
    "name": "Zac Elston",
+   "type": "User"
+  },
+  "zanfranceschi": {
+   "blog": "",
+   "name": "Francisco Zanfranceschi",
    "type": "User"
   },
   "zapabob": {
@@ -12925,6 +13000,16 @@
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
   },
+  "ZXYxc": {
+   "checked_at": "2026-12-24T14:00:02.742412+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Only personal gmail and qq.com commit domains, no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "ZeroOps-HQ": {
    "checked_at": "2026-12-15T01:59:09.088340+00:00",
    "confidence": "high",
@@ -13635,6 +13720,16 @@
    "org": "Meta",
    "v": 2
   },
+  "arunjaindev": {
+   "checked_at": "2026-12-24T14:00:02.742412+00:00",
+   "confidence": "high",
+   "domain": "devtron.ai",
+   "evidence": "Corporate devtron.ai commit email and 97 commits to devtron-labs repos (Devtron Inc)",
+   "internal": false,
+   "method": "claude",
+   "org": "Devtron",
+   "v": 2
+  },
   "asHasnain": {
    "checked_at": "2026-12-08T18:40:12.773584+00:00",
    "confidence": "high",
@@ -13681,6 +13776,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "single commit to an NVIDIA repo, qq.com email, no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "augustodoregofranke": {
+   "checked_at": "2026-12-24T14:00:02.742412+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Bio describes a software engineering student; no employer named",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -20470,6 +20575,16 @@
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
   },
+  "srikiz": {
+   "checked_at": "2026-12-24T14:00:02.742412+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Only 4 commits to kubernetes community repos, which do not indicate an employer; gmail domain",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "srini047": {
    "checked_at": "2026-12-17T13:18:38.156662+00:00",
    "confidence": "unknown",
@@ -20498,6 +20613,16 @@
    "internal": false,
    "method": "claude",
    "org": "Southeast University",
+   "v": 2
+  },
+  "startGalway": {
+   "checked_at": "2026-12-24T14:00:02.742412+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Single commit to one NVIDIA repo, no company signals, no association beyond NONE",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "stephliu-nv": {
@@ -21562,6 +21687,16 @@
    "internal": false,
    "method": "claude",
    "org": "Meta",
+   "v": 2
+  },
+  "xueyongfu11": {
+   "checked_at": "2026-12-24T14:00:02.742412+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Only a qq.com commit domain, no employer signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "xujinheng": {
