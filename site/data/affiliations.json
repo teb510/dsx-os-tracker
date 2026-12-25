@@ -440,6 +440,11 @@
    "name": "Microsoft Azure",
    "type": "Organization"
   },
+  "BBoYStylex": {
+   "blog": "",
+   "name": "BBoYStylex",
+   "type": "User"
+  },
   "BaaRai": {
    "blog": "",
    "name": "BaaRai",
@@ -1854,6 +1859,11 @@
    "blog": "https://developer.nvidia.com/omniverse",
    "name": "NVIDIA Omniverse",
    "type": "Organization"
+  },
+  "NaitikJoshiPro": {
+   "blog": "",
+   "name": "Naitik Joshi",
+   "type": "User"
   },
   "NaivePa": {
    "blog": "",
@@ -3868,6 +3878,11 @@
   "bortok": {
    "blog": "",
    "name": "Alex Bortok",
+   "type": "User"
+  },
+  "boykopovar": {
+   "blog": "",
+   "name": "boykopovar",
    "type": "User"
   },
   "brainnotinclude": {
@@ -6274,6 +6289,11 @@
    "blog": "htpp://kgen.io",
    "name": "KGeN",
    "type": "Organization"
+  },
+  "khantacheyaci-hue": {
+   "blog": "",
+   "name": "khantacheyaci-hue",
+   "type": "User"
   },
   "khmic5": {
    "blog": "",
@@ -10545,6 +10565,16 @@
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
   },
+  "Amirtheshwaran": {
+   "checked_at": "2026-12-25T13:57:50.208973+00:00",
+   "confidence": "high",
+   "domain": "charlotte.edu",
+   "evidence": "charlotte.edu commit email domain; bio lists MS CS at UNC Charlotte",
+   "internal": false,
+   "method": "claude",
+   "org": "UNC Charlotte",
+   "v": 2
+  },
   "AmitKus": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "high",
@@ -12222,6 +12252,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "only personal blog and student repos",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "Phan-Trong-Hau": {
+   "checked_at": "2026-12-25T13:57:50.208973+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only gmail.com commit emails, no org memberships or org commits, bio is placeholder text",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -19813,13 +19853,14 @@
    "org": ""
   },
   "ryanolson": {
-   "checked_at": "2026-11-27T03:54:41.535906+00:00",
+   "checked_at": "2026-12-25T13:57:50.208973+00:00",
    "confidence": "high",
-   "domain": "",
-   "evidence": "nvidia.com commit email domain",
+   "domain": "nvidia.com",
+   "evidence": "nvidia.com commit email domain and 530 commits to NVIDIA org repos",
    "internal": true,
    "method": "claude",
-   "org": ""
+   "org": "",
+   "v": 2
   },
   "rynwang": {
    "checked_at": "2026-12-21T15:38:19.058092+00:00",

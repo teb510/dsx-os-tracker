@@ -1,6 +1,27 @@
 {
- "generated_at": "2026-12-24T14:10:07.357901+00:00",
+ "generated_at": "2026-12-25T14:07:36.078309+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-25T14:07:36.078309+00:00",
+   "id": "34ea47174f4a759a",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Deloitte India launches an NVIDIA-powered digital twin for planning and running AI data centres; no tracked project named."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-24T18:30:00+00:00",
+   "snippet": "",
+   "source": "PropNewsTime",
+   "title": "Deloitte India launches NVIDIA-powered digital twin to plan and run AI data centres, to invest over INR 100 crore in AI infrastructure",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOLTVjSVBTVVpCX3pjU1lGU1VYUzlsOFF0ckgwZjYyOE9mZXJXTHNHMlE3NE9NenZoOWJHWVZFS2xKazIzTGdPcXdSMFZtYWI1LU5HSEZKR1N5TG9aYlVPeDJEMHZsMkdFOTJXR0VwQURfQ1ZxemFfUHM1RF9MQnRJbktva3h4ZGJDdU5Kem00SGFXa3dQVHNwZW1UQ0xIazBRQ1RXSEcyMnpxaTd4WGlpTHR3bGZHZEpDWVhxeng1ZGlLU3RrNFBZOGJqZVFjaWtNbTVlcW1ENWtEX0ZGSlNmajVLd1JZdmgzeTFhQzRRMXZTOUNzVU1CZ0hlakVWcU9wdGd5ZE9LMG1NWTRaMlYwVFM0UQ?oc=5"
+  },
   {
    "first_seen": "2026-12-23T14:09:45.875850+00:00",
    "id": "832c8648cef78831",
@@ -107,6 +128,27 @@
    "source": "\u0639\u0631\u0628 \u0647\u0627\u0631\u062f\u0648\u064a\u0631",
    "title": "Report: Nvidia wants to rent GPUs, not sell",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IdWV3bHBtbnVmdHliMFc5LS0xcC1TRjNGMWZPWlZpd2pDckdqUENXOTktS1FaR1Nid1JqYVdZUEticU9wbDNVX3FWSkhMU0E3ZjZxNFducFRnY3BrMGlncWk0NWUzWE9CRkZXMkJVXzMwczVrMUd0TFc0UnA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-25T14:07:36.078309+00:00",
+   "id": "0dd0888838f90077",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports an OpenAI model autonomously writing a software stack, framed as a challenge to NVIDIA's software moat."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-22T03:55:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "OpenAI Model Autonomously Writes Software Stack, Challenging Nvidia's Software Moat",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUaUhVV185SnlqSE5zNERBcDY0Mm1zeXlib0doSHJvY1BxdzU4N3RLRU8tb2NyWkM1MUwtUmRuSUtEbEI0eXoycDJ4ZmR1TUNmZi1raWxWc3JqcDlsd1ZrZ05XdXAtZ0ZEemtUWXQ2cXIyTTZSb2c?oc=5"
   },
   {
    "first_seen": "2026-12-22T14:28:00.672296+00:00",
@@ -542,6 +584,27 @@
    "source": "The Register",
    "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQY0UzbU1Ic0pXN1M1emlYYnNVNkZHaFF2eDhlR0ZLM3ozQW9CQVJqd2lKcXM0WXhIMDZDYW9MYjdZWU5uR1JzbEc0dkVTUEtETzZmNmJtNXFkV096SG1nbmdZZzNxbmg2MjZpSHNPbENlLTRYRkJDVm5pYTZidnVqcjBCQnNJM3FySlZpcU5wREhsYm8zSzVIZUZDVWFMZEhvNGhfQXFjREQ5c1ExRWpmWG10T0RSdDNMc2QzdUJhU0NfQWlOT2Y3M1J3MUlETnJIWmVET3B4RjNYaGs2VVhaRGFzd1dod2cwYlBHaHYzcFE4WEFLeExqLTNtS2lGSFdocHBBWg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-25T14:07:36.078309+00:00",
+   "id": "d477a38cea9428a3",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports regulatory scrutiny of NVIDIA's proposed Hugging Face acquisition; no tracked project involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-18T00:56:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "Nvidia's $12.9 Billion Acquisition of Hugging Face Faces U.S., EU Scrutiny; Company Vows Platform Will Stay Neutral and Open",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1faG4tNXlQMHA0MDljemZHNnFjUHRUQlhXM2NZVzIwWWhTTFJYQktoWC1UekxNd2NOZlNKRlU3aXZtcmhDaU1iX0hCb2tmUE0wcllsT0w3d1JDNWtBRlpITUNybHFhVFFRVmVScE9MZnRFbFQ4c2c?oc=5"
   },
   {
    "first_seen": "2026-12-20T12:38:33.055897+00:00",
@@ -4946,6 +5009,27 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNW94RW0yQmRqRjRoR2lObnMzNmZQRmVhZ2N1WnhkSVYxQVdBcnRvRHB3SEtMOU9Nd1dULWdybGc0WEpMYmVXUWJGdTNYVXA1SHZOM2RPcElPSkVfclVpYUpvYkxOMWxvUkFQczFrcW84aGg4djFtQUJQVlVmcmZvQ2JXd3pWTUJFZWc?oc=5"
   },
   {
+   "first_seen": "2026-12-25T14:07:36.078309+00:00",
+   "id": "9fe738a5dcec8841",
+   "llm": {
+    "category": "technical_deep_dive",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA technical blog on tuning NIM for higher inference throughput; does not concern a tracked project."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-04T08:00:00+00:00",
+   "snippet": "",
+   "source": "NVIDIA Developer",
+   "title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models | NVIDIA Technical Blog",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN001ZUo0N2JzT0EwdUNvdWtYa1JZTG5aM2ZtdjhxZ2tiVGtNNkRWa0cyOTVqWHltaTVwUEFJeFpUa2xIVzVXSEc3OWJoUnY3ZW4zR2RDd3I1UDVjZEZaZ2xuQXo1dlZjQTR0amlCc3hPNXc2NGJpY2NCRGtydXdfUm9jcFpOLVEzVzdvenBMU3NlRHhXTlRRREhudw?oc=5"
+  },
+  {
    "first_seen": "2026-12-07T19:59:02.611875+00:00",
    "id": "f7e687da516c0045",
    "llm": {
@@ -5714,6 +5798,27 @@
    "source": "Financial Fortune Media",
    "title": "How a former Nvidia employee is ensuring Africa has access to AI",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLUZpM21BNGFCa1FxS2xyaFZjWGJhU0tKb0ZOdkNfMVVyWklTYUpTY1ZTN2xQVkNHNHUwRzliNjhvanhjWVpjMDluQ2tDT0RHNXoxN1pkaFU4dzVPaXUxYUNra0gtUGNzTzRTQmNBRjhNcnRtb2ZVclktdG9Ub1ctQm5XNElZRWMwRXkxTHpnT3VvdU1sNmlLc1pIamJ6WkJhOGxrQ3JB?oc=5"
+  },
+  {
+   "first_seen": "2026-12-25T14:07:36.078309+00:00",
+   "id": "f891456a6b58ee98",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports NVIDIA plans to expand manufacturing in the US; general corporate news, not tracked projects."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-03T07:08:45+00:00",
+   "snippet": "",
+   "source": "Electronics For You BUSINESS",
+   "title": "Nvidia Plans Expand Manufacturing in US",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPalhmaHRoQnpjTkhOUkNnVWpoSDF5QUVfbGlrOFo4X2gxaHRiWlFLNF9zMHhxWEtaTkxtV1p5Zk84OElBbVFSYkV1V3BCX0ZGZzdJcVNUZHhSYlJnZnpDLVlHOW55WmtKTnhXY0F6c1BYdGVsTTdzOGpNdk42VkFYSTNXWUpIZFFjZmo1T2EwQUdEQQ?oc=5"
   },
   {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
@@ -7262,6 +7367,27 @@
    "source": "Cryptopolitan",
    "title": "Cerebras rallies nearly 20% pre-market on Nvidia agentic inference deal",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBabmg4djdQX0FsOC1VLVdySjI3cTZiYnJ1ZFQ1cFFXSS1DSnhmcXVIMXZzWmVsVC16LUVvM0w4dWdPNzJDckhLZnp3QWRWSUtPUGtzbFEzY0NldXE2Q3FtU1lKZHY5OFpCTnVmZ0dQSzBvZmRTbU15aw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-25T14:07:36.078309+00:00",
+   "id": "b95a2cedbf6b8876",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports NVIDIA GPU tracking requirements for overseas sales ahead of a congressional appearance; general policy news."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T14:01:00+00:00",
+   "snippet": "",
+   "source": "HotHardware",
+   "title": "NVIDIA Mandates Overseas GPU Tracking Before Jensen Huang Faces Congress",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZVFlZTlPUDZrS0tZcWF5QzI0b1ZmdG1XQ2dDejlGdHBNNE1RbU1LQ1l0T2VHTnBxUl92N1pmXzdiY2tLMmN2Z3NHRmppTlI4YU8tR2JadVlhTEcxdkVrRVprU0dhV29BRm9oMWNWbWZEZnJiOHdZaHFnUEgwRkhsZjdLRG40Y1lZamxRajZKbU9ndzVKVUstNUln?oc=5"
   },
   {
    "first_seen": "2026-12-09T21:24:45.950447+00:00",
@@ -8817,6 +8943,27 @@
    "source": "Channel Insider",
    "title": "Nvidia to Require GPU Verification for Non-US Neoclouds",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS3hNa0RNSjE1My1VSXFTQzdWa2tZcnVuWnhtSWFEUHI3elJoamwxdGYtUU1HdFctc1RkTXBqNW1mRU5aR0t3dnFjUVU3Vm9udlpYZzdiQ0MwcUVpSEZnc3BheTdVR2pUQ2Q3c3JKUXF6RlpWM1ViU2JINWt4ZTNtWmVlaG5DY2QyTjRVTzJDZ0hiX3BYenc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-25T14:07:36.078309+00:00",
+   "id": "fe975fa70f84dd50",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Reports NVIDIA investment in Israel's local AI infrastructure; general business news, not tracked projects."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "Israel Defense",
+   "title": "NVIDIA Bets Big on Israel\u2019s Local AI Infrastructure",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzZk0wbTI3dkV5Nk51VVk3VFFUbm5XLWFjVjJNSk53eEY1NGU1WlB5RFBiS09lNENHWHYxSFBCYTUzS2xNZm1XLVpWSHJnclFGNkFUaGlZa1k?oc=5"
   },
   {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",

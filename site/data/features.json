@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:12:37.803804+00:00",
+ "generated_at": "2026-12-25T14:09:56.428813+00:00",
  "repos": {
   "ai-dynamo/dynamo": {
    "classified_at": "2026-12-22T14:33:52.668492+00:00",
@@ -4176,11 +4176,11 @@
    "summary": "The project is moving toward a split release pipeline: GitHub keeps approvals, tags, and release notes, while GitLab or external publishers verify and promote the same artifacts. Recent work also hardens inputs and tool trust, and the open image-attestation work extends the shared build workflows to more registries and runners."
   },
   "dsx-ai-factory/dsx-os-devstats": {
-   "classified_at": "2026-12-18T13:09:11.326519+00:00",
+   "classified_at": "2026-12-25T14:09:56.428813+00:00",
    "features": [
     {
      "id": "company-attribution-rules",
-     "last_activity": "2026-12-11",
+     "last_activity": "2026-12-19",
      "milestone": null,
      "refs": [
       {
@@ -4197,45 +4197,45 @@
       },
       {
        "kind": "pr",
+       "number": 117,
+       "state": "merged",
+       "title": "fix(collector): read the commits of unmerged PRs for commit and sign-off emails"
+      },
+      {
+       "kind": "pr",
+       "number": 131,
+       "state": "merged",
+       "title": "feat: let anyone map a company domain and check why a login shows its company"
+      },
+      {
+       "kind": "pr",
+       "number": 133,
+       "state": "merged",
+       "title": "feat(affiliation): map 28 company email domains"
+      },
+      {
+       "kind": "pr",
        "number": 27,
        "state": "merged",
        "title": "feat(affiliations): use the public profile email, refresh unplaced profiles sooner, and add 19 employers"
       },
       {
        "kind": "pr",
-       "number": 24,
-       "state": "merged",
-       "title": "feat(affiliations): read employers over time in gitdm's format and use gitdm as a last resort"
-      },
-      {
-       "kind": "pr",
        "number": 51,
        "state": "merged",
        "title": "feat(affiliation): count hosts under a mapped domain; map 20 more email domains and five people"
-      },
-      {
-       "kind": "pr",
-       "number": 8,
-       "state": "merged",
-       "title": "feat: normalize company names"
-      },
-      {
-       "kind": "pr",
-       "number": 33,
-       "state": "merged",
-       "title": "fix(affiliation): treat 'kubernetes' and '(Robots)' as non-employers"
       }
      ],
      "size": "XL",
-     "started": "2026-11-14",
+     "started": "2026-11-18",
      "status": "shipped",
-     "summary": "Names a contributor's company from the strongest evidence available, and NVIDIA only from nvidia.com, an NVIDIA org or a declaration, so company figures can be trusted.",
+     "summary": "Names a contributor's company from their own declaration, commit or sign-off email, or company domain, in a fixed order, so company figures rest on stated evidence.",
      "theme": "Affiliation",
      "title": "Company attribution from email, sign-off and own PR"
     },
     {
      "id": "affiliation-by-pull-request",
-     "last_activity": "2026-12-04",
+     "last_activity": "2026-12-14",
      "milestone": null,
      "refs": [
       {
@@ -4252,27 +4252,58 @@
       },
       {
        "kind": "pr",
-       "number": 66,
+       "number": 124,
        "state": "merged",
-       "title": "chore: remove gitdm as an affiliation source"
-      },
-      {
-       "kind": "pr",
-       "number": 26,
-       "state": "merged",
-       "title": "fix(affiliations): add 39 NVIDIA org members and four confirmed employers"
+       "title": "docs(affiliation): state which org membership counts and how to make it public"
       }
      ],
      "size": "L",
-     "started": "2026-11-18",
+     "started": "2026-11-20",
      "status": "shipped",
-     "summary": "Contributors add their company to the affiliations file through a reviewed pull request, replacing the earlier request form and bot, with an issue form linked from the page.",
+     "summary": "Lets anyone add their company through a reviewed pull request, replacing the earlier request form and bot, so corrections go through the same review as code.",
      "theme": "Affiliation",
      "title": "Declare your affiliation through a pull request"
     },
     {
+     "id": "check-a-login-box",
+     "last_activity": "2026-12-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 132,
+       "state": "merged",
+       "title": "feat(site): add a 'Check a GitHub login' box at the top of the dashboard"
+      },
+      {
+       "kind": "pr",
+       "number": 135,
+       "state": "merged",
+       "title": "feat(site): check or fix your affiliation in the login box"
+      },
+      {
+       "kind": "pr",
+       "number": 130,
+       "state": "merged",
+       "title": "fix(site): stop showing how a person's company was decided"
+      },
+      {
+       "kind": "pr",
+       "number": 134,
+       "state": "merged",
+       "title": "fix(affiliation): stop mapping cursor.com and openai.com"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-19",
+     "status": "shipped",
+     "summary": "Shows a login's company, the signal behind it and a ready-made declaration line, so unaffiliated people can see why they are unplaced and fix it.",
+     "theme": "Affiliation",
+     "title": "Check or fix a GitHub login's company"
+    },
+    {
      "id": "contributor-opt-out",
-     "last_activity": "2026-12-14",
+     "last_activity": "2026-12-11",
      "milestone": null,
      "refs": [
       {
@@ -4280,18 +4311,12 @@
        "number": 113,
        "state": "merged",
        "title": "feat: let a contributor opt out of the dashboard (#110)"
-      },
-      {
-       "kind": "pr",
-       "number": 125,
-       "state": "merged",
-       "title": "fix(collector): stop collecting emails from pushes in other repositories"
       }
      ],
      "size": "M",
      "started": "2026-12-11",
      "status": "shipped",
-     "summary": "A login listed under opt_out is excluded from every table, total, chart and name, so contributors can keep their activity out of the published data.",
+     "summary": "Lets a listed GitHub login be left out entirely, from tables, totals, health figures and names, so people can withdraw from the published data.",
      "theme": "Privacy",
      "title": "Let contributors opt out of the dashboard"
     },
@@ -4328,8 +4353,8 @@
      "size": "L",
      "started": "2026-12-11",
      "status": "in_progress",
-     "summary": "Adds pulse.md, llms.txt and a field schema so agents can read the headline numbers; lookup and query steps for single people, companies and repos are still open.",
-     "theme": "Agent access",
+     "summary": "Publishes plain-text summaries, an index and a schema so AI agents can read the numbers, with lookups and a query tool planned next.",
+     "theme": "Data access",
      "title": "Publish dashboard data for AI agents"
     },
     {
@@ -4351,24 +4376,6 @@
       },
       {
        "kind": "pr",
-       "number": 59,
-       "state": "merged",
-       "title": "feat(config): add remediation-orchestrator to the tracked repos"
-      },
-      {
-       "kind": "pr",
-       "number": 16,
-       "state": "merged",
-       "title": "feat: track six more repos"
-      },
-      {
-       "kind": "pr",
-       "number": 20,
-       "state": "merged",
-       "title": "Add nvidia-workload-identity to repos.yml"
-      },
-      {
-       "kind": "pr",
        "number": 85,
        "state": "merged",
        "title": "feat: make start optional; collect each repo from its own beginning"
@@ -4378,13 +4385,25 @@
        "number": 82,
        "state": "merged",
        "title": "refactor: replace --since with a start date in config/repos.yml"
+      },
+      {
+       "kind": "pr",
+       "number": 20,
+       "state": "merged",
+       "title": "Add nvidia-workload-identity to repos.yml"
+      },
+      {
+       "kind": "pr",
+       "number": 59,
+       "state": "merged",
+       "title": "feat(config): add remediation-orchestrator to the tracked repos"
       }
      ],
      "size": "L",
      "started": "2026-11-17",
      "status": "shipped",
-     "summary": "Collects commits, pull requests and issues from 59 repositories in several orgs, each from its own start date, so the dashboard covers the whole DSX OS project.",
-     "theme": "Collection",
+     "summary": "Covers 59 DSX OS repositories across several GitHub orgs and collects each from its own start date, so the picture spans the whole stack.",
+     "theme": "Coverage",
      "title": "Track 59 DSX OS repositories across GitHub orgs"
     },
     {
@@ -4408,8 +4427,8 @@
      "size": "M",
      "started": "2026-12-07",
      "status": "shipped",
-     "summary": "Viewers tick repositories and groups in a selection bar with a shareable link, so they can follow any list of repositories rather than one at a time.",
-     "theme": "Dashboard",
+     "summary": "Lets viewers pick any list of repositories or groups with tick boxes and a search field, and share the selection as a link.",
+     "theme": "Navigation",
      "title": "Select several repositories or groups on the dashboard"
     },
     {
@@ -4428,30 +4447,18 @@
        "number": 45,
        "state": "merged",
        "title": "feat(site): search repositories in the By repository view"
-      },
-      {
-       "kind": "pr",
-       "number": 38,
-       "state": "merged",
-       "title": "feat: show company repositories by default, in a wider column"
-      },
-      {
-       "kind": "pr",
-       "number": 4,
-       "state": "merged",
-       "title": "feat(site): show the repos each contributing company works in"
       }
      ],
      "size": "L",
-     "started": "2026-11-14",
+     "started": "2026-11-19",
      "status": "shipped",
-     "summary": "Repositories are grouped by DSX stack layer, with contributors, companies and bus factor counted once per group, so each layer can be compared.",
-     "theme": "Repositories",
+     "summary": "Groups repositories by DSX stack layer with per-group contributor, company and factor counts, so each layer can be read on its own.",
+     "theme": "Navigation",
      "title": "Group repositories by DSX stack layer"
     },
     {
      "id": "community-health-panel",
-     "last_activity": "2026-11-19",
+     "last_activity": "2026-11-20",
      "milestone": null,
      "refs": [
       {
@@ -4468,27 +4475,21 @@
       },
       {
        "kind": "pr",
-       "number": 14,
+       "number": 41,
        "state": "merged",
-       "title": "feat: add a new contributors card to Community health"
-      },
-      {
-       "kind": "pr",
-       "number": 22,
-       "state": "merged",
-       "title": "feat: add new contributors and a health line to the summary card, and drop the tiers"
+       "title": "feat: show how fast PRs are answered (Response time view in Community health)"
       }
      ],
      "size": "L",
      "started": "2026-11-16",
      "status": "shipped",
-     "summary": "Shows the bus factor and elephant factor for the selected window, so viewers can see how many people or companies carry most of the work.",
+     "summary": "Shows bus factor, elephant factor and how concentrated the work is, so readers can judge how much depends on a few people or companies.",
      "theme": "Health",
      "title": "Community health panel with bus and elephant factors"
     },
     {
      "id": "contributor-momentum",
-     "last_activity": "2026-11-18",
+     "last_activity": "2026-11-17",
      "milestone": null,
      "refs": [
       {
@@ -4508,18 +4509,12 @@
        "number": 22,
        "state": "merged",
        "title": "feat: add new contributors and a health line to the summary card, and drop the tiers"
-      },
-      {
-       "kind": "pr",
-       "number": 23,
-       "state": "merged",
-       "title": "feat(site): choose who and what the contributors table shows"
       }
      ],
      "size": "L",
      "started": "2026-11-16",
      "status": "shipped",
-     "summary": "Charts active contributors per month, split by who they are and whether they are new or returning, with first-time contributors compared across windows.",
+     "summary": "Tracks active, new and returning contributors month by month, with retention and first-timer comparisons, to show whether the community is growing.",
      "theme": "Health",
      "title": "Active and new contributor trends"
     },
@@ -4544,7 +4539,7 @@
      "size": "M",
      "started": "2026-11-20",
      "status": "shipped",
-     "summary": "Shows how quickly pull requests get a first reply, split by who opened them, and how old open pull requests are, to reveal review bottlenecks.",
+     "summary": "Shows how quickly PRs get a first reply by author type and how old open PRs are, so slow review is visible to maintainers.",
      "theme": "Health",
      "title": "PR response time and open PR age views"
     },
@@ -4561,28 +4556,16 @@
       },
       {
        "kind": "pr",
-       "number": 46,
+       "number": 37,
        "state": "merged",
-       "title": "fix(site): open the definition in a box from the ? beside a section title"
-      },
-      {
-       "kind": "pr",
-       "number": 6,
-       "state": "merged",
-       "title": "feat(site): reorder the page and put the Who cards side by side"
-      },
-      {
-       "kind": "pr",
-       "number": 7,
-       "state": "merged",
-       "title": "feat(site): one over-time chart, section links, shorter descriptions"
+       "title": "feat: show contributors by country, as a table or a world map"
       }
      ],
      "size": "M",
-     "started": "2026-11-14",
+     "started": "2026-11-20",
      "status": "shipped",
-     "summary": "Contributors, companies, repositories and countries share one card with a count on each view and a link for each, so the page is easier to scan.",
-     "theme": "Dashboard",
+     "summary": "Presents contributors, companies, repositories and countries as views of one card, each with a headline count and its own link.",
+     "theme": "Contributions",
      "title": "One Contributions card with four views"
     },
     {
@@ -4606,8 +4589,8 @@
      "size": "M",
      "started": "2026-11-20",
      "status": "shipped",
-     "summary": "Shows contributors per country, split by NVIDIA, other companies and unknown, as a sortable table or a world map.",
-     "theme": "Geography",
+     "summary": "Shows contributors by country from profile locations, as a table or world map, split by NVIDIA, other companies and no company.",
+     "theme": "Contributions",
      "title": "Contributors by country as table or world map"
     },
     {
@@ -4623,28 +4606,22 @@
       },
       {
        "kind": "pr",
-       "number": 80,
-       "state": "merged",
-       "title": "feat(site): compact Overview window card, and open on the last 30 days"
-      },
-      {
-       "kind": "pr",
        "number": 86,
        "state": "merged",
        "title": "feat(site): show the window exactly as chosen, with a short coverage note"
       },
       {
        "kind": "pr",
-       "number": 53,
+       "number": 80,
        "state": "merged",
-       "title": "fix(site): give the scope line a change link for the dates and one for the repositories"
+       "title": "feat(site): compact Overview window card, and open on the last 30 days"
       }
      ],
      "size": "M",
-     "started": "2026-11-20",
+     "started": "2026-12-04",
      "status": "shipped",
-     "summary": "Viewers pick presets or exact start and end dates, kept in the URL, so every figure on the page uses the same window they chose.",
-     "theme": "Dashboard",
+     "summary": "Sets the dashboard window by preset or exact start and end dates, kept in the URL, so shared links show the same period.",
+     "theme": "Navigation",
      "title": "Date window presets and exact custom ranges"
     },
     {
@@ -4660,15 +4637,15 @@
       },
       {
        "kind": "pr",
-       "number": 60,
+       "number": 101,
        "state": "merged",
-       "title": "chore: OSRB compliance fixes (NVBug 7118839)"
+       "title": "ci: pin every GitHub Action to a commit SHA"
       },
       {
        "kind": "pr",
-       "number": 61,
+       "number": 60,
        "state": "merged",
-       "title": "test: require the SPDX header on every tracked .py and .js file"
+       "title": "chore: OSRB compliance fixes (NVBug 7118839)"
       },
       {
        "kind": "pr",
@@ -4678,15 +4655,15 @@
       },
       {
        "kind": "pr",
-       "number": 101,
+       "number": 61,
        "state": "merged",
-       "title": "ci: pin every GitHub Action to a commit SHA"
+       "title": "test: require the SPDX header on every tracked .py and .js file"
       }
      ],
      "size": "M",
      "started": "2026-12-01",
      "status": "shipped",
-     "summary": "Requires a sign-off on every commit, adds SPDX headers to code files and pins GitHub Actions to commit SHAs, reducing legal and supply-chain risk.",
+     "summary": "Requires DCO sign-off on commits, adds license headers to code, and pins CI actions to commit hashes, to meet open source review needs.",
      "theme": "Security",
      "title": "DCO sign-off, SPDX headers and pinned actions"
     },
@@ -4697,15 +4674,15 @@
      "refs": [
       {
        "kind": "pr",
-       "number": 39,
-       "state": "merged",
-       "title": "fix: exclude Kubernetes and NVIDIA automation accounts"
-      },
-      {
-       "kind": "pr",
        "number": 93,
        "state": "merged",
        "title": "fix: leave five more automation accounts out of the people counts"
+      },
+      {
+       "kind": "pr",
+       "number": 39,
+       "state": "merged",
+       "title": "fix: exclude Kubernetes and NVIDIA automation accounts"
       },
       {
        "kind": "pr",
@@ -4717,7 +4694,7 @@
      "size": "S",
      "started": "2026-11-14",
      "status": "shipped",
-     "summary": "Leaves known bots, service accounts and automation logins out of contributor counts so totals reflect people.",
+     "summary": "Leaves bot and automation accounts out of people counts, so headline figures reflect human contributors.",
      "theme": "Data quality",
      "title": "Exclude bots and automation accounts from people counts"
     },
@@ -4742,7 +4719,7 @@
      "size": "L",
      "started": "2026-11-18",
      "status": "planned",
-     "summary": "Uses dated employer records so older windows credit work to the company a person worked for then, not the one they work for now.",
+     "summary": "Credits older work to the employer a person had at the time, using dated affiliations, so company history in older windows is accurate.",
      "theme": "Affiliation",
      "title": "Count people under their employer at the time"
     },
@@ -4761,8 +4738,8 @@
      "size": "M",
      "started": "2026-12-04",
      "status": "proposed",
-     "summary": "Lets viewers compare one repository or group across two different time windows, so they can see whether activity is rising or falling.",
-     "theme": "Dashboard",
+     "summary": "Lets viewers compare a repository or group across two chosen date windows, not only the window of the same length before.",
+     "theme": "Navigation",
      "title": "Compare a repository or group across two windows"
     },
     {
@@ -4780,8 +4757,8 @@
      "size": "S",
      "started": "2026-12-03",
      "status": "proposed",
-     "summary": "Lets a developer state their country directly, so the country view does not depend on free-text profile locations that are often empty.",
-     "theme": "Geography",
+     "summary": "Lets developers state their own country, since profile locations are often empty or unclear and the country view depends on them.",
+     "theme": "Contributions",
      "title": "Let developers declare their own country"
     },
     {
@@ -4799,7 +4776,7 @@
      "size": "M",
      "started": "2026-12-12",
      "status": "proposed",
-     "summary": "Finds NVIDIA colleagues who review and comment without committing, so they are counted as NVIDIA even without public org membership.",
+     "summary": "Finds NVIDIA staff who contribute without public org membership, so NVIDIA's share of contributions is not undercounted.",
      "theme": "Affiliation",
      "title": "Track NVIDIA staff who are not public org members"
     },
@@ -4818,15 +4795,34 @@
      "size": "S",
      "started": "2026-12-03",
      "status": "proposed",
-     "summary": "Splits the single affiliations file into smaller files so edits are easier to review and conflicts are rarer as the config grows.",
-     "theme": "Configuration",
+     "summary": "Splits the growing affiliations file into smaller parts so edits from many contributors are less likely to conflict.",
+     "theme": "Affiliation",
      "title": "Split the affiliations config as it grows"
+    },
+    {
+     "id": "issue-health-view",
+     "last_activity": "2026-12-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 136,
+       "state": "open",
+       "title": "Issue health in DevStats: good first issues and enhancement proposals"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-21",
+     "status": "proposed",
+     "summary": "Shows how many good first issues and enhancement proposals exist across the DSX repositories, to gauge how easy it is to join.",
+     "theme": "Community health",
+     "title": "Show good first issues and enhancement proposals health"
     }
    ],
-   "input_hash": "d73a29f3ea1aa4e1",
+   "input_hash": "faf9848515e3d053",
    "model": "claude-haiku-5-5",
    "name": "dsx-os-devstats",
-   "summary": "The project is moving from counting contributors to attributing them reliably, with privacy controls for contributors and published data that AI agents can read. Next work covers dated employer history, agent lookup and query tools, and comparing date windows."
+   "summary": "The project is moving from collecting and counting contributions toward reliable company attribution and wider reach, with more of the unaffiliated contributors placed and the data made usable by AI agents. Next are dated employer history and comparisons across time windows."
   },
   "dsx-ai-factory/exemplar-performance": {
    "classified_at": "2026-12-19T12:34:51.010315+00:00",
@@ -12021,6 +12017,771 @@
    "model": "claude-haiku-5-5",
    "name": "nvidia-workload-identity",
    "summary": "The project is moving from VM and bare-metal identity support toward running workload identity inside Kata sandboxes, with hardened token fetchers for restricted clusters. Release and CI work has shifted artifact publishing and promotion to GitLab."
+  },
+  "dsx-ai-factory/nvke": {
+   "classified_at": "2026-12-25T14:09:56.428813+00:00",
+   "features": [
+    {
+     "id": "kubevirt-vm-nodes",
+     "last_activity": "2026-12-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2403,
+       "state": "merged",
+       "title": "feat: run infra provider nodes as KubeVirt VMs"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-19",
+     "status": "shipped",
+     "summary": "Lets NVKE provision and reach CAPI nodes running as KubeVirt VMs, with SPIRE identity for each VM.",
+     "theme": "Infrastructure",
+     "title": "Run infra provider nodes as KubeVirt VMs"
+    },
+    {
+     "id": "isolated-control-planes",
+     "last_activity": "2026-12-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2838,
+       "state": "open",
+       "title": "feat(controller): bootstrap isolated control planes"
+      },
+      {
+       "kind": "pr",
+       "number": 2621,
+       "state": "open",
+       "title": "feat: keep isolated control-plane hosts off host OVS"
+      },
+      {
+       "kind": "pr",
+       "number": 2702,
+       "state": "open",
+       "title": "feat(controller): add registerControlPlaneNodes to cluster create"
+      },
+      {
+       "kind": "pr",
+       "number": 2696,
+       "state": "open",
+       "title": "feat(agent): spike isolated control-plane bootstrap (do not merge)"
+      },
+      {
+       "kind": "issue",
+       "number": 2697,
+       "state": "open",
+       "title": "[Feature]: Support control-plane hosts without Kubernetes Node registration"
+      }
+     ],
+     "size": "XXL",
+     "started": "2026-12-08",
+     "status": "in_progress",
+     "summary": "Runs workload control planes on dedicated hosts that register no Kubernetes Node, changing how clusters are deployed and isolated.",
+     "theme": "Control plane",
+     "title": "Run control planes off host OVS without Kubernetes Nodes"
+    },
+    {
+     "id": "api-authorization",
+     "last_activity": "2026-12-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2576,
+       "state": "merged",
+       "title": "feat(management-engine): authorize public API requests"
+      },
+      {
+       "kind": "pr",
+       "number": 2448,
+       "state": "merged",
+       "title": "feat(service): package default authorization roles"
+      },
+      {
+       "kind": "pr",
+       "number": 2848,
+       "state": "merged",
+       "title": "test(e2e): cover role-based API authorization end to end"
+      },
+      {
+       "kind": "pr",
+       "number": 2169,
+       "state": "merged",
+       "title": "feat(controller): local demo of role-based API authorization"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-06",
+     "status": "shipped",
+     "summary": "Checks every API request against the caller's role so customers reach only their own clusters and resources.",
+     "theme": "Security",
+     "title": "Authorize NVKE API calls per customer"
+    },
+    {
+     "id": "external-pki",
+     "last_activity": "2026-12-19",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 2566,
+       "state": "open",
+       "title": "[Feature]: Chain workload cluster CAs to an operator-managed Vault root (external PKI, local signing)"
+      },
+      {
+       "kind": "pr",
+       "number": 2833,
+       "state": "merged",
+       "title": "feat(api): let a cluster's CAs be signed by the operator's Vault"
+      },
+      {
+       "kind": "pr",
+       "number": 2831,
+       "state": "merged",
+       "title": "feat(controller): request operator-signed CAs during kubeadm init and verify them"
+      },
+      {
+       "kind": "pr",
+       "number": 2816,
+       "state": "merged",
+       "title": "feat(controller): create and delete each external-PKI cluster's Vault role and policy"
+      },
+      {
+       "kind": "pr",
+       "number": 2680,
+       "state": "merged",
+       "title": "feat(agent): sign the cluster CAs through Vault before kubeadm init"
+      },
+      {
+       "kind": "pr",
+       "number": 2834,
+       "state": "merged",
+       "title": "test(e2e): qualify external PKI success criteria in PR CI"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-02",
+     "status": "shipped",
+     "summary": "Signs each cluster's Kubernetes, etcd and front-proxy CAs with an operator's Vault root of trust.",
+     "theme": "Security",
+     "title": "Chain cluster CAs to your own Vault root"
+    },
+    {
+     "id": "control-plane-relay",
+     "last_activity": "2026-12-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2652,
+       "state": "open",
+       "title": "feat(controller): relay shared material to joining control-plane nodes"
+      },
+      {
+       "kind": "pr",
+       "number": 2651,
+       "state": "open",
+       "title": "feat(controller): add the shared-material relay and its node-agent adapter"
+      },
+      {
+       "kind": "pr",
+       "number": 2650,
+       "state": "open",
+       "title": "feat(agent): serve the shared-material relay requests"
+      },
+      {
+       "kind": "issue",
+       "number": 2663,
+       "state": "open",
+       "title": "[Feature]: Relay control-plane shared material between nodes, without the kubeadm-certs Secret"
+      },
+      {
+       "kind": "pr",
+       "number": 2653,
+       "state": "open",
+       "title": "test(e2e): cover the shared-material relay on CAPD"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-09",
+     "status": "in_progress",
+     "summary": "Delivers cluster key material to new control-plane nodes through a sealed relay, removing the kubeadm-certs Secret.",
+     "theme": "Control plane",
+     "title": "Relay shared control-plane material to joining nodes"
+    },
+    {
+     "id": "cluster-api-bootstrap",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2836,
+       "state": "open",
+       "title": "feat(bootstrap): implement NVKEConfig reconciler with External identity"
+      },
+      {
+       "kind": "pr",
+       "number": 2796,
+       "state": "merged",
+       "title": "feat(bootstrap): define v1alpha1 API types and generate CRDs"
+      },
+      {
+       "kind": "pr",
+       "number": 2703,
+       "state": "merged",
+       "title": "feat(bootstrap): initial scaffold of nvke capi bootstrap provider"
+      },
+      {
+       "kind": "pr",
+       "number": 2752,
+       "state": "merged",
+       "title": "feat(bootstrap): add Dockerfile, kustomize manifests, and Tilt provider"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-10",
+     "status": "in_progress",
+     "summary": "Adds a Cluster API bootstrap provider that turns worker configs into cloud-init bootstrap data.",
+     "theme": "Provisioning",
+     "title": "Ship NVKE Cluster API bootstrap provider"
+    },
+    {
+     "id": "control-plane-endpoint",
+     "last_activity": "2026-12-24",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2895,
+       "state": "open",
+       "title": "feat(controller): accept a DNS name for the external load balancer host"
+      },
+      {
+       "kind": "pr",
+       "number": 2826,
+       "state": "open",
+       "title": "feat(controller): support reading the kube-vip address from the infrastructure cluster"
+      },
+      {
+       "kind": "pr",
+       "number": 2581,
+       "state": "open",
+       "title": "feat(controller): let external omit the host for clusters created with infra"
+      },
+      {
+       "kind": "pr",
+       "number": 2602,
+       "state": "merged",
+       "title": "feat(controller): add controlPlaneConfig.loadBalancer and deprecate controlPlaneVIP"
+      },
+      {
+       "kind": "pr",
+       "number": 2755,
+       "state": "merged",
+       "title": "feat(cli): add cluster.loadBalancer support to nvkectl"
+      },
+      {
+       "kind": "issue",
+       "number": 2241,
+       "state": "open",
+       "title": "controller: accept a load balancer as the control-plane endpoint"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-09",
+     "status": "in_progress",
+     "summary": "Lets clusters use kube-vip, an external load balancer, or infrastructure-provided endpoints, including DNS names.",
+     "theme": "Networking",
+     "title": "Control-plane load balancer endpoint modes"
+    },
+    {
+     "id": "kubernetes-137",
+     "last_activity": "2026-12-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2618,
+       "state": "merged",
+       "title": "feat: make Kubernetes 1.37 the supported version"
+      },
+      {
+       "kind": "pr",
+       "number": 2590,
+       "state": "merged",
+       "title": "feat(release): qualify Kubernetes 1.37 on the full Forge matrix"
+      },
+      {
+       "kind": "pr",
+       "number": 2766,
+       "state": "merged",
+       "title": "ci(qualify): move the perf stream to Kubernetes 1.37"
+      },
+      {
+       "kind": "pr",
+       "number": 2828,
+       "state": "merged",
+       "title": "test(kubeadm): run the bring-up lane on Kubernetes 1.37"
+      },
+      {
+       "kind": "pr",
+       "number": 2623,
+       "state": "merged",
+       "title": "fix(os-image): stage Kubernetes 1.37.4, 1.36.8 and 1.35.12"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-04",
+     "status": "shipped",
+     "summary": "Makes Kubernetes 1.37 the supported version, with qualification on the full matrix and CAPD lanes.",
+     "theme": "Kubernetes",
+     "title": "Support Kubernetes 1.37 for new clusters and upgrades"
+    },
+    {
+     "id": "signed-node-os-repo",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 2194,
+       "state": "open",
+       "title": "os-image: node OS from a locked, single-origin repository (epic)"
+      },
+      {
+       "kind": "pr",
+       "number": 2695,
+       "state": "merged",
+       "title": "feat(os-image)!: build from and ship the signed local repository"
+      },
+      {
+       "kind": "pr",
+       "number": 2853,
+       "state": "merged",
+       "title": "feat(os-image): install the base from the suite behind INSTALL_FROM_SUITE"
+      },
+      {
+       "kind": "pr",
+       "number": 2859,
+       "state": "merged",
+       "title": "feat(os-image): install the base from the suite by default (#2211)"
+      },
+      {
+       "kind": "pr",
+       "number": 2856,
+       "state": "open",
+       "title": "ci(os-image): add a manual A/B bake of INSTALL_FROM_SUITE (#2211)"
+      },
+      {
+       "kind": "issue",
+       "number": 2876,
+       "state": "open",
+       "title": "os-image: regenerate the release locks in CI"
+      },
+      {
+       "kind": "issue",
+       "number": 2213,
+       "state": "open",
+       "title": "os-image: Ubuntu in the suite, single origin"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-06",
+     "status": "in_progress",
+     "summary": "Builds node images from a locked, signed apt repository so package contents are declared and verifiable.",
+     "theme": "Node OS",
+     "title": "Build node OS from a signed, locked repository"
+    },
+    {
+     "id": "verify-node-images",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2525,
+       "state": "open",
+       "title": "feat(controller): verify NICo node images against signed NVKR releases"
+      },
+      {
+       "kind": "pr",
+       "number": 1839,
+       "state": "open",
+       "title": "feat(controller): check node images before creating NICo machines"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-20",
+     "status": "in_progress",
+     "summary": "Checks each node image signature before NICo creates a machine, so only authenticated images boot.",
+     "theme": "Node OS",
+     "title": "Verify node images against signed NVKR releases"
+    },
+    {
+     "id": "karpenter-nodeclaims",
+     "last_activity": "2026-12-15",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2709,
+       "state": "open",
+       "title": "feat(controller): create node pool nodes as Karpenter NodeClaims"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-10",
+     "status": "in_progress",
+     "summary": "Creates worker nodes as Karpenter NodeClaims in the tenant cluster instead of Cluster API machines.",
+     "theme": "Scheduling",
+     "title": "Create node pool nodes as Karpenter NodeClaims"
+    },
+    {
+     "id": "control-plane-arg-changes",
+     "last_activity": "2026-12-08",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2583,
+       "state": "merged",
+       "title": "feat(controller): apply control-plane argument changes and upgrades"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-03",
+     "status": "shipped",
+     "summary": "Lets operators change API server, controller manager and scheduler arguments on existing clusters safely.",
+     "theme": "Control plane",
+     "title": "Apply control-plane argument changes and upgrades"
+    },
+    {
+     "id": "etcd-defrag-health-gate",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2371,
+       "state": "merged",
+       "title": "feat(controller): add the etcd defragmentation rollout operation"
+      },
+      {
+       "kind": "pr",
+       "number": 2514,
+       "state": "merged",
+       "title": "feat(agent): add a control plane endpoint health gate"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-17",
+     "status": "shipped",
+     "summary": "Defragments etcd during bootstrap and withdraws control-plane nodes from load balancers before stopping etcd.",
+     "theme": "Control plane",
+     "title": "Defragment etcd and gate control-plane endpoint health"
+    },
+    {
+     "id": "emergency-ca-containment",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 2855,
+       "state": "open",
+       "title": "feat: emergency CA containment and recovery for stolen cluster CA keys"
+      },
+      {
+       "kind": "pr",
+       "number": 2870,
+       "state": "merged",
+       "title": "feat(agent): contain a node with a ContainNode RPC and break-glass scripts"
+      },
+      {
+       "kind": "pr",
+       "number": 2887,
+       "state": "merged",
+       "title": "docs: defer CA rotation guide until containment and recovery are complete"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-19",
+     "status": "in_progress",
+     "summary": "Lets operators cut off a node holding a leaked cluster CA key and recover under a replacement CA.",
+     "theme": "Security",
+     "title": "Contain and recover from a stolen cluster CA key"
+    },
+    {
+     "id": "node-identity-hardening",
+     "last_activity": "2026-12-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2862,
+       "state": "open",
+       "title": "feat(os-image): restrict the instance metadata service to root and SPIRE"
+      },
+      {
+       "kind": "pr",
+       "number": 2442,
+       "state": "merged",
+       "title": "feat(os-image): add the nvke-node-identity deb"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-23",
+     "status": "in_progress",
+     "summary": "Limits node metadata service access to root and the SPIRE agent so pods cannot reach it.",
+     "theme": "Security",
+     "title": "Restrict instance metadata service to root and SPIRE"
+    },
+    {
+     "id": "pdb-aware-drain",
+     "last_activity": "2026-12-25",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2909,
+       "state": "open",
+       "title": "fix(controller): respect PodDisruptionBudgets when draining workers"
+      },
+      {
+       "kind": "issue",
+       "number": 2804,
+       "state": "open",
+       "title": "controller: worker teardown force-deletes pods protected by a PodDisruptionBudget"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-16",
+     "status": "in_progress",
+     "summary": "Keeps worker drains from force-deleting pods protected by PodDisruptionBudgets during teardown.",
+     "theme": "Scheduling",
+     "title": "Respect PodDisruptionBudgets when draining workers"
+    },
+    {
+     "id": "kubelet-csr-approval",
+     "last_activity": "2026-12-07",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2468,
+       "state": "merged",
+       "title": "feat(controller): approve kubelet serving CSRs for opted-in Machines"
+      }
+     ],
+     "size": "S",
+     "started": "2026-11-24",
+     "status": "shipped",
+     "summary": "Approves kubelet serving certificate requests for machines that opt in, when SANs match the node.",
+     "theme": "Security",
+     "title": "Approve kubelet serving CSRs for opted-in machines"
+    },
+    {
+     "id": "api-audit-log",
+     "last_activity": "2026-11-30",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2185,
+       "state": "open",
+       "title": "feat(controller): log an audit event for each mutating API request"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-06",
+     "status": "in_progress",
+     "summary": "Records one audit event per mutating controller API request, naming the caller and operation.",
+     "theme": "Observability",
+     "title": "Log an audit event for each mutating API request"
+    },
+    {
+     "id": "cluster-self-adoption",
+     "last_activity": "2026-11-30",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2415,
+       "state": "merged",
+       "title": "feat(controller): adopt the cluster the NVKE controller runs"
+      },
+      {
+       "kind": "pr",
+       "number": 2441,
+       "state": "merged",
+       "title": "docs(adr): propose letting an NVKE controller adopt the cluster it runs on"
+      }
+     ],
+     "size": "M",
+     "started": "2026-11-20",
+     "status": "shipped",
+     "summary": "Records the controller's own cluster as an NVKE cluster so worker pools can be managed on it.",
+     "theme": "Provisioning",
+     "title": "Adopt the cluster that runs the NVKE controller"
+    },
+    {
+     "id": "operator-validation-image",
+     "last_activity": "2026-12-04",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2401,
+       "state": "merged",
+       "title": "feat(e2e): NVKE validation image and qualify validate"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-19",
+     "status": "shipped",
+     "summary": "Gives operators a validation image running the same checks NVKE CI uses to qualify releases.",
+     "theme": "Validation",
+     "title": "Validate NVKE deployments with release qualification tests"
+    },
+    {
+     "id": "tenant-namespaces",
+     "last_activity": "2026-12-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2521,
+       "state": "merged",
+       "title": "feat(cluster-service)!: enforce tenant admission safeguards"
+      },
+      {
+       "kind": "pr",
+       "number": 2608,
+       "state": "merged",
+       "title": "feat(management-engine): put each tenant's clusters in its own namespace"
+      },
+      {
+       "kind": "pr",
+       "number": 2565,
+       "state": "merged",
+       "title": "feat(service): support resource lookup by name or uid"
+      },
+      {
+       "kind": "pr",
+       "number": 2498,
+       "state": "open",
+       "title": "feat(cluster-service)!: share an operator-owned infrastructure template"
+      },
+      {
+       "kind": "pr",
+       "number": 2844,
+       "state": "open",
+       "title": "fix(cluster-service)!: mount infrastructure templates at startup"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-25",
+     "status": "in_progress",
+     "summary": "Puts each tenant's clusters in its own namespace and enforces tenant admission limits in the Cluster Service API.",
+     "theme": "Multi-tenancy",
+     "title": "Isolate tenant clusters with namespaces and admission safeguards"
+    },
+    {
+     "id": "helm-deployment-bundles",
+     "last_activity": "2026-12-23",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2865,
+       "state": "open",
+       "title": "feat(cli): deploy the management-plane bundle on the bootstrapped site"
+      },
+      {
+       "kind": "pr",
+       "number": 2711,
+       "state": "open",
+       "title": "feat(cli): deploy the signed seed bundle on the Kind seed"
+      },
+      {
+       "kind": "pr",
+       "number": 1917,
+       "state": "open",
+       "title": "feat(deploy): create helm charts for us to use to deploy NVKE stack with NICo"
+      },
+      {
+       "kind": "pr",
+       "number": 2777,
+       "state": "merged",
+       "title": "feat(cli): fetch and verify install manifest bundles"
+      },
+      {
+       "kind": "pr",
+       "number": 2757,
+       "state": "merged",
+       "title": "feat(cli): unpack and verify Helmfile bundle archives"
+      }
+     ],
+     "size": "L",
+     "started": "2026-10-22",
+     "status": "in_progress",
+     "summary": "Installs the NVKE stack from signed, digest-pinned Helmfile bundles rather than ad hoc steps.",
+     "theme": "Deployment",
+     "title": "Deploy the NVKE management plane from Helm bundles"
+    },
+    {
+     "id": "no-cni-clusters",
+     "last_activity": "2026-12-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 2551,
+       "state": "merged",
+       "title": "feat(controller): support cniPlugin none to create a cluster with no CNI"
+      },
+      {
+       "kind": "pr",
+       "number": 2866,
+       "state": "merged",
+       "title": "feat(controller): backport no-CNI support to release-0.24"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-01",
+     "status": "shipped",
+     "summary": "Lets operators create clusters with cniPlugin set to none, for environments that bring their own CNI.",
+     "theme": "Networking",
+     "title": "Create clusters with no CNI plugin"
+    },
+    {
+     "id": "terraform-provider",
+     "last_activity": "2026-12-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 2805,
+       "state": "open",
+       "title": "[Feature]: Terraform provider for NVKE"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-16",
+     "status": "proposed",
+     "summary": "Proposes a Terraform provider built on the Cluster Service API for teams that provision clusters as code.",
+     "theme": "Developer experience",
+     "title": "Terraform provider for NVKE"
+    }
+   ],
+   "input_hash": "f7c5168cdb338fa3",
+   "model": "claude-haiku-5-5",
+   "name": "nvke",
+   "summary": "NVKE is moving from bare-metal GPU clusters toward isolated control planes, external PKI, and API authorization, with each feature landing through many PRs. Node OS supply-chain signing, Cluster API bootstrap, and control-plane networking are the largest active efforts."
   },
   "dsx-ai-factory/nvke-telemetry-pipeline": {
    "classified_at": "2026-12-19T12:34:51.010315+00:00",
