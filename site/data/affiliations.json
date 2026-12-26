@@ -570,6 +570,11 @@
    "name": "CSU-ITMO-2025-2",
    "type": "Organization"
   },
+  "CTC353": {
+   "blog": "",
+   "name": "Chris.Chaka",
+   "type": "User"
+  },
   "CWhitworth87": {
    "blog": "",
    "name": "Whitty",
@@ -1098,6 +1103,11 @@
   "GoelAnshika99": {
    "blog": "",
    "name": "GoelAnshika99",
+   "type": "User"
+  },
+  "Gokulsagadevan": {
+   "blog": "",
+   "name": "Gokul Sagadevan",
    "type": "User"
   },
   "GoogleCloudDataproc": {
@@ -2490,6 +2500,11 @@
    "name": "StarPappy",
    "type": "User"
   },
+  "StefanPitur": {
+   "blog": "",
+   "name": "Stefan - Alexandru Pitur",
+   "type": "User"
+  },
   "SteveTheKiller": {
    "blog": "https://thekiller.net",
    "name": "Steve the Killer",
@@ -3013,6 +3028,11 @@
   "aasher": {
    "blog": "",
    "name": "aasher",
+   "type": "User"
+  },
+  "abajpai15": {
+   "blog": "",
+   "name": "abajpai15",
    "type": "User"
   },
   "abbywang678": {
@@ -4950,6 +4970,11 @@
    "name": "fairytalezwj",
    "type": "User"
   },
+  "fanwenyue12345": {
+   "blog": "",
+   "name": "fanwenyue12345",
+   "type": "User"
+  },
   "farenhas": {
    "blog": "",
    "name": "Faren Haseena Arif",
@@ -6555,6 +6580,11 @@
    "name": "chaewon ",
    "type": "User"
   },
+  "leejet": {
+   "blog": "",
+   "name": "leejet",
+   "type": "User"
+  },
   "lefttosolve2": {
    "blog": "",
    "name": "lefttosolve2",
@@ -7528,6 +7558,11 @@
   "nttan251290": {
    "blog": "",
    "name": "nttan251290",
+   "type": "User"
+  },
+  "ntumm120": {
+   "blog": "",
+   "name": "Neehal Tumma",
    "type": "User"
   },
   "nuance-communications": {
@@ -11325,6 +11360,16 @@
    "org": "",
    "v": 2
   },
+  "GhostCompileLabs": {
+   "checked_at": "2026-12-26T13:18:47.375992+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Bio mentions AI infrastructure but names no employer; only gmail.com commit email and no org commits",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "GiladRimer": {
    "checked_at": "2026-12-16T02:26:12.568000+00:00",
    "confidence": "unknown",
@@ -12401,6 +12446,16 @@
    "org": "",
    "v": 2
   },
+  "Rockyeast": {
+   "checked_at": "2026-12-26T13:18:47.375992+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Only 4 commits to NVIDIA-NeMo and 2 to shared community repos; gmail.com email and no sustained NVIDIA activity",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "RoderickQiu": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "medium",
@@ -13172,6 +13227,16 @@
    "internal": false,
    "method": "claude",
    "org": "alphaXiv",
+   "v": 2
+  },
+  "agilealpha1": {
+   "checked_at": "2026-12-26T13:18:47.375992+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Commits only to community projects (Hugging Face, vLLM, kvcache.ai) with no corporate email or profile company",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "ahreehong": {
@@ -21500,6 +21565,16 @@
    "org": "Zhejiang University of Technology",
    "v": 2
   },
+  "warrenzhu25": {
+   "checked_at": "2026-12-26T13:18:47.375992+00:00",
+   "confidence": "high",
+   "domain": "google.com",
+   "evidence": "Explicit profile company @Google; 78 commits to E2E-Load-Tests-Org is an unrelated org, so profile is the deciding signal",
+   "internal": false,
+   "method": "claude",
+   "org": "Google",
+   "v": 2
+  },
   "wcordelo": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -22241,6 +22316,16 @@
    "internal": false,
    "method": "claude",
    "org": "Hangzhou Dianzi University",
+   "v": 2
+  },
+  "zupengwang": {
+   "checked_at": "2026-12-26T13:18:47.375992+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Only gmail.com commit email; commits to nayukinet AI Lab and AppMana are small and no company is confirmed",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "zzdx713": {

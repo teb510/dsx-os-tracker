@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:07:36.078309+00:00",
+ "generated_at": "2026-12-26T13:28:23.871533+00:00",
  "items": [
   {
    "first_seen": "2026-12-25T14:07:36.078309+00:00",
@@ -21,6 +21,27 @@
    "source": "PropNewsTime",
    "title": "Deloitte India launches NVIDIA-powered digital twin to plan and run AI data centres, to invest over INR 100 crore in AI infrastructure",
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOLTVjSVBTVVpCX3pjU1lGU1VYUzlsOFF0ckgwZjYyOE9mZXJXTHNHMlE3NE9NenZoOWJHWVZFS2xKazIzTGdPcXdSMFZtYWI1LU5HSEZKR1N5TG9aYlVPeDJEMHZsMkdFOTJXR0VwQURfQ1ZxemFfUHM1RF9MQnRJbktva3h4ZGJDdU5Kem00SGFXa3dQVHNwZW1UQ0xIazBRQ1RXSEcyMnpxaTd4WGlpTHR3bGZHZEpDWVhxeng1ZGlLU3RrNFBZOGJqZVFjaWtNbTVlcW1ENWtEX0ZGSlNmajVLd1JZdmgzeTFhQzRRMXZTOUNzVU1CZ0hlakVWcU9wdGd5ZE9LMG1NWTRaMlYwVFM0UQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-26T13:28:23.871533+00:00",
+   "id": "58e31f2d06061ee7",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "EU legal analysis of national call-in powers for merger review, unrelated to tracked NVIDIA open source projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-23T12:00:00+00:00",
+   "snippet": "",
+   "source": "White & Case LLP",
+   "title": "Within reach (but out of time): General Court confirms national call-in powers can unlock EU merger control review of below-threshold M&A deals",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdk5VNDZvTkQ2dEFuX1hmX3RJaFhkai1xeDhuR3c0cDc1T0EyMFQzMlJOak9WYU9YMmtHX1pLYnN2S3NLM3BlWFhoRlRqOTZoQkdrNDNYTE9mbk9KNzR5OTNQTXQ3aTFpckZqd3A1V1cxdUNwaGtCTzJsRkNkTTlfQ184VU5QSzJHeDBHd3AxNkNKMWlheHI3Um9aTE1nUDhfaGlJcTR2ODBlaFkyTDdoZktac0ZScDFUZ0Y0?oc=5"
   },
   {
    "first_seen": "2026-12-23T14:09:45.875850+00:00",
@@ -191,6 +212,27 @@
    "source": "Chico Enterprise-Record",
    "title": "North Valley Community Foundation awards over $250,000 for Camp Fire recovery",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcTdiaUluLVRZQnBhdE1KUlJueWZMa3E3bGNaU1U0Rnh2MTRubUNoYmpxc2NqTEE1dkhobmR0VG5nT3V1bFNWX0txdVFsT1hBQTZ0VEVBSnlSMFNjOGNuR2ltaXJ6c3VMTklUUG1feFZJczF0Q3ZMN0xTbUVsMTN4dEV0ZVhfUk9DWHRvVWh2VXZyWGN2Qk1ld2c5VFd4RXlhUHdkajdsa1NnamxqWjRuNg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-26T13:28:23.871533+00:00",
+   "id": "811b6bef0f19a203",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Legal coverage of an EU merger review involving NVIDIA and Run:ai; a corporate antitrust matter, not a project development."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-21T21:58:06+00:00",
+   "snippet": "",
+   "source": "JD Supra",
+   "title": "NVIDIA/Run:ai\u2014General Court Confirms Call-In Route for EU Merger Referrals but Finds Italy's Request Too Late",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOREZ5elRQVm5VUGdCSndEdk41SnIwSWZmdDFTcGd1d293ME5FVUFCNmluZjZ4dWdnOEY4NE5DV2NEdzJ5NklPdVk2NXN3NFR2cDFXOTRWVGFkdzZVN016eVo4a0JLeG91LS1tY1ByZHhjLVo0dGhjNGpvMndBQXFGU0NZVkJqZw?oc=5"
   },
   {
    "first_seen": "2026-12-21T15:49:34.114522+00:00",
@@ -993,6 +1035,27 @@
    "source": "TradingView",
    "title": "Key facts: NVIDIA suspends some China shipments; Run:ai review annulled; shareholders sue",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQak9lR3lwSW1XTmxfZUo0dEhfQXVrVlhaczJvQ2JSOHJhVTBsRFNqNkZRSWlpT3liT0Q3MEhUT1M1eFZ2ZEVlNUJvN0owRTFCQk54S2Q2c0xXRmhWQXMtVGdMY281VzBEdXVkY3pLZUJNMC0tZzVqMko4Z3RLU21wYzNVM0RqZGhZZ05xWWowUGR2XzJKMTJfSjQ3a3VsOUdQWnFidmk2ZzJfX25PbWVRNThleE9VVk9JSjFUQkxyVE1ielR5Ql9KdmxyU2JWT1BmcG8tNUw4ZlFQTXNDRERxaXRn?oc=5"
+  },
+  {
+   "first_seen": "2026-12-26T13:28:23.871533+00:00",
+   "id": "2b0f70959971dba1",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Dell article on agentic AI across job types; mentions no tracked DSX projects in substance."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-12-17T08:00:00+00:00",
+   "snippet": "",
+   "source": "Techzine Global",
+   "title": "Dell: No job type escapes agentic AI",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdWpYU2VUVjd3WXR1aDViRzNpTDBLUUVLOVBsVjV1TW1YcVlfZ1R1UVhOU2NoYWRWUjVoOURFNllrVVE5UkxFZjZCZWxDWnhNSDZhQXJEZEhmMDlMYXpfUDdkeW1nNXNVcUt2Y2RUVnRBUUE3b3B6NzAzWHhsaFAyNVF0Um9TbExIWE1wdUNSMjVCTWs?oc=5"
   },
   {
    "first_seen": "2026-12-17T13:31:22.454198+00:00",
@@ -5030,6 +5093,27 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN001ZUo0N2JzT0EwdUNvdWtYa1JZTG5aM2ZtdjhxZ2tiVGtNNkRWa0cyOTVqWHltaTVwUEFJeFpUa2xIVzVXSEc3OWJoUnY3ZW4zR2RDd3I1UDVjZEZaZ2xuQXo1dlZjQTR0amlCc3hPNXc2NGJpY2NCRGtydXdfUm9jcFpOLVEzVzdvenBMU3NlRHhXTlRRREhudw?oc=5"
   },
   {
+   "first_seen": "2026-12-26T13:28:23.871533+00:00",
+   "id": "e3ff914376d63c0f",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Jensen Huang's Senate testimony on chip export controls and diversion; general NVIDIA policy, not tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-04T08:00:00+00:00",
+   "snippet": "",
+   "source": "Instagram",
+   "title": "Nvidia CEO Jensen Huang has acknowledged persistent gaps in the global chip supply chain and outlined four measures to strengthen export control compliance and prevent chip diversion. Speaking before the US Senate Banking Committee on December 3",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tZXM4RmdEa3luck5tc1dIMnNLTHdaZktSdlV2MEpIVThqblB5Qzc5aXBTanl1Tkl4MlJud01vOU9RWUxfLUdBWW95RDlqYnNkdGtsQ1Jn?oc=5"
+  },
+  {
    "first_seen": "2026-12-07T19:59:02.611875+00:00",
    "id": "f7e687da516c0045",
    "llm": {
@@ -8964,6 +9048,27 @@
    "source": "Israel Defense",
    "title": "NVIDIA Bets Big on Israel\u2019s Local AI Infrastructure",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzZk0wbTI3dkV5Nk51VVk3VFFUbm5XLWFjVjJNSk53eEY1NGU1WlB5RFBiS09lNENHWHYxSFBCYTUzS2xNZm1XLVpWSHJnclFGNkFUaGlZa1k?oc=5"
+  },
+  {
+   "first_seen": "2026-12-26T13:28:23.871533+00:00",
+   "id": "5ed7e8b45f11e5b2",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "NVIDIA plans chip tracking requirements for AI clouds abroad; export compliance policy, not tied to tracked repos."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "WinBuzzer",
+   "title": "Nvidia to Require Chip Tracking for Specialized AI Clouds Abroad",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSF9MLWs5eXZ1ai1xaGVqY2NSX05iUWFwSjhkb1FSWG1Ycl9hdldNNEZOa0pxNFA1cDBiZmV2czdFUExGSjVhUnVQTmdWVmJZLWdqTHBzYkdjcThxVXRYNTNVcVdtcDZwX2szMzNBREFjN19KM3Y0MURSWERwUUQ2WkRkRVhCS1daQWt2M3pRbXZWUmtjU1pYSFJCZkMtc3I2UFVkSXdQdFg?oc=5"
   },
   {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",

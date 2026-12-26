@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-25T13:57:50.209082+00:00",
+ "generated_at": "2026-12-26T13:18:47.376130+00:00",
  "repos": [
   {
-   "active_contributors_90d": 373,
-   "active_external_90d": 240,
+   "active_contributors_90d": 377,
+   "active_external_90d": 244,
    "active_internal_90d": 133,
    "archived": false,
-   "closed_issues": 2660,
-   "closed_prs": 5098,
-   "commits_30d": 593,
-   "commits_total": 9484,
+   "closed_issues": 2668,
+   "closed_prs": 5114,
+   "commits_30d": 578,
+   "commits_total": 9485,
    "commits_weekly": [
-    120,
-    152,
-    195,
-    170,
-    180,
-    215,
-    132,
-    194,
-    107,
-    157,
-    195,
-    171,
-    49
+    136,
+    169,
+    179,
+    174,
+    186,
+    212,
+    125,
+    209,
+    76,
+    190,
+    191,
+    154,
+    35
    ],
    "contributors": 439,
    "created_at": "2025-03-03T18:40:07Z",
@@ -50,7 +50,7 @@
     },
     {
      "confidence": "high",
-     "contributions": 22,
+     "contributions": 20,
      "org": "CoreWeave",
      "people": 11
     },
@@ -95,6 +95,12 @@
      "contributions": 13,
      "org": "University of Illinois Urbana-Champaign",
      "people": 3
+    },
+    {
+     "confidence": "medium",
+     "contributions": 11,
+     "org": "University of Southern California",
+     "people": 1
     },
     {
      "confidence": "high",
@@ -184,12 +190,6 @@
      "confidence": "high",
      "contributions": 5,
      "org": "Docker",
-     "people": 1
-    },
-    {
-     "confidence": "medium",
-     "contributions": 5,
-     "org": "University of Southern California",
      "people": 1
     },
     {
@@ -295,12 +295,6 @@
      "people": 1
     },
     {
-     "confidence": "medium",
-     "contributions": 3,
-     "org": "Pilot Company",
-     "people": 1
-    },
-    {
      "confidence": "low",
      "contributions": 3,
      "org": "Prism-Shadow",
@@ -328,12 +322,6 @@
      "confidence": "medium",
      "contributions": 2,
      "org": "G-Core Labs",
-     "people": 2
-    },
-    {
-     "confidence": "high",
-     "contributions": 2,
-     "org": "Groq",
      "people": 2
     },
     {
@@ -388,6 +376,12 @@
      "confidence": "high",
      "contributions": 2,
      "org": "mifegui.xyz",
+     "people": 1
+    },
+    {
+     "confidence": "medium",
+     "contributions": 2,
+     "org": "Pilot Company",
      "people": 1
     },
     {
@@ -541,6 +535,12 @@
      "people": 1
     },
     {
+     "confidence": "high",
+     "contributions": 1,
+     "org": "Groq",
+     "people": 1
+    },
+    {
      "confidence": "medium",
      "contributions": 1,
      "org": "Hewlett Packard Enterprise",
@@ -652,6 +652,12 @@
      "confidence": "high",
      "contributions": 1,
      "org": "RadixArk",
+     "people": 1
+    },
+    {
+     "confidence": "high",
+     "contributions": 1,
+     "org": "Rice University",
      "people": 1
     },
     {
@@ -781,10 +787,10 @@
      "people": 1
     }
    ],
-   "external_prs_90d": 306,
+   "external_prs_90d": 315,
    "external_unattributed": {
-    "contributions": 156,
-    "people": 62
+    "contributions": 162,
+    "people": 66
    },
    "fork_orgs": [
     {
@@ -806,6 +812,11 @@
      "confidence": "medium",
      "forks": 2,
      "org": "Amazon"
+    },
+    {
+     "confidence": "medium",
+     "forks": 2,
+     "org": "Google"
     },
     {
      "confidence": "high",
@@ -988,11 +999,6 @@
      "org": "France Travail"
     },
     {
-     "confidence": "medium",
-     "forks": 1,
-     "org": "Google"
-    },
-    {
      "confidence": "high",
      "forks": 1,
      "org": "Groq"
@@ -1078,11 +1084,6 @@
      "org": "Nukoe"
     },
     {
-     "confidence": "high",
-     "forks": 1,
-     "org": "Oracle"
-    },
-    {
      "confidence": "low",
      "forks": 1,
      "org": "Packt"
@@ -1101,6 +1102,11 @@
      "confidence": "high",
      "forks": 1,
      "org": "Reflection AI"
+    },
+    {
+     "confidence": "medium",
+     "forks": 1,
+     "org": "Rice University"
     },
     {
      "confidence": "high",
@@ -1223,15 +1229,15 @@
      "org": "Xythum"
     }
    ],
-   "forks": 2075,
+   "forks": 2079,
    "forks_90d": 200,
-   "forks_internal_90d": 16,
+   "forks_internal_90d": 15,
    "forks_unattributed_90d": 82,
    "full_name": "ai-dynamo/dynamo",
    "homepage": "https://docs.nvidia.com/dynamo/latest",
-   "internal_contributions": 2158,
-   "issues_closed_30d": 407,
-   "issues_opened_30d": 505,
+   "internal_contributions": 2146,
+   "issues_closed_30d": 409,
+   "issues_opened_30d": 495,
    "language": "Rust",
    "language_color": "#dea584",
    "latest_release": {
@@ -1245,11 +1251,11 @@
    "merged_prs": 11256,
    "name": "dynamo",
    "open_issues": 1073,
-   "open_prs": 1129,
+   "open_prs": 1137,
    "owner": "ai-dynamo",
-   "prs_merged_30d": 705,
-   "prs_opened_30d": 1407,
-   "pushed_at": "2026-12-25T12:13:19Z",
+   "prs_merged_30d": 684,
+   "prs_opened_30d": 1375,
+   "pushed_at": "2026-12-26T12:18:13Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -1288,8 +1294,8 @@
     }
    ],
    "releases": 82,
-   "stars": 8768,
-   "stars_30d": 192,
+   "stars": 8772,
+   "stars_30d": 196,
    "stars_7d": 32,
    "topics": [
     "diffusion",
@@ -1313,20 +1319,20 @@
    "archived": false,
    "closed_issues": 349,
    "closed_prs": 63,
-   "commits_30d": 28,
+   "commits_30d": 26,
    "commits_total": 363,
    "commits_weekly": [
-    7,
-    10,
-    13,
+    9,
+    8,
+    14,
     3,
-    1,
+    0,
     10,
     0,
-    2,
-    6,
-    7,
-    10,
+    5,
+    3,
+    8,
+    9,
     9,
     0
    ],
@@ -1410,8 +1416,8 @@
    "full_name": "dsx-ai-factory/ai-cloud-validation",
    "homepage": "https://www.nvidia.com/en-us/data-center/isv-validation-program/",
    "internal_contributions": 156,
-   "issues_closed_30d": 9,
-   "issues_opened_30d": 1,
+   "issues_closed_30d": 8,
+   "issues_opened_30d": 2,
    "language": "Python",
    "language_color": "#3572A5",
    "latest_release": {
@@ -1424,11 +1430,11 @@
    "license": "Apache-2.0",
    "merged_prs": 359,
    "name": "ai-cloud-validation",
-   "open_issues": 23,
+   "open_issues": 24,
    "open_prs": 21,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 29,
-   "prs_opened_30d": 34,
+   "prs_merged_30d": 26,
+   "prs_opened_30d": 31,
    "pushed_at": "2026-12-22T23:07:59Z",
    "recent_releases": [
     {
@@ -1470,7 +1476,7 @@
    "releases": 12,
    "stars": 43,
    "stars_30d": 3,
-   "stars_7d": 1,
+   "stars_7d": 0,
    "topics": [
     "gpu",
     "kubernetes",
@@ -1489,22 +1495,22 @@
    "archived": false,
    "closed_issues": 73,
    "closed_prs": 45,
-   "commits_30d": 93,
+   "commits_30d": 91,
    "commits_total": 648,
    "commits_weekly": [
-    68,
-    26,
-    26,
-    17,
-    17,
-    18,
-    22,
+    74,
     24,
-    8,
-    22,
-    40,
+    23,
+    21,
+    13,
+    23,
     19,
-    10
+    23,
+    6,
+    29,
+    40,
+    16,
+    6
    ],
    "contributors": 27,
    "created_at": "2026-06-12T21:39:16Z",
@@ -1514,7 +1520,7 @@
     {
      "confidence": "high",
      "contributions": 8,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1
     },
     {
@@ -1640,7 +1646,7 @@
    "full_name": "dsx-ai-factory/attribution",
    "homepage": "",
    "internal_contributions": 598,
-   "issues_closed_30d": 26,
+   "issues_closed_30d": 25,
    "issues_opened_30d": 37,
    "language": "Python",
    "language_color": "#3572A5",
@@ -1657,8 +1663,8 @@
    "open_issues": 40,
    "open_prs": 31,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 106,
-   "prs_opened_30d": 122,
+   "prs_merged_30d": 104,
+   "prs_opened_30d": 120,
    "pushed_at": "2026-12-24T18:00:30Z",
    "recent_releases": [
     {
@@ -1715,18 +1721,18 @@
    "commits_30d": 14,
    "commits_total": 230,
    "commits_weekly": [
-    5,
-    4,
-    7,
-    10,
-    8,
-    7,
-    6,
     6,
     3,
+    7,
+    12,
+    8,
     6,
+    7,
+    4,
+    3,
     6,
-    2,
+    7,
+    1,
     0
    ],
    "contributors": 24,
@@ -1743,7 +1749,7 @@
     {
      "confidence": "high",
      "contributions": 3,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1
     },
     {
@@ -1831,8 +1837,8 @@
    "open_issues": 19,
    "open_prs": 17,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 15,
-   "prs_opened_30d": 27,
+   "prs_merged_30d": 14,
+   "prs_opened_30d": 26,
    "pushed_at": "2026-12-25T09:15:18Z",
    "recent_releases": [
     {
@@ -1892,22 +1898,22 @@
    "archived": false,
    "closed_issues": 18,
    "closed_prs": 5,
-   "commits_30d": 13,
+   "commits_30d": 12,
    "commits_total": 31,
    "commits_weekly": [
     0,
     1,
     0,
     0,
-    1,
     2,
-    10,
-    3,
+    6,
+    6,
     2,
-    5,
-    3,
-    3,
-    1
+    2,
+    6,
+    2,
+    4,
+    0
    ],
    "contributors": 10,
    "created_at": "2026-08-24T15:04:20Z",
@@ -1962,8 +1968,8 @@
    "open_issues": 2,
    "open_prs": 0,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 13,
-   "prs_opened_30d": 9,
+   "prs_merged_30d": 12,
+   "prs_opened_30d": 8,
    "pushed_at": "2026-12-18T22:55:07Z",
    "recent_releases": [],
    "releases": 0,
@@ -1984,19 +1990,19 @@
    "commits_30d": 5,
    "commits_total": 112,
    "commits_weekly": [
+    1,
+    1,
+    1,
+    1,
+    3,
     0,
     2,
-    1,
-    1,
-    2,
-    1,
-    2,
     0,
     1,
     1,
     2,
-    1,
-    1
+    2,
+    0
    ],
    "contributors": 20,
    "created_at": "2026-05-06T21:53:43Z",
@@ -2018,7 +2024,7 @@
     {
      "confidence": "high",
      "contributions": 1,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1
     },
     {
@@ -2073,7 +2079,7 @@
    "homepage": "https://docs.nvidia.com/dsx-exchange/architecture",
    "internal_contributions": 28,
    "issues_closed_30d": 1,
-   "issues_opened_30d": 1,
+   "issues_opened_30d": 2,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
@@ -2086,7 +2092,7 @@
    "license": "Apache-2.0",
    "merged_prs": 109,
    "name": "dsx-exchange",
-   "open_issues": 3,
+   "open_issues": 4,
    "open_prs": 4,
    "owner": "dsx-ai-factory",
    "prs_merged_30d": 5,
@@ -2147,15 +2153,15 @@
    "commits_30d": 3,
    "commits_total": 246,
    "commits_weekly": [
-    5,
-    3,
+    7,
+    1,
     1,
     29,
-    19,
-    30,
+    20,
+    29,
     0,
-    5,
-    4,
+    8,
+    1,
     0,
     0,
     3,
@@ -2169,7 +2175,7 @@
     {
      "confidence": "high",
      "contributions": 3,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1
     }
    ],
@@ -2209,8 +2215,8 @@
    "open_issues": 2,
    "open_prs": 10,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 3,
-   "prs_opened_30d": 11,
+   "prs_merged_30d": 2,
+   "prs_opened_30d": 9,
    "pushed_at": "2026-12-17T20:20:53Z",
    "recent_releases": [
     {
@@ -2273,13 +2279,13 @@
     0,
     0,
     0,
-    106,
-    273,
-    42,
-    47,
-    87,
-    51,
-    37
+    168,
+    253,
+    0,
+    84,
+    59,
+    65,
+    14
    ],
    "contributors": 5,
    "created_at": "2026-11-13T00:03:52Z",
@@ -2346,11 +2352,11 @@
    "commits_30d": 0,
    "commits_total": 63,
    "commits_weekly": [
+    1,
     0,
-    1,
     2,
-    1,
-    1,
+    2,
+    0,
     1,
     0,
     0,
@@ -2510,14 +2516,14 @@
    "homepage": "https://www.nvidia.com/en-us/data-center/isv-validation-program/",
    "internal_contributions": 32,
    "issues_closed_30d": 0,
-   "issues_opened_30d": 0,
+   "issues_opened_30d": 1,
    "language": "Python",
    "language_color": "#3572A5",
    "latest_release": null,
    "license": "Apache-2.0",
    "merged_prs": 6,
    "name": "external-provider-example",
-   "open_issues": 0,
+   "open_issues": 1,
    "open_prs": 0,
    "owner": "dsx-ai-factory",
    "prs_merged_30d": 0,
@@ -2549,19 +2555,19 @@
    "commits_30d": 16,
    "commits_total": 284,
    "commits_weekly": [
+    14,
+    0,
+    0,
+    1,
     8,
-    6,
-    0,
-    0,
-    9,
+    3,
     3,
     2,
-    3,
     0,
+    7,
     5,
-    6,
     4,
-    1
+    0
    ],
    "contributors": 17,
    "created_at": "2025-08-27T22:10:50Z",
@@ -2583,7 +2589,7 @@
     {
      "confidence": "high",
      "contributions": 4,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1
     },
     {
@@ -2722,17 +2728,17 @@
    "archived": false,
    "closed_issues": 7,
    "closed_prs": 15,
-   "commits_30d": 16,
+   "commits_30d": 14,
    "commits_total": 129,
    "commits_weekly": [
-    5,
     6,
+    5,
     1,
-    3,
-    15,
-    7,
+    6,
+    14,
     5,
     8,
+    5,
     5,
     4,
     4,
@@ -2780,8 +2786,8 @@
    "open_issues": 2,
    "open_prs": 4,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 22,
-   "prs_opened_30d": 28,
+   "prs_merged_30d": 20,
+   "prs_opened_30d": 26,
    "pushed_at": "2026-12-18T20:21:32Z",
    "recent_releases": [
     {
@@ -2835,22 +2841,22 @@
    "archived": false,
    "closed_issues": 68,
    "closed_prs": 38,
-   "commits_30d": 57,
+   "commits_30d": 51,
    "commits_total": 267,
    "commits_weekly": [
+    14,
+    25,
+    25,
     11,
-    22,
     23,
-    15,
-    19,
+    12,
+    14,
+    17,
     18,
     16,
-    10,
-    25,
-    14,
-    16,
-    19,
-    2
+    15,
+    20,
+    0
    ],
    "contributors": 33,
    "created_at": "2026-07-09T21:08:54Z",
@@ -2866,7 +2872,7 @@
     {
      "confidence": "high",
      "contributions": 5,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1
     },
     {
@@ -2954,8 +2960,8 @@
    "full_name": "dsx-ai-factory/health-validation",
    "homepage": "https://docs.nvidia.com/health-validation",
    "internal_contributions": 370,
-   "issues_closed_30d": 28,
-   "issues_opened_30d": 69,
+   "issues_closed_30d": 23,
+   "issues_opened_30d": 53,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
@@ -2971,8 +2977,8 @@
    "open_issues": 73,
    "open_prs": 15,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 63,
-   "prs_opened_30d": 63,
+   "prs_merged_30d": 56,
+   "prs_opened_30d": 60,
    "pushed_at": "2026-12-22T22:32:29Z",
    "recent_releases": [
     {
@@ -3024,24 +3030,24 @@
    "active_external_90d": 39,
    "active_internal_90d": 85,
    "archived": false,
-   "closed_issues": 2906,
+   "closed_issues": 2907,
    "closed_prs": 964,
-   "commits_30d": 591,
+   "commits_30d": 574,
    "commits_total": 5843,
    "commits_weekly": [
-    162,
-    137,
-    161,
-    188,
-    182,
-    204,
-    141,
-    153,
-    121,
-    150,
-    167,
-    197,
-    60
+    187,
+    138,
+    157,
+    201,
+    171,
+    208,
+    149,
+    157,
+    81,
+    178,
+    168,
+    203,
+    25
    ],
    "contributors": 170,
    "created_at": "2025-11-05T22:23:34Z",
@@ -3177,7 +3183,7 @@
     {
      "confidence": "high",
      "contributions": 1,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1
     },
     {
@@ -3362,9 +3368,9 @@
    "forks_unattributed_90d": 26,
    "full_name": "dsx-ai-factory/infra-controller",
    "homepage": "https://docs.nvidia.com/infra-controller",
-   "internal_contributions": 2722,
-   "issues_closed_30d": 414,
-   "issues_opened_30d": 429,
+   "internal_contributions": 2720,
+   "issues_closed_30d": 411,
+   "issues_opened_30d": 424,
    "language": "Rust",
    "language_color": "#dea584",
    "latest_release": {
@@ -3377,11 +3383,11 @@
    "license": "Apache-2.0",
    "merged_prs": 5773,
    "name": "infra-controller",
-   "open_issues": 958,
+   "open_issues": 957,
    "open_prs": 187,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 661,
-   "prs_opened_30d": 773,
+   "prs_merged_30d": 632,
+   "prs_opened_30d": 745,
    "pushed_at": "2026-12-25T12:57:10Z",
    "recent_releases": [
     {
@@ -3435,15 +3441,15 @@
    "archived": false,
    "closed_issues": 132,
    "closed_prs": 93,
-   "commits_30d": 68,
+   "commits_30d": 63,
    "commits_total": 584,
    "commits_weekly": [
     16,
     27,
     31,
     68,
-    8,
-    30,
+    9,
+    29,
     19,
     51,
     104,
@@ -3466,7 +3472,7 @@
     {
      "confidence": "high",
      "contributions": 9,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1
     },
     {
@@ -3637,8 +3643,8 @@
    "full_name": "dsx-ai-factory/model-streamer",
    "homepage": "",
    "internal_contributions": 558,
-   "issues_closed_30d": 32,
-   "issues_opened_30d": 72,
+   "issues_closed_30d": 30,
+   "issues_opened_30d": 71,
    "language": "C++",
    "language_color": "#f34b7d",
    "latest_release": {
@@ -3654,8 +3660,8 @@
    "open_issues": 69,
    "open_prs": 51,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 45,
-   "prs_opened_30d": 103,
+   "prs_merged_30d": 42,
+   "prs_opened_30d": 102,
    "pushed_at": "2026-12-23T13:32:34Z",
    "recent_releases": [
     {
@@ -3709,21 +3715,21 @@
    "archived": false,
    "closed_issues": 23,
    "closed_prs": 113,
-   "commits_30d": 70,
+   "commits_30d": 68,
    "commits_total": 470,
    "commits_weekly": [
     10,
-    15,
-    23,
-    23,
-    15,
-    14,
-    2,
-    29,
-    13,
-    12,
-    13,
+    16,
+    28,
+    18,
     17,
+    12,
+    2,
+    36,
+    7,
+    11,
+    17,
+    12,
     26
    ],
    "contributors": 19,
@@ -3811,8 +3817,8 @@
    "full_name": "dsx-ai-factory/nv-config-manager",
    "homepage": "https://docs.nvidia.com/switch-infrastructure/config-manager",
    "internal_contributions": 434,
-   "issues_closed_30d": 8,
-   "issues_opened_30d": 11,
+   "issues_closed_30d": 5,
+   "issues_opened_30d": 8,
    "language": "Python",
    "language_color": "#3572A5",
    "latest_release": {
@@ -3828,8 +3834,8 @@
    "open_issues": 9,
    "open_prs": 40,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 75,
-   "prs_opened_30d": 102,
+   "prs_merged_30d": 74,
+   "prs_opened_30d": 101,
    "pushed_at": "2026-12-24T07:11:57Z",
    "recent_releases": [
     {
@@ -3886,14 +3892,14 @@
    "commits_30d": 19,
    "commits_total": 518,
    "commits_weekly": [
-    20,
-    3,
+    19,
     4,
-    27,
-    7,
-    7,
-    1,
+    5,
+    25,
+    10,
+    4,
     8,
+    1,
     0,
     10,
     3,
@@ -4057,11 +4063,11 @@
     6,
     4,
     2,
+    1,
+    3,
     0,
+    4,
     2,
-    2,
-    3,
-    3,
     1,
     0
    ],
@@ -4169,8 +4175,8 @@
     4,
     2,
     3,
-    0,
-    4,
+    1,
+    3,
     0,
     0,
     0,
@@ -4275,14 +4281,14 @@
     0,
     0,
     0,
-    3,
-    9,
-    5,
-    5,
-    3,
-    5,
+    4,
+    8,
+    6,
+    6,
     1,
+    5,
     2,
+    1,
     0,
     0
    ],
@@ -4380,24 +4386,24 @@
    "active_external_90d": 25,
    "active_internal_90d": 50,
    "archived": false,
-   "closed_issues": 1389,
+   "closed_issues": 1394,
    "closed_prs": 321,
-   "commits_30d": 264,
-   "commits_total": 2175,
+   "commits_30d": 261,
+   "commits_total": 2182,
    "commits_weekly": [
-    52,
+    57,
     72,
-    75,
-    81,
-    66,
-    84,
-    82,
-    55,
-    55,
+    78,
+    78,
+    69,
+    91,
     76,
-    68,
-    80,
-    25
+    55,
+    50,
+    81,
+    83,
+    69,
+    19
    ],
    "contributors": 75,
    "created_at": "2026-04-01T19:22:14Z",
@@ -4407,7 +4413,7 @@
     {
      "confidence": "high",
      "contributions": 7,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1
     },
     {
@@ -4571,33 +4577,47 @@
     }
    ],
    "forks": 122,
-   "forks_90d": 53,
+   "forks_90d": 51,
    "forks_internal_90d": 12,
-   "forks_unattributed_90d": 25,
+   "forks_unattributed_90d": 23,
    "full_name": "dsx-ai-factory/nvcf",
    "homepage": "https://docs.nvidia.com/nvcf/overview",
-   "internal_contributions": 1808,
-   "issues_closed_30d": 210,
-   "issues_opened_30d": 236,
+   "internal_contributions": 1815,
+   "issues_closed_30d": 207,
+   "issues_opened_30d": 233,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
     "isPrerelease": false,
-    "name": "src/compute-plane-services/nvca/v3.22.12",
-    "publishedAt": "2026-12-22T18:47:55Z",
-    "tagName": "src/compute-plane-services/nvca/v3.22.12",
-    "url": "https://github.com/dsx-ai-factory/nvcf/releases/tag/src/compute-plane-services/nvca/v3.22.12"
+    "name": "src/compute-plane-services/nvsnap/v0.20.1",
+    "publishedAt": "2026-12-25T16:42:02Z",
+    "tagName": "src/compute-plane-services/nvsnap/v0.20.1",
+    "url": "https://github.com/dsx-ai-factory/nvcf/releases/tag/src/compute-plane-services/nvsnap/v0.20.1"
    },
    "license": "Apache-2.0",
-   "merged_prs": 2001,
+   "merged_prs": 2008,
    "name": "nvcf",
    "open_issues": 406,
-   "open_prs": 247,
+   "open_prs": 243,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 290,
-   "prs_opened_30d": 453,
-   "pushed_at": "2026-12-24T22:28:22Z",
+   "prs_merged_30d": 282,
+   "prs_opened_30d": 442,
+   "pushed_at": "2026-12-26T09:23:34Z",
    "recent_releases": [
+    {
+     "isPrerelease": false,
+     "name": "src/compute-plane-services/nvsnap/v0.20.1",
+     "publishedAt": "2026-12-25T16:42:02Z",
+     "tagName": "src/compute-plane-services/nvsnap/v0.20.1",
+     "url": "https://github.com/dsx-ai-factory/nvcf/releases/tag/src/compute-plane-services/nvsnap/v0.20.1"
+    },
+    {
+     "isPrerelease": false,
+     "name": "src/compute-plane-services/nvsnap/v0.20.0",
+     "publishedAt": "2026-12-25T16:12:29Z",
+     "tagName": "src/compute-plane-services/nvsnap/v0.20.0",
+     "url": "https://github.com/dsx-ai-factory/nvcf/releases/tag/src/compute-plane-services/nvsnap/v0.20.0"
+    },
     {
      "isPrerelease": false,
      "name": "src/compute-plane-services/nvca/v3.22.12",
@@ -4618,26 +4638,12 @@
      "publishedAt": "2026-12-22T06:10:21Z",
      "tagName": "deploy/helm/nvca-operator/v1.42.0",
      "url": "https://github.com/dsx-ai-factory/nvcf/releases/tag/deploy/helm/nvca-operator/v1.42.0"
-    },
-    {
-     "isPrerelease": false,
-     "name": "deploy/helm/nvca-operator/v1.41.17",
-     "publishedAt": "2026-12-22T05:46:15Z",
-     "tagName": "deploy/helm/nvca-operator/v1.41.17",
-     "url": "https://github.com/dsx-ai-factory/nvcf/releases/tag/deploy/helm/nvca-operator/v1.41.17"
-    },
-    {
-     "isPrerelease": false,
-     "name": "src/compute-plane-services/nvca/v3.23.16",
-     "publishedAt": "2026-12-22T05:44:52Z",
-     "tagName": "src/compute-plane-services/nvca/v3.23.16",
-     "url": "https://github.com/dsx-ai-factory/nvcf/releases/tag/src/compute-plane-services/nvca/v3.23.16"
     }
    ],
-   "releases": 3849,
+   "releases": 3851,
    "stars": 276,
    "stars_30d": 5,
-   "stars_7d": 0,
+   "stars_7d": 1,
    "topics": [
     "cloud-functions",
     "gpu",
@@ -4666,12 +4672,12 @@
     4,
     2,
     6,
-    8,
+    9,
     6,
-    9,
-    12,
-    9,
-    2
+    10,
+    10,
+    11,
+    0
    ],
    "contributors": 10,
    "created_at": "2026-10-19T14:06:06Z",
@@ -4693,7 +4699,7 @@
     {
      "confidence": "high",
      "contributions": 2,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1
     },
     {
@@ -4774,8 +4780,8 @@
    "open_issues": 1,
    "open_prs": 37,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 35,
-   "prs_opened_30d": 54,
+   "prs_merged_30d": 32,
+   "prs_opened_30d": 52,
    "pushed_at": "2026-12-22T23:40:47Z",
    "recent_releases": [
     {
@@ -4804,18 +4810,18 @@
    "commits_30d": 31,
    "commits_total": 365,
    "commits_weekly": [
-    15,
+    17,
     6,
+    1,
+    14,
+    13,
+    26,
+    1,
+    4,
     2,
-    15,
-    9,
-    24,
-    7,
-    3,
-    3,
     0,
-    16,
-    15,
+    17,
+    14,
     0
    ],
    "contributors": 19,
@@ -4837,7 +4843,7 @@
    "homepage": "https://docs.nvidia.com/workload-identity",
    "internal_contributions": 229,
    "issues_closed_30d": 12,
-   "issues_opened_30d": 13,
+   "issues_opened_30d": 14,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
@@ -4850,7 +4856,7 @@
    "license": "Apache-2.0",
    "merged_prs": 103,
    "name": "nvidia-workload-identity",
-   "open_issues": 1,
+   "open_issues": 2,
    "open_prs": 3,
    "owner": "dsx-ai-factory",
    "prs_merged_30d": 18,
@@ -4908,22 +4914,22 @@
    "archived": false,
    "closed_issues": 297,
    "closed_prs": 418,
-   "commits_30d": 254,
+   "commits_30d": 246,
    "commits_total": 1933,
    "commits_weekly": [
-    76,
-    141,
-    212,
-    149,
-    94,
-    58,
-    57,
-    58,
-    38,
-    42,
-    73,
-    85,
-    46
+    91,
+    163,
+    207,
+    125,
+    93,
+    63,
+    54,
+    53,
+    32,
+    49,
+    77,
+    81,
+    39
    ],
    "contributors": 90,
    "created_at": "2026-08-04T15:42:58Z",
@@ -5304,9 +5310,9 @@
    "forks_unattributed_90d": 79,
    "full_name": "dsx-ai-factory/nvke",
    "homepage": "https://docs.nvidia.com/nvke/",
-   "internal_contributions": 1917,
-   "issues_closed_30d": 84,
-   "issues_opened_30d": 109,
+   "internal_contributions": 1912,
+   "issues_closed_30d": 81,
+   "issues_opened_30d": 81,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
@@ -5322,9 +5328,9 @@
    "open_issues": 152,
    "open_prs": 117,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 263,
-   "prs_opened_30d": 332,
-   "pushed_at": "2026-12-25T05:58:23Z",
+   "prs_merged_30d": 255,
+   "prs_opened_30d": 326,
+   "pushed_at": "2026-12-26T03:51:57Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -5383,22 +5389,22 @@
    "archived": false,
    "closed_issues": 8,
    "closed_prs": 17,
-   "commits_30d": 64,
+   "commits_30d": 58,
    "commits_total": 360,
    "commits_weekly": [
-    34,
     41,
+    39,
     20,
+    17,
+    19,
+    39,
+    26,
+    19,
+    13,
     22,
-    15,
-    35,
-    31,
-    20,
-    15,
-    20,
-    16,
-    12,
-    10
+    17,
+    11,
+    8
    ],
    "contributors": 13,
    "created_at": "2026-10-22T13:07:58Z",
@@ -5458,7 +5464,7 @@
    "full_name": "dsx-ai-factory/nvke-telemetry-pipeline",
    "homepage": "",
    "internal_contributions": 436,
-   "issues_closed_30d": 7,
+   "issues_closed_30d": 6,
    "issues_opened_30d": 15,
    "language": "Go",
    "language_color": "#00ADD8",
@@ -5475,8 +5481,8 @@
    "open_issues": 16,
    "open_prs": 16,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 74,
-   "prs_opened_30d": 83,
+   "prs_merged_30d": 67,
+   "prs_opened_30d": 79,
    "pushed_at": "2026-12-24T05:34:59Z",
    "recent_releases": [
     {
@@ -5533,19 +5539,19 @@
    "commits_30d": 316,
    "commits_total": 729,
    "commits_weekly": [
-    11,
-    34,
-    54,
-    44,
+    16,
+    36,
+    59,
+    32,
     31,
-    71,
-    45,
-    64,
-    9,
-    47,
-    116,
-    132,
-    21
+    78,
+    41,
+    65,
+    5,
+    83,
+    89,
+    134,
+    10
    ],
    "contributors": 26,
    "created_at": "2026-09-09T17:26:36Z",
@@ -5679,8 +5685,8 @@
    "open_issues": 112,
    "open_prs": 19,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 317,
-   "prs_opened_30d": 344,
+   "prs_merged_30d": 316,
+   "prs_opened_30d": 341,
    "pushed_at": "2026-12-23T09:06:26Z",
    "recent_releases": [
     {
@@ -5719,22 +5725,22 @@
    "archived": false,
    "closed_issues": 2,
    "closed_prs": 0,
-   "commits_30d": 217,
+   "commits_30d": 200,
    "commits_total": 23947,
    "commits_weekly": [
     27,
-    1747,
-    172,
-    91,
-    116,
-    41,
-    38,
-    43,
-    84,
-    71,
-    53,
-    57,
-    5
+    1757,
+    168,
+    105,
+    103,
+    37,
+    36,
+    51,
+    77,
+    68,
+    66,
+    48,
+    0
    ],
    "contributors": 222,
    "created_at": "2026-10-02T18:25:59Z",
@@ -5862,23 +5868,23 @@
    "active_internal_90d": 42,
    "archived": false,
    "closed_issues": 8,
-   "closed_prs": 107,
+   "closed_prs": 122,
    "commits_30d": 143,
    "commits_total": 435,
    "commits_weekly": [
     0,
     0,
     0,
-    0,
-    67,
-    79,
-    73,
-    54,
-    19,
-    33,
-    46,
-    55,
-    9
+    3,
+    82,
+    61,
+    89,
+    52,
+    5,
+    41,
+    48,
+    50,
+    4
    ],
    "contributors": 40,
    "created_at": "2026-10-01T19:14:15Z",
@@ -5894,7 +5900,7 @@
     {
      "confidence": "high",
      "contributions": 2,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1
     },
     {
@@ -5967,7 +5973,7 @@
    "forks_unattributed_90d": 15,
    "full_name": "dsx-ai-factory/remediation-orchestrator",
    "homepage": "",
-   "internal_contributions": 614,
+   "internal_contributions": 640,
    "issues_closed_30d": 8,
    "issues_opened_30d": 13,
    "language": "Go",
@@ -5980,14 +5986,14 @@
     "url": "https://github.com/dsx-ai-factory/remediation-orchestrator/releases/tag/v0.12.0"
    },
    "license": "Apache-2.0",
-   "merged_prs": 249,
+   "merged_prs": 250,
    "name": "remediation-orchestrator",
    "open_issues": 11,
-   "open_prs": 94,
+   "open_prs": 104,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 146,
-   "prs_opened_30d": 269,
-   "pushed_at": "2026-12-25T13:50:33Z",
+   "prs_merged_30d": 147,
+   "prs_opened_30d": 290,
+   "pushed_at": "2026-12-26T13:08:48Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -6012,13 +6018,13 @@
    "archived": false,
    "closed_issues": 384,
    "closed_prs": 356,
-   "commits_30d": 1204,
+   "commits_30d": 1181,
    "commits_total": 4048,
    "commits_weekly": [
     325,
     340,
-    233,
-    254,
+    234,
+    253,
     235,
     264,
     360,
@@ -6043,7 +6049,7 @@
     {
      "confidence": "high",
      "contributions": 5,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1
     },
     {
@@ -6525,9 +6531,9 @@
    "forks_unattributed_90d": 80,
    "full_name": "dsx-ai-factory/run-ai",
    "homepage": "https://docs.nvidia.com/run-ai/",
-   "internal_contributions": 4467,
-   "issues_closed_30d": 266,
-   "issues_opened_30d": 331,
+   "internal_contributions": 4426,
+   "issues_closed_30d": 261,
+   "issues_opened_30d": 323,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
@@ -6543,9 +6549,9 @@
    "open_issues": 260,
    "open_prs": 256,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 2743,
-   "prs_opened_30d": 2920,
-   "pushed_at": "2026-12-25T12:19:28Z",
+   "prs_merged_30d": 2710,
+   "prs_opened_30d": 2883,
+   "pushed_at": "2026-12-26T11:54:32Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -6584,9 +6590,9 @@
     }
    ],
    "releases": 39,
-   "stars": 828,
-   "stars_30d": 42,
-   "stars_7d": 7,
+   "stars": 829,
+   "stars_30d": 43,
+   "stars_7d": 8,
    "topics": [],
    "url": "https://github.com/dsx-ai-factory/run-ai",
    "watchers": 3
@@ -6601,19 +6607,19 @@
    "commits_30d": 68,
    "commits_total": 665,
    "commits_weekly": [
-    9,
-    2,
+    8,
     3,
-    19,
+    3,
     22,
-    11,
+    20,
+    9,
     5,
     7,
     8,
-    16,
+    17,
     18,
-    23,
-    9
+    28,
+    3
    ],
    "contributors": 35,
    "created_at": "2024-09-25T16:53:37Z",
@@ -6629,7 +6635,7 @@
     {
      "confidence": "high",
      "contributions": 7,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1
     },
     {
@@ -6693,11 +6699,6 @@
      "org": "Carnegie Mellon University"
     },
     {
-     "confidence": "high",
-     "forks": 1,
-     "org": "Cloudengined"
-    },
-    {
      "confidence": "medium",
      "forks": 1,
      "org": "Evalon Labs"
@@ -6749,7 +6750,7 @@
     }
    ],
    "forks": 63,
-   "forks_90d": 22,
+   "forks_90d": 21,
    "forks_internal_90d": 5,
    "forks_unattributed_90d": 5,
    "full_name": "dsx-ai-factory/topograph",
@@ -6851,9 +6852,9 @@
     0,
     0,
     12,
-    14,
-    9,
-    3
+    15,
+    11,
+    0
    ],
    "contributors": 4,
    "created_at": "2026-08-13T19:56:58Z",
@@ -6878,7 +6879,7 @@
    "forks_unattributed_90d": 0,
    "full_name": "dsx-ai-factory/vmctl",
    "homepage": "",
-   "internal_contributions": 218,
+   "internal_contributions": 215,
    "issues_closed_30d": 0,
    "issues_opened_30d": 1,
    "language": "Go",
@@ -6897,7 +6898,7 @@
    "open_prs": 3,
    "owner": "dsx-ai-factory",
    "prs_merged_30d": 38,
-   "prs_opened_30d": 43,
+   "prs_opened_30d": 42,
    "pushed_at": "2026-12-18T23:21:43Z",
    "recent_releases": [
     {
@@ -6944,8 +6945,8 @@
     0,
     10,
     3,
-    11,
-    1
+    12,
+    0
    ],
    "contributors": 2,
    "created_at": "2026-10-20T14:17:27Z",
@@ -7007,10 +7008,10 @@
     0,
     0,
     0,
-    33,
-    39,
-    17,
-    2
+    44,
+    29,
+    18,
+    0
    ],
    "contributors": 4,
    "created_at": "2026-10-20T14:18:28Z",
@@ -7042,7 +7043,7 @@
    "open_prs": 3,
    "owner": "dsx-ai-factory",
    "prs_merged_30d": 36,
-   "prs_opened_30d": 42,
+   "prs_opened_30d": 41,
    "pushed_at": "2026-12-20T21:27:18Z",
    "recent_releases": [],
    "releases": 0,
@@ -7125,7 +7126,7 @@
    "archived": false,
    "closed_issues": 203,
    "closed_prs": 128,
-   "commits_30d": 85,
+   "commits_30d": 80,
    "commits_total": 401,
    "commits_weekly": [
     10,
@@ -7186,13 +7187,7 @@
     {
      "confidence": "high",
      "contributions": 4,
-     "org": "Scherm",
-     "people": 1
-    },
-    {
-     "confidence": "high",
-     "contributions": 4,
-     "org": "viettelcloud-oss, viettelnetworks",
+     "org": "Scherm-AI",
      "people": 1
     },
     {
@@ -7208,6 +7203,12 @@
      "people": 1
     },
     {
+     "confidence": "high",
+     "contributions": 2,
+     "org": "viettelcloud-oss, viettelnetworks",
+     "people": 1
+    },
+    {
      "confidence": "medium",
      "contributions": 1,
      "org": "HCLTech",
@@ -7220,7 +7221,7 @@
      "people": 1
     }
    ],
-   "external_prs_90d": 54,
+   "external_prs_90d": 52,
    "external_unattributed": {
     "contributions": 27,
     "people": 8
@@ -7300,22 +7301,17 @@
      "confidence": "high",
      "forks": 1,
      "org": "Tessian"
-    },
-    {
-     "confidence": "high",
-     "forks": 1,
-     "org": "Viettel"
     }
    ],
    "forks": 48,
-   "forks_90d": 35,
+   "forks_90d": 34,
    "forks_internal_90d": 7,
    "forks_unattributed_90d": 11,
    "full_name": "dsx-ai-factory/workload-map",
    "homepage": "",
    "internal_contributions": 292,
-   "issues_closed_30d": 55,
-   "issues_opened_30d": 81,
+   "issues_closed_30d": 53,
+   "issues_opened_30d": 78,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
@@ -7331,8 +7327,8 @@
    "open_issues": 80,
    "open_prs": 25,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 113,
-   "prs_opened_30d": 142,
+   "prs_merged_30d": 111,
+   "prs_opened_30d": 138,
    "pushed_at": "2026-12-23T14:01:24Z",
    "recent_releases": [
     {
@@ -7389,11 +7385,11 @@
   }
  ],
  "totals": {
-  "active_external_90d": 553,
-  "commits_30d": 4653,
+  "active_external_90d": 557,
+  "commits_30d": 4539,
   "contributor_orgs": {
-   "external_contributions": 2024,
-   "external_people": 465,
+   "external_contributions": 2031,
+   "external_people": 469,
    "orgs": [
     {
      "confidence": "medium",
@@ -7435,7 +7431,7 @@
     {
      "confidence": "high",
      "contributions": 61,
-     "org": "Scherm",
+     "org": "Scherm-AI",
      "people": 1,
      "repos": [
       "NVIDIA-Recovery",
@@ -7534,15 +7530,6 @@
      ]
     },
     {
-     "confidence": "high",
-     "contributions": 22,
-     "org": "CoreWeave",
-     "people": 11,
-     "repos": [
-      "dynamo"
-     ]
-    },
-    {
      "confidence": "medium",
      "contributions": 22,
      "org": "HCLTech",
@@ -7573,6 +7560,15 @@
      "repos": [
       "dynamo",
       "model-streamer"
+     ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 20,
+     "org": "CoreWeave",
+     "people": 11,
+     "repos": [
+      "dynamo"
      ]
     },
     {
@@ -7663,6 +7659,15 @@
      "contributions": 13,
      "org": "University of Illinois Urbana-Champaign",
      "people": 3,
+     "repos": [
+      "dynamo"
+     ]
+    },
+    {
+     "confidence": "medium",
+     "contributions": 11,
+     "org": "University of Southern California",
+     "people": 1,
      "repos": [
       "dynamo"
      ]
@@ -7849,16 +7854,6 @@
      ]
     },
     {
-     "confidence": "high",
-     "contributions": 6,
-     "org": "Groq",
-     "people": 2,
-     "repos": [
-      "dynamo",
-      "infra-controller"
-     ]
-    },
-    {
      "confidence": "medium",
      "contributions": 6,
      "org": "Fluid Inference",
@@ -7899,12 +7894,12 @@
     },
     {
      "confidence": "high",
-     "contributions": 6,
-     "org": "viettelcloud-oss, viettelnetworks",
-     "people": 1,
+     "contributions": 5,
+     "org": "Groq",
+     "people": 2,
      "repos": [
-      "run-ai",
-      "workload-map"
+      "dynamo",
+      "infra-controller"
      ]
     },
     {
@@ -7988,15 +7983,6 @@
      "people": 1,
      "repos": [
       "nvkr"
-     ]
-    },
-    {
-     "confidence": "medium",
-     "contributions": 5,
-     "org": "University of Southern California",
-     "people": 1,
-     "repos": [
-      "dynamo"
      ]
     },
     {
@@ -8135,6 +8121,16 @@
      "people": 1,
      "repos": [
       "attribution"
+     ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 4,
+     "org": "viettelcloud-oss, viettelnetworks",
+     "people": 1,
+     "repos": [
+      "run-ai",
+      "workload-map"
      ]
     },
     {
@@ -8313,21 +8309,22 @@
      ]
     },
     {
-     "confidence": "medium",
-     "contributions": 3,
-     "org": "Pilot Company",
-     "people": 1,
-     "repos": [
-      "dynamo"
-     ]
-    },
-    {
      "confidence": "low",
      "contributions": 3,
      "org": "Prism-Shadow",
      "people": 1,
      "repos": [
       "dynamo"
+     ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 3,
+     "org": "Rice University",
+     "people": 1,
+     "repos": [
+      "dynamo",
+      "nvcf"
      ]
     },
     {
@@ -8623,12 +8620,12 @@
      ]
     },
     {
-     "confidence": "high",
+     "confidence": "medium",
      "contributions": 2,
-     "org": "Rice University",
+     "org": "Pilot Company",
      "people": 1,
      "repos": [
-      "nvcf"
+      "dynamo"
      ]
     },
     {
@@ -9564,7 +9561,7 @@
      "evidence": "email domain or profile company",
      "login": "msserpa",
      "name": "Matheus Serpa",
-     "org": "scherm.com.br",
+     "org": "Scherm-AI",
      "repos": [
       "NVIDIA-Recovery",
       "attribution",
@@ -9672,7 +9669,7 @@
     },
     {
      "confidence": "unknown",
-     "contributions": 31,
+     "contributions": 30,
      "evidence": "",
      "login": "ankitgala007",
      "name": null,
@@ -9983,6 +9980,17 @@
      ]
     },
     {
+     "confidence": "medium",
+     "contributions": 11,
+     "evidence": "Bio: USC MS CS",
+     "login": "beenpow",
+     "name": "Chanbin Lim",
+     "org": "University of Southern California",
+     "repos": [
+      "dynamo"
+     ]
+    },
+    {
      "confidence": "high",
      "contributions": 11,
      "evidence": "email domain or profile company",
@@ -10251,29 +10259,17 @@
      "repos": [
       "dynamo"
      ]
-    },
-    {
-     "confidence": "high",
-     "contributions": 7,
-     "evidence": "email domain or profile company",
-     "login": "shevchenko-evgeny",
-     "name": "Evgeny Shevchenko",
-     "org": "Mirantis",
-     "repos": [
-      "infra-controller",
-      "nv-redfish"
-     ]
     }
    ],
    "unattributed": {
-    "contributions": 373,
-    "people": 110
+    "contributions": 379,
+    "people": 114
    }
   },
   "contributors": 1578,
   "fork_orgs": {
-   "forks_90d": 1061,
-   "internal": 225,
+   "forks_90d": 1057,
+   "internal": 224,
    "orgs": [
     {
      "confidence": "medium",
@@ -10341,6 +10337,17 @@
      ]
     },
     {
+     "confidence": "medium",
+     "forks": 7,
+     "org": "Google",
+     "people": 7,
+     "repos": [
+      "dynamo",
+      "model-streamer",
+      "nvke"
+     ]
+    },
+    {
      "confidence": "low",
      "forks": 7,
      "org": "Microsoft",
@@ -10366,17 +10373,6 @@
       "nv-rms",
       "nvke",
       "nvke-telemetry-pipeline"
-     ]
-    },
-    {
-     "confidence": "medium",
-     "forks": 6,
-     "org": "Google",
-     "people": 6,
-     "repos": [
-      "dynamo",
-      "model-streamer",
-      "nvke"
      ]
     },
     {
@@ -10799,16 +10795,6 @@
     {
      "confidence": "high",
      "forks": 2,
-     "org": "Oracle",
-     "people": 2,
-     "repos": [
-      "dynamo",
-      "run-ai"
-     ]
-    },
-    {
-     "confidence": "high",
-     "forks": 2,
      "org": "Peking University",
      "people": 2,
      "repos": [
@@ -10895,16 +10881,6 @@
     {
      "confidence": "high",
      "forks": 2,
-     "org": "Cloudengined",
-     "people": 1,
-     "repos": [
-      "infra-controller",
-      "topograph"
-     ]
-    },
-    {
-     "confidence": "high",
-     "forks": 2,
      "org": "Crusoe",
      "people": 1,
      "repos": [
@@ -10955,6 +10931,16 @@
     {
      "confidence": "medium",
      "forks": 2,
+     "org": "Rice University",
+     "people": 1,
+     "repos": [
+      "dynamo",
+      "nvcf"
+     ]
+    },
+    {
+     "confidence": "medium",
+     "forks": 2,
      "org": "San Jose State University",
      "people": 1,
      "repos": [
@@ -11000,16 +10986,6 @@
      "repos": [
       "NVIDIA-Recovery",
       "attribution"
-     ]
-    },
-    {
-     "confidence": "high",
-     "forks": 2,
-     "org": "Viettel",
-     "people": 1,
-     "repos": [
-      "run-ai",
-      "workload-map"
      ]
     },
     {
@@ -11379,6 +11355,15 @@
      "people": 1,
      "repos": [
       "dynamo"
+     ]
+    },
+    {
+     "confidence": "high",
+     "forks": 1,
+     "org": "Cloudengined",
+     "people": 1,
+     "repos": [
+      "infra-controller"
      ]
     },
     {
@@ -12084,6 +12069,15 @@
      ]
     },
     {
+     "confidence": "high",
+     "forks": 1,
+     "org": "Oracle",
+     "people": 1,
+     "repos": [
+      "run-ai"
+     ]
+    },
+    {
      "confidence": "low",
      "forks": 1,
      "org": "Packt",
@@ -12186,15 +12180,6 @@
      "confidence": "high",
      "forks": 1,
      "org": "RexCode Digital",
-     "people": 1,
-     "repos": [
-      "nvcf"
-     ]
-    },
-    {
-     "confidence": "medium",
-     "forks": 1,
-     "org": "Rice University",
      "people": 1,
      "repos": [
       "nvcf"
@@ -12671,6 +12656,15 @@
     {
      "confidence": "high",
      "forks": 1,
+     "org": "Viettel",
+     "people": 1,
+     "repos": [
+      "run-ai"
+     ]
+    },
+    {
+     "confidence": "high",
+     "forks": 1,
      "org": "VIT Pune",
      "people": 1,
      "repos": [
@@ -12804,17 +12798,17 @@
      ]
     }
    ],
-   "unattributed": 387
+   "unattributed": 385
   },
-  "forks": 3485,
-  "merged_prs": 35096,
-  "open_issues": 3370,
-  "open_prs": 2383,
-  "prs_merged_30d": 5999,
-  "releases": 4600,
+  "forks": 3489,
+  "merged_prs": 35104,
+  "open_issues": 3373,
+  "open_prs": 2397,
+  "prs_merged_30d": 5867,
+  "releases": 4602,
   "repos": 35,
-  "stars": 12978,
-  "stars_30d": 353,
-  "stars_7d": 55
+  "stars": 12983,
+  "stars_30d": 358,
+  "stars_7d": 56
  }
 }
