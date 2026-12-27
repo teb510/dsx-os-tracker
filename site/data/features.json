@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:30:46.328267+00:00",
+ "generated_at": "2026-12-27T13:41:39.801161+00:00",
  "repos": {
   "ai-dynamo/dynamo": {
    "classified_at": "2026-12-22T14:33:52.668492+00:00",
@@ -13187,7 +13187,7 @@
    "summary": "NKTP is moving toward a blueprint-driven pipeline, where Collector sources, exporters and receivers are reusable NVCB components configured by name. Work is also widening into GPU and inference dashboards, native host telemetry, and operator docs, while scale qualification and self-observation keep the pipeline measurable."
   },
   "dsx-ai-factory/nvkr": {
-   "classified_at": "2026-12-20T12:40:36.040328+00:00",
+   "classified_at": "2026-12-27T13:41:39.801161+00:00",
    "features": [
     {
      "id": "composite-gpu-site-release",
@@ -13216,40 +13216,64 @@
      "size": "XL",
      "started": "2026-12-14",
      "status": "in_progress",
-     "summary": "Bundles the NVKE site's controller, seed and management inputs into one Release plan, so the GPU site ships as a single verified unit.",
-     "theme": "Releases",
+     "summary": "Assembles the NVKE GPU site from its family Definitions into one Release that consumers can verify independently.",
+     "theme": "Release",
      "title": "Release the NVKE GPU site as one composite Definition"
     },
     {
-     "id": "native-toolchains-in-run",
-     "last_activity": "2026-12-11",
+     "id": "validator-framework",
+     "last_activity": "2026-12-23",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 597,
-       "state": "merged",
-       "title": "feat: build native disk runtimes inside each Run"
+       "number": 970,
+       "state": "open",
+       "title": "feat(validation): bind inputs through the provenance handle"
       },
       {
        "kind": "pr",
-       "number": 651,
-       "state": "merged",
-       "title": "feat(runtime): build management toolchains inside each Run"
+       "number": 973,
+       "state": "open",
+       "title": "feat(validation): add registration v2 with versionStamp and member"
       },
       {
        "kind": "pr",
-       "number": 698,
+       "number": 975,
        "state": "merged",
-       "title": "fix(deps): refresh Go, oras and Syft build pins"
+       "title": "feat(validation): bind and stage v2 image inputs"
+      },
+      {
+       "kind": "pr",
+       "number": 984,
+       "state": "open",
+       "title": "feat(validation): report inputs from one repository built at different commits"
+      },
+      {
+       "kind": "pr",
+       "number": 976,
+       "state": "open",
+       "title": "feat(validation): record and retain a suite's JUnit report"
+      },
+      {
+       "kind": "pr",
+       "number": 963,
+       "state": "open",
+       "title": "feat(catalog): offer the NVKE validation image as an optional output"
+      },
+      {
+       "kind": "pr",
+       "number": 844,
+       "state": "merged",
+       "title": "feat(validation): pass run-scoped parameters to validator suites"
       }
      ],
      "size": "XL",
-     "started": "2026-12-01",
-     "status": "shipped",
-     "summary": "Builds Packer and other toolchains inside the same Run instead of as separate pre-built artifacts, making builds reproducible from the Plan alone.",
-     "theme": "Build system",
-     "title": "Build toolchains and disk runtimes inside each Run"
+     "started": "2026-12-12",
+     "status": "in_progress",
+     "summary": "Runs registered validator containers against completed Run outputs, binding inputs by provenance so results match the exact artifacts tested.",
+     "theme": "Validation",
+     "title": "Registered container validators bound to completed Runs"
     },
     {
      "id": "platform-executable-indexes",
@@ -13277,63 +13301,57 @@
      ],
      "size": "XL",
      "started": "2026-12-10",
-     "status": "in_progress",
-     "summary": "Publishes tools such as nvkectl as one OCI index for amd64 and arm64, with each native child verified before a Release is accepted.",
-     "theme": "Distribution",
+     "status": "shipped",
+     "summary": "Executable outputs publish one OCI index covering amd64 and arm64, with each child signed, attested and checked before use.",
+     "theme": "Packaging",
      "title": "Publish executable outputs as multi-platform OCI indexes"
     },
     {
-     "id": "validator-framework",
-     "last_activity": "2026-12-18",
+     "id": "native-toolchains-in-run",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 973,
-       "state": "open",
-       "title": "feat(validation): add registration v2 with versionStamp and member"
-      },
-      {
-       "kind": "pr",
-       "number": 970,
-       "state": "open",
-       "title": "feat(validation): bind inputs through the provenance handle"
-      },
-      {
-       "kind": "pr",
-       "number": 984,
-       "state": "open",
-       "title": "feat(validation): report inputs from one repository built at different commits"
-      },
-      {
-       "kind": "pr",
-       "number": 976,
-       "state": "open",
-       "title": "feat(validation): record and retain a suite's JUnit report"
-      },
-      {
-       "kind": "pr",
-       "number": 975,
+       "number": 597,
        "state": "merged",
-       "title": "feat(validation): bind and stage v2 image inputs"
+       "title": "feat: build native disk runtimes inside each Run"
       },
       {
        "kind": "pr",
-       "number": 844,
+       "number": 651,
        "state": "merged",
-       "title": "feat(validation): pass run-scoped parameters to validator suites"
+       "title": "feat(runtime): build management toolchains inside each Run"
+      },
+      {
+       "kind": "pr",
+       "number": 947,
+       "state": "merged",
+       "title": "build(packer): pin Dockerfile base images to multi-platform digests"
+      },
+      {
+       "kind": "pr",
+       "number": 949,
+       "state": "merged",
+       "title": "fix(catalog): pin the Packer runtime to the squash commit on main"
+      },
+      {
+       "kind": "pr",
+       "number": 950,
+       "state": "merged",
+       "title": "perf(factory): build the NVKR runner once per architecture in each GitHub Run"
       }
      ],
      "size": "XL",
-     "started": "2026-12-12",
-     "status": "in_progress",
-     "summary": "Runs registered validators against built inputs with v2 bindings, image staging and JUnit results, so suites test the exact artifacts they consume.",
-     "theme": "Validation",
-     "title": "Registered container validators bound to completed Runs"
+     "started": "2026-12-01",
+     "status": "shipped",
+     "summary": "Toolchains and disk runtimes are built within the same Run that uses them, so builds no longer depend on separately published images.",
+     "theme": "Build system",
+     "title": "Build toolchains and disk runtimes inside each Run"
     },
     {
      "id": "hardware-e2e-workflow",
-     "last_activity": "2026-12-18",
+     "last_activity": "2026-12-22",
      "milestone": null,
      "refs": [
       {
@@ -13341,45 +13359,20 @@
        "number": 560,
        "state": "merged",
        "title": "feat(ci): add the dispatch-only NVKE hardware E2E workflow"
+      },
+      {
+       "kind": "pr",
+       "number": 1033,
+       "state": "merged",
+       "title": "test(catalog): replay OVN Debian packages through the NVKE repository importer"
       }
      ],
      "size": "L",
      "started": "2026-11-19",
      "status": "in_progress",
-     "summary": "A dispatch-only workflow runs NVKE's hardware site suite against NVKR validation plans, giving hardware evidence without gating publication.",
+     "summary": "A dispatch-only workflow runs NVKE hardware site-controller tests against an NVKR validation plan without signing or publishing anything.",
      "theme": "Validation",
      "title": "NVKE hardware E2E against NVKR-built artifacts"
-    },
-    {
-     "id": "qualification-testgrid",
-     "last_activity": "2026-12-18",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 956,
-       "state": "merged",
-       "title": "feat(resultspublish): publish a validation build to TestGrid without a report"
-      },
-      {
-       "kind": "pr",
-       "number": 976,
-       "state": "open",
-       "title": "feat(validation): record and retain a suite's JUnit report"
-      },
-      {
-       "kind": "pr",
-       "number": 955,
-       "state": "merged",
-       "title": "feat(validation): record ValidationResult v2 with run metadata"
-      }
-     ],
-     "size": "L",
-     "started": "2026-12-17",
-     "status": "in_progress",
-     "summary": "Sends validation results to TestGrid, including builds without a report, so dashboards show qualification status for each build.",
-     "theme": "Validation",
-     "title": "Publish qualification outcomes to TestGrid"
     },
     {
      "id": "nightly-nvke-e2e",
@@ -13400,12 +13393,6 @@
       },
       {
        "kind": "pr",
-       "number": 981,
-       "state": "merged",
-       "title": "fix(nightly): use maintained NVKE image composition"
-      },
-      {
-       "kind": "pr",
        "number": 931,
        "state": "merged",
        "title": "ci(nightly): preflight NVKE on matching pull requests and manual runs"
@@ -13414,7 +13401,7 @@
      "size": "XL",
      "started": "2026-12-16",
      "status": "in_progress",
-     "summary": "Nightly hosted runs build NVKR outputs and test them with NVKE, catching integration breaks between the two projects before release.",
+     "summary": "Nightly hosted runs build NVKE node images from NVKR and test them end to end, catching integration breaks on main.",
      "theme": "CI",
      "title": "Nightly NVKR-to-NVKE end-to-end tests on hosted runners"
     },
@@ -13457,8 +13444,8 @@
      "size": "XL",
      "started": "2026-11-04",
      "status": "planned",
-     "summary": "Delivers the complete selected artifact set to an approved S3 destination, so consumers can fetch and verify releases from object storage.",
-     "theme": "Distribution",
+     "summary": "Publishes the complete selected artifact set to an approved S3 destination so consumers can fetch and verify it from object storage.",
+     "theme": "Delivery",
      "title": "Publish signed artifact closures and boot assets to S3"
     },
     {
@@ -13466,24 +13453,6 @@
      "last_activity": "2026-12-19",
      "milestone": null,
      "refs": [
-      {
-       "kind": "pr",
-       "number": 967,
-       "state": "open",
-       "title": "docs(adr): propose a GitLab named-disk handoff to downstream jobs"
-      },
-      {
-       "kind": "pr",
-       "number": 960,
-       "state": "open",
-       "title": "docs(adr): propose GitLab Run-built execution runtimes"
-      },
-      {
-       "kind": "pr",
-       "number": 957,
-       "state": "open",
-       "title": "docs(adr): propose a remote-key signed GitLab release profile"
-      },
       {
        "kind": "pr",
        "number": 745,
@@ -13495,12 +13464,42 @@
        "number": 738,
        "state": "merged",
        "title": "feat(gitlab): admit disk outputs on native KVM runners"
+      },
+      {
+       "kind": "pr",
+       "number": 755,
+       "state": "merged",
+       "title": "feat(gitlab): fetch each source commit once per Run"
+      },
+      {
+       "kind": "pr",
+       "number": 769,
+       "state": "merged",
+       "title": "fix(gitlab): share one source selector and address fetch-once review"
+      },
+      {
+       "kind": "pr",
+       "number": 960,
+       "state": "open",
+       "title": "docs(adr): propose GitLab Run-built execution runtimes"
+      },
+      {
+       "kind": "pr",
+       "number": 967,
+       "state": "open",
+       "title": "docs(adr): propose a GitLab named-disk handoff to downstream jobs"
+      },
+      {
+       "kind": "issue",
+       "number": 801,
+       "state": "open",
+       "title": "[Feature]: Decide signing for the GitLab profile"
       }
      ],
      "size": "XL",
      "started": "2026-12-07",
      "status": "in_progress",
-     "summary": "Generates GitLab child pipelines and native KVM runner jobs for disk outputs, so teams can run NVKR builds on their own CI.",
+     "summary": "Generated GitLab pipelines run as child pipelines and admit native KVM disk jobs, giving teams a second CI route besides GitHub.",
      "theme": "Pipelines",
      "title": "Run NVKR builds natively on GitLab and Tekton"
     },
@@ -13519,7 +13518,7 @@
      "size": "L",
      "started": "2026-12-14",
      "status": "in_progress",
-     "summary": "Replaces source-built AICR renderers with pinned executables so GB200 and GB300 bundles match AICR's published manifest.",
+     "summary": "Replaces source-built AICR renderers with pinned executables so GB200 and GB300 bundles match the manifest AICR publishes.",
      "theme": "Bundles",
      "title": "AICR bundles from pinned release tools"
     },
@@ -13542,6 +13541,18 @@
       },
       {
        "kind": "pr",
+       "number": 856,
+       "state": "merged",
+       "title": "feat(management): add local site-CAPNICo inputs and native build diagnostic"
+      },
+      {
+       "kind": "pr",
+       "number": 772,
+       "state": "merged",
+       "title": "feat(catalog): add the provisioned-provider chart producer"
+      },
+      {
+       "kind": "pr",
        "number": 727,
        "state": "merged",
        "title": "feat(catalog): add the management-clusters recipe catalog and config checks"
@@ -13556,8 +13567,8 @@
      "size": "XL",
      "started": "2026-12-02",
      "status": "in_progress",
-     "summary": "Adds reference-only management-cluster deploy bundles as signed Release members, letting operators deploy the management plane from a verified Release.",
-     "theme": "Releases",
+     "summary": "Adds reference-only management-cluster deploy bundles as signed members of the NVKE Release, so the management plane ships with the node images.",
+     "theme": "Management plane",
      "title": "Ship management-cluster bundles in NVKE Releases"
     },
     {
@@ -13578,22 +13589,28 @@
        "title": "feat(catalog): validate inventory binding names and kinds"
       },
       {
-       "kind": "issue",
-       "number": 958,
-       "state": "open",
-       "title": "Re-check aggregate provenance entries against output-local roots during Release planning"
+       "kind": "pr",
+       "number": 962,
+       "state": "merged",
+       "title": "fix(sbom): hold the imager package report in the open local Run"
+      },
+      {
+       "kind": "pr",
+       "number": 938,
+       "state": "merged",
+       "title": "feat(sbom): bind the installed package list to the qcow-imager EFI digest"
       }
      ],
      "size": "L",
      "started": "2026-12-03",
      "status": "in_progress",
-     "summary": "Builds release inventories from the packaged outputs themselves and checks their binding names, so inventories match what ships.",
-     "theme": "Releases",
+     "summary": "Builds each release inventory from the packaged outputs themselves, so the list of contents matches what was actually shipped.",
+     "theme": "Release",
      "title": "Produce and validate release inventories from packaged outputs"
     },
     {
      "id": "k8s-137-node-images",
-     "last_activity": "2026-12-07",
+     "last_activity": "2026-12-21",
      "milestone": null,
      "refs": [
       {
@@ -13604,15 +13621,21 @@
       },
       {
        "kind": "pr",
-       "number": 750,
+       "number": 945,
        "state": "merged",
-       "title": "feat(catalog): add the Kubernetes 1.37 conformance suite image"
+       "title": "chore(catalog): move the operator kubectl to Kubernetes 1.37.4"
+      },
+      {
+       "kind": "pr",
+       "number": 1040,
+       "state": "merged",
+       "title": "chore(catalog): move the demo tools kubectl to Kubernetes 1.36.8"
       }
      ],
      "size": "M",
      "started": "2026-11-12",
      "status": "shipped",
-     "summary": "Builds the Kubernetes 1.37.2 distribution into NVKE node images and adds the 1.37 conformance suite image for testing.",
+     "summary": "NVKE node images now include the Kubernetes 1.37.2 kubeadm distribution, with kubectl updated to match.",
      "theme": "Node images",
      "title": "Kubernetes 1.37.2 in NVKE node images"
     },
@@ -13632,12 +13655,18 @@
        "number": 962,
        "state": "merged",
        "title": "fix(sbom): hold the imager package report in the open local Run"
+      },
+      {
+       "kind": "pr",
+       "number": 920,
+       "state": "merged",
+       "title": "test(sbom): check standalone refusal of nested qcow-imager builds"
       }
      ],
      "size": "L",
      "started": "2026-12-16",
      "status": "in_progress",
-     "summary": "Binds the installed package list of each finished disk to its image digest, so the SBOM describes what the disk contains.",
+     "summary": "Lists the packages a finished disk image actually contains, bound to the image digest, so consumers see what runs on the node.",
      "theme": "Security",
      "title": "Installed-package SBOMs for finished node disks"
     },
@@ -13649,8 +13678,8 @@
      "size": "M",
      "started": null,
      "status": "planned",
-     "summary": "Adds controller setup artifacts and an offline CAPI repository to the NVKE core Release, so clusters can be bootstrapped without internet access.",
-     "theme": "Controllers",
+     "summary": "Adds controller setup artifacts and an offline CAPI repository to the NVKE core Release for air-gapped cluster setup.",
+     "theme": "Node images",
      "title": "Controller profiles and an offline CAPI repository"
     },
     {
@@ -13660,9 +13689,9 @@
      "refs": [
       {
        "kind": "pr",
-       "number": 660,
+       "number": 937,
        "state": "merged",
-       "title": "feat(efi): prepare pinned imager outputs and nested-build admission"
+       "title": "feat(catalog): build the arm64 qcow-imager EFI from pinned source"
       },
       {
        "kind": "pr",
@@ -13672,15 +13701,15 @@
       },
       {
        "kind": "pr",
-       "number": 937,
+       "number": 660,
        "state": "merged",
-       "title": "feat(catalog): build the arm64 qcow-imager EFI from pinned source"
+       "title": "feat(efi): prepare pinned imager outputs and nested-build admission"
       }
      ],
      "size": "L",
      "started": "2026-12-03",
      "status": "in_progress",
-     "summary": "Builds the qcow-imager EFI from pinned source for amd64 and arm64, so machine image manifests are bound to exact Release outputs.",
+     "summary": "Builds the qcow-imager EFI for both architectures from pinned source and ties MachineImage manifests to the Release that produced them.",
      "theme": "Node images",
      "title": "Release-bound NVKE MachineImage manifests and qcow-imager EFI"
     },
@@ -13691,9 +13720,15 @@
      "refs": [
       {
        "kind": "pr",
-       "number": 601,
+       "number": 754,
        "state": "merged",
-       "title": "feat(release): plan the NVKE hardware suite with the nvke-qualify planner"
+       "title": "feat(release): add the release export statement and release export verify"
+      },
+      {
+       "kind": "pr",
+       "number": 717,
+       "state": "merged",
+       "title": "feat(release): preview a release export with release export --spec"
       },
       {
        "kind": "pr",
@@ -13711,8 +13746,8 @@
      "size": "L",
      "started": "2026-11-03",
      "status": "in_progress",
-     "summary": "Adds validation plans for published Releases and plans for revocation markers and movable channels, so consumers can tell which Releases to trust.",
-     "theme": "Releases",
+     "summary": "Covers how a Release is described, exported and verified, with planned signed revocation and movable channels for consumers.",
+     "theme": "Release",
      "title": "Release lifecycle: validation plans, revocation and channels"
     },
     {
@@ -13723,8 +13758,8 @@
      "size": "L",
      "started": null,
      "status": "planned",
-     "summary": "Records family Releases, independent consumer verification and Ubuntu 24.04 disk boot evidence, proving a hosted release works end to end.",
-     "theme": "Releases",
+     "summary": "Records family Releases and independent consumer verification, including Ubuntu 24.04 disk boot evidence, as proof for each published Release.",
+     "theme": "Release",
      "title": "Hosted release proof and independent consumer verification"
     },
     {
@@ -13733,28 +13768,28 @@
      "milestone": null,
      "refs": [
       {
-       "kind": "pr",
-       "number": 989,
-       "state": "open",
-       "title": "feat(reuse): add bounded untrusted discovery and refusal reasons"
-      },
-      {
        "kind": "issue",
        "number": 361,
        "state": "open",
        "title": "feat(factory): implement ADR-30 authenticated result reuse"
+      },
+      {
+       "kind": "pr",
+       "number": 989,
+       "state": "open",
+       "title": "feat(reuse): add bounded untrusted discovery and refusal reasons"
       }
      ],
      "size": "M",
      "started": "2026-11-03",
      "status": "in_progress",
-     "summary": "Lets a Run reuse verified results from earlier Runs, cutting rebuild time while refusing untrusted or mismatched candidates.",
+     "summary": "Lets a Run reuse an earlier result only after authenticating it, so repeated builds avoid unnecessary work without trusting unverified outputs.",
      "theme": "Build system",
      "title": "Authenticated result reuse across Runs"
     },
     {
      "id": "cluster-observe-check",
-     "last_activity": "2026-12-19",
+     "last_activity": "2026-12-11",
      "milestone": null,
      "refs": [
       {
@@ -13774,18 +13809,12 @@
        "number": 737,
        "state": "merged",
        "title": "feat(observation): read live cluster workload images with client-go"
-      },
-      {
-       "kind": "pr",
-       "number": 944,
-       "state": "open",
-       "title": "test(observation): add a kind acceptance run for live observe"
       }
      ],
      "size": "L",
      "started": "2026-12-07",
      "status": "shipped",
-     "summary": "Adds nvkr observe, which reads images on a cluster and compares them with a verified Release to show what differs.",
+     "summary": "The nvkr observe command reads a cluster's running images and compares them with a verified Release, showing any mismatch.",
      "theme": "Observability",
      "title": "Check a running cluster against a verified Release"
     },
@@ -13794,12 +13823,6 @@
      "last_activity": "2026-12-18",
      "milestone": null,
      "refs": [
-      {
-       "kind": "issue",
-       "number": 996,
-       "state": "open",
-       "title": "epic: scoped Releases and reusable workflows"
-      },
       {
        "kind": "issue",
        "number": 1003,
@@ -13820,16 +13843,16 @@
       },
       {
        "kind": "issue",
-       "number": 1027,
+       "number": 996,
        "state": "open",
-       "title": "Preserve causal group failure and route-specific finalization"
+       "title": "epic: scoped Releases and reusable workflows"
       }
      ],
      "size": "L",
      "started": "2026-12-18",
      "status": "planned",
-     "summary": "Lets each declared output group form a complete Release even when another group fails, while the whole product still requires every output.",
-     "theme": "Releases",
+     "summary": "Lets one output group finish as a complete Release even when another group in the same Run fails, instead of blocking all.",
+     "theme": "Release",
      "title": "Independently complete Release groups from one Run"
     },
     {
@@ -13860,18 +13883,12 @@
        "number": 1013,
        "state": "open",
        "title": "Export and acquire closed OCI catalog packages under input policy"
-      },
-      {
-       "kind": "issue",
-       "number": 1002,
-       "state": "open",
-       "title": "Bind independently selected locks to recipe closure identity"
       }
      ],
      "size": "L",
      "started": "2026-12-18",
      "status": "planned",
-     "summary": "Lets Definitions name roots whose material closure is frozen in the Plan, and lets catalogs ship as signed, digest-selected OCI packages.",
+     "summary": "Lets Definitions select producers by named roots frozen in the Plan and lets catalogs be fetched as signed OCI packages.",
      "theme": "Catalogs",
      "title": "Portable catalog inputs with frozen root selection"
     },
@@ -13908,7 +13925,7 @@
      "size": "L",
      "started": "2026-12-18",
      "status": "planned",
-     "summary": "Publishes producer provenance bound to Release roots and adds coordinated Release pull with signed acceptance records, so consumers can verify before use.",
+     "summary": "Binds producer provenance to Release roots and lets consumers pull selected payloads under explicit policy, for auditable use.",
      "theme": "Security",
      "title": "Release provenance and policy-bearing consumption"
     },
@@ -13931,29 +13948,60 @@
       },
       {
        "kind": "issue",
-       "number": 1007,
+       "number": 1025,
        "state": "open",
-       "title": "Implement read-only local and bounded hosted recovery projections"
+       "title": "Align Release child views and guides, with explicit two-platform acceptance"
       },
       {
        "kind": "issue",
-       "number": 1023,
+       "number": 1024,
        "state": "open",
-       "title": "Produce and render opt-in receipt explanations with a comprehension review"
+       "title": "Project exact native children and show child and aggregate stages in Plan and Run views"
       }
      ],
      "size": "M",
      "started": "2026-12-18",
      "status": "planned",
-     "summary": "Adds read-only recovery views for local and hosted Runs and opt-in receipt explanations, so operators can see why a Run failed and what to do.",
+     "summary": "Adds read-only recovery views and receipt explanations so operators can see why a Run stopped and what to do next.",
      "theme": "Operations",
      "title": "Recovery and receipt explanations for operators"
+    },
+    {
+     "id": "git-fetch-once-local-run",
+     "last_activity": "2026-12-19",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 1032,
+       "state": "open",
+       "title": "feat(pipeline): fetch each Git commit once per local Run"
+      },
+      {
+       "kind": "issue",
+       "number": 988,
+       "state": "open",
+       "title": "Fetch each Git commit once per local Run and reuse as seed"
+      },
+      {
+       "kind": "pr",
+       "number": 755,
+       "state": "merged",
+       "title": "feat(gitlab): fetch each source commit once per Run"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-08",
+     "status": "in_progress",
+     "summary": "A local Run fetches each repository commit once and reuses it for every matching source, so one network blip no longer fails the whole Run.",
+     "theme": "Build system",
+     "title": "Fetch each Git commit once per local Run"
     }
    ],
-   "input_hash": "738a8d0c9c34ad47",
+   "input_hash": "b991ec58f0ed75fd",
    "model": "claude-haiku-5-5",
    "name": "nvkr",
-   "summary": "NVKR is moving from building individual node-image artifacts toward one composite, multi-platform Release for the NVKE GPU site, with validation and hosted acceptance proving each output. Next steps center on signed, scoped Release groups, portable catalog inputs and independent consumer verification."
+   "summary": "NVKR is moving from source-built node images toward signed, composite Releases that consumers can verify independently, with native multi-architecture outputs and validators bound to completed Runs. Recent work also makes GitLab and GitHub builds run toolchains inside each Run, while S3 delivery and scoped Release groups are still planned."
   },
   "dsx-ai-factory/remediation-orchestrator": {
    "classified_at": "2026-12-22T14:33:52.668492+00:00",

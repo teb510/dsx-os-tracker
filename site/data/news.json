@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:28:23.871533+00:00",
+ "generated_at": "2026-12-27T13:39:28.120588+00:00",
  "items": [
   {
    "first_seen": "2026-12-25T14:07:36.078309+00:00",
@@ -540,6 +540,27 @@
    "source": "EE Times",
    "title": "SUSE Positions Hardware Choice as a Core Part of Sovereign AI",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRWliWXNFMVoyQTE1elFFNTJjR2Q5VEJXdVczT0k1c2hOMU5TM0RrcERoYUNhSG5mODNVb0lyTkRDM1l0MmZBd05ObmlVMERIbC1XTmhFOWxMQXFhLUZpcllqTkpMaFNPZ0p4TllWaHRFa3hraHE5ZndkQmx6VDM3X0hXWUl0RUJMMHZCWFFPUQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-27T13:39:28.120588+00:00",
+   "id": "69c9db887f107db8",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Deloitte India launches a data centre digital twin for AI factories; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-18T06:49:37+00:00",
+   "snippet": "",
+   "source": "SMEStreet",
+   "title": "Deloitte India Launches Data Centre Digital Twin for AI Factories",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRUZUX25JcTdkUGtqdEVwbmtGaGQzbkZ5VnVvSXJZTnZqU05ER1otWERBOUV1SWRXNGxiTVo1Z1BwTmtwTk9MOVJmNlQtb0lHaDhGNVlXNExTR2c1OUpTSHo3WlZKcVUyWVVqUS16UnRReVQ3QlJlam9sbERKU282RlZaUXZqWDhZcUp5TkxPQzJ6QnVwYTRENdIBmAFBVV95cUxNRUZUX25JcTdkUGtqdEVwbmtGaGQzbkZ5VnVvSXJZTnZqU05ER1otWERBOUV1SWRXNGxiTVo1Z1BwTmtwTk9MOVJmNlQtb0lHaDhGNVlXNExTR2c1OUpTSHo3WlZKcVUyWVVqUS16UnRReVQ3QlJlam9sbERKU282RlZaUXZqWDhZcUp5TkxPQzJ6QnVwYTRENQ?oc=5"
   },
   {
    "first_seen": "2026-12-18T13:06:35.107207+00:00",
@@ -2286,6 +2307,27 @@
    "source": "marketscreener.com",
    "title": "Nvidia wins its court fight against EU antitrust scrutiny of its Run: AI deal",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOTlXUXdUNF9vcGZYZTduU3B5c1RQS3d5aF9Cd3g0VTdLV3hyN3U5N0hPYXRseE40M0lQQ3Z0c0JwNktDSmk5Y0RibjYzX1RaSER6Wk9kNGRlNVRVNll1X3doUHpmQ2F0dXc2RVNYcjZGcnc1U3JsbDhOUi1RLXRRODk2Y1hxT3lWN3M5bmdaVDJnX0FuTjBUYTFta3A5Xzhjb3JhTGt5NUJ4QTcyNEZZai0yX1hNSnVTTDJuVnhkSUt4MDBiWkw2Sg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-27T13:39:28.120588+00:00",
+   "id": "d8ca4dde2ac51551",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Counterpoint analysis comparing China's AI chips and models with Nvidia and the US; only general industry coverage."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T08:00:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "EXCLUSIVE: China's AI Chips Are 2 Years Behind Nvidia, but Its Models Trail the US by Just 2-4 Months: Counterpoint",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNalIyM3hvTWZMUzRLNnk0Qm80UGwzbkVmOEoxMlJCNnd3SVlYUlNxMWRiMGYwMnNYOEVpcTBRSUZoejU0dDVHdFl3bzBPbTdZaTZjRXRUa2QxY2QzWTJfczY1VzVIUlN5YjlLcDZBcVRSXzNWM29sNlVFOXJUOXdMX21BdXYxc3NoakQ3NTE1U01lMXFxeEE?oc=5"
   },
   {
    "first_seen": "2026-12-16T17:32:54.531899+00:00",
@@ -9069,6 +9111,48 @@
    "source": "WinBuzzer",
    "title": "Nvidia to Require Chip Tracking for Specialized AI Clouds Abroad",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSF9MLWs5eXZ1ai1xaGVqY2NSX05iUWFwSjhkb1FSWG1Ycl9hdldNNEZOa0pxNFA1cDBiZmV2czdFUExGSjVhUnVQTmdWVmJZLWdqTHBzYkdjcThxVXRYNTNVcVdtcDZwX2szMzNBREFjN19KM3Y0MURSWERwUUQ2WkRkRVhCS1daQWt2M3pRbXZWUmtjU1pYSFJCZkMtc3I2UFVkSXdQdFg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-27T13:39:28.120588+00:00",
+   "id": "f6b4a5f94a581479",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia and SpaceX design a space-based Kyber Galaxy for Vera Rubin chips; general NVIDIA hardware news, not tied to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Next Web",
+   "title": "Nvidia and SpaceX design Kyber Galaxy to put Vera Rubin AI chips in orbit",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JVl8tV0RkbmYxLWxNYUhwaXhmcy1NMjNMWkRGcGd6QWl2V3pPZWxJaXRpT1BkcEVYNWRtWVg5N3hUS0ZTNGsySUswa0lJSVhvTlI2Sko2N2d6eUxQQURoQ0pUM1YzbkZ5ZkJjdkhwSnNFS21ILUhZcy0tOA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-27T13:39:28.120588+00:00",
+   "id": "ddf38163e1b9c90e",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia works with AI labs and cybersecurity firms on next-generation open AI models; no tracked project is named."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Decoder",
+   "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc3lDZldIbzdZV0tIWHI3QUluSXZyTnRwQ0NCbkx2cjQ2LXpnaV9hMVN2RFdib2NlTE9rM1MwS25uOXNleG9WM3U3SS1iR0szaVBJTVVQeDFrdmV0NjlyRkMtTExaUlZrMGZkU3c2YW01LTRtYVBKWHk4UEdrVFdrbWY1UXJndU5sVUkwaGp0NlhSOS1EWjZWaGRRQmhiQXg0NlplZ2NsVGJiWXJtN2VrbmpITG81UF9wMi1rbGsyV2dJZw?oc=5"
   },
   {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",

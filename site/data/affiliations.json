@@ -220,6 +220,11 @@
    "name": "Lyan Isaac",
    "type": "User"
   },
+  "Akshay-07-hash": {
+   "blog": "",
+   "name": "Akshay-07-hash",
+   "type": "User"
+  },
   "AkshayCA1729": {
    "blog": "",
    "name": "AkshayCA1729",
@@ -688,6 +693,11 @@
   "Colombia-OpeinInfra-User-Group": {
    "blog": "https://linktr.ee/colombiaopeninfrausergroup",
    "name": "Colombia OpeinInfra User Group",
+   "type": "Organization"
+  },
+  "Columbia-CRIS": {
+   "blog": "http://cris.cheme.columbia.edu/",
+   "name": "Columbia Complex Resilient Intelligent Systems Laboratory",
    "type": "Organization"
   },
   "ComplianceAsCode": {
@@ -1363,6 +1373,11 @@
   "Jittor": {
    "blog": "",
    "name": "Jittor",
+   "type": "User"
+  },
+  "Jnot1": {
+   "blog": "",
+   "name": "Jnot1",
    "type": "User"
   },
   "Joel-Ngige": {
@@ -2203,6 +2218,11 @@
   "Rishabh0896": {
    "blog": "",
    "name": "Rishabh Gupta",
+   "type": "User"
+  },
+  "Risk-boy": {
+   "blog": "",
+   "name": "Cheol Hyeon",
    "type": "User"
   },
   "Rizyy24": {
@@ -3720,6 +3740,11 @@
    "name": "Bazel Contrib",
    "type": "Organization"
   },
+  "bbluszcz": {
+   "blog": "",
+   "name": "Bartlomiej Bluszcz",
+   "type": "User"
+  },
   "beacon-observability": {
    "blog": "",
    "name": "Beacon Observability",
@@ -4790,6 +4815,11 @@
    "name": "Edge AOSP BSP",
    "type": "Organization"
   },
+  "educhelsea": {
+   "blog": "",
+   "name": "educhelsea",
+   "type": "User"
+  },
   "edv-sws": {
    "blog": "",
    "name": "edv-sws",
@@ -5253,6 +5283,11 @@
   "galgo2077": {
    "blog": "",
    "name": "Gabriel Mateo Garcia Lopez",
+   "type": "User"
+  },
+  "gali-leilei": {
+   "blog": "",
+   "name": "lei-lei",
    "type": "User"
   },
   "gangmuk": {
@@ -8735,6 +8770,11 @@
    "name": "Twilio SendGrid",
    "type": "Organization"
   },
+  "sentry-eth": {
+   "blog": "",
+   "name": "sentry-eth",
+   "type": "Organization"
+  },
   "sepffuzzball": {
    "blog": "https://sepffuzzball.com/",
    "name": "Sepfy",
@@ -8833,6 +8873,11 @@
   "shine911": {
    "blog": "",
    "name": "Hu\u1ef3nh \u0110\u00ecnh Qu\u00ed",
+   "type": "User"
+  },
+  "shinsoyeon22": {
+   "blog": "",
+   "name": "shinsoyeon22",
    "type": "User"
   },
   "shiro123444": {
@@ -9010,6 +9055,11 @@
    "name": "sonykvarghese27",
    "type": "User"
   },
+  "sophiay98": {
+   "blog": "",
+   "name": "sophiay98",
+   "type": "User"
+  },
   "soundsplosion": {
    "blog": "",
    "name": "soundsplosion",
@@ -9029,6 +9079,11 @@
    "blog": "",
    "name": "sparky8512",
    "type": "User"
+  },
+  "sparsity-xyz": {
+   "blog": "",
+   "name": "Sparsity",
+   "type": "Organization"
   },
   "spiffe": {
    "blog": "https://spiffe.io",
@@ -10278,6 +10333,11 @@
   "zacharyelston": {
    "blog": "",
    "name": "Zac Elston",
+   "type": "User"
+  },
+  "zakimzf": {
+   "blog": "",
+   "name": "Mohd Zakiuddin Faiz",
    "type": "User"
   },
   "zanfranceschi": {
@@ -12092,6 +12152,16 @@
    "org": "",
    "v": 2
   },
+  "Mugilarasi04": {
+   "checked_at": "2026-12-27T13:29:12.368532+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Profile describes a student with no employer; no org commits or corporate email",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "Mukunth1004": {
    "checked_at": "2026-12-08T18:40:12.773584+00:00",
    "confidence": "unknown",
@@ -12887,6 +12957,16 @@
    "internal": false,
    "method": "claude",
    "org": "Amazon",
+   "v": 2
+  },
+  "U0001F3A2": {
+   "checked_at": "2026-12-27T13:29:12.368532+00:00",
+   "confidence": "low",
+   "domain": "columbia.edu",
+   "evidence": "17 commits to Columbia-CRIS lab repos (Columbia CRIS lab); main activity is 72 commits to Sparsity, a crypto/web3 project with no clear employer link; commit email is naver.com personal domain",
+   "internal": false,
+   "method": "claude",
+   "org": "Columbia University",
    "v": 2
   },
   "UniCandice": {
@@ -14205,6 +14285,16 @@
    "org": "",
    "v": 2
   },
+  "bigshort2022": {
+   "checked_at": "2026-12-27T13:29:12.368532+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Bio is a quote with no employer; only gmail.com commit email and no org activity",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "bijeshnyachhyon": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "low",
@@ -15448,7 +15538,7 @@
    "web_v": 2
   },
   "ellie-jan": {
-   "checked_at": "2026-11-27T05:17:22.859005+00:00",
+   "checked_at": "2026-12-27T13:29:12.368532+00:00",
    "confidence": "low",
    "domain": "intel.com",
    "evidence": "via web search: LinkedIn: AI Frameworks Engineer at Intel (Milpitas); name inferred from GitHub login only, no direct link to account",
@@ -17119,6 +17209,16 @@
    "org": "",
    "v": 2
   },
+  "jwjinn": {
+   "checked_at": "2026-12-27T13:29:12.368532+00:00",
+   "confidence": "low",
+   "domain": "",
+   "evidence": "Profile company field names MAYMUST, but no corporate email domain or org commits to confirm it; domain unknown",
+   "internal": false,
+   "method": "claude",
+   "org": "MAYMUST",
+   "v": 2
+  },
   "jyotimahapatra": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -18082,6 +18182,16 @@
    "internal": false,
    "method": "claude",
    "org": "MayMust AI",
+   "v": 2
+  },
+  "mbcmedia": {
+   "checked_at": "2026-12-27T13:29:12.368532+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "No bio, company, or org activity; only gmail.com commit email",
+   "internal": false,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "mbellary": {
@@ -21366,6 +21476,16 @@
    "v": 2,
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
    "web_v": 2
+  },
+  "v9ai": {
+   "checked_at": "2026-12-27T13:29:12.368532+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "Bio mentions AI engineering but no employer named; public orgs (WordPress, nautechsystems) are not employer signals; commit email is gmail.com",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
   },
   "va4st": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
