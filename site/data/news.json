@@ -1,6 +1,594 @@
 {
- "generated_at": "2026-12-27T13:39:28.120588+00:00",
+ "generated_at": "2026-12-28T18:18:07.751220+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "7e1e022987cc2dd3",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T's digital infrastructure arm unveils an Nvidia-backed AI platform and plans a gigawatt-scale AI factory in India; no tracked project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T16:33:33+00:00",
+   "snippet": "",
+   "source": "NDTV Profit",
+   "title": "L&T's Digital Infra Arm Unveils Nvidia-Backed AI Platform, Plans To Set Up Giggawatt-Scale AI Factory In India",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV2xVR1J0M0JkMTBKWVc4OFpyQWR0d2VEWDJxbk9XNFF5S2dTRWoyWFhhZzRrcnByYmZ5b3RWOWI0M3R6ck5fWjNrOTBnQ1V4YWxrUm9FcnJGT1M3M1FrNmF6SUVXeVRkUERKVlhheHJsZWVVWk56RnBNTjVNRTh6cFNUSHdyMkNRU2RMa015VTAxRDZnU3QzUmIyRmhkX0FwVGNoWmlVUXd1amRkRGN4d2dZczJUbk52aWZINlhWZGJ4YzAwUUNXTGNXUW0xOC10Y1lQdlJQek5CdzlLRzdfSlZwNUl4dVZ60gHwAUFVX3lxTE4yeWtRX0RUc085bkNRcEJ5eFpQNk4xSWdnZ3dYQXlETk4tYWZFTXU3TkFiLVVGVmxzRVpHMFI0eG81dmN4Vi1FR0w0WlcweTUyVFpud09xWDVDb1dHNTlWaVNER1hoU2xHX3p5Z29Hc0xsc0NnbUppdEhjejFvdnBlTXVRZm5Nb3lrZzJZR2taUkRkQXlZa0t1MlB2cE4zNWQ1S1N4N1ZxWUdfWmF1NWtibzd5dU5BWFV4OHBIMnhhYzM5aFRhZnhOZDBMb29sRWZEYTgwTXpyOWp2dzFka3ZpbUNQUl9lSC1ZUmROdlgxcw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "cfcda0c4ea117de5",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T and Vyoma.AI launch an Nvidia-backed AI factory in India; no tracked project or DSX component is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T14:58:07+00:00",
+   "snippet": "",
+   "source": "NewsBytes",
+   "title": "L&T's Vyoma. AI and NVIDIA launch AI factory in India",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEpkcnZraFJTdVJzbGg3dnBYUGVIaERiSG01WUl0aXhUUGpUU1ZPOWhyT0V0S3FkUE14Rm5jRW81c0JUdEJkcFNiNVNBMzBkajF6NXBycFRlbS1LbjZ3WVVOaU1DSndOYjdUTHVDMXN3ekQ0NHAyTmpBY2lhaXpka3JwOVhhdnRvcHR6X3VQbEZzRFdwUU9SbG4yMk81NGM?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "40e30f1ac692d0c1",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T and Nvidia partner on a gigawatt-scale AI factory in India; no tracked project or DSX component is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T14:32:02+00:00",
+   "snippet": "",
+   "source": "The Hindu",
+   "title": "L&T, NVIDIA join hands to build gigawatt-scale AI factory in India",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0dJNG93RU8wSGdYTTA2Mkd5NGRVc1JLaEFSd0dQb3Nza0k2ek45NVQyVk9rOHJ1MlI3N0pwV2loTEhuaHhrZjl1bmtNQzluU0lzOFJUS1M5XzlicG5WUWE0cjh1OG9ST2sxZ2QzQkxYZTJPY1JBOUhDa2dITTZMLVBJTUhEdGJtTW9lNjBBMEU4d2xiWlJFUlZlSWZUa1N3cmJlSVRMZVJaNnBkUUQ1c3ZTMjc1QW5GalpPZGxvOVRPV1p1VlHSAcwBQVVfeXFMTWwxOW5tWXdNVGl5bnNxcm0xVl9LYlloeG1POGtpc0t5SkpEd3B0S19nempZWjdueDFMMUVpaENnNUZmTWVuajNBSjFMSm02QUE3LXhaeEF6dkdvWklDbU8ya2JJV0JvUENmMHBFYUh5MjBxT0JXTGM3aEFia2JSTm9MNXdhb3ZkQVltN0lqMDd6T19UbjdPZFBJYkZCUzJySDA2dmVNVThVN1lfUVJTU1QwMzZIS0Z5NUNUUGJwZVI1XzZVMVJnNjZENUp4?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "ac36764c85a93692",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T's arm unveils an Nvidia-backed AI computing platform and plans a gigawatt-scale AI factory; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T14:04:47+00:00",
+   "snippet": "",
+   "source": "The Economic Times",
+   "title": "L&T arm unveils Nvidia-backed AI computing platform; plans gigawatt-scale AI factory in India",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQUQwdWhfYUwyX2hwVC1lT0RTYWZmalA1dG9hX1pDMHJCRHpIUEVIT0UxdWxqdkREY2hRa2dFb0FScWk1YV9SaG15VUpwQ3hKdlUxMHVGSVFmbFIxNEFlMkJNdjhhT1VYR0FpZUlydFd4YTltdmVIODdtSXJlV3VXUjE2T3plYlR3UVZNNGRvUS1Weld4SVVLUngzU1dCVXI0ekd4TXh3ckROb0FQcEdUTDh6b0hrWTFNRGJrTGhZeldMaUpRNEdJc1JvQ0x4eWctWEpxY2l2OFh4WlJBS2xCeEFscTNGNFNYbVN6S3hGRTVkbk83dktHWkZ1eEVxaDE1WUFHZNIBigJBVV95cUxQazJER01hX1lNOEhlTDI5ZC1RU3VxWTlVN1Vuc3loaUlNWTVhQjhVczFFM2JDWGU5bTdsc21udG1jMUF1Y2Q0b3h3b0pxMXFnR0tHTC1MY2hTQnE5dllaaE96Y21YNUk4LVJKRXVyNmtaWkJvS25Ta21HSzBVejQ2alNzZW1JNDk0NjlCRXA3V0p5YTQxRW1PSGlPZkFqM1p6UWFCbkdLdjZsSFdZcHNocVJyYlM1Z25FWnItSHo2Q3BBRnRNOWpjTnd4dDZhZTM4dE9TNG9USFpyS3A0VDhfb3FDQkI0MGd1ekZyekg3bWN1ZGZHNng1a2Z4MktFSHJMcFpCMU9sV2xpQQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "6d326c06846ce5ad",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T and Nvidia join for a gigawatt-scale AI factory in India; no tracked project or DSX component is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T14:02:07+00:00",
+   "snippet": "",
+   "source": "Rediff.com",
+   "title": "L&T And NVIDIA Join Forces For Gigawatt-Scale AI Factory In India",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVmJzNm5ld19BN0NRMGlJWE9uMm1JSnZkT3djYnpOVTRXdHVKXzFRbmR0VlE3cmhxWkRESDhMWWpZNHg1REZOSE91cDk2QjNkaHU3QkFueWl2d2VlSkJVQlIwajZidGE4cnUydDdHR0dGVkxDTTN2Y0NRcDlQYkw5VlpCN2Z0TFZ0WnRIWG8tU2Nua1NHdmVXUDYxZ2J2U1g1ZzNHQk9DRVFKZFd6MlHSAbABQVVfeXFMTmQ3bkNET2JmcE9ya2hzRDBFUzFFVnI2QmhzWWlENlFuVld5UnZEVGs2TkIzM3d3U0tpS1Q4RlFBMGtkTFZPVEpKa0Y0VkpweUE3eXlUWDBabWYzZDhsNmxmUEFaVzdfZl9ONjdycDd5UEVXazlYdzBFaFdZYmtKNi1wMGxGbU5FSWdwRHJ6bGgxeEE2cTdzeElEUjJCNDZacFdnTmU2bnlpNEZOVzFzQzA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "ec43a6583bd5461d",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia buys a 14% stake in L&T's LTN Compute for Rs 218.6 crore; a financial deal with no tracked project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T13:48:07+00:00",
+   "snippet": "",
+   "source": "Bharat Fast",
+   "title": "Nvidia Buys 14% In L&T\u2019s LTN Compute For Rs 218.6 Crore",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObXJVSFRwLVUyOHdnZXE1UXBPVV80TjdmMGJjYzY4Y1p5RmwwTmw1QjVyS1ZyUmhCUi1yZDJxWWZfQlBHUndtNmVEemQ1M2NyUnlxdVVuMWFkYlpCUk4yUFpiOTZkeGhMRG9OMlBldG5GY1ZvWDJERTlTaGpPVnhJVmo3UFE3Y3NUSjVmMWJjdw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "23224211b6f27d98",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Vyoma.AI unveils LTN Compute with Nvidia; a product launch by L&T with no tracked project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T12:09:30+00:00",
+   "snippet": "",
+   "source": "Indiablooms",
+   "title": "L&T\u2019s Vyoma.AI unveils LTN Compute (LTN) with NVIDIA",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYjhyNTU0SEM2WVJhaVVWZ0NYNUFiaXgybW9sSkhVUlQ5SDdfLVE5R2ZEMnRxV1B4M2Fia05iQmtZVE5DcVlEMFlvZkhmNnhKcTdxd3AwRWRyVlpiRk1seFloUTlSZTZ0YVUteHFLTlhBQUZmTnE5MVNrVnVFMWMyYVdJWVZjbFVEblJ4b1ZqRVJ1RHpaOWc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "e6ade3892cd32fcb",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Vyoma.AI unveils an AI platform with Nvidia as founding investor; no tracked project or DSX component is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T12:07:46+00:00",
+   "snippet": "",
+   "source": "MediaBrief",
+   "title": "LTN Compute: Vyoma.AI unveils AI platform with NVIDIA as founding investor",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYWlfM2xEYlNBeV9BN2IxZkY5bHptWjBkNW01M3JybmpMSjhnRXgxblEzQmVZSVZqRDZNVUdQZlpraGVoTktIeVJpcWhGZl9Pay1YbXZLZVhnbUliUjdNOVJ6VkdRcEVZdnhJR0hEdkhFYWN6MVg0RUpoUk1NZXRucWw2VGg1Ti1IVXNvY3FEMzNIR0xQWk9Rd2QxTE9lUQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "c9ec48f2f54aefc9",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Vyoma.AI launches an Nvidia-backed AI computing platform in India; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T11:21:24+00:00",
+   "snippet": "",
+   "source": "TechGig",
+   "title": "L&T's Vyoma.AI launches Nvidia-backed AI computing platform in India",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObHhIa0ttYld5Nl8xQmdrYnFOT19BdzNjY0lId25YSGZyekdtVXluTThxUG03RzhIb3lydlVsb2NYVUROSnlrU0RSWllQRU5YQWdhS19MbEd0bDNVSTNUeVVPMm1NSl8xaThEU1JFTTIydldiWVRBblY3WWVYeGVLZmNWNjJMbG9UOEpCRW1BQ3IxRU5YdGU1c2RIMXJnQmJ5SmNsMF8wdnZJQkUtZ1VZ0gG0AUFVX3lxTFBsRmJFS3ZsM0I0SUFsSmxnOTFJdGJvcUh0emU0RllQTlVtM0VwVzg0S0dva0VjSU90ODdPdFB6bzVrZ1hvbXJUSHc1b1V4Y1pyMzVrZXVWMTd2MnJQSjBXcWdOS3JqN1l3a1RGeEZyQnZieTNselozLTEtSHZZOHdMZ2pKWkNUc2RJQ0NsWTc3c3pmRzlUZTdSV21TVUhXT1JrdllCMzFDc1BMMnZRM2l4Tm9uYw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "f5e5524ad7c8acd6",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Vyoma.AI launches LTN Compute with Nvidia backing and plans a gigawatt-scale AI factory; no tracked project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T10:09:55+00:00",
+   "snippet": "",
+   "source": "Fortune India",
+   "title": "L&T\u2019s Vyoma.AI launches LTN Compute with NVIDIA backing, plans gigawatt-scale AI factory",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMm5LMUFzeGlFQ2FVcElPVDlJVlhxUlFXOEY5Q1lHX3FFOEZhS2FuN0JYcGJDenNocWVKYWpYQ3MtdHdOWEY0UGlkZnhFRmlCNmVCSElicFJkdnFVS2pTTXZoN3pWMUMtcFpIRkRPTFRPeXpUSXk2OUZBV24ybG81d3NxNzcwMmZobmRSSFB0bXp0MTV2R0RaY052dzB2X2dMTFktdlRkVDhzRjFmX1ZWdEZxOFVPZEFEUWRBLVRwOWtMalFORGVjbHZhc9IB2AFBVV95cUxPVC0xeEFGZGZ3ZFcwbXd4bV9vUzJjcWlDVEJxeE9sY2VBRmY3TkhqTmNidDZFMnlhdWNzbG5Ea2JyUE9fYldZOXY2enlWMDFzWnhWVDdsVVFESmhNWWNlRXl3TFpjb3pCZ3B0UjJHZkwtMndGUUNEeXRfcG9xTUd1SjFXN3dxMUlIRjNGZ3ZfZThleXlRSEVBQm91SHZ2TEUySGpscHpUYmlYU0VpbDk3RVFrZi1NekFTZkhCc2tpVnpkOUs2dGdQZm81OXRYemRBanV0b1g1S1I?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "187e77334609915a",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T arm unveils Nvidia-backed LTN Compute and plans a gigawatt-scale AI factory; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T09:57:43+00:00",
+   "snippet": "",
+   "source": "ET Enterprise AI",
+   "title": "L&T arm unveils Nvidia-backed LTN Compute, plans gigawatt-scale AI factory in India",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQU11Y3NvejZVZzU0YXFoMGtZcV9JUmhfMWxBWTFMalB3cHJXdVU5MHBmbnpTN3A2d281VkxwTll6dm9hbVhveTRaTnMyOFRKY3FwSF9IdE9LYUpXRm1FZkY5UHZwb0YxUmoyUEtyaEhQclN0eXl1cFd5ZjUySUZMQ2VQZFBlUjdaN09XZ181OXpQS3FUc1FDdEt6ZTRBSURUM2N0WkVqUG5nalk5czRSYTRkUVBDd3NWSG5IdHBOT1Fla3pHZW4xT1pGSnVkcDFuSmhCTTdseHg1MG1fcWRwSmo2MUl0b2hsWXdF0gHwAUFVX3lxTE9xN1ZMTUFkN2dlOUJlbC14c28taTlZOE9qSzZPMnA5TnJEYnV1TFJkNFVDd09PNVpzVUxpVW41aUdHS3ltZWJfRWh5N0V5dUFVcnpPcGNJRE1YV0ZIOGNmMlNBaHRhR1lLNDRyeTBJTF9mbkI2REgzNXVYUXk0VG9XS3NPeGsxUmg1V0xEUG5BNTliWGpOMXl4RVlRdjBKcGJoVFRRaVZOQW9EdHhvczhlTWtDMlZWUlI2TkJrX05fTHdYY2ktWGd1emhGc0VsU3Q4VWhlV2xRVE5mUWJJSGczVC1IWTB3NjJSSWlOeUpkdA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "2a109258f6934135",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T unit Vyoma.AI launches an Nvidia-backed LTN Compute platform; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T08:23:19+00:00",
+   "snippet": "",
+   "source": "ET Datacenters",
+   "title": "L&T unit Vyoma.AI launches Nvidia-backed LTN Compute platform in India",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZ1paMDNuNTNVc3ZkeGw1eEFLYWlPYldaUTBVOUFmVjJSdGQ5eW5fMHc5eDJvSE5zZkRkTTgxNDJ2YmlyWWVlckowZUV2b2ROQ3ptd3lncGliTDVVOGhoRnV0anFrQ0NrbGhuUnd0NGpWYmJoSVI1dzExOGd6Z0RXckRJRG9fM0E5Zko5WHRxdHVCTTlqb19WVW90Z18tUzBNWG9sZlVqZ2lLb3pNcVlJVWFUakxadmxmWmFKZ05tSjdrS2JIVzJNRkMyUFFZMnU2SnM0ZnBWeWdnV0xzWS14UWFYQjREWDF3MGJDNXBVOTHSAfYBQVVfeXFMTTJWb3c3S2tkYndJYlpZdHZJLVJjWjM4YUlSamxpZ0VoOW9KZjFRR1owdkJVSjdVSGE3TmpSV1RiRlJ2Q3U0TTNIOWxiWUZYV0N5Y0FVak1XcmVBRHgxQ3BIU2dSbHpnUEY0V3dFb1doZlhtbjdLaUJobXF3R2JhZlZBMl9VSnJmQ3JFb1VDT0JBVTZoRTlUNUpIR2Y5ZHRsejJ6TWRJcEttakZfV1ZWV2phRDRyQnBhTjBXbFdsZ1A5U29jMHpva05oMk1fUDR6Wnk3MmU4ckVneEpoQTcwa3FUMVpNVzRwMW9seGVodFAtSFh1ai1n?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "2907768a1314e501",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T and Nvidia unveil LTN Compute for a gigawatt-scale AI factory; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T08:02:59+00:00",
+   "snippet": "",
+   "source": "TechnoSports Media Group",
+   "title": "L&T, Nvidia unveil LTN Compute for gigawatt-scale AI factory",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEg1RTQ2MFhoUWZXX3dxNm9VM1pnWmxRWGpyUXN5ZFRuZ3dTNjNvTlhHY1A2UWZPYUM4UGpWYi1TcF80eEJSX0t6Y0JkcWVrTEJ2dG13TnNlMDdTLWhHdVVuRllhNmVqNlplZ2dVcnRRbUpfWkRpcWxpaWhxMXBtWTJRQUhNQ2U2dUpiZnVjOEg5UFE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "1b66fbc29d94a90d",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T launches LTN Compute with Nvidia backing for AI infrastructure; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T07:49:37+00:00",
+   "snippet": "",
+   "source": "SMEStreet",
+   "title": "L&T Launches LTN Compute with NVIDIA Backing for AI Infrastructure",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd0xsZ0NvZ0t4R2VLa1kwaGZ5XzRUYy1vaDc5dVA1b3M4ZnZvN0JRZGljMmRkZVpVZ3QzQVdHNklHcjZkWGJVblE4QWxzNXZ5T051THAxbVBmVlE1azU4bm9TQlBjTGg5RXJ2TTEyTExqaVJtWC0tX3lKbEdfampmU3FTcnJYWnN6dGhNZGExY9IBjwFBVV95cUxPd0xsZ0NvZ0t4R2VLa1kwaGZ5XzRUYy1vaDc5dVA1b3M4ZnZvN0JRZGljMmRkZVpVZ3QzQVdHNklHcjZkWGJVblE4QWxzNXZ5T051THAxbVBmVlE1azU4bm9TQlBjTGg5RXJ2TTEyTExqaVJtWC0tX3lKbEdfampmU3FTcnJYWnN6dGhNZGExYw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "279ff9f2eaf34ea2",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T unveils LTN Compute with 10,000 Nvidia B300 GPUs in Chennai; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T07:25:28+00:00",
+   "snippet": "",
+   "source": "Indian Startup News",
+   "title": "10,000 Nvidia B300 GPUs in Chennai: L&T unveils LTN Compute with Nvidia as founding investor",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRktxc0NucmhKSnU0LTgzdWE5WEhUU3R5WmxOVi05MkVPdlpHTmpJZzJWNzc1OXdRZVpnZG1UUGllckJ6N19IYVdQV1M2YWwxRFZEMFY0ZGEzeVlEMW5VRGRLSWJWX0RlX0ttbGxLbU4zVjh1d2FqNEdUR0t1Wm5oekJwYzhPOTVQWjR0cWR4Tmoya3ZTWk1hUXh0T0FDMWFHdUhHYW5vMFFjcEdaQmx2UG54MnVZdWNzWWxXcDloaE9EODI3Z1NXTGJZVFpPQdIBzgFBVV95cUxPRktxc0NucmhKSnU0LTgzdWE5WEhUU3R5WmxOVi05MkVPdlpHTmpJZzJWNzc1OXdRZVpnZG1UUGllckJ6N19IYVdQV1M2YWwxRFZEMFY0ZGEzeVlEMW5VRGRLSWJWX0RlX0ttbGxLbU4zVjh1d2FqNEdUR0t1Wm5oekJwYzhPOTVQWjR0cWR4Tmoya3ZTWk1hUXh0T0FDMWFHdUhHYW5vMFFjcEdaQmx2UG54MnVZdWNzWWxXcDloaE9EODI3Z1NXTGJZVFpPQQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "e84cf607abccf0c8",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Vyoma.AI unveils Nvidia-backed LTN Compute and plans a gigawatt-scale AI factory; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T06:14:55+00:00",
+   "snippet": "",
+   "source": "Goa Chronicle",
+   "title": "L&T's Vyoma.AI unveils Nvidia-backed LTN Compute, plans gigawatt-scale AI factory in India",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZnQ1VnVzOHVkMlo0YVhyVUxjaFJ6azJvMmM5ZnlrWUViM0JYVV8waTRDOHdXajNKa3p0UTBTRWkzdEZkN0NRMUNlcWdvZFRUbzFFZlFJR1d2VlU0ZnJMQVA1YUFlc3dPcmFhc21NTFNOTlFWWnNSQ1pFaDVOZkdmTEJNalFLRWNKLWozUExKQWxLbEZSSjAwVm5KZTEzZkg5S2FHaW9UdHRmZGFjYjZBTjFYQQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "17b33343ce347ea5",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Vyoma.AI launches LTN Compute with Nvidia backing for a gigawatt-scale AI factory; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T06:04:36+00:00",
+   "snippet": "",
+   "source": "SiliconIndia",
+   "title": "L&T's Vyoma.AI Launches LTN Compute With Nvidia Backing to Build Gigawatt-Scale AI Factory in India",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNazZJc19fOFpLWkN3bC1yNjFPZVhQNVZEb3Z2SW5hZVhUN3AzMVlrLXRVYU03QTYwdDVoZVVvdExDcFdaeldBMlVXWVFDU1M0RmY2UGlzSlp2cWJzZm04OUQzVzhKY1pKV0l0M1V4TGxKYXBJc2RodFM3VDRiTjEzc0VnN3FjZ01tWkJtQzNRdTFEQkt0OHhFNmJFZFhzTU41akNUQkNHUmlkajNjVVRCU2FrMXhEUE5LM09mX0dkNS11RVJQdHItSFhrWFVUUWlrZldGOUV1WjFMWjBWM3NHcVlTZnM3Y295aTVtbkR6S2s?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "93d8ade088d70bc1",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Vyoma.AI unveils LTN Compute with Nvidia; a press release with no tracked project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T06:01:45+00:00",
+   "snippet": "",
+   "source": "Larsen & Toubro",
+   "title": "L&T\u2019s Vyoma.AI unveils LTN Compute (LTN) with NVIDIA",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWmpjQlZYdnFvcmdad2hsRGt6Ql9ROVdPWThJNDB4cTQ5UUpoaWI4ZUszdE85YkpPdXg5Y0RkYWJTQXUzTG16Z2FiZGptaVY5SEV2WmdGbFFVa29DSkF6RmtNUkNrSF8xV3pkZ3lPTzIxQWwxSV9DUm05eWxYeWJPd25rOU1XRWYtNWRmY1cweXhLY1ZkZDBqQl85MXFaUTZveV9RZVVfVGlTQQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "987125afc7dbd4ae",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia joins L&T as founding investor in a gigawatt-scale AI factory in India; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T05:33:43+00:00",
+   "snippet": "",
+   "source": "The Week",
+   "title": "NVIDIA joins L&T as \u2018founding investor\u2019 of \u2018gigawatt-scale AI factory\u2019 in India",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWnFWVmdyTXBjamExblN5SnIxRmJOMnBDWmx0c0RlaEw3ZGFJUW1OdW9SN0xBalJMc3B2RVRVcHIwdE9PSWlHckE4cVFNZzlfUXB5S2JHVjREMjFLWnExeDF1WTVrZWVOeUlFSFlCNnlobVBLejlPWkNua1JkcV9MdHZuYlg4ZTJNVllLc3cwZzVELWtXT2poTHlHM3RQdEZ40gGmAUFVX3lxTE0tdVJHdjZFdWlNQnM3UmtxeWhIeElrUzdORG9RTlNIcVlfckNWSHhVVTlvNTFTYTlhYlBuS3BEdVppcDFUMlMxNXRPVTlVV05odjV3Z292clZGRGZYRVU3Mmp6b3I1RTN5Y1lwQW5IZ0F5cENhRzV5OU9vX3NKVnlFazF0VHgxOHFiQjk0T29EajhXNURUX2tYelRJbFVLZ1ZyRVhGcHc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "d30278c890de9c3a",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T digital arm Vyoma.AI launches an Nvidia-backed computing platform after initial investment; no tracked project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T05:31:53+00:00",
+   "snippet": "",
+   "source": "CNBC TV18",
+   "title": "L&T digital arm Vyoma.AI launching NVIDIA-backed computing platform after initial investment",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSnVkUGIyRHdwYk1ZQlp4SU1kZ1dnVWNSVmhVZFNkZ1RUXy1ud3RHZEZUdTZlU0ItWXl2TVBCMkdaTURMbUswVkpBeDExQVJfd0JiYWNTTWdkMjQ0bHpmbmNGOGF3T2FpX1BZN3F5ak85NGhmVXhnalJoaXU0Rkd1WEEzU0Y5XzdsZTNhbksweWhGbmRKNm8tb09faXppZXlXS1cxVTRNZ1BnX0pzZzcweVZubG84YzlnWG9YMUJkRm04cExYYUFVQTFETkZaQdIB0wFBVV95cUxOQm9rUXB2Z3pGQ1ZHWTA3RVRISmZQM2lDcjFqZFljZmF1Z3hjLU94YzVtZXNjdXQ2Uy0tRFhuX2FybmhqSDQxOWhBWHgzNjBYZXpuMXVuSDBRSE50cnI2MmE4bnA1OGdSeE5Ta1JFWXNQUTZWZ2tLR05FMm95MjRtWG9URWZ1Ul8tcFJ3VElWRlpjemJabVdjUlZNVUlyZHoxbWM5M08zRmppYmt0TmtBUUx4RDdwYmp0aWs5ekllMENQN3JqSi12WXpJbGVWTW1vS0Jr?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "dffb2980848d2d15",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Automated TradingView feed item relaying a CNBC TV18 headline; no substantive content."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T05:31:00+00:00",
+   "snippet": "",
+   "source": "TradingView",
+   "title": "News by CNBC TV18 on TradingView, 2026-12-28 \u2014 cnbctv:1960642ef094b:0",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxaTNRLWRMbHVhX2cxc2oxdzBLWkpudW1oeWdDcWp5MVRmU2t1NUk4c3hPaC1qbEpNUDRpc29XQ3U2bm4yYmFSdHdnc2dMalZyeWRLQnNMS2RSVjFpaXNKTGk3eGNPRkE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "68bbab0d3af0fcdb",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T's Vyoma.AI unveils LTN Compute Platform with Nvidia as founding investor; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T05:30:00+00:00",
+   "snippet": "",
+   "source": "PSU Connect",
+   "title": "L&T\u2019s Vyoma.AI Unveils LTN Compute Platform with NVIDIA as Founding Investor",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXFxWW5RbzJZOVVBN3kwbnhlVEV6Y0RlLTI3RkNEd3VtM1pfWkxCdDU0RlVLemxjcUFGY0dKdEhxVTZvZnY5S2lSbThWMlFtUkJiRXpvdjVRXzhxOFZyS0J6Y093VXJXNGNFb1lrNE0wXzdWSFJhZWM1cGRLc09LNE5jTW9oOVRRS3NaenVVM1dNaUZOZ0dEYWFpTFNfRFdLNXExYmlYdk9uTFFBNWhBTkNHSGlJOWNXMlU3aEJB?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "f74462b94bc3b7dd",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T's Vyoma.AI unveils Nvidia-backed LTN Compute and plans a gigawatt-scale AI factory; no tracked project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T04:48:23+00:00",
+   "snippet": "",
+   "source": "ET Now",
+   "title": "L&T's Vyoma.AI unveils Nvidia-backed LTN Compute; plans gigawatt-scale AI factory in India",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU2dBS0gtWlItQTZpMXIwU29QVG9CeUNRUGVpLVhMRll6Y0lHYWhVdjZTSHdRTWlyakIwZms3LXdwWFNpNU9OQmJ2U3RTSXFwVDBNbG5MMW9ucmlkajR4a3IwUGFOY3FRNHp6V1VXNXV2NE91R1VUUFZmbko5VHBNXy1xc1JhYnlIUFJmVXczT290STV6S2s4MHEtYTBFYXBTdXZzYXF1WFR6d01EemdIUWs2bmNhd09zMi1KTWpjV1VhVlFuaTlhSm1OaEI0WTdGY2ZQQ2xB0gHbAUFVX3lxTFAtVFN1UDFBZC1pM0FWNDR0bEJ6NlFqUWNoeEV3cmNmTnhES3lfZkJaU29PVmFyZlBrbXFyblZldWR0QUwzZmFqV0FSM0xqX2lleG1jWEEzUnk0NnpJT1NCZGxxLWNKSVRUQlNpeFpiTEdPSWRFSVNzMWZ5RlF3Unl2b3czWUxkUkRiTGttMFYzenNhaW15bTNZX1lmTU9JNXViTVVWYUxBSEpfQTNFRXduaGFWS0hjUzRCQXVOLW8zNFhfZnBVU3ozM3J6dDczU0hSSjJuekpFamg3SQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "eccb8c5d391e3dc0",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T's Vyoma.AI launches an Nvidia-backed AI computing platform in India; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T04:44:47+00:00",
+   "snippet": "",
+   "source": "Business Standard",
+   "title": "L&T's Vyoma.AI launches Nvidia-backed AI computing platform in India",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQkl3SERPaFlFRTdleDE3NjBud2F3dWhrel9WQWFYVnNJclpKVE5DdWZqNnBUOWZtbENzanBvcndEbXllZFB6c2VzYU5PVldFOS1vQTdJanFsdkdSaW5FblB6TUhPZXp1NGtxaGFMbFZqTzNSMEZfeE1QVEFpQTVQX3g5dmZOTVRZaHJHbVJUMEx1Y2ZSeExKYThMeTZUQWVDcnFwb3hPRGhEMFpiYWlwTWFTekhzRzhqV18tTWNpUzNwTWc5NjF5SlBVONIB0AFBVV95cUxORmV2OHpOb01yNmRic1dQbGw2TnlQWUxfQUlIQjg2MXVXbVktYWVrZngzSjIxMnVjSWZVMTlYVmdTdTVOZjlOSUN1d2cyZFJLQ3hzZk5NNF9nM2JTekRBOHVTa193dU9SOF85M2x6NnA3S3JsdFdzU0dRbEdNNTl1VEs5X1NFVTNzZVBOWDFCUVFlWGwyX1ctOTdvTjNvcGc4T3NDRVU5eTBSejNuS0dpb090SmZMVUxlVy1lYUtfVmItdG5tdzlKZlJUS2xmWlZw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "f3dcebd5f44d6a36",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T's Vyoma.AI unveils an Nvidia-backed platform and plans a gigawatt-scale AI factory; no tracked project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T04:19:57+00:00",
+   "snippet": "",
+   "source": "Business Upturn",
+   "title": "L&T\u2019s Vyoma.AI unveils NVIDIA backed LTN Compute platform, plans gigawatt-scale AI factory in India",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOW0zNEhFblY0a3hEZHdtaTBhcVVtRThfUzBuZmtza1NTQ2Nvd1luVTlLdkVmT2xCSHFsTXBSbFl0czF3cUFfTTRmaktNZmxWWHlMT2dzUjBBdF9TN3RWalBXZmFyanlaeHdySHdNREpydU9iVTVQZmdLZ2dpSkZWZkQ0Q2tvbUF5WmN2eTlrUjhHeUE3WHM4TElmSWNtTzBzSGJmcmhKejBReVg5dDJiaHJHVDQzbkZDam9QdEZHMUFNeFQ3TTR1MEhncU43S3B1NS1rVEF4ekNUMHJJY0E?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "dc819aff87427a1a",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Jensen Huang says Nvidia will become a frontier AI model company; general strategy coverage with no tracked project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T02:06:59+00:00",
+   "snippet": "",
+   "source": "VOCO News",
+   "title": "Jensen Huang Says Nvidia Will Become a Frontier AI Model Company, Shifting the View on Its Hugging Face Deal",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QV1MyZnhnaksyajJQQkxCS3JNMS1yTVNNNGtMVExKcXA0cmNsclpmSFFRY0k5Z0NhYmpnNFVNNmt6eDlMaHA1S1dnQWJ3emJiVk9kMnR0QWZmMHl0a2twcXNKeWdTNXVXUGdNZ1pzakhZS0IxalN3XzJEUQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "487a200a49bc2b72",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T's Vyoma.AI unveils an Nvidia-backed AI computing platform; no tracked project is named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-27T23:30:05+00:00",
+   "snippet": "",
+   "source": "BW Businessworld",
+   "title": "L&T's Vyoma.AI Unveils Nvidia-Backed AI Computing Platform",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZWFMcDB6VWxXVHR3TjltYXN1Nk4wWXJQMTdmLWFrTGhHZFhoSzFxQXV1eUt5SEdveWZXUi1lVjJWT2VYYVZmdTE2QWEyLVJWSlYwYWVhN1U4eXNYTWJnUk1GaWpMakZHWGtzN1FCVmdidEg2QWJ2Z2VHbFU2ZUlaN19QbHdXVEFiY2ZpYUpSQUdyVHlBb1N0WmJJUk0wTUhUZ2t2RA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "d215db4ae68bb5a1",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia CEO outlines plans for space computing, frontier AI models and hardware rentals; no tracked project named."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-27T21:05:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "Nvidia CEO Huang Outlines 2027 Push Into Space Computing, Frontier AI Models, and Hardware Rentals",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Ub3pseDJWWGthQ1RLVXRLY292S09YSnpYamFRT19GTkxLUUIwcHhsR0FBTUc2X0xlRWZzOUFpS2RiYWZCbkpxZzBHREFla0pwal83LTh3SVUwSFU4VUptdmd0N3MxNDJ2TkpvdjhVTkdMVmdqMUE?oc=5"
+  },
   {
    "first_seen": "2026-12-25T14:07:36.078309+00:00",
    "id": "34ea47174f4a759a",
@@ -233,6 +821,27 @@
    "source": "JD Supra",
    "title": "NVIDIA/Run:ai\u2014General Court Confirms Call-In Route for EU Merger Referrals but Finds Italy's Request Too Late",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOREZ5elRQVm5VUGdCSndEdk41SnIwSWZmdDFTcGd1d293ME5FVUFCNmluZjZ4dWdnOEY4NE5DV2NEdzJ5NklPdVk2NXN3NFR2cDFXOTRWVGFkdzZVN016eVo4a0JLeG91LS1tY1ByZHhjLVo0dGhjNGpvMndBQXFGU0NZVkJqZw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "f2631c89f754ffe0",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia RTX Spark brings local AI to Windows laptops; a consumer product unrelated to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-21T08:00:00+00:00",
+   "snippet": "",
+   "source": "TechRepublic",
+   "title": "Nvidia RTX Spark Brings Local AI to Windows Laptops",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQclZYcjVlekFPVW5zNVhxQmpJVnFGeHhOa3V6SEdHekM3ZlctUnViQmVnVWZHRE9FMUV2dVpBOHlCQ2RBenJXOE95a3pmTmxFc0lpczZMUFRsbUljOWVtRm5MQUU0Q3FJdDhCZVIySXRsM1RmZ2VrTXlYdWtJNUM1NGpXU3N5anIyMVJ4MzVlOWxuWl9HaS1B?oc=5"
   },
   {
    "first_seen": "2026-12-21T15:49:34.114522+00:00",
@@ -2328,6 +2937,27 @@
    "source": "Yahoo Finance",
    "title": "EXCLUSIVE: China's AI Chips Are 2 Years Behind Nvidia, but Its Models Trail the US by Just 2-4 Months: Counterpoint",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNalIyM3hvTWZMUzRLNnk0Qm80UGwzbkVmOEoxMlJCNnd3SVlYUlNxMWRiMGYwMnNYOEVpcTBRSUZoejU0dDVHdFl3bzBPbTdZaTZjRXRUa2QxY2QzWTJfczY1VzVIUlN5YjlLcDZBcVRSXzNWM29sNlVFOXJUOXdMX21BdXYxc3NoakQ3NTE1U01lMXFxeEE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-28T18:18:07.751220+00:00",
+   "id": "581cd567a6e22030",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "EU court ruling on vetting small deals in an Nvidia case; regulatory news unrelated to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T08:00:00+00:00",
+   "snippet": "",
+   "source": "CNA",
+   "title": "EU has right to vet small deals but was too late in Nvidia case, court says",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanBQOGx5QnRKRzd6WU1ZdzVzOHFYazVGNHc0ZjQ5Nk9wdVRzcUl4Z19EdFNnaEp2c1B0VVlFaHA5NThvU1NvMW9EZVhoSVFoa0U3Y3pnOTJNa0YwOUFWX0I2ZC03aWxHQXJicDdGcEVvbFVISlNLdm5zcWluVWFJMXNhSVBvbFZiYkdHaDNtaHdsZUoyajBqazRPd2xtY0tLeVpPRzNVUWxTZV9US2xNWEdkZFpVaUk?oc=5"
   },
   {
    "first_seen": "2026-12-16T17:32:54.531899+00:00",
