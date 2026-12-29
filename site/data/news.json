@@ -1,6 +1,111 @@
 {
- "generated_at": "2026-12-28T18:18:07.751220+00:00",
+ "generated_at": "2026-12-29T16:09:24.709479+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "699a403b99b43412",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T's Vyoma.AI launches NVIDIA-backed LTN Compute AI platform; no tracked DSX open source project is involved."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-29T07:51:52+00:00",
+   "snippet": "",
+   "source": "Kotak Neo",
+   "title": "L&T's Vyoma.AI Launches NVIDIA-Backed LTN Compute; Plans Gigawatt-Scale AI Factory in India",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSzlqUElJaWUxNXRrSFE4NXA5aHN1UldkRHI4TVNoZFdNMnZ4eG1IOFpJckpCT1N3bG43MkI5cXpTQllad3lwc1pfdllvV2hSS0ZGRVgtYkc1ekJxUEw5dkJhR0FkR184Z2Raem5aekRMSTZGb1NkWmdfSUhUckJFdVpDdU1kZ09yekh0NUxnNDZGb2JuZTZGUUtpZFVTZmNUdUlhQkRwelZidUUydVBCbE9vWFg1UUVOcHd0eS1sS3RCdllFS1lTMkd3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "33ee5ecddf46bda0",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T launches NVIDIA-backed AI computing platform for a gigawatt-scale AI factory in India; not about tracked repos."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-29T07:11:25+00:00",
+   "snippet": "",
+   "source": "CXO Digitalpulse",
+   "title": "L&T Launches NVIDIA-Backed AI Computing Platform to Build Gigawatt-Scale AI Factory in India",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUVqQWptSkdxaVQtWmNPQkhmRWd2NEhuTWd6M3I2WWRaQWpGWDgzenNUTldHNkhCdXJhZlI2RlhMUkNpTEMwZ3VjLXBQUU54bFUwNWhFaUNkMVJUYUJtMHF1Zm5tdmNMMEtUVlNnc1FlLXhqalBmbDg5dkJueDN0anJCdjVtc3BVOUFWZDQtaW1CNFRxRzhmNGd0a3lDWUtNT042bjVackFVQ2NQOXdweHhJUFJXankxbGRqVV9KM1E4Zw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "f2a60e9d6780b0d9",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T's LTN Compute platform with NVIDIA taking a 14% stake; a commercial deal, not about tracked repos."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-29T05:20:46+00:00",
+   "snippet": "",
+   "source": "MLQ.ai",
+   "title": "L&T launches LTN Compute AI platform with Nvidia holding a 14% stake",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNHBYSVFQRG9ja3BhTXpuUHdmaXhNcWp1X3VqZEhEYU9UVjZPQ2ZUd0ZtazJtTWw1ZElPcHE3UnJzX1EwU3FwdWxaWi12QUMwZ2dOY1NTVDA3bEFKTFVTUERBODk0bmIzVkRVRjROTFRacmxDZEphTkVBU3lsYlVrRnF2OHhJUHFvOFFrb2xQLVc?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "e22de3859770b03c",
+   "llm": {
+    "category": "tutorial",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Generic tutorial on running Hugging Face Transformers models in Python; unrelated to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-29T03:33:01+00:00",
+   "snippet": "",
+   "source": "Dataconomy",
+   "title": "How To Run AI Models In Python With Hugging Face Transformers",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MY1JPaU44QzR4OFFEdDlNc0taT2FqRzlmblltZ1ZUeHBpZzNSR1RLb2VCZ0lwamc1eEMxZG05ZFptVVdlbDlmYy1hQTF3ZjQ2SGRERmYzZFp1YXpwUExpMHExM09TZl9vQVQ3MzNqbDRyVVBOeGNOYg?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "fd03770254b7552b",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Communications Today reports L&T's Vyoma.AI NVIDIA-backed compute platform; not about tracked repos."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-29T02:20:21+00:00",
+   "snippet": "",
+   "source": "Communications Today",
+   "title": "L&T\u2019s Vyoma.AI unveils Nvidia-backed AI computing platform",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYzk3T1dGSHU0R1VZbUtIMGItU0lsd1N3TkIwYktNM1JsNEtSeFFQUUhQVWZwMXMtZ2NWY3VJSzU5NlpxNTdleDJDRENRTzlia1VYX1dwdzJUS195R0h6cUdHOFZ6eTRWVnl2VnNXajl4TjJlX3F5Y280NWl6enRvLUNTVlRFVEFJX2ttUmgxWFdmQ1h1UTZNZG56dw?oc=5"
+  },
   {
    "first_seen": "2026-12-28T18:18:07.751220+00:00",
    "id": "7e1e022987cc2dd3",
@@ -63,6 +168,27 @@
    "source": "The Hindu",
    "title": "L&T, NVIDIA join hands to build gigawatt-scale AI factory in India",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0dJNG93RU8wSGdYTTA2Mkd5NGRVc1JLaEFSd0dQb3Nza0k2ek45NVQyVk9rOHJ1MlI3N0pwV2loTEhuaHhrZjl1bmtNQzluU0lzOFJUS1M5XzlicG5WUWE0cjh1OG9ST2sxZ2QzQkxYZTJPY1JBOUhDa2dITTZMLVBJTUhEdGJtTW9lNjBBMEU4d2xiWlJFUlZlSWZUa1N3cmJlSVRMZVJaNnBkUUQ1c3ZTMjc1QW5GalpPZGxvOVRPV1p1VlHSAcwBQVVfeXFMTWwxOW5tWXdNVGl5bnNxcm0xVl9LYlloeG1POGtpc0t5SkpEd3B0S19nempZWjdueDFMMUVpaENnNUZmTWVuajNBSjFMSm02QUE3LXhaeEF6dkdvWklDbU8ya2JJV0JvUENmMHBFYUh5MjBxT0JXTGM3aEFia2JSTm9MNXdhb3ZkQVltN0lqMDd6T19UbjdPZFBJYkZCUzJySDA2dmVNVThVN1lfUVJTU1QwMzZIS0Z5NUNUUGJwZVI1XzZVMVJnNjZENUp4?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "46c1263f27930e17",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Business Upturn reports L&T launching LTN Compute AI factory business with NVIDIA as founding investor; not tracked repos."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T14:31:25+00:00",
+   "snippet": "",
+   "source": "Business Upturn",
+   "title": "L&T launches LTN Compute as an AI factory business with Nvidia as founding investor",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVg1eHVpZ3RSYVVJek1KM2FGeTJCMHZwN3U2VkFQdzNIcm5CWll2U2JhbFBUT2c2OUFWOXptMkpPSVlEUkc0RkxaWTQ4bXo1eHUyb1hsdFlZMG5wczVkWWljNE9EZEdBUV9lZ3A5N1VoOE9xQ1VLdVJZdHd0LV9EaVhQVnkxREJvS2JOUGJwdk5RWFVUTEY1RVY2NW4zNkdGMm9fcWNTc3QzSkdYQ3IwWUFkN1FHYVJBTV9jd1VZRQ?oc=5"
   },
   {
    "first_seen": "2026-12-28T18:18:07.751220+00:00",
@@ -380,6 +506,27 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWmpjQlZYdnFvcmdad2hsRGt6Ql9ROVdPWThJNDB4cTQ5UUpoaWI4ZUszdE85YkpPdXg5Y0RkYWJTQXUzTG16Z2FiZGptaVY5SEV2WmdGbFFVa29DSkF6RmtNUkNrSF8xV3pkZ3lPTzIxQWwxSV9DUm05eWxYeWJPd25rOU1XRWYtNWRmY1cweXhLY1ZkZDBqQl85MXFaUTZveV9RZVVfVGlTQQ?oc=5"
   },
   {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "2d472489c19652b8",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Larsen & Toubro press release on Vyoma.AI's LTN Compute platform with NVIDIA; not about tracked repos."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T06:01:45+00:00",
+   "snippet": "",
+   "source": "Larsen & Toubro",
+   "title": "L&T\u2019s Vyoma.AI unveils LTN Compute (LTN) with NVIDIA",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRWxGbE1ZY3VXOFZPT25xWmpUZDRzYldzWUlPQkx3dTBpVmtMbl9pUWg5N3dXM2xNTC1KYWVTZUctZnZyX2VIN2R1bVREVnNNSVJ5OGhIWGQ5YUhJZVR1UC1uYndpelBYZ1hkOXE4TGxOMldETzhRYUQzZzRCcm5pei1aVlhScjZpcEVFOU10S2tLUWhSeHltc3pTVUZrdlVORmFCZ3diYmNyeFU?oc=5"
+  },
+  {
    "first_seen": "2026-12-28T18:18:07.751220+00:00",
    "id": "987125afc7dbd4ae",
    "llm": {
@@ -611,6 +758,27 @@
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOLTVjSVBTVVpCX3pjU1lGU1VYUzlsOFF0ckgwZjYyOE9mZXJXTHNHMlE3NE9NenZoOWJHWVZFS2xKazIzTGdPcXdSMFZtYWI1LU5HSEZKR1N5TG9aYlVPeDJEMHZsMkdFOTJXR0VwQURfQ1ZxemFfUHM1RF9MQnRJbktva3h4ZGJDdU5Kem00SGFXa3dQVHNwZW1UQ0xIazBRQ1RXSEcyMnpxaTd4WGlpTHR3bGZHZEpDWVhxeng1ZGlLU3RrNFBZOGJqZVFjaWtNbTVlcW1ENWtEX0ZGSlNmajVLd1JZdmgzeTFhQzRRMXZTOUNzVU1CZ0hlakVWcU9wdGd5ZE9LMG1NWTRaMlYwVFM0UQ?oc=5"
   },
   {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "efbcb86b047d4b35",
+   "llm": {
+    "category": "release",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Sidero Labs releases Talos Hypervisor for Talos Linux; unrelated to tracked projects."
+   },
+   "origin": "google:\"AI factory\" NVIDIA open source Kubernetes",
+   "origins": [
+    "google:\"AI factory\" NVIDIA open source Kubernetes"
+   ],
+   "published": "2026-12-23T13:00:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "Sidero Labs releases Talos Hypervisor, bringing virtual machines to open-source Talos Linux",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcUl3TUlJZkJSbUhidTFTYWlBV2IwZGFHYnpkaG14Q3BKcnBwM3MyV3ZTeTZnXzd3czRQWHl5cFFJZmdjQm9OMFJNWDROV1VLYkJEVVAwNzZEdE9DaTBRaXhvbG9NbzQwT2hiTkl5aEplMUlKMVBFbjRLSXVnbndHRzROSHdRVU1JV3FPSjN0VWgwTHlCSUZYWFRCbWFYZUE?oc=5"
+  },
+  {
    "first_seen": "2026-12-26T13:28:23.871533+00:00",
    "id": "58e31f2d06061ee7",
    "llm": {
@@ -695,6 +863,27 @@
    "source": "The Times of Israel",
    "title": "Israel inks NIS 2.6 billion deal with Nebius for Nvidia AI computing power",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU003UlBJM2wtS28wcDhnNVRRVnVzUklmcDNWUWJqeEdiQ1diWF83bzhKaENzc3Blc0hlZW80SkxnT2lIU3A5OHJJR05vN0NTa3FYV1Azc0UzMy01MnJYbDJjcW03Z093OUFGU3QwaFFLUVJBU0hmV085R3EwcXFoZmk3bC1Cc2I0N2dtVHJaZ0o0cHZlb0NPd0lxZXMzNmVLWXkwaksxUVDSAa4BQVVfeXFMUFhDU2VETkhWVG1ycEE5VVVuZzdENi1PV2t5ZkRwVGR5SFcyelpkV0w4dUFsZmE5VE1OV2p4LVEzMnk1MHdYX3l0TEotaUo3ZVM4b2dGUmR2QUJKS3Z5Z05wb0Nua2FYcVBDSkxPNi04RGhZQlJCYlptcEhwT0lteVJSMDY5U0NJaEo5MHdaZUhYLXJMWTVlLUJEaWU3WTdqTnk4SklCaUgwVVNBdXF3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "7db023523dd550c0",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nebius wins a computing deal in Israel offering NVIDIA accelerators; not about tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-22T13:00:48+00:00",
+   "snippet": "",
+   "source": "TradingView",
+   "title": "Nebius Bags $778M AI Computing Deal In Israel \u2013 Set To Offer Access To Nvidia\u2019s AI Accelerators",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOFkwam5iVE9yb0lWZDhqWmRmZThBaGRCZVlBb0tWbUN2R0VTSUZydUdZaGhNUjE5MnQ2bDNnbF9ZZTBuVVBFTlJ0RmFLc1U0eWdlNW85UG1iaUtJQi1MZXdCaDBrbjMwQU9jdVB2QlFUTWJaS3ZNZXpWSDNtbm1UYUlyRjBrUE1ZcXhBTUE1bTZtaGsxQVBFUjhnVGJOOEZlbkhqMGs4UTkycG5tN0xaSjRNeGJjeXZZLW9MYlBBZUlUZDNJUTcwQmc2cXluQ3R2MWNmblBKN1k5c1FUWkh1bzYwbTJCTWNJ?oc=5"
   },
   {
    "first_seen": "2026-12-22T14:28:00.672296+00:00",
@@ -1357,7 +1546,8 @@
    },
    "origin": "google:\"NVIDIA DSX\"",
    "origins": [
-    "google:\"NVIDIA DSX\""
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX AI Factory\""
    ],
    "published": "2026-12-17T17:04:57+00:00",
    "snippet": "",
@@ -2960,6 +3150,27 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanBQOGx5QnRKRzd6WU1ZdzVzOHFYazVGNHc0ZjQ5Nk9wdVRzcUl4Z19EdFNnaEp2c1B0VVlFaHA5NThvU1NvMW9EZVhoSVFoa0U3Y3pnOTJNa0YwOUFWX0I2ZC03aWxHQXJicDdGcEVvbFVISlNLdm5zcWluVWFJMXNhSVBvbFZiYkdHaDNtaHdsZUoyajBqazRPd2xtY0tLeVpPRzNVUWxTZV9US2xNWEdkZFpVaUk?oc=5"
   },
   {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "ab2c50e05fc2b201",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia and EU court wins over a deal-probe; corporate legal news with no tracked project content."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Edge Malaysia",
+   "title": "Nvidia, EU both get to claim court wins over deal-probe blunder",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YM1F4ZDBSaGhzdnpjaDRkZkhIdWU3UWpUbEctUzNtTmdZN3RIU1BiYXpMZTcza0tSb2lmQ0EtTXgtYWRubWZFcFVXbXp5UVl6?oc=5"
+  },
+  {
    "first_seen": "2026-12-16T17:32:54.531899+00:00",
    "id": "fc5773dcb6c279de",
    "llm": {
@@ -3623,6 +3834,48 @@
    "source": "Hardware Busters",
    "title": "Nvidia Will Keep Ownership of the AI Systems It Ships to Regional Clouds, Huang Tells Congress",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa0p2ZE5hcXJ1RWFEOGdBTkQwbzRCY01YM1JxdlNUNmFJX3lXLTIxV21DT1VOekhRLUx4TDg1aVVEYWM1ak5jS1RUNzBHdkplaWl3bC12SllUZnBnY2lwWXU5WjhpMHNGdnVRU1ZEVHlCbklUR2NtQloySTRuaW5Hc0MtaVpFazVQOVlyZkV1LW5vYUxWZm1KRU9ybWhyajlaekZFdWJHZHdxZ3VsTWJiQkpwM2xGbnI5R01RTE9R?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "2c654ead11e178de",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Jensen Huang proposes AI system ownership retention and fleet tracking; policy news, not tied to tracked repos."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-11T08:00:00+00:00",
+   "snippet": "",
+   "source": "mashdigi.com",
+   "title": "NVIDIA CEO Jensen Huang Proposes AI System Ownership Retention and Fleet Intelligence Tracking, Facing Strong Bipartisan Lawmaker Pushback",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVHlrODRwRmV5V0RhR2tMeVRIVzBBdUZzRmx0ak12cFF2Qk5lek1Qb2dPckdDeTIwTnB4Z1NoM1VrVDZ3ZnlpSmpEc2QyM2lfelpFcElqRWpqQnpLbEtOcHZxZGg0dlZ1NnBYalZCY25aRTdJMEpUV3dwSi1uQ1lmS1AxMnBUdw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "43c0ccc5c034d68d",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Huang apologises and says Nvidia will rent rather than sell next-gen chips; not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-11T08:00:00+00:00",
+   "snippet": "",
+   "source": "SMH.com.au",
+   "title": "\u2018I\u2019m sorry\u2019: Huang apologises, says Nvidia will rent, not sell, next-gen chips",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPLWNaeXdFWENVSTA3aTNWTGVNaVpneEltMHVjUUFNYlRLMUFWUVlhMUJtYkhraHhiT05TWDhuY2wtTzBIem1pRkJaNWNpQThPbGdVLVNlRnQxMjVKOW5Pd3JUa2JaMUlRRmhlQWU3UnBBUE9lLWdicjF0VGNaUGpOaHlEaGloNVpGQ2xFTll3Uks2MkJJVEFseXUyZXBZSFdnOVJCMmtUY3lsN3p3NnJFU2Q1OVNIMWRSU0loaVFxTERtTThwSllGQ0dUZ2ZQZUZZeGc?oc=5"
   },
   {
    "first_seen": "2026-12-17T13:31:22.454198+00:00",
@@ -4362,6 +4615,48 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZTZtZWdvSTlycl9HMm5TcmRnd0YtR0xiTFRwMFZZcy1wNFozZFdiTkFHMzlVSHBFYXk5OXZobC1waExWdFVtRDJHUkVBYWNUNklESjBwb25sU1loeEp1a29xY0RiTVBjNGVUQTZJYjZtdnRUWkdlRlE2S1F5UFRSeEdnXzBpS3k3Rkh3QzJwQ281UUxUWHNuN1pQN0hCVXpZemdCbGtlSDllc0tORDdGNDJtU0R4Zw?oc=5"
   },
   {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "7537bf306a01fc82",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Huang tells House committee he had poor judgment about security; political news, not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-10T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Hill",
+   "title": "Huang tells House Intelligence Committee he had \u2018poor judgment\u2019 about security",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOC15NzZWblhYTUgyd3RtaGFVRmdNdUs4aENrY25ub2o4THhEd2RrOURFQzRXbGVRUVBjcy1UN2RVSjhvQ3kyV2gxSHc4MHFISnlNbHFXRF80dXNINDdmbEJzM2JuTG5Jd0pmaUlFWnZRT2ozV3BNLWJUY1diak1RQzlWdWg0bUZucjVlVUxkMG0xR3E4a1NPUklDQzFLbm1xaTBDS3dtcHZSTmRpRkVQS1FPYmbSAboBQVVfeXFMTnFiUVk2d05tYUJubjI5WkJ2dTRDTVJJUkNxRG01NFVaTWhkT09wZnN5VHI0dXJjTnJ2M28wMTBvdlRfb1diQ3JsWldWTW5DLWVsa3lNa19TZ2dtTm1pbmtOSERBVTZNMksxQzMwSXBJVXhaOURTdkx0SHc2b2JJLVBYSUprNTdZS2xpTDg3VzcxYk1ZNUFhTkE5NF80eFgydnc1OVJkSXFhQnlaeUgxbHNUbHVuOE9mR2J3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "0714df1224eea5dc",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Lawmakers criticize Jensen Huang after closed-door hearing; political news, not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-10T08:00:00+00:00",
+   "snippet": "",
+   "source": "CNBC",
+   "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFRERVNKeEwyLWM2SjBibXlpS3BkMGpUdDdPd0hvbWdHamc4WlpWdWhIM3ZUQUx0ZGRRbU4xMDZuaTV0Mlc2N0Q1MUxZdmlEN255OXJIWUo0WWJnQ0J5cU15Z3Nsb1lfb0hYRG9EWFBBck9uS2VJeW9DcDJvYjZDdTQ2Qjl0M1XSAYwBQVVfeXFMT01EdWc2UTlOZUhzMVMxemFsdUtfSHUzbEJySndLbmx2alFUTHdQXzVqU2RtdW5tYjJtblB1ZmNDU1pGN3lxNWNLSU92MWpRaHN2Wld0Y2xTRHA1YjFXbzhfMERkMzF3OENNTWVKbG5XUVFJSzY1V0x5REdmVDM4TGl4ZDU4WG1SYmp5SmQ?oc=5"
+  },
+  {
    "first_seen": "2026-12-10T23:07:38.224920+00:00",
    "id": "9ddc5c048297118b",
    "llm": {
@@ -4746,6 +5041,27 @@
    "source": "AiThority",
    "title": "Aurora Mobile's GPTBots.ai Launches GWork, an Enterprise AI Workspace for Every Employee",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcHBrdXl4c1pfSHdZeTRPemFMblhYTWF6MTZPU0hmQ09WcWtjeUVVQ2xmcjctRmhtcGlCdi1LTkhFQ3VxOU95RGt4VkdsbWZDajhER2EwU3pEY3BFMnRVdzhXU2hiZGlUVzFkcUN0QzRON2RhcHpYOG5jbVh0NWsybnB6ZVdmNkV2SThjdGZiTElRYUluYUJITHYxWHlDTTJjU2YzYmlXZ1p0UFR2SkRsQ3F2MVV6U0xaYzUxYmR0Z09COG5lcmhuSVI0ajFocE1YcVBkSA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "473601824a183763",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia building an intelligence team to track chips; corporate news without tracked project content."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-08T08:00:00+00:00",
+   "snippet": "",
+   "source": "Business Insider",
+   "title": "Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know.",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcy10d3RWUVlYUG9FTlhuaWNMSDVWRV92dnpsb3pIUm1KMmo4Yjc2dHpUYS0xUGY0cGdiT2tKNXpzTXFQc3BiQkZ2bDNRQ044czNBcS04SlBWZnlWLXFYeGdMSmxOblAzZEJ4SE1GcnhDZE1Qejc1ZnZJUTNvclZfeXdCRDBvdnRvcGlR?oc=5"
   },
   {
    "first_seen": "2026-12-15T02:09:32.801130+00:00",
@@ -5784,6 +6100,27 @@
    "source": "Instagram",
    "title": "Nvidia CEO Jensen Huang has acknowledged persistent gaps in the global chip supply chain and outlined four measures to strengthen export control compliance and prevent chip diversion. Speaking before the US Senate Banking Committee on December 3",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tZXM4RmdEa3luck5tc1dIMnNLTHdaZktSdlV2MEpIVThqblB5Qzc5aXBTanl1Tkl4MlJud01vOU9RWUxfLUdBWW95RDlqYnNkdGtsQ1Jn?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "70563c41973b83a9",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Consumer PC pricing comparison involving an ASUS AI tower; unrelated to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-04T08:00:00+00:00",
+   "snippet": "",
+   "source": "MyBroadband",
+   "title": "Cars you can buy for the price of ASUS\u2019s AI tower PC with 748GB RAM in South Africa",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRGkySlBITE1xb0VTelRFV3ptMTktOWE2Qnd2YkVOeGJqOHBzYjEtRWdNN0hDN1BEOWo3WFpjQWpfdU9vSDluWTZxdEpmT1N0UVVQVkNiYXRPaUNUd085YW1ZcGQ2U1lBSkwyVDhOWUF6YU5mR1pHX1JzMXp1cFdQN250NFp2V0NlSm9hOTg3VUxGYlJfZWZ4a0JmOVVRcG03X2FGS3ozNVU4UHU5VjlUSndFSWpId0VydVEzMWYyZmNVYnJrZkhiaHNhakhra0E?oc=5"
   },
   {
    "first_seen": "2026-12-07T19:59:02.611875+00:00",
@@ -7355,6 +7692,27 @@
    "source": "BigGo Finance",
    "title": "Nvidia's $25M White House Ballroom Donation Preceded H200 China Export Approval, Rep. Meeks Says After Huang Testimony",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Qbm0yMm9hbHN0NTFoQ3B6V24wTkNFbUFrazF2LWxRR1VTRXQ5cGRzUjR5SDI2NkNjX25VT1cxQV9vZFJ2OUpUbW9UNXNYRFBqRjBpYW4weVVfRUdiWlp2RHJFbW4wS3owdUpzUHEzU3JnVlVRM2c?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "6d136ddedcfde603",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Aible announces agent platform built on NVIDIA and benchmarked on Dell and HPE hardware; no tracked repo involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-02T08:00:00+00:00",
+   "snippet": "",
+   "source": "Detroit Free Press",
+   "title": "Aible Minimum Viable Agency(TM), Built on NVIDIA and Benchmarked Across Dell Technologies, HPE, and Independent Testing, Delivers 1,000 Times More Cost-Efficient AI Agents at Scale",
+   "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPSU9KY2V5UXl0MGszMHZXbVhFb0U4RnFVRnZYZnNYVzJNTlRySENEWkNESmYySzM1OW9ENFZiOW1BczBMdm0wbkZzX0E2SEtlQ1liZ3FxNGN6TG9zX0hPR19teVhieEhfLUtJMEhqU2tldDlUeDNOZ29MVWdKdGFwUnR1ZmE4TmNhaEpUM3AtUjJqUF9KbFUzMVdKTjByS1FELVZzQnVfV3U3WExGcEJuQ0RQX1V3bUpPOC1rbHhIbUYzdHN0MFYyM09DcFNxOU9CWk9vS2dQQW5paXBXdEFOOGl6Vlk5NnEya2RuTDRjbVhzVUdPWml1YlRQTHVoRmxoWUZFUm9uM25IY0lEM2pKdklxbkRoSnZwaUZYNnBoOVllOE5OeHZiV202cms5UU1rU0FXYUc3cEhaQTZhVk9udmR1WDBEUQ?oc=5"
   },
   {
    "first_seen": "2026-12-03T07:52:27.573262+00:00",
@@ -9783,6 +10141,48 @@
    "source": "The Decoder",
    "title": "Nvidia teams up with AI labs and cybersecurity firms to build its next generation of open AI models",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc3lDZldIbzdZV0tIWHI3QUluSXZyTnRwQ0NCbkx2cjQ2LXpnaV9hMVN2RFdib2NlTE9rM1MwS25uOXNleG9WM3U3SS1iR0szaVBJTVVQeDFrdmV0NjlyRkMtTExaUlZrMGZkU3c2YW01LTRtYVBKWHk4UEdrVFdrbWY1UXJndU5sVUkwaGp0NlhSOS1EWjZWaGRRQmhiQXg0NlplZ2NsVGJiWXJtN2VrbmpITG81UF9wMi1rbGsyV2dJZw?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "b33001e2b2ed9106",
+   "llm": {
+    "category": "launch",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia and SpaceX unveil AI computing system for orbital data centers; not about tracked DSX projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "A News",
+   "title": "Nvidia, SpaceX unveil AI computing system for orbital data centers",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSWdPUXN2ak4wVVhoc0dJZkVjTzg0MFFXNHRIRjNFRTQyYUNqSkFKWWxNWXRLM21nTDJzbjc3SGd3bVZTbWQ1cWRUR3ROTHhRRk5Sem9NSV9Dd3ZwMWVyTGdTcjhlUlhkV241NDZqVzBnRU1PRXVXSFBHbjlnX2tmc1FSM2IwbXA0YWNvVElRN3hCUjJhN2p6SUhsYlk5Sk9GWko4ZElobWl5Z9IBrwFBVV95cUxQZy1YNDUyeWRUV2tqQVQtcVZYdGpPZVdEWHlOUXdadFNfTjE2WmxVVmJwa2RhMlBIOFBMLUNqekEyNVMtOFJoYVhCT3VXazdlREdWR0F5WExLM0dROVV1NUFwQUJZSTNlSTdJT3AtejZKV25uSG5oaVNaaFFScWFaenVVc2k2UVpJRVdTSDA0XzNvbUxIcWQ1SjFzREo0T0lENFhza1hTWHE5cFk1RkZ3?oc=5"
+  },
+  {
+   "first_seen": "2026-12-29T16:09:24.709479+00:00",
+   "id": "33f3d02f11783882",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Analysis of Southeast Asia AI data center credit problems; unrelated to tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-01T08:00:00+00:00",
+   "snippet": "",
+   "source": "Asia Times",
+   "title": "Stranded servers, stranded debt: SE Asia\u2019s AI credit crunch bites",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMUFxUmpKN3pjWEdRZkIzWE5lMC02dGpzTnZzN1d0aXpUSndUeTlJNGZXakl1TEZDRWR5M0dIanZ6V29SUkNBVC0zNFNJbjFNM2VRaXVwa081WUV6QmI3NkNQWE9JNE1tMEhEaWhqZW5aNkQtdG44TU1xckc4MFUxTWhTNmU4VlRFTV8zeXBDR1otWUg5a1J5bg?oc=5"
   },
   {
    "first_seen": "2026-12-02T03:03:18.468165+00:00",
