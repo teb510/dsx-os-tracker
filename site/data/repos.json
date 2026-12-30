@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-29T15:08:53.319996+00:00",
+ "generated_at": "2026-12-30T14:28:42.798220+00:00",
  "repos": [
   {
-   "active_contributors_90d": 390,
-   "active_external_90d": 256,
-   "active_internal_90d": 134,
+   "active_contributors_90d": 395,
+   "active_external_90d": 259,
+   "active_internal_90d": 136,
    "archived": false,
-   "closed_issues": 2680,
-   "closed_prs": 5142,
-   "commits_30d": 590,
-   "commits_total": 9506,
+   "closed_issues": 2690,
+   "closed_prs": 5171,
+   "commits_30d": 592,
+   "commits_total": 9513,
    "commits_weekly": [
-    156,
-    161,
-    195,
-    158,
-    198,
-    198,
-    138,
-    190,
-    95,
+    174,
+    160,
+    204,
+    146,
+    226,
+    169,
+    148,
+    175,
+    102,
     189,
     190,
-    134,
-    34
+    109,
+    32
    ],
    "contributors": 439,
    "created_at": "2025-03-03T18:40:07Z",
@@ -38,21 +38,15 @@
     },
     {
      "confidence": "low",
-     "contributions": 41,
+     "contributions": 46,
      "org": "Goodfire",
-     "people": 6
+     "people": 7
     },
     {
      "confidence": "high",
-     "contributions": 37,
+     "contributions": 35,
      "org": "DaoCloud",
      "people": 10
-    },
-    {
-     "confidence": "high",
-     "contributions": 20,
-     "org": "CoreWeave",
-     "people": 11
     },
     {
      "confidence": "low",
@@ -63,12 +57,18 @@
     {
      "confidence": "high",
      "contributions": 18,
+     "org": "CoreWeave",
+     "people": 10
+    },
+    {
+     "confidence": "high",
+     "contributions": 18,
      "org": "basetenlabs",
      "people": 1
     },
     {
      "confidence": "low",
-     "contributions": 16,
+     "contributions": 15,
      "org": "Microsoft",
      "people": 6
     },
@@ -105,7 +105,19 @@
     {
      "confidence": "high",
      "contributions": 7,
+     "org": "University of Science and Technology of China",
+     "people": 3
+    },
+    {
+     "confidence": "high",
+     "contributions": 7,
      "org": "Altera Labs",
+     "people": 1
+    },
+    {
+     "confidence": "high",
+     "contributions": 7,
+     "org": "Reflection AI",
      "people": 1
     },
     {
@@ -123,31 +135,13 @@
     {
      "confidence": "high",
      "contributions": 6,
-     "org": "University of Science and Technology of China",
-     "people": 3
-    },
-    {
-     "confidence": "high",
-     "contributions": 6,
      "org": "Atoma AI",
-     "people": 1
-    },
-    {
-     "confidence": "high",
-     "contributions": 6,
-     "org": "Baidu && Alibaba && DiDi && Huawei",
      "people": 1
     },
     {
      "confidence": "medium",
      "contributions": 6,
      "org": "Fluid Inference",
-     "people": 1
-    },
-    {
-     "confidence": "high",
-     "contributions": 6,
-     "org": "Reflection AI",
      "people": 1
     },
     {
@@ -239,6 +233,12 @@
      "contributions": 4,
      "org": "Red Hat",
      "people": 2
+    },
+    {
+     "confidence": "high",
+     "contributions": 4,
+     "org": "eventloop.live",
+     "people": 1
     },
     {
      "confidence": "medium",
@@ -343,12 +343,6 @@
      "people": 1
     },
     {
-     "confidence": "high",
-     "contributions": 2,
-     "org": "eventloop.live",
-     "people": 1
-    },
-    {
      "confidence": "medium",
      "contributions": 2,
      "org": "Horonom",
@@ -358,6 +352,12 @@
      "confidence": "high",
      "contributions": 2,
      "org": "Indian Institute of Technology",
+     "people": 1
+    },
+    {
+     "confidence": "medium",
+     "contributions": 2,
+     "org": "Instacart",
      "people": 1
     },
     {
@@ -705,13 +705,13 @@
     {
      "confidence": "high",
      "contributions": 1,
-     "org": "Sagora Labs",
+     "org": "ruleyourowngame",
      "people": 1
     },
     {
      "confidence": "high",
      "contributions": 1,
-     "org": "Santa Clara",
+     "org": "Sagora Labs",
      "people": 1
     },
     {
@@ -829,22 +829,12 @@
      "people": 1
     }
    ],
-   "external_prs_90d": 343,
+   "external_prs_90d": 352,
    "external_unattributed": {
-    "contributions": 212,
-    "people": 65
+    "contributions": 203,
+    "people": 68
    },
    "fork_orgs": [
-    {
-     "confidence": "medium",
-     "forks": 3,
-     "org": "ByteDance"
-    },
-    {
-     "confidence": "medium",
-     "forks": 3,
-     "org": "Red Hat"
-    },
     {
      "confidence": "low",
      "forks": 3,
@@ -858,7 +848,7 @@
     {
      "confidence": "medium",
      "forks": 2,
-     "org": "Amazon"
+     "org": "ByteDance"
     },
     {
      "confidence": "medium",
@@ -871,11 +861,6 @@
      "org": "GreenNode"
     },
     {
-     "confidence": "high",
-     "forks": 2,
-     "org": "Inherent Laboratories"
-    },
-    {
      "confidence": "medium",
      "forks": 2,
      "org": "Northeastern University"
@@ -884,6 +869,11 @@
      "confidence": "high",
      "forks": 2,
      "org": "Peking University"
+    },
+    {
+     "confidence": "medium",
+     "forks": 2,
+     "org": "Red Hat"
     },
     {
      "confidence": "high",
@@ -911,6 +901,11 @@
      "org": "AIGravity"
     },
     {
+     "confidence": "medium",
+     "forks": 1,
+     "org": "Amazon"
+    },
+    {
      "confidence": "high",
      "forks": 1,
      "org": "Amazon Web Services"
@@ -933,11 +928,6 @@
     {
      "confidence": "medium",
      "forks": 1,
-     "org": "Australian National University"
-    },
-    {
-     "confidence": "medium",
-     "forks": 1,
      "org": "Avenx"
     },
     {
@@ -954,11 +944,6 @@
      "confidence": "high",
      "forks": 1,
      "org": "BIT Bangalore"
-    },
-    {
-     "confidence": "medium",
-     "forks": 1,
-     "org": "Canva"
     },
     {
      "confidence": "high",
@@ -979,6 +964,11 @@
      "confidence": "medium",
      "forks": 1,
      "org": "Chinese Academy of Sciences"
+    },
+    {
+     "confidence": "high",
+     "forks": 1,
+     "org": "Cisco"
     },
     {
      "confidence": "low",
@@ -1046,6 +1036,16 @@
      "org": "Humanbound"
     },
     {
+     "confidence": "high",
+     "forks": 1,
+     "org": "Inherent Laboratories"
+    },
+    {
+     "confidence": "medium",
+     "forks": 1,
+     "org": "Instacart"
+    },
+    {
      "confidence": "medium",
      "forks": 1,
      "org": "Iowa State University"
@@ -1084,11 +1084,6 @@
      "confidence": "high",
      "forks": 1,
      "org": "Meta"
-    },
-    {
-     "confidence": "high",
-     "forks": 1,
-     "org": "Metrum AI"
     },
     {
      "confidence": "medium",
@@ -1238,11 +1233,6 @@
     {
      "confidence": "high",
      "forks": 1,
-     "org": "XGo"
-    },
-    {
-     "confidence": "high",
-     "forks": 1,
      "org": "XILO"
     },
     {
@@ -1256,15 +1246,15 @@
      "org": "Z.AI"
     }
    ],
-   "forks": 2092,
+   "forks": 2099,
    "forks_90d": 200,
    "forks_internal_90d": 16,
-   "forks_unattributed_90d": 84,
+   "forks_unattributed_90d": 90,
    "full_name": "ai-dynamo/dynamo",
    "homepage": "https://docs.nvidia.com/dynamo/latest",
-   "internal_contributions": 2078,
-   "issues_closed_30d": 388,
-   "issues_opened_30d": 510,
+   "internal_contributions": 2058,
+   "issues_closed_30d": 398,
+   "issues_opened_30d": 512,
    "language": "Rust",
    "language_color": "#dea584",
    "latest_release": {
@@ -1275,14 +1265,14 @@
     "url": "https://github.com/ai-dynamo/dynamo/releases/tag/v1.8.0"
    },
    "license": "NOASSERTION",
-   "merged_prs": 11274,
+   "merged_prs": 11279,
    "name": "dynamo",
-   "open_issues": 1096,
-   "open_prs": 1176,
+   "open_issues": 1095,
+   "open_prs": 1173,
    "owner": "ai-dynamo",
-   "prs_merged_30d": 693,
-   "prs_opened_30d": 1406,
-   "pushed_at": "2026-12-29T14:34:35Z",
+   "prs_merged_30d": 696,
+   "prs_opened_30d": 1423,
+   "pushed_at": "2026-12-30T13:18:48Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -1321,9 +1311,9 @@
     }
    ],
    "releases": 82,
-   "stars": 8787,
-   "stars_30d": 199,
-   "stars_7d": 30,
+   "stars": 8796,
+   "stars_30d": 202,
+   "stars_7d": 35,
    "topics": [
     "diffusion",
     "disaggregated-serving",
@@ -1340,8 +1330,8 @@
    "watchers": 81
   },
   {
-   "active_contributors_90d": 14,
-   "active_external_90d": 5,
+   "active_contributors_90d": 13,
+   "active_external_90d": 4,
    "active_internal_90d": 9,
    "archived": false,
    "closed_issues": 349,
@@ -1350,17 +1340,17 @@
    "commits_total": 363,
    "commits_weekly": [
     8,
+    13,
+    8,
+    3,
+    5,
+    5,
+    0,
+    6,
+    2,
     10,
     12,
-    3,
-    3,
-    7,
-    0,
-    5,
-    3,
-    10,
-    10,
-    6,
+    4,
     0
    ],
    "contributors": 26,
@@ -1372,12 +1362,6 @@
      "confidence": "high",
      "contributions": 2,
      "org": "k0rdent",
-     "people": 1
-    },
-    {
-     "confidence": "high",
-     "contributions": 1,
-     "org": "canonical, ex @fraunhofer-iais",
      "people": 1
     },
     {
@@ -1419,15 +1403,15 @@
      "org": "vCluster Labs"
     }
    ],
-   "forks": 48,
-   "forks_90d": 13,
+   "forks": 49,
+   "forks_90d": 14,
    "forks_internal_90d": 4,
-   "forks_unattributed_90d": 4,
+   "forks_unattributed_90d": 5,
    "full_name": "dsx-ai-factory/ai-cloud-validation",
    "homepage": "https://www.nvidia.com/en-us/data-center/isv-validation-program/",
-   "internal_contributions": 152,
+   "internal_contributions": 144,
    "issues_closed_30d": 8,
-   "issues_opened_30d": 2,
+   "issues_opened_30d": 3,
    "language": "Python",
    "language_color": "#3572A5",
    "latest_release": {
@@ -1440,7 +1424,7 @@
    "license": "Apache-2.0",
    "merged_prs": 359,
    "name": "ai-cloud-validation",
-   "open_issues": 24,
+   "open_issues": 25,
    "open_prs": 21,
    "owner": "dsx-ai-factory",
    "prs_merged_30d": 26,
@@ -1508,19 +1492,19 @@
    "commits_30d": 91,
    "commits_total": 648,
    "commits_weekly": [
-    70,
-    14,
-    23,
-    19,
-    14,
+    62,
+    20,
     21,
-    27,
-    15,
-    8,
-    43,
+    16,
+    11,
     24,
-    17,
-    4
+    27,
+    14,
+    13,
+    41,
+    20,
+    19,
+    0
    ],
    "contributors": 27,
    "created_at": "2026-06-12T21:39:16Z",
@@ -1536,7 +1520,7 @@
     {
      "confidence": "high",
      "contributions": 4,
-     "org": "clockwork.io",
+     "org": "Clockwork",
      "people": 1
     },
     {
@@ -1599,6 +1583,11 @@
      "org": "Black Forest Labs"
     },
     {
+     "confidence": "high",
+     "forks": 1,
+     "org": "Clockwork"
+    },
+    {
      "confidence": "medium",
      "forks": 1,
      "org": "Finpause"
@@ -1636,11 +1625,6 @@
     {
      "confidence": "high",
      "forks": 1,
-     "org": "University of Southern California"
-    },
-    {
-     "confidence": "high",
-     "forks": 1,
      "org": "University of Texas at Austin"
     },
     {
@@ -1651,11 +1635,11 @@
    ],
    "forks": 21,
    "forks_90d": 21,
-   "forks_internal_90d": 3,
-   "forks_unattributed_90d": 6,
+   "forks_internal_90d": 4,
+   "forks_unattributed_90d": 5,
    "full_name": "dsx-ai-factory/attribution",
    "homepage": "",
-   "internal_contributions": 565,
+   "internal_contributions": 540,
    "issues_closed_30d": 25,
    "issues_opened_30d": 38,
    "language": "Python",
@@ -1674,7 +1658,7 @@
    "open_prs": 31,
    "owner": "dsx-ai-factory",
    "prs_merged_30d": 104,
-   "prs_opened_30d": 118,
+   "prs_opened_30d": 117,
    "pushed_at": "2026-12-28T03:36:55Z",
    "recent_releases": [
     {
@@ -1727,23 +1711,23 @@
    "active_internal_90d": 13,
    "archived": false,
    "closed_issues": 32,
-   "closed_prs": 69,
-   "commits_30d": 14,
-   "commits_total": 230,
+   "closed_prs": 70,
+   "commits_30d": 18,
+   "commits_total": 234,
    "commits_weekly": [
-    5,
+    3,
     7,
-    4,
-    10,
-    10,
     5,
-    9,
-    1,
+    12,
+    8,
+    7,
     7,
     3,
-    6,
+    4,
+    5,
+    4,
     1,
-    0
+    4
    ],
    "contributors": 24,
    "created_at": "2026-08-04T16:55:16Z",
@@ -1829,7 +1813,7 @@
    "forks_unattributed_90d": 3,
    "full_name": "dsx-ai-factory/cluster-api-provider-nico",
    "homepage": "",
-   "internal_contributions": 103,
+   "internal_contributions": 104,
    "issues_closed_30d": 9,
    "issues_opened_30d": 13,
    "language": "Go",
@@ -1842,14 +1826,14 @@
     "url": "https://github.com/dsx-ai-factory/cluster-api-provider-nico/releases/tag/v0.4.0-rc.1"
    },
    "license": "Apache-2.0",
-   "merged_prs": 214,
+   "merged_prs": 218,
    "name": "cluster-api-provider-nico",
    "open_issues": 19,
-   "open_prs": 18,
+   "open_prs": 16,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 14,
-   "prs_opened_30d": 25,
-   "pushed_at": "2026-12-29T14:49:34Z",
+   "prs_merged_30d": 18,
+   "prs_opened_30d": 28,
+   "pushed_at": "2026-12-30T14:23:46Z",
    "recent_releases": [
     {
      "isPrerelease": true,
@@ -1889,8 +1873,8 @@
    ],
    "releases": 25,
    "stars": 30,
-   "stars_30d": 5,
-   "stars_7d": 1,
+   "stars_30d": 4,
+   "stars_7d": 0,
    "topics": [
     "bare-metal",
     "cluster-api",
@@ -1914,13 +1898,13 @@
     0,
     1,
     0,
-    0,
+    1,
     2,
-    10,
+    9,
     4,
     1,
-    3,
     4,
+    3,
     2,
     4,
     0
@@ -1977,7 +1961,7 @@
    "forks_unattributed_90d": 1,
    "full_name": "dsx-ai-factory/community",
    "homepage": "",
-   "internal_contributions": 50,
+   "internal_contributions": 49,
    "issues_closed_30d": 1,
    "issues_opened_30d": 1,
    "language": null,
@@ -2014,15 +1998,15 @@
     1,
     1,
     2,
+    2,
+    1,
+    2,
+    0,
+    1,
     0,
     3,
     1,
     1,
-    1,
-    0,
-    2,
-    1,
-    2,
     0
    ],
    "contributors": 20,
@@ -2174,18 +2158,18 @@
    "commits_30d": 3,
    "commits_total": 246,
    "commits_weekly": [
-    8,
+    7,
     0,
+    13,
+    23,
+    20,
+    23,
     5,
-    29,
-    18,
-    27,
+    4,
     0,
-    8,
-    1,
     0,
-    1,
-    2,
+    3,
+    0,
     0
    ],
    "contributors": 15,
@@ -2313,10 +2297,10 @@
     0,
     232,
     189,
-    3,
-    96,
-    80,
-    43,
+    11,
+    88,
+    82,
+    41,
     0
    ],
    "contributors": 5,
@@ -2375,14 +2359,14 @@
    "watchers": 0
   },
   {
-   "active_contributors_90d": 6,
-   "active_external_90d": 2,
-   "active_internal_90d": 4,
+   "active_contributors_90d": 4,
+   "active_external_90d": 1,
+   "active_internal_90d": 3,
    "archived": false,
    "closed_issues": 22,
    "closed_prs": 6,
-   "commits_30d": 0,
-   "commits_total": 63,
+   "commits_30d": 1,
+   "commits_total": 64,
    "commits_weekly": [
     1,
     0,
@@ -2396,7 +2380,7 @@
     0,
     0,
     0,
-    0
+    1
    ],
    "contributors": 10,
    "created_at": "2025-04-18T20:26:20Z",
@@ -2408,25 +2392,14 @@
      "contributions": 2,
      "org": "Microsoft",
      "people": 1
-    },
-    {
-     "confidence": "high",
-     "contributions": 1,
-     "org": "Lambda",
-     "people": 1
     }
    ],
-   "external_prs_90d": 2,
+   "external_prs_90d": 1,
    "external_unattributed": {
     "contributions": 0,
     "people": 0
    },
    "fork_orgs": [
-    {
-     "confidence": "high",
-     "forks": 1,
-     "org": "Lambda"
-    },
     {
      "confidence": "medium",
      "forks": 1,
@@ -2434,33 +2407,40 @@
     }
    ],
    "forks": 38,
-   "forks_90d": 6,
-   "forks_internal_90d": 3,
+   "forks_90d": 4,
+   "forks_internal_90d": 2,
    "forks_unattributed_90d": 1,
    "full_name": "dsx-ai-factory/exemplar-performance",
    "homepage": "",
-   "internal_contributions": 14,
+   "internal_contributions": 15,
    "issues_closed_30d": 0,
    "issues_opened_30d": 0,
    "language": "Python",
    "language_color": "#3572A5",
    "latest_release": {
     "isPrerelease": false,
-    "name": "",
-    "publishedAt": "2026-11-04T23:02:11Z",
-    "tagName": "v26.10.02",
-    "url": "https://github.com/dsx-ai-factory/exemplar-performance/releases/tag/v26.10.02"
+    "name": "v27.01.00",
+    "publishedAt": "2026-12-30T01:49:43Z",
+    "tagName": "v27.01.00",
+    "url": "https://github.com/dsx-ai-factory/exemplar-performance/releases/tag/v27.01.00"
    },
    "license": "Apache-2.0",
-   "merged_prs": 42,
+   "merged_prs": 43,
    "name": "exemplar-performance",
    "open_issues": 2,
    "open_prs": 2,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 0,
-   "prs_opened_30d": 0,
-   "pushed_at": "2026-11-21T20:22:55Z",
+   "prs_merged_30d": 1,
+   "prs_opened_30d": 1,
+   "pushed_at": "2026-12-30T01:51:40Z",
    "recent_releases": [
+    {
+     "isPrerelease": false,
+     "name": "v27.01.00",
+     "publishedAt": "2026-12-30T01:49:43Z",
+     "tagName": "v27.01.00",
+     "url": "https://github.com/dsx-ai-factory/exemplar-performance/releases/tag/v27.01.00"
+    },
     {
      "isPrerelease": false,
      "name": "",
@@ -2488,16 +2468,9 @@
      "publishedAt": "2026-10-21T21:35:51Z",
      "tagName": "v26.10.00",
      "url": "https://github.com/dsx-ai-factory/exemplar-performance/releases/tag/v26.10.00"
-    },
-    {
-     "isPrerelease": false,
-     "name": "",
-     "publishedAt": "2026-08-26T18:22:40Z",
-     "tagName": "v26.08.01",
-     "url": "https://github.com/dsx-ai-factory/exemplar-performance/releases/tag/v26.08.01"
     }
    ],
-   "releases": 37,
+   "releases": 38,
    "stars": 127,
    "stars_30d": 4,
    "stars_7d": 0,
@@ -2519,8 +2492,8 @@
     0,
     0,
     0,
-    0,
-    25,
+    12,
+    13,
     0,
     0,
     0,
@@ -2578,28 +2551,28 @@
    "watchers": 0
   },
   {
-   "active_contributors_90d": 14,
-   "active_external_90d": 9,
+   "active_contributors_90d": 13,
+   "active_external_90d": 8,
    "active_internal_90d": 5,
    "archived": false,
    "closed_issues": 15,
    "closed_prs": 47,
-   "commits_30d": 16,
-   "commits_total": 284,
+   "commits_30d": 17,
+   "commits_total": 285,
    "commits_weekly": [
-    14,
+    8,
     0,
     0,
-    4,
     5,
-    3,
-    5,
+    4,
+    4,
+    4,
     0,
-    1,
-    7,
+    2,
+    8,
     4,
-    4,
-    0
+    2,
+    1
    ],
    "contributors": 17,
    "created_at": "2025-08-27T22:10:50Z",
@@ -2640,12 +2613,6 @@
      "confidence": "high",
      "contributions": 1,
      "org": "NTT DATA",
-     "people": 1
-    },
-    {
-     "confidence": "high",
-     "contributions": 1,
-     "org": "Outschool",
      "people": 1
     }
    ],
@@ -2692,7 +2659,7 @@
    "forks_unattributed_90d": 2,
    "full_name": "dsx-ai-factory/fleet-intelligence-agent",
    "homepage": "https://docs.nvidia.com/fleet-intel/agent",
-   "internal_contributions": 63,
+   "internal_contributions": 65,
    "issues_closed_30d": 7,
    "issues_opened_30d": 8,
    "language": "Go",
@@ -2705,14 +2672,14 @@
     "url": "https://github.com/dsx-ai-factory/fleet-intelligence-agent/releases/tag/v1.6.1"
    },
    "license": "Apache-2.0",
-   "merged_prs": 279,
+   "merged_prs": 280,
    "name": "fleet-intelligence-agent",
    "open_issues": 1,
-   "open_prs": 21,
+   "open_prs": 24,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 19,
-   "prs_opened_30d": 22,
-   "pushed_at": "2026-12-18T17:40:36Z",
+   "prs_merged_30d": 20,
+   "prs_opened_30d": 26,
+   "pushed_at": "2026-12-30T01:28:53Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -2765,22 +2732,22 @@
    "archived": false,
    "closed_issues": 7,
    "closed_prs": 15,
-   "commits_30d": 14,
-   "commits_total": 129,
+   "commits_30d": 16,
+   "commits_total": 131,
    "commits_weekly": [
     5,
     5,
     2,
-    9,
-    11,
-    5,
+    13,
+    8,
     7,
+    6,
+    6,
+    3,
+    6,
     5,
-    5,
-    5,
-    4,
-    5,
-    0
+    2,
+    2
    ],
    "contributors": 7,
    "created_at": "2026-06-24T19:06:37Z",
@@ -2805,7 +2772,7 @@
    "forks_unattributed_90d": 1,
    "full_name": "dsx-ai-factory/fleet-intelligence-oob-collector",
    "homepage": "https://docs.nvidia.com/fleet-intel/oob-collector",
-   "internal_contributions": 151,
+   "internal_contributions": 150,
    "issues_closed_30d": 1,
    "issues_opened_30d": 2,
    "language": "Rust",
@@ -2818,14 +2785,14 @@
     "url": "https://github.com/dsx-ai-factory/fleet-intelligence-oob-collector/releases/tag/v1.1.0"
    },
    "license": "Apache-2.0",
-   "merged_prs": 118,
+   "merged_prs": 120,
    "name": "fleet-intelligence-oob-collector",
    "open_issues": 2,
-   "open_prs": 6,
+   "open_prs": 4,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 20,
+   "prs_merged_30d": 22,
    "prs_opened_30d": 28,
-   "pushed_at": "2026-12-29T00:18:15Z",
+   "pushed_at": "2026-12-30T00:30:03Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -2872,27 +2839,27 @@
    "watchers": 1
   },
   {
-   "active_contributors_90d": 36,
+   "active_contributors_90d": 37,
    "active_external_90d": 9,
-   "active_internal_90d": 27,
+   "active_internal_90d": 28,
    "archived": false,
    "closed_issues": 68,
-   "closed_prs": 38,
+   "closed_prs": 39,
    "commits_30d": 51,
    "commits_total": 267,
    "commits_weekly": [
-    17,
-    22,
-    24,
-    11,
-    24,
-    11,
-    14,
-    22,
-    14,
     15,
+    21,
+    21,
+    15,
+    20,
+    15,
+    10,
+    27,
+    10,
+    17,
     18,
-    16,
+    12,
     0
    ],
    "contributors": 33,
@@ -3001,13 +2968,13 @@
      "org": "Skelf Research"
     }
    ],
-   "forks": 26,
-   "forks_90d": 26,
+   "forks": 27,
+   "forks_90d": 27,
    "forks_internal_90d": 11,
-   "forks_unattributed_90d": 5,
+   "forks_unattributed_90d": 6,
    "full_name": "dsx-ai-factory/health-validation",
    "homepage": "https://docs.nvidia.com/health-validation",
-   "internal_contributions": 358,
+   "internal_contributions": 356,
    "issues_closed_30d": 23,
    "issues_opened_30d": 50,
    "language": "Go",
@@ -3026,8 +2993,8 @@
    "open_prs": 15,
    "owner": "dsx-ai-factory",
    "prs_merged_30d": 56,
-   "prs_opened_30d": 58,
-   "pushed_at": "2026-12-28T15:49:42Z",
+   "prs_opened_30d": 59,
+   "pushed_at": "2026-12-30T03:51:58Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -3074,28 +3041,28 @@
    "watchers": 0
   },
   {
-   "active_contributors_90d": 124,
-   "active_external_90d": 39,
+   "active_contributors_90d": 122,
+   "active_external_90d": 37,
    "active_internal_90d": 85,
    "archived": false,
-   "closed_issues": 2909,
-   "closed_prs": 968,
-   "commits_30d": 581,
-   "commits_total": 5851,
+   "closed_issues": 2910,
+   "closed_prs": 969,
+   "commits_30d": 590,
+   "commits_total": 5862,
    "commits_weekly": [
-    178,
-    142,
+    167,
     146,
-    206,
-    179,
-    208,
-    156,
-    145,
-    85,
+    166,
+    197,
+    172,
+    212,
+    138,
+    152,
+    88,
     162,
-    181,
-    185,
-    16
+    189,
+    146,
+    25
    ],
    "contributors": 173,
    "created_at": "2025-11-05T22:23:34Z",
@@ -3104,8 +3071,14 @@
    "external_orgs": [
     {
      "confidence": "high",
-     "contributions": 46,
+     "contributions": 45,
      "org": "Microsoft",
+     "people": 1
+    },
+    {
+     "confidence": "high",
+     "contributions": 30,
+     "org": "crusoecloud",
      "people": 1
     },
     {
@@ -3113,12 +3086,6 @@
      "contributions": 29,
      "org": "Mirantis",
      "people": 5
-    },
-    {
-     "confidence": "high",
-     "contributions": 28,
-     "org": "crusoecloud",
-     "people": 1
     },
     {
      "confidence": "medium",
@@ -3134,9 +3101,9 @@
     },
     {
      "confidence": "medium",
-     "contributions": 18,
+     "contributions": 16,
      "org": "Verda Cloud",
-     "people": 2
+     "people": 1
     },
     {
      "confidence": "high",
@@ -3171,6 +3138,12 @@
     {
      "confidence": "high",
      "contributions": 4,
+     "org": "Stony Brook University",
+     "people": 1
+    },
+    {
+     "confidence": "high",
+     "contributions": 4,
      "org": "Yunova",
      "people": 1
     },
@@ -3178,12 +3151,6 @@
      "confidence": "high",
      "contributions": 2,
      "org": "Lambda",
-     "people": 1
-    },
-    {
-     "confidence": "high",
-     "contributions": 2,
-     "org": "Stony Brook University",
      "people": 1
     },
     {
@@ -3247,10 +3214,10 @@
      "people": 1
     }
    ],
-   "external_prs_90d": 143,
+   "external_prs_90d": 147,
    "external_unattributed": {
-    "contributions": 47,
-    "people": 7
+    "contributions": 46,
+    "people": 6
    },
    "fork_orgs": [
     {
@@ -3384,11 +3351,6 @@
      "org": "Red Hat Ecosystem Edge engineering"
     },
     {
-     "confidence": "medium",
-     "forks": 1,
-     "org": "ReportPortal"
-    },
-    {
      "confidence": "high",
      "forks": 1,
      "org": "Scherm"
@@ -3425,14 +3387,14 @@
     }
    ],
    "forks": 271,
-   "forks_90d": 76,
+   "forks_90d": 75,
    "forks_internal_90d": 14,
    "forks_unattributed_90d": 23,
    "full_name": "dsx-ai-factory/infra-controller",
    "homepage": "https://docs.nvidia.com/infra-controller",
-   "internal_contributions": 2618,
-   "issues_closed_30d": 403,
-   "issues_opened_30d": 440,
+   "internal_contributions": 2580,
+   "issues_closed_30d": 404,
+   "issues_opened_30d": 458,
    "language": "Rust",
    "language_color": "#dea584",
    "latest_release": {
@@ -3443,14 +3405,14 @@
     "url": "https://github.com/dsx-ai-factory/infra-controller/releases/tag/v2.4.3"
    },
    "license": "Apache-2.0",
-   "merged_prs": 5781,
+   "merged_prs": 5793,
    "name": "infra-controller",
-   "open_issues": 977,
+   "open_issues": 994,
    "open_prs": 202,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 634,
-   "prs_opened_30d": 752,
-   "pushed_at": "2026-12-29T13:21:20Z",
+   "prs_merged_30d": 646,
+   "prs_opened_30d": 764,
+   "pushed_at": "2026-12-30T03:51:08Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -3501,24 +3463,24 @@
    "active_external_90d": 26,
    "active_internal_90d": 12,
    "archived": false,
-   "closed_issues": 140,
-   "closed_prs": 108,
-   "commits_30d": 64,
-   "commits_total": 591,
+   "closed_issues": 142,
+   "closed_prs": 109,
+   "commits_30d": 48,
+   "commits_total": 594,
    "commits_weekly": [
-    40,
-    18,
-    24,
-    62,
-    16,
-    29,
-    12,
-    126,
-    57,
-    8,
-    8,
-    12,
-    9
+    38,
+    20,
+    66,
+    19,
+    22,
+    22,
+    46,
+    110,
+    42,
+    6,
+    7,
+    13,
+    10
    ],
    "contributors": 45,
    "created_at": "2024-07-28T13:29:46Z",
@@ -3557,7 +3519,7 @@
     },
     {
      "confidence": "high",
-     "contributions": 3,
+     "contributions": 4,
      "org": "Lambda",
      "people": 1
     },
@@ -3610,9 +3572,9 @@
      "people": 1
     }
    ],
-   "external_prs_90d": 64,
+   "external_prs_90d": 68,
    "external_unattributed": {
-    "contributions": 20,
+    "contributions": 25,
     "people": 8
    },
    "fork_orgs": [
@@ -3698,9 +3660,9 @@
    "forks_unattributed_90d": 11,
    "full_name": "dsx-ai-factory/model-streamer",
    "homepage": "",
-   "internal_contributions": 551,
+   "internal_contributions": 542,
    "issues_closed_30d": 35,
-   "issues_opened_30d": 83,
+   "issues_opened_30d": 84,
    "language": "C++",
    "language_color": "#f34b7d",
    "latest_release": {
@@ -3711,14 +3673,14 @@
     "url": "https://github.com/dsx-ai-factory/model-streamer/releases/tag/0.18.1"
    },
    "license": "Apache-2.0",
-   "merged_prs": 226,
+   "merged_prs": 229,
    "name": "model-streamer",
    "open_issues": 73,
-   "open_prs": 35,
+   "open_prs": 36,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 46,
-   "prs_opened_30d": 106,
-   "pushed_at": "2026-12-29T14:53:33Z",
+   "prs_merged_30d": 48,
+   "prs_opened_30d": 101,
+   "pushed_at": "2026-12-30T14:20:50Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -3758,8 +3720,8 @@
    ],
    "releases": 31,
    "stars": 426,
-   "stars_30d": 11,
-   "stars_7d": 3,
+   "stars_30d": 8,
+   "stars_7d": 1,
    "topics": [],
    "url": "https://github.com/dsx-ai-factory/model-streamer",
    "watchers": 6
@@ -3770,23 +3732,23 @@
    "active_internal_90d": 11,
    "archived": false,
    "closed_issues": 23,
-   "closed_prs": 113,
-   "commits_30d": 66,
-   "commits_total": 470,
+   "closed_prs": 115,
+   "commits_30d": 70,
+   "commits_total": 474,
    "commits_weekly": [
-    4,
-    24,
-    21,
-    20,
-    16,
+    3,
+    25,
+    25,
+    17,
+    15,
+    8,
+    15,
+    25,
     9,
     10,
-    30,
-    6,
-    11,
     21,
-    15,
-    18
+    29,
+    5
    ],
    "contributors": 19,
    "created_at": "2026-05-21T20:26:37Z",
@@ -3872,28 +3834,35 @@
    "forks_unattributed_90d": 4,
    "full_name": "dsx-ai-factory/nv-config-manager",
    "homepage": "https://docs.nvidia.com/switch-infrastructure/config-manager",
-   "internal_contributions": 425,
+   "internal_contributions": 432,
    "issues_closed_30d": 5,
    "issues_opened_30d": 11,
    "language": "Python",
    "language_color": "#3572A5",
    "latest_release": {
     "isPrerelease": false,
-    "name": "NVIDIA Config Manager 1.4.4",
-    "publishedAt": "2026-12-10T19:47:10Z",
-    "tagName": "1.4.4",
-    "url": "https://github.com/dsx-ai-factory/nv-config-manager/releases/tag/1.4.4"
+    "name": "NVIDIA Config Manager 1.4.5",
+    "publishedAt": "2026-12-29T21:00:07Z",
+    "tagName": "1.4.5",
+    "url": "https://github.com/dsx-ai-factory/nv-config-manager/releases/tag/1.4.5"
    },
    "license": "Apache-2.0",
-   "merged_prs": 523,
+   "merged_prs": 528,
    "name": "nv-config-manager",
    "open_issues": 12,
-   "open_prs": 47,
+   "open_prs": 44,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 75,
-   "prs_opened_30d": 106,
-   "pushed_at": "2026-12-29T00:33:29Z",
+   "prs_merged_30d": 80,
+   "prs_opened_30d": 110,
+   "pushed_at": "2026-12-30T02:26:08Z",
    "recent_releases": [
+    {
+     "isPrerelease": false,
+     "name": "NVIDIA Config Manager 1.4.5",
+     "publishedAt": "2026-12-29T21:00:07Z",
+     "tagName": "1.4.5",
+     "url": "https://github.com/dsx-ai-factory/nv-config-manager/releases/tag/1.4.5"
+    },
     {
      "isPrerelease": false,
      "name": "NVIDIA Config Manager 1.4.4",
@@ -3921,48 +3890,41 @@
      "publishedAt": "2026-10-30T20:27:26Z",
      "tagName": "1.4.1",
      "url": "https://github.com/dsx-ai-factory/nv-config-manager/releases/tag/1.4.1"
-    },
-    {
-     "isPrerelease": false,
-     "name": "NVIDIA Config Manager 1.4.0",
-     "publishedAt": "2026-10-22T15:36:52Z",
-     "tagName": "1.4.0",
-     "url": "https://github.com/dsx-ai-factory/nv-config-manager/releases/tag/1.4.0"
     }
    ],
-   "releases": 9,
+   "releases": 10,
    "stars": 51,
-   "stars_30d": 4,
-   "stars_7d": 1,
+   "stars_30d": 3,
+   "stars_7d": 0,
    "topics": [],
    "url": "https://github.com/dsx-ai-factory/nv-config-manager",
    "watchers": 0
   },
   {
-   "active_contributors_90d": 22,
-   "active_external_90d": 7,
-   "active_internal_90d": 15,
+   "active_contributors_90d": 24,
+   "active_external_90d": 8,
+   "active_internal_90d": 16,
    "archived": false,
    "closed_issues": 21,
    "closed_prs": 24,
-   "commits_30d": 22,
-   "commits_total": 521,
+   "commits_30d": 25,
+   "commits_total": 524,
    "commits_weekly": [
-    14,
-    4,
-    11,
-    22,
-    10,
-    1,
-    8,
-    1,
-    0,
-    11,
-    5,
+    12,
     2,
-    4
+    15,
+    21,
+    7,
+    1,
+    9,
+    0,
+    4,
+    7,
+    6,
+    2,
+    6
    ],
-   "contributors": 30,
+   "contributors": 32,
    "created_at": "2025-12-02T20:59:22Z",
    "default_branch": "main",
    "description": "NVIDIA's Redfish next generation redfish crate",
@@ -3994,6 +3956,12 @@
     {
      "confidence": "high",
      "contributions": 2,
+     "org": "Alten",
+     "people": 1
+    },
+    {
+     "confidence": "high",
+     "contributions": 2,
      "org": "Armada",
      "people": 1
     },
@@ -4004,7 +3972,7 @@
      "people": 1
     }
    ],
-   "external_prs_90d": 15,
+   "external_prs_90d": 16,
    "external_unattributed": {
     "contributions": 2,
     "people": 1
@@ -4036,34 +4004,41 @@
      "org": "The Lustre Collective"
     }
    ],
-   "forks": 31,
-   "forks_90d": 12,
-   "forks_internal_90d": 2,
+   "forks": 33,
+   "forks_90d": 13,
+   "forks_internal_90d": 3,
    "forks_unattributed_90d": 5,
    "full_name": "dsx-ai-factory/nv-redfish",
    "homepage": "",
-   "internal_contributions": 160,
+   "internal_contributions": 153,
    "issues_closed_30d": 0,
    "issues_opened_30d": 0,
    "language": "Rust",
    "language_color": "#dea584",
    "latest_release": {
     "isPrerelease": false,
-    "name": "v0.25.0",
-    "publishedAt": "2026-12-15T20:26:28Z",
-    "tagName": "v0.25.0",
-    "url": "https://github.com/dsx-ai-factory/nv-redfish/releases/tag/v0.25.0"
+    "name": "v0.26.0",
+    "publishedAt": "2026-12-30T01:00:18Z",
+    "tagName": "v0.26.0",
+    "url": "https://github.com/dsx-ai-factory/nv-redfish/releases/tag/v0.26.0"
    },
    "license": "Apache-2.0",
-   "merged_prs": 307,
+   "merged_prs": 310,
    "name": "nv-redfish",
    "open_issues": 0,
    "open_prs": 2,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 22,
-   "prs_opened_30d": 20,
-   "pushed_at": "2026-12-29T01:07:36Z",
+   "prs_merged_30d": 25,
+   "prs_opened_30d": 23,
+   "pushed_at": "2026-12-30T01:00:18Z",
    "recent_releases": [
+    {
+     "isPrerelease": false,
+     "name": "v0.26.0",
+     "publishedAt": "2026-12-30T01:00:18Z",
+     "tagName": "v0.26.0",
+     "url": "https://github.com/dsx-ai-factory/nv-redfish/releases/tag/v0.26.0"
+    },
     {
      "isPrerelease": false,
      "name": "v0.25.0",
@@ -4091,19 +4066,12 @@
      "publishedAt": "2026-12-02T19:17:33Z",
      "tagName": "v0.23.0",
      "url": "https://github.com/dsx-ai-factory/nv-redfish/releases/tag/v0.23.0"
-    },
-    {
-     "isPrerelease": false,
-     "name": "v0.11.1",
-     "publishedAt": "2026-11-24T15:22:29Z",
-     "tagName": "v0.11.1",
-     "url": "https://github.com/dsx-ai-factory/nv-redfish/releases/tag/v0.11.1"
     }
    ],
-   "releases": 56,
+   "releases": 57,
    "stars": 44,
    "stars_30d": 2,
-   "stars_7d": 2,
+   "stars_7d": 1,
    "topics": [],
    "url": "https://github.com/dsx-ai-factory/nv-redfish",
    "watchers": 3
@@ -4119,15 +4087,15 @@
    "commits_total": 49,
    "commits_weekly": [
     0,
-    0,
-    9,
-    9,
+    3,
+    7,
+    8,
     3,
     0,
-    1,
-    3,
-    0,
-    4,
+    2,
+    2,
+    2,
+    2,
     2,
     1,
     0
@@ -4139,14 +4107,14 @@
    "external_orgs": [
     {
      "confidence": "high",
-     "contributions": 5,
-     "org": "Red Hat",
+     "contributions": 3,
+     "org": "Yunova",
      "people": 1
     },
     {
      "confidence": "high",
-     "contributions": 3,
-     "org": "Yunova",
+     "contributions": 2,
+     "org": "Red Hat",
      "people": 1
     },
     {
@@ -4156,7 +4124,7 @@
      "people": 1
     }
    ],
-   "external_prs_90d": 7,
+   "external_prs_90d": 4,
    "external_unattributed": {
     "contributions": 0,
     "people": 0
@@ -4232,12 +4200,12 @@
    "commits_30d": 0,
    "commits_total": 91,
    "commits_weekly": [
-    0,
-    4,
-    5,
-    0,
     1,
     3,
+    5,
+    0,
+    3,
+    1,
     0,
     0,
     0,
@@ -4341,15 +4309,15 @@
    "commits_weekly": [
     0,
     0,
-    0,
-    5,
-    9,
-    5,
+    1,
+    8,
     6,
+    7,
+    3,
     4,
     1,
-    2,
-    1,
+    3,
+    0,
     0,
     0
    ],
@@ -4443,28 +4411,28 @@
    "watchers": 2
   },
   {
-   "active_contributors_90d": 75,
-   "active_external_90d": 26,
+   "active_contributors_90d": 76,
+   "active_external_90d": 27,
    "active_internal_90d": 49,
    "archived": false,
-   "closed_issues": 1395,
-   "closed_prs": 323,
-   "commits_30d": 251,
-   "commits_total": 2183,
+   "closed_issues": 1398,
+   "closed_prs": 325,
+   "commits_30d": 254,
+   "commits_total": 2188,
    "commits_weekly": [
-    69,
-    67,
-    89,
-    80,
-    64,
-    85,
-    85,
-    42,
-    65,
-    70,
-    92,
-    56,
-    9
+    63,
+    73,
+    95,
+    74,
+    63,
+    82,
+    78,
+    54,
+    53,
+    72,
+    96,
+    43,
+    13
    ],
    "contributors": 75,
    "created_at": "2026-04-01T19:22:14Z",
@@ -4500,6 +4468,12 @@
      "contributions": 3,
      "org": "alumni.usp.br",
      "people": 1
+    },
+    {
+     "confidence": "high",
+     "contributions": 2,
+     "org": "VIT Pune",
+     "people": 2
     },
     {
      "confidence": "low",
@@ -4564,17 +4538,11 @@
     {
      "confidence": "high",
      "contributions": 1,
-     "org": "VIT Pune",
-     "people": 1
-    },
-    {
-     "confidence": "high",
-     "contributions": 1,
      "org": "ZeroOps",
      "people": 1
     }
    ],
-   "external_prs_90d": 30,
+   "external_prs_90d": 31,
    "external_unattributed": {
     "contributions": 13,
     "people": 9
@@ -4653,11 +4621,6 @@
     {
      "confidence": "high",
      "forks": 1,
-     "org": "Ssss123ss"
-    },
-    {
-     "confidence": "high",
-     "forks": 1,
      "org": "Tesla"
     },
     {
@@ -4682,33 +4645,40 @@
     }
    ],
    "forks": 123,
-   "forks_90d": 50,
-   "forks_internal_90d": 13,
+   "forks_90d": 47,
+   "forks_internal_90d": 11,
    "forks_unattributed_90d": 17,
    "full_name": "dsx-ai-factory/nvcf",
    "homepage": "https://docs.nvidia.com/nvcf/overview",
-   "internal_contributions": 1789,
-   "issues_closed_30d": 203,
+   "internal_contributions": 1784,
+   "issues_closed_30d": 206,
    "issues_opened_30d": 229,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
     "isPrerelease": false,
-    "name": "deploy/helm/nvca-operator/v1.42.1",
-    "publishedAt": "2026-12-29T06:42:08Z",
-    "tagName": "deploy/helm/nvca-operator/v1.42.1",
-    "url": "https://github.com/dsx-ai-factory/nvcf/releases/tag/deploy/helm/nvca-operator/v1.42.1"
+    "name": "deploy/helm/nats-auth-callout/v1.4.5",
+    "publishedAt": "2026-12-30T09:21:08Z",
+    "tagName": "deploy/helm/nats-auth-callout/v1.4.5",
+    "url": "https://github.com/dsx-ai-factory/nvcf/releases/tag/deploy/helm/nats-auth-callout/v1.4.5"
    },
    "license": "Apache-2.0",
-   "merged_prs": 2011,
+   "merged_prs": 2016,
    "name": "nvcf",
-   "open_issues": 412,
-   "open_prs": 254,
+   "open_issues": 409,
+   "open_prs": 250,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 271,
-   "prs_opened_30d": 439,
-   "pushed_at": "2026-12-29T12:51:48Z",
+   "prs_merged_30d": 274,
+   "prs_opened_30d": 436,
+   "pushed_at": "2026-12-30T09:50:16Z",
    "recent_releases": [
+    {
+     "isPrerelease": false,
+     "name": "deploy/helm/nats-auth-callout/v1.4.5",
+     "publishedAt": "2026-12-30T09:21:08Z",
+     "tagName": "deploy/helm/nats-auth-callout/v1.4.5",
+     "url": "https://github.com/dsx-ai-factory/nvcf/releases/tag/deploy/helm/nats-auth-callout/v1.4.5"
+    },
     {
      "isPrerelease": false,
      "name": "deploy/helm/nvca-operator/v1.42.1",
@@ -4736,19 +4706,12 @@
      "publishedAt": "2026-12-29T06:41:09Z",
      "tagName": "src/compute-plane-services/worker-task/v1.3.5",
      "url": "https://github.com/dsx-ai-factory/nvcf/releases/tag/src/compute-plane-services/worker-task/v1.3.5"
-    },
-    {
-     "isPrerelease": false,
-     "name": "src/compute-plane-services/image-credential-helper/v0.12.5",
-     "publishedAt": "2026-12-29T06:41:04Z",
-     "tagName": "src/compute-plane-services/image-credential-helper/v0.12.5",
-     "url": "https://github.com/dsx-ai-factory/nvcf/releases/tag/src/compute-plane-services/image-credential-helper/v0.12.5"
     }
    ],
-   "releases": 3868,
+   "releases": 3869,
    "stars": 276,
    "stars_30d": 4,
-   "stars_7d": 1,
+   "stars_7d": 0,
    "topics": [
     "cloud-functions",
     "gpu",
@@ -4766,23 +4729,23 @@
    "active_internal_90d": 11,
    "archived": false,
    "closed_issues": 3,
-   "closed_prs": 28,
-   "commits_30d": 33,
-   "commits_total": 68,
+   "closed_prs": 30,
+   "commits_30d": 36,
+   "commits_total": 71,
    "commits_weekly": [
     0,
     0,
-    1,
+    4,
+    8,
+    0,
+    5,
+    8,
     9,
-    2,
-    3,
-    9,
-    6,
-    9,
-    9,
-    9,
-    9,
-    2
+    5,
+    15,
+    7,
+    5,
+    5
    ],
    "contributors": 11,
    "created_at": "2026-10-19T14:06:06Z",
@@ -4804,7 +4767,7 @@
     {
      "confidence": "high",
      "contributions": 2,
-     "org": "clockwork.io",
+     "org": "Clockwork",
      "people": 1
     },
     {
@@ -4833,6 +4796,11 @@
     {
      "confidence": "high",
      "forks": 1,
+     "org": "Clockwork"
+    },
+    {
+     "confidence": "high",
+     "forks": 1,
      "org": "Meta"
     },
     {
@@ -4853,11 +4821,6 @@
     {
      "confidence": "high",
      "forks": 1,
-     "org": "University of Southern California"
-    },
-    {
-     "confidence": "high",
-     "forks": 1,
      "org": "Yunova"
     }
    ],
@@ -4867,7 +4830,7 @@
    "forks_unattributed_90d": 1,
    "full_name": "dsx-ai-factory/NVIDIA-Recovery",
    "homepage": "",
-   "internal_contributions": 142,
+   "internal_contributions": 166,
    "issues_closed_30d": 1,
    "issues_opened_30d": 0,
    "language": "Python",
@@ -4880,14 +4843,14 @@
     "url": "https://github.com/dsx-ai-factory/NVIDIA-Recovery/releases/tag/v1.0.1"
    },
    "license": "Apache-2.0",
-   "merged_prs": 67,
+   "merged_prs": 70,
    "name": "NVIDIA-Recovery",
    "open_issues": 0,
-   "open_prs": 36,
+   "open_prs": 52,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 33,
-   "prs_opened_30d": 54,
-   "pushed_at": "2026-12-29T04:03:21Z",
+   "prs_merged_30d": 36,
+   "prs_opened_30d": 75,
+   "pushed_at": "2026-12-30T03:58:02Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -4915,18 +4878,18 @@
    "commits_30d": 31,
    "commits_total": 365,
    "commits_weekly": [
-    12,
+    8,
     4,
-    3,
-    16,
-    14,
-    22,
-    0,
     6,
+    14,
+    19,
+    16,
+    2,
+    4,
     0,
     2,
-    26,
-    3,
+    27,
+    2,
     0
    ],
    "contributors": 19,
@@ -4957,9 +4920,9 @@
    "forks_unattributed_90d": 0,
    "full_name": "dsx-ai-factory/nvidia-workload-identity",
    "homepage": "https://docs.nvidia.com/workload-identity",
-   "internal_contributions": 212,
+   "internal_contributions": 210,
    "issues_closed_30d": 12,
-   "issues_opened_30d": 14,
+   "issues_opened_30d": 15,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
@@ -4972,12 +4935,12 @@
    "license": "Apache-2.0",
    "merged_prs": 103,
    "name": "nvidia-workload-identity",
-   "open_issues": 2,
-   "open_prs": 3,
+   "open_issues": 3,
+   "open_prs": 4,
    "owner": "dsx-ai-factory",
    "prs_merged_30d": 18,
-   "prs_opened_30d": 20,
-   "pushed_at": "2026-12-28T21:28:29Z",
+   "prs_opened_30d": 21,
+   "pushed_at": "2026-12-30T01:59:27Z",
    "recent_releases": [
     {
      "isPrerelease": true,
@@ -5028,33 +4991,33 @@
    "active_external_90d": 31,
    "active_internal_90d": 75,
    "archived": false,
-   "closed_issues": 297,
-   "closed_prs": 421,
-   "commits_30d": 251,
-   "commits_total": 1938,
+   "closed_issues": 300,
+   "closed_prs": 427,
+   "commits_30d": 261,
+   "commits_total": 1948,
    "commits_weekly": [
-    113,
-    206,
-    191,
-    82,
+    106,
+    212,
+    189,
+    74,
     78,
-    71,
-    55,
-    52,
-    39,
-    40,
-    81,
-    77,
-    29
+    68,
+    60,
+    43,
+    42,
+    35,
+    96,
+    69,
+    27
    ],
-   "contributors": 90,
+   "contributors": 91,
    "created_at": "2026-08-04T15:42:58Z",
    "default_branch": "main",
    "description": "NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.",
    "external_orgs": [
     {
      "confidence": "high",
-     "contributions": 14,
+     "contributions": 16,
      "org": "Yunova",
      "people": 1
     },
@@ -5103,6 +5066,12 @@
     {
      "confidence": "high",
      "contributions": 3,
+     "org": "Kubesimplify",
+     "people": 1
+    },
+    {
+     "confidence": "high",
+     "contributions": 3,
      "org": "MSCS @ NYU, prev SWE @ AT&T",
      "people": 1
     },
@@ -5122,12 +5091,6 @@
      "confidence": "high",
      "contributions": 2,
      "org": "kubernetes @kubernetes-sigs",
-     "people": 1
-    },
-    {
-     "confidence": "high",
-     "contributions": 2,
-     "org": "Kubesimplify",
      "people": 1
     },
     {
@@ -5174,8 +5137,8 @@
    },
    "fork_orgs": [
     {
-     "confidence": "low",
-     "forks": 7,
+     "confidence": "medium",
+     "forks": 8,
      "org": "Amazon Web Services"
     },
     {
@@ -5211,7 +5174,12 @@
     {
      "confidence": "high",
      "forks": 2,
-     "org": "shopee"
+     "org": "Shopee"
+    },
+    {
+     "confidence": "high",
+     "forks": 1,
+     "org": "17Media"
     },
     {
      "confidence": "high",
@@ -5314,6 +5282,11 @@
      "org": "K. J. Somaiya College of Engineering"
     },
     {
+     "confidence": "medium",
+     "forks": 1,
+     "org": "Mandala Software House"
+    },
+    {
      "confidence": "low",
      "forks": 1,
      "org": "Mandiant"
@@ -5329,7 +5302,7 @@
      "org": "Microsemi"
     },
     {
-     "confidence": "medium",
+     "confidence": "high",
      "forks": 1,
      "org": "Mirantis"
     },
@@ -5337,11 +5310,6 @@
      "confidence": "high",
      "forks": 1,
      "org": "Mont Cruz Engenharia"
-    },
-    {
-     "confidence": "low",
-     "forks": 1,
-     "org": "nawaz-dev"
     },
     {
      "confidence": "medium",
@@ -5367,11 +5335,6 @@
      "confidence": "medium",
      "forks": 1,
      "org": "OtterScale"
-    },
-    {
-     "confidence": "medium",
-     "forks": 1,
-     "org": "pimento.waw.pl"
     },
     {
      "confidence": "high",
@@ -5429,11 +5392,6 @@
      "org": "T-Mobile"
     },
     {
-     "confidence": "high",
-     "forks": 1,
-     "org": "TaigiKeyboard"
-    },
-    {
      "confidence": "low",
      "forks": 1,
      "org": "Tessian"
@@ -5466,13 +5424,13 @@
    ],
    "forks": 201,
    "forks_90d": 200,
-   "forks_internal_90d": 54,
-   "forks_unattributed_90d": 72,
+   "forks_internal_90d": 53,
+   "forks_unattributed_90d": 73,
    "full_name": "dsx-ai-factory/nvke",
    "homepage": "https://docs.nvidia.com/nvke/",
-   "internal_contributions": 1878,
-   "issues_closed_30d": 80,
-   "issues_opened_30d": 83,
+   "internal_contributions": 1859,
+   "issues_closed_30d": 83,
+   "issues_opened_30d": 78,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
@@ -5483,14 +5441,14 @@
     "url": "https://github.com/dsx-ai-factory/nvke/releases/tag/v0.24.4"
    },
    "license": "Apache-2.0",
-   "merged_prs": 1913,
+   "merged_prs": 1923,
    "name": "nvke",
-   "open_issues": 155,
-   "open_prs": 119,
+   "open_issues": 152,
+   "open_prs": 107,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 259,
-   "prs_opened_30d": 334,
-   "pushed_at": "2026-12-29T13:37:34Z",
+   "prs_merged_30d": 269,
+   "prs_opened_30d": 330,
+   "pushed_at": "2026-12-30T05:43:43Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -5530,7 +5488,7 @@
    ],
    "releases": 13,
    "stars": 1270,
-   "stars_30d": 8,
+   "stars_30d": 7,
    "stars_7d": 2,
    "topics": [
     "bare-metal",
@@ -5547,26 +5505,26 @@
    "active_external_90d": 4,
    "active_internal_90d": 12,
    "archived": false,
-   "closed_issues": 8,
+   "closed_issues": 14,
    "closed_prs": 17,
-   "commits_30d": 59,
-   "commits_total": 361,
+   "commits_30d": 64,
+   "commits_total": 366,
    "commits_weekly": [
-    42,
-    31,
-    23,
-    19,
-    20,
-    46,
-    13,
-    22,
-    11,
+    41,
+    32,
     21,
-    20,
-    14,
-    1
+    16,
+    34,
+    35,
+    17,
+    17,
+    19,
+    12,
+    21,
+    12,
+    6
    ],
-   "contributors": 13,
+   "contributors": 14,
    "created_at": "2026-10-22T13:07:58Z",
    "default_branch": "main",
    "description": "NVKE telemetry pipeline (NKTP): an OpenTelemetry pipeline for collecting, processing and exporting Kubernetes metrics, logs and traces.",
@@ -5579,7 +5537,7 @@
     },
     {
      "confidence": "high",
-     "contributions": 4,
+     "contributions": 5,
      "org": "Yunova",
      "people": 1
     },
@@ -5644,9 +5602,9 @@
    "forks_unattributed_90d": 1,
    "full_name": "dsx-ai-factory/nvke-telemetry-pipeline",
    "homepage": "",
-   "internal_contributions": 424,
-   "issues_closed_30d": 6,
-   "issues_opened_30d": 15,
+   "internal_contributions": 425,
+   "issues_closed_30d": 12,
+   "issues_opened_30d": 19,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
@@ -5657,14 +5615,14 @@
     "url": "https://github.com/dsx-ai-factory/nvke-telemetry-pipeline/releases/tag/nktp/v0.5.0"
    },
    "license": "Apache-2.0",
-   "merged_prs": 194,
+   "merged_prs": 199,
    "name": "nvke-telemetry-pipeline",
-   "open_issues": 17,
-   "open_prs": 17,
+   "open_issues": 15,
+   "open_prs": 20,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 68,
-   "prs_opened_30d": 77,
-   "pushed_at": "2026-12-28T20:59:51Z",
+   "prs_merged_30d": 73,
+   "prs_opened_30d": 85,
+   "pushed_at": "2026-12-30T14:23:59Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -5717,22 +5675,22 @@
    "archived": false,
    "closed_issues": 123,
    "closed_prs": 50,
-   "commits_30d": 318,
-   "commits_total": 731,
+   "commits_30d": 320,
+   "commits_total": 733,
    "commits_weekly": [
-    24,
-    34,
-    72,
-    11,
-    55,
-    68,
-    44,
-    50,
-    8,
-    106,
-    99,
-    96,
-    11
+    26,
+    40,
+    70,
+    13,
+    73,
+    57,
+    41,
+    38,
+    6,
+    131,
+    113,
+    66,
+    4
    ],
    "contributors": 26,
    "created_at": "2026-09-09T17:26:36Z",
@@ -5814,7 +5772,7 @@
      "org": "GoogleDistributedCloud"
     },
     {
-     "confidence": "medium",
+     "confidence": "high",
      "forks": 1,
      "org": "Mirantis"
     },
@@ -5880,9 +5838,9 @@
    "forks_unattributed_90d": 8,
    "full_name": "dsx-ai-factory/nvkr",
    "homepage": "https://docs.nvidia.com/nvke/nvkr/",
-   "internal_contributions": 1284,
+   "internal_contributions": 1286,
    "issues_closed_30d": 53,
-   "issues_opened_30d": 114,
+   "issues_opened_30d": 112,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
@@ -5893,14 +5851,14 @@
     "url": "https://github.com/dsx-ai-factory/nvkr/releases/tag/v0.1.0"
    },
    "license": "Apache-2.0",
-   "merged_prs": 731,
+   "merged_prs": 733,
    "name": "nvkr",
    "open_issues": 112,
-   "open_prs": 27,
+   "open_prs": 26,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 318,
-   "prs_opened_30d": 350,
-   "pushed_at": "2026-12-29T13:17:57Z",
+   "prs_merged_30d": 320,
+   "prs_opened_30d": 349,
+   "pushed_at": "2026-12-30T13:41:48Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -5938,21 +5896,21 @@
    "archived": false,
    "closed_issues": 2,
    "closed_prs": 0,
-   "commits_30d": 179,
+   "commits_30d": 177,
    "commits_total": 23947,
    "commits_weekly": [
-    1707,
-    146,
-    106,
-    115,
-    83,
-    42,
-    34,
-    67,
-    94,
-    36,
-    76,
-    27,
+    1725,
+    136,
+    112,
+    99,
+    88,
+    43,
+    30,
+    78,
+    90,
+    51,
+    57,
+    19,
     0
    ],
    "contributors": 222,
@@ -5962,7 +5920,7 @@
    "external_orgs": [
     {
      "confidence": "high",
-     "contributions": 292,
+     "contributions": 288,
      "org": "Red Hat",
      "people": 40
     },
@@ -6009,7 +5967,7 @@
    "forks_unattributed_90d": 1,
    "full_name": "dsx-ai-factory/ovn-kubernetes",
    "homepage": "",
-   "internal_contributions": 2222,
+   "internal_contributions": 2220,
    "issues_closed_30d": 0,
    "issues_opened_30d": 0,
    "language": "Go",
@@ -6081,7 +6039,7 @@
    "active_internal_90d": 42,
    "archived": false,
    "closed_issues": 8,
-   "closed_prs": 134,
+   "closed_prs": 133,
    "commits_30d": 148,
    "commits_total": 440,
    "commits_weekly": [
@@ -6089,15 +6047,15 @@
     0,
     0,
     22,
-    70,
-    91,
-    58,
-    50,
-    14,
+    102,
+    78,
+    49,
+    41,
+    17,
     38,
-    50,
-    40,
-    7
+    54,
+    33,
+    6
    ],
    "contributors": 40,
    "created_at": "2026-10-01T19:14:15Z",
@@ -6113,19 +6071,19 @@
     {
      "confidence": "high",
      "contributions": 2,
-     "org": "Scherm-AI",
+     "org": "Oracle",
      "people": 1
     },
     {
      "confidence": "high",
-     "contributions": 1,
-     "org": "Oracle",
+     "contributions": 2,
+     "org": "Scherm-AI",
      "people": 1
     }
    ],
-   "external_prs_90d": 6,
+   "external_prs_90d": 8,
    "external_unattributed": {
-    "contributions": 2,
+    "contributions": 3,
     "people": 1
    },
    "fork_orgs": [
@@ -6186,7 +6144,7 @@
    "forks_unattributed_90d": 15,
    "full_name": "dsx-ai-factory/remediation-orchestrator",
    "homepage": "",
-   "internal_contributions": 655,
+   "internal_contributions": 662,
    "issues_closed_30d": 8,
    "issues_opened_30d": 13,
    "language": "Go",
@@ -6202,11 +6160,11 @@
    "merged_prs": 255,
    "name": "remediation-orchestrator",
    "open_issues": 11,
-   "open_prs": 97,
+   "open_prs": 107,
    "owner": "dsx-ai-factory",
    "prs_merged_30d": 152,
-   "prs_opened_30d": 300,
-   "pushed_at": "2026-12-29T15:10:33Z",
+   "prs_opened_30d": 309,
+   "pushed_at": "2026-12-30T13:11:37Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -6225,28 +6183,28 @@
    "watchers": 0
   },
   {
-   "active_contributors_90d": 66,
-   "active_external_90d": 19,
+   "active_contributors_90d": 67,
+   "active_external_90d": 20,
    "active_internal_90d": 47,
    "archived": false,
-   "closed_issues": 406,
-   "closed_prs": 366,
-   "commits_30d": 1292,
-   "commits_total": 4213,
+   "closed_issues": 418,
+   "closed_prs": 375,
+   "commits_30d": 1297,
+   "commits_total": 4243,
    "commits_weekly": [
     370,
     243,
-    308,
-    214,
-    231,
-    258,
-    315,
-    195,
-    189,
-    232,
-    363,
-    344,
-    281
+    280,
+    253,
+    241,
+    283,
+    262,
+    200,
+    192,
+    228,
+    387,
+    316,
+    276
    ],
    "contributors": 65,
    "created_at": "2026-08-25T14:43:10Z",
@@ -6332,10 +6290,10 @@
      "people": 1
     }
    ],
-   "external_prs_90d": 13,
+   "external_prs_90d": 14,
    "external_unattributed": {
-    "contributions": 45,
-    "people": 6
+    "contributions": 46,
+    "people": 7
    },
    "fork_orgs": [
     {
@@ -6439,7 +6397,7 @@
      "org": "CDW"
     },
     {
-     "confidence": "low",
+     "confidence": "medium",
      "forks": 1,
      "org": "Code States"
     },
@@ -6459,9 +6417,9 @@
      "org": "Devtron"
     },
     {
-     "confidence": "medium",
+     "confidence": "high",
      "forks": 1,
-     "org": "diem.com"
+     "org": "Diem"
     },
     {
      "confidence": "high",
@@ -6579,14 +6537,14 @@
      "org": "NAVER CLOUD"
     },
     {
-     "confidence": "medium",
+     "confidence": "high",
      "forks": 1,
-     "org": "neevcloud.com"
+     "org": "NeevCloud"
     },
     {
-     "confidence": "medium",
+     "confidence": "high",
      "forks": 1,
-     "org": "netlox.io"
+     "org": "Netlox"
     },
     {
      "confidence": "medium",
@@ -6679,9 +6637,9 @@
      "org": "Tessian"
     },
     {
-     "confidence": "medium",
+     "confidence": "high",
      "forks": 1,
-     "org": "thinkevolveconsulting.com"
+     "org": "Think Evolve Consulting LLP"
     },
     {
      "confidence": "high",
@@ -6749,20 +6707,20 @@
      "org": "WorleyTech"
     },
     {
-     "confidence": "high",
+     "confidence": "low",
      "forks": 1,
      "org": "Zeus"
     }
    ],
-   "forks": 176,
-   "forks_90d": 177,
+   "forks": 178,
+   "forks_90d": 179,
    "forks_internal_90d": 13,
-   "forks_unattributed_90d": 76,
+   "forks_unattributed_90d": 78,
    "full_name": "dsx-ai-factory/run-ai",
    "homepage": "https://docs.nvidia.com/run-ai/",
-   "internal_contributions": 4417,
-   "issues_closed_30d": 264,
-   "issues_opened_30d": 344,
+   "internal_contributions": 4379,
+   "issues_closed_30d": 270,
+   "issues_opened_30d": 346,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
@@ -6773,14 +6731,14 @@
     "url": "https://github.com/dsx-ai-factory/run-ai/releases/tag/3.0.35"
    },
    "license": "Apache-2.0",
-   "merged_prs": 8409,
+   "merged_prs": 8494,
    "name": "run-ai",
-   "open_issues": 274,
-   "open_prs": 241,
+   "open_issues": 268,
+   "open_prs": 237,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 3113,
-   "prs_opened_30d": 3272,
-   "pushed_at": "2026-12-29T15:09:37Z",
+   "prs_merged_30d": 3085,
+   "prs_opened_30d": 3238,
+   "pushed_at": "2026-12-30T14:35:34Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -6820,34 +6778,34 @@
    ],
    "releases": 41,
    "stars": 835,
-   "stars_30d": 47,
-   "stars_7d": 11,
+   "stars_30d": 43,
+   "stars_7d": 9,
    "topics": [],
    "url": "https://github.com/dsx-ai-factory/run-ai",
    "watchers": 3
   },
   {
-   "active_contributors_90d": 22,
+   "active_contributors_90d": 21,
    "active_external_90d": 10,
-   "active_internal_90d": 12,
+   "active_internal_90d": 11,
    "archived": false,
    "closed_issues": 108,
    "closed_prs": 39,
-   "commits_30d": 70,
+   "commits_30d": 67,
    "commits_total": 669,
    "commits_weekly": [
     5,
-    1,
+    3,
+    8,
+    27,
+    16,
+    5,
     6,
-    26,
-    20,
-    6,
-    6,
-    7,
+    8,
     11,
     18,
-    15,
-    25,
+    16,
+    23,
     4
    ],
    "contributors": 35,
@@ -6871,12 +6829,6 @@
      "confidence": "high",
      "contributions": 5,
      "org": "SUSE",
-     "people": 1
-    },
-    {
-     "confidence": "high",
-     "contributions": 3,
-     "org": "SAP",
      "people": 1
     },
     {
@@ -6906,11 +6858,17 @@
     {
      "confidence": "high",
      "contributions": 1,
+     "org": "SAP",
+     "people": 1
+    },
+    {
+     "confidence": "high",
+     "contributions": 1,
      "org": "student.uni-tuebingen.de",
      "people": 1
     }
    ],
-   "external_prs_90d": 17,
+   "external_prs_90d": 16,
    "external_unattributed": {
     "contributions": 1,
     "people": 1
@@ -6949,7 +6907,7 @@
     {
      "confidence": "high",
      "forks": 1,
-     "org": "shopee"
+     "org": "Shopee"
     },
     {
      "confidence": "medium",
@@ -6962,15 +6920,15 @@
      "org": "SUSE"
     }
    ],
-   "forks": 63,
-   "forks_90d": 20,
+   "forks": 64,
+   "forks_90d": 21,
    "forks_internal_90d": 6,
-   "forks_unattributed_90d": 5,
+   "forks_unattributed_90d": 6,
    "full_name": "dsx-ai-factory/topograph",
    "homepage": "https://docs.nvidia.com/topograph/",
-   "internal_contributions": 209,
+   "internal_contributions": 207,
    "issues_closed_30d": 15,
-   "issues_opened_30d": 21,
+   "issues_opened_30d": 22,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
@@ -6983,12 +6941,12 @@
    "license": "Apache-2.0",
    "merged_prs": 613,
    "name": "topograph",
-   "open_issues": 26,
-   "open_prs": 13,
+   "open_issues": 27,
+   "open_prs": 14,
    "owner": "dsx-ai-factory",
    "prs_merged_30d": 70,
-   "prs_opened_30d": 79,
-   "pushed_at": "2026-12-28T21:13:54Z",
+   "prs_opened_30d": 80,
+   "pushed_at": "2026-12-30T04:09:05Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -7028,7 +6986,7 @@
    ],
    "releases": 8,
    "stars": 218,
-   "stars_30d": 5,
+   "stars_30d": 4,
    "stars_7d": 0,
    "topics": [
     "cncf",
@@ -7064,9 +7022,9 @@
     0,
     0,
     1,
-    14,
+    15,
     17,
-    6,
+    5,
     0
    ],
    "contributors": 4,
@@ -7086,13 +7044,13 @@
      "org": "Semmle"
     }
    ],
-   "forks": 3,
-   "forks_90d": 3,
-   "forks_internal_90d": 2,
+   "forks": 4,
+   "forks_90d": 4,
+   "forks_internal_90d": 3,
    "forks_unattributed_90d": 0,
    "full_name": "dsx-ai-factory/vmctl",
    "homepage": "",
-   "internal_contributions": 215,
+   "internal_contributions": 213,
    "issues_closed_30d": 0,
    "issues_opened_30d": 1,
    "language": "Go",
@@ -7111,7 +7069,7 @@
    "open_prs": 3,
    "owner": "dsx-ai-factory",
    "prs_merged_30d": 38,
-   "prs_opened_30d": 39,
+   "prs_opened_30d": 37,
    "pushed_at": "2026-12-18T23:21:43Z",
    "recent_releases": [
     {
@@ -7155,10 +7113,10 @@
     0,
     0,
     0,
-    4,
-    6,
-    4,
-    11,
+    5,
+    5,
+    5,
+    10,
     0
    ],
    "contributors": 2,
@@ -7220,10 +7178,10 @@
     0,
     0,
     0,
-    9,
-    41,
-    27,
-    14,
+    11,
+    45,
+    25,
+    10,
     0
    ],
    "contributors": 4,
@@ -7256,7 +7214,7 @@
    "open_prs": 3,
    "owner": "dsx-ai-factory",
    "prs_merged_30d": 36,
-   "prs_opened_30d": 40,
+   "prs_opened_30d": 39,
    "pushed_at": "2026-12-20T21:27:18Z",
    "recent_releases": [],
    "releases": 0,
@@ -7337,24 +7295,24 @@
    "active_external_90d": 20,
    "active_internal_90d": 13,
    "archived": false,
-   "closed_issues": 205,
+   "closed_issues": 207,
    "closed_prs": 128,
-   "commits_30d": 79,
-   "commits_total": 407,
+   "commits_30d": 78,
+   "commits_total": 409,
    "commits_weekly": [
-    15,
-    9,
-    7,
-    21,
     12,
+    8,
+    19,
     13,
-    32,
-    14,
-    18,
-    15,
-    27,
-    18,
-    13
+    11,
+    16,
+    30,
+    10,
+    22,
+    20,
+    19,
+    24,
+    8
    ],
    "contributors": 40,
    "created_at": "2025-07-23T14:25:02Z",
@@ -7380,15 +7338,15 @@
      "people": 1
     },
     {
-     "confidence": "high",
-     "contributions": 7,
-     "org": "Armada",
+     "confidence": "low",
+     "contributions": 8,
+     "org": "Tessian",
      "people": 1
     },
     {
-     "confidence": "low",
+     "confidence": "high",
      "contributions": 7,
-     "org": "Tessian",
+     "org": "Armada",
      "people": 1
     },
     {
@@ -7434,9 +7392,9 @@
      "people": 1
     }
    ],
-   "external_prs_90d": 52,
+   "external_prs_90d": 53,
    "external_unattributed": {
-    "contributions": 26,
+    "contributions": 27,
     "people": 8
    },
    "fork_orgs": [
@@ -7516,15 +7474,15 @@
      "org": "Tessian"
     }
    ],
-   "forks": 48,
-   "forks_90d": 34,
-   "forks_internal_90d": 7,
+   "forks": 47,
+   "forks_90d": 33,
+   "forks_internal_90d": 6,
    "forks_unattributed_90d": 11,
    "full_name": "dsx-ai-factory/workload-map",
    "homepage": "",
-   "internal_contributions": 285,
+   "internal_contributions": 283,
    "issues_closed_30d": 53,
-   "issues_opened_30d": 70,
+   "issues_opened_30d": 68,
    "language": "Go",
    "language_color": "#00ADD8",
    "latest_release": {
@@ -7535,14 +7493,14 @@
     "url": "https://github.com/dsx-ai-factory/workload-map/releases/tag/v0.4.1"
    },
    "license": "Apache-2.0",
-   "merged_prs": 502,
+   "merged_prs": 504,
    "name": "workload-map",
-   "open_issues": 81,
+   "open_issues": 80,
    "open_prs": 23,
    "owner": "dsx-ai-factory",
-   "prs_merged_30d": 119,
-   "prs_opened_30d": 143,
-   "pushed_at": "2026-12-29T09:56:55Z",
+   "prs_merged_30d": 104,
+   "prs_opened_30d": 126,
+   "pushed_at": "2026-12-30T10:04:05Z",
    "recent_releases": [
     {
      "isPrerelease": false,
@@ -7581,9 +7539,9 @@
     }
    ],
    "releases": 25,
-   "stars": 103,
-   "stars_30d": 3,
-   "stars_7d": 0,
+   "stars": 102,
+   "stars_30d": 1,
+   "stars_7d": -1,
    "topics": [
     "inference",
     "k8s",
@@ -7598,15 +7556,15 @@
   }
  ],
  "totals": {
-  "active_external_90d": 565,
-  "commits_30d": 4654,
+  "active_external_90d": 566,
+  "commits_30d": 4686,
   "contributor_orgs": {
-   "external_contributions": 2118,
-   "external_people": 476,
+   "external_contributions": 2115,
+   "external_people": 477,
    "orgs": [
     {
      "confidence": "medium",
-     "contributions": 339,
+     "contributions": 332,
      "org": "Red Hat",
      "people": 46,
      "repos": [
@@ -7630,7 +7588,7 @@
     },
     {
      "confidence": "low",
-     "contributions": 81,
+     "contributions": 79,
      "org": "Microsoft",
      "people": 13,
      "repos": [
@@ -7644,7 +7602,7 @@
     },
     {
      "confidence": "high",
-     "contributions": 66,
+     "contributions": 69,
      "org": "Yunova",
      "people": 1,
      "repos": [
@@ -7682,7 +7640,7 @@
     },
     {
      "confidence": "high",
-     "contributions": 54,
+     "contributions": 56,
      "org": "Stony Brook University",
      "people": 1,
      "repos": [
@@ -7694,8 +7652,17 @@
      ]
     },
     {
+     "confidence": "low",
+     "contributions": 46,
+     "org": "Goodfire",
+     "people": 7,
+     "repos": [
+      "dynamo"
+     ]
+    },
+    {
      "confidence": "high",
-     "contributions": 42,
+     "contributions": 44,
      "org": "crusoecloud",
      "people": 1,
      "repos": [
@@ -7704,17 +7671,8 @@
      ]
     },
     {
-     "confidence": "low",
-     "contributions": 41,
-     "org": "Goodfire",
-     "people": 6,
-     "repos": [
-      "dynamo"
-     ]
-    },
-    {
      "confidence": "high",
-     "contributions": 38,
+     "contributions": 36,
      "org": "DaoCloud",
      "people": 10,
      "repos": [
@@ -7754,17 +7712,6 @@
     },
     {
      "confidence": "medium",
-     "contributions": 25,
-     "org": "Verda Cloud",
-     "people": 2,
-     "repos": [
-      "dsx-github-actions",
-      "infra-controller",
-      "nvcf"
-     ]
-    },
-    {
-     "confidence": "medium",
      "contributions": 24,
      "org": "HCLTech",
      "people": 1,
@@ -7780,12 +7727,14 @@
      ]
     },
     {
-     "confidence": "high",
-     "contributions": 20,
-     "org": "CoreWeave",
-     "people": 11,
+     "confidence": "medium",
+     "contributions": 23,
+     "org": "Verda Cloud",
+     "people": 1,
      "repos": [
-      "dynamo"
+      "dsx-github-actions",
+      "infra-controller",
+      "nvcf"
      ]
     },
     {
@@ -7811,6 +7760,15 @@
     {
      "confidence": "high",
      "contributions": 18,
+     "org": "CoreWeave",
+     "people": 10,
+     "repos": [
+      "dynamo"
+     ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 18,
      "org": "Armada",
      "people": 2,
      "repos": [
@@ -7831,7 +7789,7 @@
     },
     {
      "confidence": "low",
-     "contributions": 16,
+     "contributions": 17,
      "org": "Tessian",
      "people": 1,
      "repos": [
@@ -7982,12 +7940,20 @@
      "confidence": "high",
      "contributions": 7,
      "org": "Lambda",
-     "people": 4,
+     "people": 3,
      "repos": [
-      "exemplar-performance",
       "health-validation",
       "infra-controller",
       "model-streamer"
+     ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 7,
+     "org": "University of Science and Technology of China",
+     "people": 3,
+     "repos": [
+      "dynamo"
      ]
     },
     {
@@ -8000,6 +7966,18 @@
      ]
     },
     {
+     "confidence": "high",
+     "contributions": 7,
+     "org": "Kubesimplify",
+     "people": 1,
+     "repos": [
+      "ai-cloud-validation",
+      "nvke",
+      "nvkr",
+      "remediation-orchestrator"
+     ]
+    },
+    {
      "confidence": "medium",
      "contributions": 7,
      "org": "OtterScale",
@@ -8007,6 +7985,15 @@
      "repos": [
       "nvcf",
       "nvkr"
+     ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 7,
+     "org": "Reflection AI",
+     "people": 1,
+     "repos": [
+      "dynamo"
      ]
     },
     {
@@ -8039,15 +8026,6 @@
     {
      "confidence": "high",
      "contributions": 6,
-     "org": "University of Science and Technology of China",
-     "people": 3,
-     "repos": [
-      "dynamo"
-     ]
-    },
-    {
-     "confidence": "high",
-     "contributions": 6,
      "org": "Atoma AI",
      "people": 1,
      "repos": [
@@ -8057,16 +8035,7 @@
     {
      "confidence": "high",
      "contributions": 6,
-     "org": "Baidu && Alibaba && DiDi && Huawei",
-     "people": 1,
-     "repos": [
-      "dynamo"
-     ]
-    },
-    {
-     "confidence": "high",
-     "contributions": 6,
-     "org": "clockwork.io",
+     "org": "Clockwork",
      "people": 1,
      "repos": [
       "NVIDIA-Recovery",
@@ -8098,27 +8067,6 @@
      "people": 1,
      "repos": [
       "workload-map"
-     ]
-    },
-    {
-     "confidence": "high",
-     "contributions": 6,
-     "org": "Kubesimplify",
-     "people": 1,
-     "repos": [
-      "ai-cloud-validation",
-      "nvke",
-      "nvkr",
-      "remediation-orchestrator"
-     ]
-    },
-    {
-     "confidence": "high",
-     "contributions": 6,
-     "org": "Reflection AI",
-     "people": 1,
-     "repos": [
-      "dynamo"
      ]
     },
     {
@@ -8307,6 +8255,15 @@
      ]
     },
     {
+     "confidence": "high",
+     "contributions": 4,
+     "org": "eventloop.live",
+     "people": 1,
+     "repos": [
+      "dynamo"
+     ]
+    },
+    {
      "confidence": "medium",
      "contributions": 4,
      "org": "Humanbound",
@@ -8331,6 +8288,16 @@
      "people": 1,
      "repos": [
       "nvke"
+     ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 4,
+     "org": "Oracle",
+     "people": 1,
+     "repos": [
+      "health-validation",
+      "remediation-orchestrator"
      ]
     },
     {
@@ -8529,31 +8496,12 @@
      ]
     },
     {
-     "confidence": "high",
-     "contributions": 3,
-     "org": "Oracle",
-     "people": 1,
-     "repos": [
-      "health-validation",
-      "remediation-orchestrator"
-     ]
-    },
-    {
      "confidence": "low",
      "contributions": 3,
      "org": "Prism-Shadow",
      "people": 1,
      "repos": [
       "dynamo"
-     ]
-    },
-    {
-     "confidence": "high",
-     "contributions": 3,
-     "org": "SAP",
-     "people": 1,
-     "repos": [
-      "topograph"
      ]
     },
     {
@@ -8624,6 +8572,15 @@
     {
      "confidence": "high",
      "contributions": 2,
+     "org": "VIT Pune",
+     "people": 2,
+     "repos": [
+      "nvcf"
+     ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 2,
      "org": "ai and things",
      "people": 1,
      "repos": [
@@ -8637,6 +8594,15 @@
      "people": 1,
      "repos": [
       "model-streamer"
+     ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 2,
+     "org": "Alten",
+     "people": 1,
+     "repos": [
+      "nv-redfish"
      ]
     },
     {
@@ -8712,15 +8678,6 @@
      ]
     },
     {
-     "confidence": "high",
-     "contributions": 2,
-     "org": "eventloop.live",
-     "people": 1,
-     "repos": [
-      "dynamo"
-     ]
-    },
-    {
      "confidence": "medium",
      "contributions": 2,
      "org": "Horonom",
@@ -8733,6 +8690,15 @@
      "confidence": "high",
      "contributions": 2,
      "org": "Indian Institute of Technology",
+     "people": 1,
+     "repos": [
+      "dynamo"
+     ]
+    },
+    {
+     "confidence": "medium",
+     "contributions": 2,
+     "org": "Instacart",
      "people": 1,
      "repos": [
       "dynamo"
@@ -9048,15 +9014,6 @@
     {
      "confidence": "high",
      "contributions": 1,
-     "org": "canonical, ex @fraunhofer-iais",
-     "people": 1,
-     "repos": [
-      "ai-cloud-validation"
-     ]
-    },
-    {
-     "confidence": "high",
-     "contributions": 1,
      "org": "Cerebras Systems",
      "people": 1,
      "repos": [
@@ -9408,15 +9365,6 @@
     {
      "confidence": "high",
      "contributions": 1,
-     "org": "Outschool",
-     "people": 1,
-     "repos": [
-      "fleet-intelligence-agent"
-     ]
-    },
-    {
-     "confidence": "high",
-     "contributions": 1,
      "org": "ovn.org",
      "people": 1,
      "repos": [
@@ -9507,6 +9455,15 @@
     {
      "confidence": "high",
      "contributions": 1,
+     "org": "ruleyourowngame",
+     "people": 1,
+     "repos": [
+      "dynamo"
+     ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 1,
      "org": "Sagora Labs",
      "people": 1,
      "repos": [
@@ -9516,10 +9473,10 @@
     {
      "confidence": "high",
      "contributions": 1,
-     "org": "Santa Clara",
+     "org": "SAP",
      "people": 1,
      "repos": [
-      "dynamo"
+      "topograph"
      ]
     },
     {
@@ -9714,15 +9671,6 @@
     {
      "confidence": "high",
      "contributions": 1,
-     "org": "VIT Pune",
-     "people": 1,
-     "repos": [
-      "nvcf"
-     ]
-    },
-    {
-     "confidence": "high",
-     "contributions": 1,
      "org": "Voicing AI",
      "people": 1,
      "repos": [
@@ -9776,8 +9724,8 @@
     }
    ],
    "reclassified_internal": {
-    "pr_email": 250,
-    "resolver": 36
+    "pr_email": 251,
+    "resolver": 37
    },
    "top_external": [
     {
@@ -9793,7 +9741,7 @@
     },
     {
      "confidence": "high",
-     "contributions": 66,
+     "contributions": 69,
      "evidence": "email domain or profile company",
      "login": "ky946",
      "name": "KY",
@@ -9835,7 +9783,7 @@
     },
     {
      "confidence": "high",
-     "contributions": 54,
+     "contributions": 56,
      "evidence": "email domain or profile company",
      "login": "atishay-kasliwal",
      "name": "Atishay Kasliwal",
@@ -9861,7 +9809,7 @@
     },
     {
      "confidence": "high",
-     "contributions": 46,
+     "contributions": 45,
      "evidence": "email domain or profile company",
      "login": "TechWizard9999",
      "name": "Roopesh S",
@@ -9872,18 +9820,7 @@
     },
     {
      "confidence": "high",
-     "contributions": 46,
-     "evidence": "email domain or profile company",
-     "login": "kyrtapz",
-     "name": "Patryk Diak",
-     "org": "Red Hat",
-     "repos": [
-      "ovn-kubernetes"
-     ]
-    },
-    {
-     "confidence": "high",
-     "contributions": 42,
+     "contributions": 44,
      "evidence": "email domain or profile company",
      "login": "mehrdadmoradi-crusoe",
      "name": "Mehrdad Moradi",
@@ -9891,6 +9828,17 @@
      "repos": [
       "infra-controller",
       "nv-config-manager"
+     ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 43,
+     "evidence": "email domain or profile company",
+     "login": "kyrtapz",
+     "name": "Patryk Diak",
+     "org": "Red Hat",
+     "repos": [
+      "ovn-kubernetes"
      ]
     },
     {
@@ -9964,19 +9912,6 @@
      ]
     },
     {
-     "confidence": "medium",
-     "contributions": 24,
-     "evidence": "22 commits to Verda Cloud repo (infra-controller) (Verda Cloud)",
-     "login": "nv-dmendoza",
-     "name": null,
-     "org": "Verda Cloud",
-     "repos": [
-      "dsx-github-actions",
-      "infra-controller",
-      "nvcf"
-     ]
-    },
-    {
      "confidence": "unknown",
      "contributions": 24,
      "evidence": "",
@@ -9985,6 +9920,19 @@
      "org": null,
      "repos": [
       "infra-controller"
+     ]
+    },
+    {
+     "confidence": "medium",
+     "contributions": 23,
+     "evidence": "22 commits to Verda Cloud repo (infra-controller) (Verda Cloud)",
+     "login": "nv-dmendoza",
+     "name": null,
+     "org": "Verda Cloud",
+     "repos": [
+      "dsx-github-actions",
+      "infra-controller",
+      "nvcf"
      ]
     },
     {
@@ -10015,17 +9963,6 @@
      "confidence": "high",
      "contributions": 20,
      "evidence": "email domain or profile company",
-     "login": "raphaelvrosa",
-     "name": "Raphael Rosa",
-     "org": "redhat.com",
-     "repos": [
-      "ovn-kubernetes"
-     ]
-    },
-    {
-     "confidence": "high",
-     "contributions": 20,
-     "evidence": "email domain or profile company",
      "login": "martinkennelly",
      "name": "Martin Kennelly",
      "org": "redhat.com",
@@ -10046,6 +9983,17 @@
     },
     {
      "confidence": "high",
+     "contributions": 19,
+     "evidence": "email domain or profile company",
+     "login": "raphaelvrosa",
+     "name": "Raphael Rosa",
+     "org": "redhat.com",
+     "repos": [
+      "ovn-kubernetes"
+     ]
+    },
+    {
+     "confidence": "high",
      "contributions": 18,
      "evidence": "email domain or profile company",
      "login": "michaelfeil",
@@ -10057,13 +10005,14 @@
     },
     {
      "confidence": "unknown",
-     "contributions": 17,
+     "contributions": 18,
      "evidence": "",
-     "login": "PeaBrane",
-     "name": "Yan Ru Pei",
+     "login": "deepujain",
+     "name": "Deepak Jain (DJ)",
      "org": null,
      "repos": [
-      "dynamo"
+      "model-streamer",
+      "workload-map"
      ]
     },
     {
@@ -10075,6 +10024,19 @@
      "org": null,
      "repos": [
       "infra-controller"
+     ]
+    },
+    {
+     "confidence": "low",
+     "contributions": 17,
+     "evidence": "tessian.com among commit emails alongside personal domains; bio names no employer",
+     "login": "chethanuk",
+     "name": "chethanuk",
+     "org": "Tessian",
+     "repos": [
+      "nvke",
+      "run-ai",
+      "workload-map"
      ]
     },
     {
@@ -10097,19 +10059,6 @@
      "org": "Mirantis",
      "repos": [
       "infra-controller"
-     ]
-    },
-    {
-     "confidence": "low",
-     "contributions": 16,
-     "evidence": "tessian.com among commit emails alongside personal domains; bio names no employer",
-     "login": "chethanuk",
-     "name": "chethanuk",
-     "org": "Tessian",
-     "repos": [
-      "nvke",
-      "run-ai",
-      "workload-map"
      ]
     },
     {
@@ -10157,6 +10106,28 @@
      ]
     },
     {
+     "confidence": "medium",
+     "contributions": 13,
+     "evidence": "10 commits to Goodfire repo dynamo-goodfire (goodfire-ai)",
+     "login": "AllenXu93",
+     "name": null,
+     "org": "Goodfire",
+     "repos": [
+      "dynamo"
+     ]
+    },
+    {
+     "confidence": "unknown",
+     "contributions": 13,
+     "evidence": "",
+     "login": "beenpow",
+     "name": "Chanbin Lim",
+     "org": null,
+     "repos": [
+      "dynamo"
+     ]
+    },
+    {
      "confidence": "high",
      "contributions": 13,
      "evidence": "email domain or profile company",
@@ -10186,45 +10157,11 @@
      "confidence": "high",
      "contributions": 13,
      "evidence": "email domain or profile company",
-     "login": "fabiendupont",
-     "name": "Fabien Dupont",
-     "org": "Red Hat",
-     "repos": [
-      "infra-controller",
-      "nv-rms"
-     ]
-    },
-    {
-     "confidence": "high",
-     "contributions": 13,
-     "evidence": "email domain or profile company",
      "login": "arkadeepsen",
      "name": "Arkadeep Sen (Aurko)",
      "org": "redhat.com",
      "repos": [
       "ovn-kubernetes"
-     ]
-    },
-    {
-     "confidence": "medium",
-     "contributions": 12,
-     "evidence": "10 commits to Goodfire repo dynamo-goodfire (goodfire-ai)",
-     "login": "AllenXu93",
-     "name": null,
-     "org": "Goodfire",
-     "repos": [
-      "dynamo"
-     ]
-    },
-    {
-     "confidence": "unknown",
-     "contributions": 12,
-     "evidence": "",
-     "login": "beenpow",
-     "name": "Chanbin Lim",
-     "org": null,
-     "repos": [
-      "dynamo"
      ]
     },
     {
@@ -10240,14 +10177,13 @@
     },
     {
      "confidence": "unknown",
-     "contributions": 12,
+     "contributions": 11,
      "evidence": "",
-     "login": "deepujain",
-     "name": "Deepak Jain (DJ)",
+     "login": "zupengwang",
+     "name": "Zupeng Wang",
      "org": null,
      "repos": [
-      "model-streamer",
-      "workload-map"
+      "dynamo"
      ]
     },
     {
@@ -10323,22 +10259,23 @@
      "confidence": "high",
      "contributions": 10,
      "evidence": "email domain or profile company",
+     "login": "fabiendupont",
+     "name": "Fabien Dupont",
+     "org": "Red Hat",
+     "repos": [
+      "infra-controller",
+      "nv-rms"
+     ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 10,
+     "evidence": "email domain or profile company",
      "login": "jcaamano",
      "name": "Jaime Caama\u00f1o Ruiz",
      "org": "redhat.com",
      "repos": [
       "ovn-kubernetes"
-     ]
-    },
-    {
-     "confidence": "unknown",
-     "contributions": 9,
-     "evidence": "",
-     "login": "zupengwang",
-     "name": "Zupeng Wang",
-     "org": null,
-     "repos": [
-      "dynamo"
      ]
     },
     {
@@ -10395,17 +10332,6 @@
      "login": "hrittikhere",
      "name": "Hrittik Roy",
      "org": "loft-sh",
-     "repos": [
-      "dynamo"
-     ]
-    },
-    {
-     "confidence": "high",
-     "contributions": 8,
-     "evidence": "microsoft.com commit email domain; 7 Goodfire commits are minor",
-     "login": "devivasudevan",
-     "name": null,
-     "org": "Microsoft",
      "repos": [
       "dynamo"
      ]
@@ -10492,29 +10418,51 @@
      "confidence": "high",
      "contributions": 7,
      "evidence": "email domain or profile company",
+     "login": "iaroslav-reflection",
+     "name": null,
+     "org": "reflection.ai",
+     "repos": [
+      "dynamo"
+     ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 7,
+     "evidence": "email domain or profile company",
      "login": "ashnamehrotra",
      "name": "Ashna Mehrotra",
      "org": "Software Engineer @Microsoft",
      "repos": [
       "dynamo"
      ]
+    },
+    {
+     "confidence": "high",
+     "contributions": 7,
+     "evidence": "bio lists CTO at Altera Labs; 11 commits to altera-laboratories repo",
+     "login": "aylonsk",
+     "name": "Akira Lonske",
+     "org": "Altera Labs",
+     "repos": [
+      "dynamo"
+     ]
     }
    ],
    "unattributed": {
-    "contributions": 422,
-    "people": 112
+    "contributions": 420,
+    "people": 115
    }
   },
-  "contributors": 1586,
+  "contributors": 1590,
   "fork_orgs": {
    "forks_90d": 1062,
-   "internal": 219,
+   "internal": 217,
    "orgs": [
     {
      "confidence": "medium",
-     "forks": 17,
+     "forks": 16,
      "org": "Red Hat",
-     "people": 13,
+     "people": 12,
      "repos": [
       "dynamo",
       "fleet-intelligence-agent",
@@ -10527,10 +10475,10 @@
      ]
     },
     {
-     "confidence": "low",
-     "forks": 15,
+     "confidence": "medium",
+     "forks": 16,
      "org": "Amazon Web Services",
-     "people": 9,
+     "people": 10,
      "repos": [
       "NVIDIA-Recovery",
       "attribution",
@@ -10621,7 +10569,7 @@
      ]
     },
     {
-     "confidence": "medium",
+     "confidence": "high",
      "forks": 6,
      "org": "Mirantis",
      "people": 5,
@@ -10704,16 +10652,6 @@
     {
      "confidence": "medium",
      "forks": 5,
-     "org": "Amazon",
-     "people": 5,
-     "repos": [
-      "dynamo",
-      "nvke"
-     ]
-    },
-    {
-     "confidence": "medium",
-     "forks": 5,
      "org": "vCluster Labs",
      "people": 5,
      "repos": [
@@ -10750,6 +10688,16 @@
      ]
     },
     {
+     "confidence": "medium",
+     "forks": 4,
+     "org": "Amazon",
+     "people": 4,
+     "repos": [
+      "dynamo",
+      "nvke"
+     ]
+    },
+    {
      "confidence": "low",
      "forks": 4,
      "org": "AMD",
@@ -10758,28 +10706,6 @@
       "dynamo",
       "infra-controller",
       "nvcf",
-      "run-ai"
-     ]
-    },
-    {
-     "confidence": "medium",
-     "forks": 4,
-     "org": "ByteDance",
-     "people": 4,
-     "repos": [
-      "dynamo",
-      "run-ai"
-     ]
-    },
-    {
-     "confidence": "high",
-     "forks": 4,
-     "org": "Lambda",
-     "people": 4,
-     "repos": [
-      "exemplar-performance",
-      "health-validation",
-      "infra-controller",
       "run-ai"
      ]
     },
@@ -10841,12 +10767,33 @@
      ]
     },
     {
+     "confidence": "medium",
+     "forks": 3,
+     "org": "ByteDance",
+     "people": 3,
+     "repos": [
+      "dynamo",
+      "run-ai"
+     ]
+    },
+    {
      "confidence": "high",
      "forks": 3,
      "org": "DaoCloud",
      "people": 3,
      "repos": [
       "infra-controller"
+     ]
+    },
+    {
+     "confidence": "high",
+     "forks": 3,
+     "org": "Lambda",
+     "people": 3,
+     "repos": [
+      "health-validation",
+      "infra-controller",
+      "run-ai"
      ]
     },
     {
@@ -10933,7 +10880,7 @@
     {
      "confidence": "high",
      "forks": 3,
-     "org": "shopee",
+     "org": "Shopee",
      "people": 2,
      "repos": [
       "nvke",
@@ -11007,6 +10954,16 @@
      ]
     },
     {
+     "confidence": "high",
+     "forks": 2,
+     "org": "Cisco",
+     "people": 2,
+     "repos": [
+      "dynamo",
+      "remediation-orchestrator"
+     ]
+    },
+    {
      "confidence": "low",
      "forks": 2,
      "org": "Code States",
@@ -11050,15 +11007,6 @@
      "people": 2,
      "repos": [
       "nvke"
-     ]
-    },
-    {
-     "confidence": "high",
-     "forks": 2,
-     "org": "Inherent Laboratories",
-     "people": 2,
-     "repos": [
-      "dynamo"
      ]
     },
     {
@@ -11155,6 +11103,16 @@
      "repos": [
       "nvke",
       "run-ai"
+     ]
+    },
+    {
+     "confidence": "high",
+     "forks": 2,
+     "org": "Clockwork",
+     "people": 1,
+     "repos": [
+      "NVIDIA-Recovery",
+      "attribution"
      ]
     },
     {
@@ -11289,12 +11247,11 @@
     },
     {
      "confidence": "high",
-     "forks": 2,
-     "org": "University of Southern California",
+     "forks": 1,
+     "org": "17Media",
      "people": 1,
      "repos": [
-      "NVIDIA-Recovery",
-      "attribution"
+      "nvke"
      ]
     },
     {
@@ -11480,15 +11437,6 @@
     {
      "confidence": "medium",
      "forks": 1,
-     "org": "Australian National University",
-     "people": 1,
-     "repos": [
-      "dynamo"
-     ]
-    },
-    {
-     "confidence": "medium",
-     "forks": 1,
      "org": "Autostructure",
      "people": 1,
      "repos": [
@@ -11613,15 +11561,6 @@
      ]
     },
     {
-     "confidence": "medium",
-     "forks": 1,
-     "org": "Canva",
-     "people": 1,
-     "repos": [
-      "dynamo"
-     ]
-    },
-    {
      "confidence": "high",
      "forks": 1,
      "org": "Carnegie Mellon University",
@@ -11682,15 +11621,6 @@
      "people": 1,
      "repos": [
       "dynamo"
-     ]
-    },
-    {
-     "confidence": "high",
-     "forks": 1,
-     "org": "Cisco",
-     "people": 1,
-     "repos": [
-      "remediation-orchestrator"
      ]
     },
     {
@@ -11838,9 +11768,9 @@
      ]
     },
     {
-     "confidence": "medium",
+     "confidence": "high",
      "forks": 1,
-     "org": "diem.com",
+     "org": "Diem",
      "people": 1,
      "repos": [
       "run-ai"
@@ -12081,6 +12011,24 @@
      ]
     },
     {
+     "confidence": "high",
+     "forks": 1,
+     "org": "Inherent Laboratories",
+     "people": 1,
+     "repos": [
+      "dynamo"
+     ]
+    },
+    {
+     "confidence": "medium",
+     "forks": 1,
+     "org": "Instacart",
+     "people": 1,
+     "repos": [
+      "dynamo"
+     ]
+    },
+    {
      "confidence": "medium",
      "forks": 1,
      "org": "Iowa State University",
@@ -12198,6 +12146,15 @@
      ]
     },
     {
+     "confidence": "medium",
+     "forks": 1,
+     "org": "Mandala Software House",
+     "people": 1,
+     "repos": [
+      "nvke"
+     ]
+    },
+    {
      "confidence": "high",
      "forks": 1,
      "org": "MapR",
@@ -12258,15 +12215,6 @@
      "people": 1,
      "repos": [
       "dsx-exchange"
-     ]
-    },
-    {
-     "confidence": "high",
-     "forks": 1,
-     "org": "Metrum AI",
-     "people": 1,
-     "repos": [
-      "dynamo"
      ]
     },
     {
@@ -12380,15 +12328,6 @@
     {
      "confidence": "low",
      "forks": 1,
-     "org": "nawaz-dev",
-     "people": 1,
-     "repos": [
-      "nvke"
-     ]
-    },
-    {
-     "confidence": "low",
-     "forks": 1,
      "org": "Nebius",
      "people": 1,
      "repos": [
@@ -12396,9 +12335,9 @@
      ]
     },
     {
-     "confidence": "medium",
+     "confidence": "high",
      "forks": 1,
-     "org": "neevcloud.com",
+     "org": "NeevCloud",
      "people": 1,
      "repos": [
       "run-ai"
@@ -12414,9 +12353,9 @@
      ]
     },
     {
-     "confidence": "medium",
+     "confidence": "high",
      "forks": 1,
-     "org": "netlox.io",
+     "org": "Netlox",
      "people": 1,
      "repos": [
       "run-ai"
@@ -12515,15 +12454,6 @@
     {
      "confidence": "medium",
      "forks": 1,
-     "org": "pimento.waw.pl",
-     "people": 1,
-     "repos": [
-      "nvke"
-     ]
-    },
-    {
-     "confidence": "medium",
-     "forks": 1,
      "org": "PingCAP",
      "people": 1,
      "repos": [
@@ -12609,15 +12539,6 @@
      "people": 1,
      "repos": [
       "run-ai"
-     ]
-    },
-    {
-     "confidence": "medium",
-     "forks": 1,
-     "org": "ReportPortal",
-     "people": 1,
-     "repos": [
-      "infra-controller"
      ]
     },
     {
@@ -12783,15 +12704,6 @@
      ]
     },
     {
-     "confidence": "high",
-     "forks": 1,
-     "org": "Ssss123ss",
-     "people": 1,
-     "repos": [
-      "nvcf"
-     ]
-    },
-    {
      "confidence": "medium",
      "forks": 1,
      "org": "Stanford University",
@@ -12848,15 +12760,6 @@
     {
      "confidence": "high",
      "forks": 1,
-     "org": "TaigiKeyboard",
-     "people": 1,
-     "repos": [
-      "nvke"
-     ]
-    },
-    {
-     "confidence": "high",
-     "forks": 1,
      "org": "TataGarimpo",
      "people": 1,
      "repos": [
@@ -12900,9 +12803,9 @@
      ]
     },
     {
-     "confidence": "medium",
+     "confidence": "high",
      "forks": 1,
-     "org": "thinkevolveconsulting.com",
+     "org": "Think Evolve Consulting LLP",
      "people": 1,
      "repos": [
       "run-ai"
@@ -13154,15 +13057,6 @@
     {
      "confidence": "high",
      "forks": 1,
-     "org": "XGo",
-     "people": 1,
-     "repos": [
-      "dynamo"
-     ]
-    },
-    {
-     "confidence": "high",
-     "forks": 1,
      "org": "XILO",
      "people": 1,
      "repos": [
@@ -13197,7 +13091,7 @@
      ]
     },
     {
-     "confidence": "high",
+     "confidence": "low",
      "forks": 1,
      "org": "Zeus",
      "people": 1,
@@ -13215,17 +13109,17 @@
      ]
     }
    ],
-   "unattributed": 360
+   "unattributed": 371
   },
-  "forks": 3512,
-  "merged_prs": 35614,
-  "open_issues": 3450,
-  "open_prs": 2440,
-  "prs_merged_30d": 6300,
-  "releases": 4621,
+  "forks": 3526,
+  "merged_prs": 35762,
+  "open_issues": 3454,
+  "open_prs": 2444,
+  "prs_merged_30d": 6313,
+  "releases": 4625,
   "repos": 35,
-  "stars": 13014,
-  "stars_30d": 365,
-  "stars_7d": 59
+  "stars": 13022,
+  "stars_30d": 355,
+  "stars_7d": 55
  }
 }
