@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:56:36.236882+00:00",
+ "generated_at": "2026-12-31T14:56:43.318883+00:00",
  "repos": {
   "ai-dynamo/dynamo": {
    "classified_at": "2026-12-29T16:11:59.705494+00:00",
@@ -5035,7 +5035,7 @@
    "summary": "The project is moving toward reliable, repeatable performance testing across more network hardware, with Spectrum-X NCCL support and reference architecture documentation as the largest open work. Its next steps are CI and unit testing to harden the codebase, plus job hooks that check node health before and after benchmarks."
   },
   "dsx-ai-factory/external-provider-example": {
-   "classified_at": "2026-12-24T14:12:37.803804+00:00",
+   "classified_at": "2026-12-31T14:56:43.318883+00:00",
    "features": [
     {
      "id": "provider-scaffold-refresh",
@@ -5047,19 +5047,13 @@
        "number": 3,
        "state": "merged",
        "title": "Refresh provider scaffolds and external-provider documentation"
-      },
-      {
-       "kind": "pr",
-       "number": 4,
-       "state": "merged",
-       "title": "ci: bootstrap standalone validation on NVIDIA runners"
       }
      ],
      "size": "L",
      "started": "2026-11-03",
      "status": "shipped",
-     "summary": "Regenerates the example and showcase scaffolds from the current suite and fixes documentation links so partners start from up-to-date provider code.",
-     "theme": "Documentation",
+     "summary": "Updates the example and showcase providers to the current isvctl scaffold, adding network checks, storage manifests, and opt-in Kubernetes examples.",
+     "theme": "Provider scaffolding",
      "title": "Refresh provider scaffolds and external-provider documentation"
     },
     {
@@ -5069,21 +5063,21 @@
      "refs": [
       {
        "kind": "pr",
-       "number": 5,
-       "state": "merged",
-       "title": "ci: strengthen standalone provider validation"
-      },
-      {
-       "kind": "pr",
        "number": 4,
        "state": "merged",
        "title": "ci: bootstrap standalone validation on NVIDIA runners"
+      },
+      {
+       "kind": "pr",
+       "number": 5,
+       "state": "merged",
+       "title": "ci: strengthen standalone provider validation"
       }
      ],
      "size": "M",
      "started": "2026-11-03",
      "status": "shipped",
-     "summary": "Runs provider validation on NVIDIA runners and exercises every stub command and argument, so broken configurations no longer pass CI.",
+     "summary": "Runs provider validation on NVIDIA runners and exercises every stub command, so broken arguments and missing output fields are caught before merge.",
      "theme": "CI",
      "title": "Run standalone provider validation on NVIDIA runners"
     },
@@ -5102,7 +5096,7 @@
      "size": "M",
      "started": "2026-11-04",
      "status": "shipped",
-     "summary": "Lets copies of this repository outside dsx-ai-factory run working CI instead of waiting on NVIDIA-only runners, so partners can use it as a model.",
+     "summary": "Lets copies made outside dsx-ai-factory run working CI instead of waiting on NVIDIA-only runners and copy-pr-bot branches.",
      "theme": "CI",
      "title": "Support partner copies of this repository"
     },
@@ -5121,15 +5115,15 @@
      "size": "S",
      "started": "2026-11-04",
      "status": "shipped",
-     "summary": "Adds gated secret and security scans to provider validation, matching infra-controller, and assigns the maintainer team as code owner.",
+     "summary": "Adds gated secret scanning and security checks to provider validation, matching infra-controller, and assigns the maintainer team as code owner.",
      "theme": "Security",
      "title": "Add secret and security scanning to provider validation"
     }
    ],
-   "input_hash": "b820b983f9545a93",
+   "input_hash": "117b2357e4023a03",
    "model": "claude-haiku-5-5",
    "name": "external-provider-example",
-   "summary": "The repository is a reference provider for AI Cloud Validation, and recent work has focused on making it a dependable template for partner copies, with CI that runs on NVIDIA runners and a broader standalone validation suite. Scaffolding, security scanning, and ownership are now in place, and no open PRs or issues point to new capabilities yet."
+   "summary": "The repository is a reference provider for AI Cloud Validation, and recent work focuses on making it a reliable template for partners. Its CI now runs on NVIDIA runners, and copies outside dsx-ai-factory are supported."
   },
   "dsx-ai-factory/fleet-intelligence-agent": {
    "classified_at": "2026-12-26T13:30:46.328267+00:00",
@@ -10562,42 +10556,18 @@
    "summary": "The project is building out gNMI and Redfish telemetry acquisition for bare-metal devices, with a focus on configurable subscriptions, numeric and state readings, and reliable long-running streams. Its next major step is an OTLP exporter, which is still a proposal with its first mapping step merged."
   },
   "dsx-ai-factory/nvcf": {
-   "classified_at": "2026-12-24T14:12:37.803804+00:00",
+   "classified_at": "2026-12-31T14:56:43.318883+00:00",
    "features": [
     {
      "id": "gpu-checkpoint-restore",
-     "last_activity": "2026-12-23",
+     "last_activity": "2026-12-26",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 4361,
-       "state": "open",
-       "title": "perf(nvsnap): recover peer range transfers and reduce GPU restore waits"
-      },
-      {
-       "kind": "pr",
-       "number": 4359,
-       "state": "open",
-       "title": "fix(nvsnap): verify capture inputs and recover stalled cache admission"
-      },
-      {
-       "kind": "pr",
-       "number": 4358,
-       "state": "open",
-       "title": "fix(nvsnap): report startup phases and verify operator tooling"
-      },
-      {
-       "kind": "pr",
-       "number": 4276,
+       "number": 4187,
        "state": "merged",
-       "title": "fix(nvsnap): driver-gate holds, cancelled copies, server agent-token lending (review F38, F13, F15)"
-      },
-      {
-       "kind": "pr",
-       "number": 4283,
-       "state": "merged",
-       "title": "fix(nvsnap): validate capture ownership through restore and cleanup"
+       "title": "fix(nvsnap): restore and namespace capture correctness"
       },
       {
        "kind": "pr",
@@ -10607,21 +10577,39 @@
       },
       {
        "kind": "pr",
-       "number": 4187,
+       "number": 4283,
        "state": "merged",
-       "title": "fix(nvsnap): restore and namespace capture correctness"
+       "title": "fix(nvsnap): validate capture ownership through restore and cleanup"
       },
       {
-       "kind": "issue",
-       "number": 3684,
-       "state": "open",
-       "title": "nvsnap: fix the RDMA library findings left open on #3522 before enabling gpushareIBV"
+       "kind": "pr",
+       "number": 4358,
+       "state": "merged",
+       "title": "fix(nvsnap): report startup phases and verify operator tooling"
       },
       {
-       "kind": "issue",
-       "number": 3685,
+       "kind": "pr",
+       "number": 4359,
+       "state": "merged",
+       "title": "fix(nvsnap): verify capture inputs and recover stalled cache admission"
+      },
+      {
+       "kind": "pr",
+       "number": 4361,
+       "state": "merged",
+       "title": "perf(nvsnap): recover peer range transfers and isolate colliding captures"
+      },
+      {
+       "kind": "pr",
+       "number": 4375,
        "state": "open",
-       "title": "nvsnap: record where a pod's start-up time goes (download, weight load, compile, CUDA graphs)"
+       "title": "feat(nvsnap): validate capture settings and add isolated GPU deployment checks"
+      },
+      {
+       "kind": "pr",
+       "number": 4362,
+       "state": "open",
+       "title": "fix(nvsnap): protect RDMA queue reuse and validate retained connections"
       },
       {
        "kind": "issue",
@@ -10633,215 +10621,13 @@
      "size": "XXL",
      "started": "2026-11-24",
      "status": "in_progress",
-     "summary": "Captures warm GPU function instances once and restores later instances from that checkpoint instead of starting cold, cutting startup time.",
+     "summary": "Captures warm GPU function instances once and restores later instances from that checkpoint, so they skip a cold start.",
      "theme": "Compute",
      "title": "GPU workload checkpoint and restore"
     },
     {
-     "id": "namespace-group-restore",
-     "last_activity": "2026-12-23",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 4318,
-       "state": "merged",
-       "title": "fix(nvsnap): decide namespace capture on an agent node; refuse members where no agent runs"
-      },
-      {
-       "kind": "pr",
-       "number": 4187,
-       "state": "merged",
-       "title": "fix(nvsnap): restore and namespace capture correctness"
-      },
-      {
-       "kind": "pr",
-       "number": 3828,
-       "state": "merged",
-       "title": "fix(nvsnap): capture a gang whose followers have no readiness probe"
-      },
-      {
-       "kind": "issue",
-       "number": 3683,
-       "state": "open",
-       "title": "nvsnap: an instance whose restored engine died starts cold when it should restore again"
-      },
-      {
-       "kind": "pr",
-       "number": 3730,
-       "state": "merged",
-       "title": "feat(nvsnap): restore Kubernetes-discovery Dynamo workers across instances (shared Dynamo namespace)"
-      },
-      {
-       "kind": "pr",
-       "number": 3722,
-       "state": "merged",
-       "title": "feat(nvsnap): identity pool: restore several replicas of a Dynamo worker in one namespace"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-11-24",
-     "status": "in_progress",
-     "summary": "Captures a namespace's pods and restores them as one unit, so multi-pod disaggregated inference workloads come back consistently.",
-     "theme": "Compute",
-     "title": "Capture and restore disaggregated instances as one group"
-    },
-    {
-     "id": "rdma-state-release",
-     "last_activity": "2026-12-11",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3785,
-       "state": "merged",
-       "title": "feat(nvsnap): release UCX's RDMA at quiesce and rebuild it after, under any engine"
-      },
-      {
-       "kind": "issue",
-       "number": 3551,
-       "state": "open",
-       "title": "nvsnap: capture workloads that hold RDMA (ModelExpress, disaggregated KV): vLLM first, then every engine"
-      },
-      {
-       "kind": "issue",
-       "number": 3684,
-       "state": "open",
-       "title": "nvsnap: fix the RDMA library findings left open on #3522 before enabling gpushareIBV"
-      },
-      {
-       "kind": "pr",
-       "number": 4019,
-       "state": "merged",
-       "title": "fix(nvsnap): refuse NCCL GIN/GDAKI capture by name at quiesce; no verbs exports"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-11-17",
-     "status": "in_progress",
-     "summary": "Releases RDMA and UCX device state at quiesce so workloads holding RDMA can be captured, with restore rebuilding it afterward.",
-     "theme": "Compute",
-     "title": "Release RDMA state around GPU suspend"
-    },
-    {
-     "id": "least-privilege-rbac",
-     "last_activity": "2026-12-21",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 4321,
-       "state": "open",
-       "title": "fix(nvca): confine the agent and operator to least-privilege RBAC"
-      },
-      {
-       "kind": "pr",
-       "number": 4317,
-       "state": "open",
-       "title": "WIP: fix(nvca): confine the NVCA agent and operator to least-privilege RBAC"
-      },
-      {
-       "kind": "pr",
-       "number": 4329,
-       "state": "open",
-       "title": "fix(nvca): remove the agent's cluster-wide Secret, ConfigMap, and impersonate access"
-      },
-      {
-       "kind": "pr",
-       "number": 4327,
-       "state": "open",
-       "title": "chore(nvca): confine agent writes to NVCA namespaces with an admission policy"
-      },
-      {
-       "kind": "pr",
-       "number": 4328,
-       "state": "open",
-       "title": "chore(nvca): ship the agent's cluster-wide roles in the chart"
-      },
-      {
-       "kind": "pr",
-       "number": 4326,
-       "state": "open",
-       "title": "chore(nvca): bind the agent in every function and model cache namespace"
-      },
-      {
-       "kind": "pr",
-       "number": 4325,
-       "state": "open",
-       "title": "chore(nvca): bind the agent and operator per namespace in the system and requests namespaces"
-      },
-      {
-       "kind": "pr",
-       "number": 4322,
-       "state": "open",
-       "title": "test(nvca): cover the least-privilege RBAC change with unit, policy, and equivalence tests"
-      },
-      {
-       "kind": "pr",
-       "number": 4324,
-       "state": "open",
-       "title": "refactor(nvca): read Secrets and ConfigMaps without cluster-wide watches in the agent"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-12-19",
-     "status": "in_progress",
-     "summary": "Removes cluster-wide Secret, ConfigMap, and impersonation access from the agent and operator, limiting it to namespaces NVCF owns.",
-     "theme": "Security",
-     "title": "Confine the NVCA agent to least-privilege RBAC"
-    },
-    {
-     "id": "delegated-worker-tokens",
-     "last_activity": "2026-12-22",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 839,
-       "state": "open",
-       "title": "feat(icms): delegated worker token introspection"
-      },
-      {
-       "kind": "pr",
-       "number": 846,
-       "state": "open",
-       "title": "feat(nvca): provision worker identity for MiniService utility pods"
-      },
-      {
-       "kind": "pr",
-       "number": 847,
-       "state": "open",
-       "title": "feat(worker): prefer mounted projected ServiceAccount token for NVCF/NVCT auth"
-      },
-      {
-       "kind": "pr",
-       "number": 848,
-       "state": "open",
-       "title": "feat(nvcf): accept delegated projected ServiceAccount tokens for worker auth"
-      },
-      {
-       "kind": "pr",
-       "number": 850,
-       "state": "open",
-       "title": "feat(deploy): enable delegated worker token auth in self-managed stack"
-      },
-      {
-       "kind": "issue",
-       "number": 840,
-       "state": "open",
-       "title": "Delegated worker token authentication for NVCF"
-      }
-     ],
-     "size": "XL",
-     "started": "2026-08-13",
-     "status": "in_progress",
-     "summary": "Lets self-hosted workers authenticate with short-lived projected ServiceAccount tokens instead of persisted bootstrap credentials that break on pod replacement.",
-     "theme": "Security",
-     "title": "Delegated worker identity via projected service account tokens"
-    },
-    {
      "id": "utils-ha-helm-functions",
-     "last_activity": "2026-12-22",
+     "last_activity": "2026-12-29",
      "milestone": null,
      "refs": [
       {
@@ -10876,46 +10662,150 @@
       },
       {
        "kind": "issue",
-       "number": 3710,
-       "state": "open",
-       "title": "High availability for the utils pod of MiniService (Helm) functions"
-      },
-      {
-       "kind": "issue",
        "number": 4268,
        "state": "open",
        "title": "[utilsHA] Create a PodDisruptionBudget for the utils replicas of HA MiniService instances"
       },
       {
        "kind": "issue",
-       "number": 4351,
+       "number": 3710,
        "state": "open",
-       "title": "feat(nvca): make the utils HA replica count configurable"
+       "title": "High availability for the utils pod of MiniService (Helm) functions"
       }
      ],
      "size": "XL",
      "started": "2026-11-24",
      "status": "in_progress",
-     "summary": "Runs two utils replicas per MiniService instance so losing one pod no longer takes the instance out of service.",
-     "theme": "Reliability",
+     "summary": "Runs two utils replicas per Helm function instance so losing one pod does not take the instance offline.",
+     "theme": "Compute",
      "title": "High availability utils replicas for Helm functions"
     },
     {
-     "id": "multi-tenant-api-keys",
-     "last_activity": "2026-12-24",
+     "id": "least-privilege-rbac",
+     "last_activity": "2026-12-21",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 4310,
+       "number": 4321,
        "state": "open",
-       "title": "feat(api-keys): add M1 owner-status persistence and migration"
+       "title": "fix(nvca): confine the agent and operator to least-privilege RBAC"
       },
       {
        "kind": "pr",
-       "number": 4234,
+       "number": 4317,
+       "state": "open",
+       "title": "WIP: fix(nvca): confine the NVCA agent and operator to least-privilege RBAC"
+      },
+      {
+       "kind": "pr",
+       "number": 4329,
+       "state": "open",
+       "title": "fix(nvca): remove the agent's cluster-wide Secret, ConfigMap, and impersonate access"
+      },
+      {
+       "kind": "pr",
+       "number": 4330,
+       "state": "open",
+       "title": "fix(nvca): remove the operator's cluster-wide Secret, ConfigMap, and impersonate access"
+      },
+      {
+       "kind": "pr",
+       "number": 4327,
+       "state": "open",
+       "title": "chore(nvca): confine agent writes to NVCA namespaces with an admission policy"
+      },
+      {
+       "kind": "pr",
+       "number": 4326,
+       "state": "open",
+       "title": "chore(nvca): bind the agent in every function and model cache namespace"
+      },
+      {
+       "kind": "pr",
+       "number": 4325,
+       "state": "open",
+       "title": "chore(nvca): bind the agent and operator per namespace in the system and requests namespaces"
+      },
+      {
+       "kind": "pr",
+       "number": 4328,
+       "state": "open",
+       "title": "chore(nvca): ship the agent's cluster-wide roles in the chart"
+      },
+      {
+       "kind": "pr",
+       "number": 4322,
+       "state": "open",
+       "title": "test(nvca): cover the least-privilege RBAC change with unit, policy, and equivalence tests"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-12-19",
+     "status": "in_progress",
+     "summary": "Replaces cluster-wide Secret, ConfigMap and impersonation grants with per-namespace access, so a leaked agent token cannot read the whole cluster.",
+     "theme": "Security",
+     "title": "Confine the NVCA agent to least-privilege RBAC"
+    },
+    {
+     "id": "delegated-worker-tokens",
+     "last_activity": "2026-12-22",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 839,
+       "state": "open",
+       "title": "feat(icms): delegated worker token introspection"
+      },
+      {
+       "kind": "pr",
+       "number": 846,
+       "state": "open",
+       "title": "feat(nvca): provision worker identity for MiniService utility pods"
+      },
+      {
+       "kind": "pr",
+       "number": 847,
+       "state": "open",
+       "title": "feat(worker): prefer mounted projected ServiceAccount token for NVCF/NVCT auth"
+      },
+      {
+       "kind": "pr",
+       "number": 850,
+       "state": "open",
+       "title": "feat(deploy): enable delegated worker token auth in self-managed stack"
+      },
+      {
+       "kind": "pr",
+       "number": 848,
+       "state": "open",
+       "title": "feat(nvcf): accept delegated projected ServiceAccount tokens for worker auth"
+      },
+      {
+       "kind": "issue",
+       "number": 4066,
+       "state": "open",
+       "title": "Worker identity for utils HA on managed clusters"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-08-13",
+     "status": "in_progress",
+     "summary": "Lets self-hosted workers authenticate with short-lived projected ServiceAccount tokens instead of persisted bootstrap credentials that replaced pods cannot reuse.",
+     "theme": "Security",
+     "title": "Delegated worker identity via projected service account tokens"
+    },
+    {
+     "id": "multi-tenant-api-keys",
+     "last_activity": "2026-12-31",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3846,
        "state": "merged",
-       "title": "feat(api-keys): backfill account-scoped owner status"
+       "title": "feat(api-keys)!: add account-aware storage and canonical service IDs (multi-tenant API keys M0)"
       },
       {
        "kind": "pr",
@@ -10925,15 +10815,21 @@
       },
       {
        "kind": "pr",
-       "number": 4051,
+       "number": 4234,
        "state": "merged",
-       "title": "feat(api-keys): add the M1 Cassandra schema"
+       "title": "feat(api-keys): backfill account-scoped owner status"
       },
       {
        "kind": "pr",
-       "number": 3846,
+       "number": 4310,
+       "state": "open",
+       "title": "feat(api-keys): add M1 owner-status persistence and migration"
+      },
+      {
+       "kind": "pr",
+       "number": 4051,
        "state": "merged",
-       "title": "feat(api-keys)!: add account-aware storage and canonical service IDs (multi-tenant API keys M0)"
+       "title": "feat(api-keys): add the M1 Cassandra schema"
       },
       {
        "kind": "pr",
@@ -10951,21 +10847,101 @@
      "size": "XL",
      "started": "2026-11-25",
      "status": "in_progress",
-     "summary": "Scopes API keys and owner status to an account ID, so keys stay isolated across tenants and legacy keys migrate without downtime.",
-     "theme": "Security",
+     "summary": "Adds account-scoped key storage and owner status with canonical service IDs, migrating existing keys without breaking them.",
+     "theme": "Identity",
      "title": "Multi-tenant API keys with account IDs"
+    },
+    {
+     "id": "namespace-group-restore",
+     "last_activity": "2026-12-21",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 4187,
+       "state": "merged",
+       "title": "fix(nvsnap): restore and namespace capture correctness"
+      },
+      {
+       "kind": "pr",
+       "number": 4283,
+       "state": "merged",
+       "title": "fix(nvsnap): validate capture ownership through restore and cleanup"
+      },
+      {
+       "kind": "pr",
+       "number": 4318,
+       "state": "merged",
+       "title": "fix(nvsnap): decide namespace capture on an agent node; refuse members where no agent runs"
+      },
+      {
+       "kind": "pr",
+       "number": 3716,
+       "state": "merged",
+       "title": "fix(nvsnap): capture and restore Dynamo disaggregated workers that register through Kubernetes"
+      },
+      {
+       "kind": "pr",
+       "number": 3722,
+       "state": "merged",
+       "title": "feat(nvsnap): identity pool: restore several replicas of a Dynamo worker in one namespace"
+      },
+      {
+       "kind": "pr",
+       "number": 3730,
+       "state": "merged",
+       "title": "feat(nvsnap): restore Kubernetes-discovery Dynamo workers across instances (shared Dynamo namespace)"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-26",
+     "status": "in_progress",
+     "summary": "Captures a namespace's pods as one unit and restores them together, including multi-node and Dynamo disaggregated workers.",
+     "theme": "Compute",
+     "title": "Capture and restore disaggregated instances as one group"
+    },
+    {
+     "id": "rdma-state-release",
+     "last_activity": "2026-12-26",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3785,
+       "state": "merged",
+       "title": "feat(nvsnap): release UCX's RDMA at quiesce and rebuild it after, under any engine"
+      },
+      {
+       "kind": "pr",
+       "number": 4362,
+       "state": "open",
+       "title": "fix(nvsnap): protect RDMA queue reuse and validate retained connections"
+      },
+      {
+       "kind": "issue",
+       "number": 3684,
+       "state": "open",
+       "title": "nvsnap: fix the RDMA library findings left open on #3522 before enabling gpushareIBV"
+      },
+      {
+       "kind": "issue",
+       "number": 3551,
+       "state": "open",
+       "title": "nvsnap: capture workloads that hold RDMA (ModelExpress, disaggregated KV): vLLM first, then every engine"
+      }
+     ],
+     "size": "XL",
+     "started": "2026-11-17",
+     "status": "in_progress",
+     "summary": "Releases UCX and NIC RDMA state during checkpoint so processes using RDMA can be captured and rebuilt afterward.",
+     "theme": "Compute",
+     "title": "Release RDMA state around GPU suspend"
     },
     {
      "id": "containersnap-layer-sharing",
      "last_activity": "2026-12-09",
      "milestone": null,
      "refs": [
-      {
-       "kind": "pr",
-       "number": 4069,
-       "state": "open",
-       "title": "feat(containersnap): CRI-O mode injects layers into CRI-O's own store, no restart"
-      },
       {
        "kind": "pr",
        "number": 4020,
@@ -10975,106 +10951,14 @@
      ],
      "size": "XL",
      "started": "2026-12-07",
-     "status": "in_progress",
-     "summary": "Lets nodes fetch image layers from peers instead of the registry, speeding pulls, and now injects layers into CRI-O without a restart.",
+     "status": "shipped",
+     "summary": "Lets nodes fetch image layers from peers instead of the registry, cutting pull time and registry load without changing image formats.",
      "theme": "Compute",
      "title": "Share container image layers between nodes"
     },
     {
-     "id": "oci-artifact-references",
-     "last_activity": "2026-12-23",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "issue",
-       "number": 4363,
-       "state": "open",
-       "title": "OCI Compliance - Use OCI Artifact References"
-      },
-      {
-       "kind": "issue",
-       "number": 4364,
-       "state": "open",
-       "title": "Make NGC-specific NVCF's third-party registry implementations OCI compliant"
-      },
-      {
-       "kind": "issue",
-       "number": 4365,
-       "state": "open",
-       "title": "Make non-NGC third party registry implementations OCI compliant"
-      },
-      {
-       "kind": "issue",
-       "number": 4366,
-       "state": "open",
-       "title": "Migrate existing functions to use OCI artifact references"
-      },
-      {
-       "kind": "issue",
-       "number": 4367,
-       "state": "open",
-       "title": "Add super admin endpoint to update container image and helm chart URIs"
-      },
-      {
-       "kind": "issue",
-       "number": 4368,
-       "state": "open",
-       "title": "Function creation should only support OCI artifact references"
-      }
-     ],
-     "size": "L",
-     "started": "2026-12-23",
-     "status": "planned",
-     "summary": "Requires OCI-compliant registries and OCI artifact references with digests for functions, replacing legacy artifact references.",
-     "theme": "Control plane",
-     "title": "Use OCI artifact references for function artifacts"
-    },
-    {
-     "id": "credential-endpoint-binding",
-     "last_activity": "2026-12-19",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 4240,
-       "state": "open",
-       "title": "fix(nvcf-cli): bind saved credentials to the endpoints they were issued for"
-      },
-      {
-       "kind": "pr",
-       "number": 3873,
-       "state": "open",
-       "title": "fix(nvcf-cli): bind saved credentials to endpoints and guard redirects"
-      },
-      {
-       "kind": "pr",
-       "number": 4239,
-       "state": "open",
-       "title": "fix(nvcf-cli): drop credentials on cross-origin redirects"
-      },
-      {
-       "kind": "pr",
-       "number": 4241,
-       "state": "open",
-       "title": "fix(nvcf-cli): mask secret values in debug output and cluster dumps"
-      },
-      {
-       "kind": "pr",
-       "number": 4312,
-       "state": "merged",
-       "title": "fix(nvcf): gate new deployments and task launches by account"
-      }
-     ],
-     "size": "L",
-     "started": "2026-12-03",
-     "status": "in_progress",
-     "summary": "Uses saved API keys and admin tokens only for their issued endpoints and drops credentials on cross-origin redirects.",
-     "theme": "Security",
-     "title": "Bind credentials to endpoints, accounts and scopes"
-    },
-    {
      "id": "worker-credential-secrets",
-     "last_activity": "2026-12-23",
+     "last_activity": "2026-12-24",
      "milestone": null,
      "refs": [
       {
@@ -11088,14 +10972,45 @@
        "number": 4357,
        "state": "open",
        "title": "fix(nvca): keep worker credentials out of model cache writer Jobs"
+      },
+      {
+       "kind": "pr",
+       "number": 4372,
+       "state": "open",
+       "title": "feat(nvca): deliver worker credentials as files behind the WorkerCredentialFiles flag"
       }
      ],
      "size": "L",
      "started": "2026-12-23",
      "status": "in_progress",
-     "summary": "Moves worker credentials from literal pod environment values into per-workload Secrets, including the model cache writer Job.",
+     "summary": "Moves worker credentials from literal env values into per-workload Secrets, so they no longer appear in pod specs.",
      "theme": "Security",
      "title": "Keep worker credentials out of pod specs"
+    },
+    {
+     "id": "credential-endpoint-binding",
+     "last_activity": "2026-12-30",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 4240,
+       "state": "open",
+       "title": "fix(nvcf-cli): bind saved credentials to the endpoints they were issued for"
+      },
+      {
+       "kind": "pr",
+       "number": 3873,
+       "state": "open",
+       "title": "fix(nvcf-cli): bind saved credentials to endpoints and guard redirects"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-03",
+     "status": "in_progress",
+     "summary": "Ensures saved CLI keys and tokens are sent only to the endpoints and accounts they were issued for.",
+     "theme": "Security",
+     "title": "Bind credentials to endpoints, accounts and scopes"
     },
     {
      "id": "worker-drain-and-retain",
@@ -11110,27 +11025,39 @@
       },
       {
        "kind": "pr",
-       "number": 4029,
-       "state": "merged",
-       "title": "fix(nvca): drain a Helm function's worker before its chart stops"
+       "number": 4247,
+       "state": "open",
+       "title": "fix(nvca): do not report a requested termination as instance not found"
+      },
+      {
+       "kind": "pr",
+       "number": 4245,
+       "state": "open",
+       "title": "fix(nvca): record sync-action terminations in the event ledger"
       },
       {
        "kind": "pr",
        "number": 3900,
        "state": "merged",
        "title": "fix(nvca): fail not-ready workers at their degradation deadline"
+      },
+      {
+       "kind": "pr",
+       "number": 3654,
+       "state": "merged",
+       "title": "fix(nvca): stop the instance status loop dropping instances it did not post"
       }
      ],
      "size": "L",
-     "started": "2026-12-03",
+     "started": "2026-11-23",
      "status": "in_progress",
-     "summary": "Drains a Helm function's worker before its chart stops and records why an instance is removed, so failures stay diagnosable.",
-     "theme": "Reliability",
+     "summary": "Drains a worker before its chart stops and keeps failed instances visible, so requests are not dropped and failures are diagnosable.",
+     "theme": "Compute",
      "title": "Drain workers before stop and retain failed instances"
     },
     {
      "id": "upgrade-preflight",
-     "last_activity": "2026-12-22",
+     "last_activity": "2026-12-31",
      "milestone": null,
      "refs": [
       {
@@ -11146,10 +11073,22 @@
        "title": "feat(release): include upgrade preflight rules in umbrella bundles"
       },
       {
-       "kind": "issue",
-       "number": 4103,
+       "kind": "pr",
+       "number": 4404,
        "state": "open",
-       "title": "Add the read-only upgrade preflight command to nvcf-cli"
+       "title": "feat(upgrade): add the shared planner and generate Upgrade Paths"
+      },
+      {
+       "kind": "pr",
+       "number": 4409,
+       "state": "open",
+       "title": "feat(nvcf-cli): add offline upgrade planning and the Web planner"
+      },
+      {
+       "kind": "pr",
+       "number": 4405,
+       "state": "open",
+       "title": "docs(upgrade): add Upgrade Paths to the 1.1.1 edition"
       },
       {
        "kind": "issue",
@@ -11161,9 +11100,119 @@
      "size": "L",
      "started": "2026-11-18",
      "status": "in_progress",
-     "summary": "Collects release files, settings, and cluster state before upgrades and reports blockers without changing cluster resources.",
+     "summary": "Collects release, settings and cluster evidence before upgrades and reports blockers without changing cluster resources.",
      "theme": "Operations",
      "title": "Read-only preflight checks for self-hosted upgrades"
+    },
+    {
+     "id": "oci-artifact-references",
+     "last_activity": "2026-12-31",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 4363,
+       "state": "open",
+       "title": "OCI Compliance - Use OCI Artifact References"
+      },
+      {
+       "kind": "issue",
+       "number": 4368,
+       "state": "open",
+       "title": "Function creation should only support OCI artifact references"
+      },
+      {
+       "kind": "issue",
+       "number": 4366,
+       "state": "open",
+       "title": "Migrate existing functions to use OCI artifact references"
+      },
+      {
+       "kind": "issue",
+       "number": 4367,
+       "state": "open",
+       "title": "Add super admin endpoint to update container image and helm chart URIs"
+      },
+      {
+       "kind": "issue",
+       "number": 4377,
+       "state": "open",
+       "title": "Task creation should only support OCI artifact references"
+      },
+      {
+       "kind": "issue",
+       "number": 4378,
+       "state": "open",
+       "title": "Migrate existing Tasks to use OCI artifact references"
+      },
+      {
+       "kind": "issue",
+       "number": 4364,
+       "state": "open",
+       "title": "Make NGC-specific NVCF's third-party registry implementations OCI compliant"
+      },
+      {
+       "kind": "issue",
+       "number": 4365,
+       "state": "open",
+       "title": "Make non-NGC third party registry implementations OCI compliant"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-23",
+     "status": "planned",
+     "summary": "Requires OCI-compliant artifact references with digests for functions and tasks, and migrates existing legacy references.",
+     "theme": "Control plane",
+     "title": "Use OCI artifact references for function artifacts"
+    },
+    {
+     "id": "request-trace-uploader",
+     "last_activity": "2026-12-30",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 4380,
+       "state": "open",
+       "title": "fix(request-trace-uploader): keep the spool under its limit in an outage"
+      },
+      {
+       "kind": "issue",
+       "number": 4379,
+       "state": "open",
+       "title": "request-trace-uploader: the spool grows past its limit in a long backend outage"
+      },
+      {
+       "kind": "issue",
+       "number": 4062,
+       "state": "open",
+       "title": "request-trace-uploader: let a backend mark an unconfirmed submit as safe to resend"
+      },
+      {
+       "kind": "issue",
+       "number": 4061,
+       "state": "open",
+       "title": "request-trace-uploader: size upload batches by the backend's per-call limit, and halve a batch refused as too large"
+      },
+      {
+       "kind": "issue",
+       "number": 4024,
+       "state": "open",
+       "title": "request-trace-uploader: spec items not built in the first release"
+      },
+      {
+       "kind": "pr",
+       "number": 3893,
+       "state": "merged",
+       "title": "fix(request-trace-uploader): recover jobs stuck pending and release stranded batches"
+      }
+     ],
+     "size": "L",
+     "started": "2026-12-03",
+     "status": "in_progress",
+     "summary": "Uploads request traces from Dynamo frontends with spooling and retries, keeping the spool bounded through backend outages.",
+     "theme": "Observability",
+     "title": "Dynamo request trace upload pipeline"
     },
     {
      "id": "cluster-topology-view",
@@ -11180,13 +11229,13 @@
      "size": "L",
      "started": "2026-12-10",
      "status": "shipped",
-     "summary": "Shows how control plane and compute clusters connect and their health, so self-managed admins can check status without CLI commands.",
+     "summary": "Shows how control plane and compute clusters connect and their health, without CLI commands.",
      "theme": "Operations",
      "title": "Read-only cluster topology view in nvcf-ui"
     },
     {
      "id": "dynamo-etcd-identity",
-     "last_activity": "2026-12-07",
+     "last_activity": "2026-12-26",
      "milestone": null,
      "refs": [
       {
@@ -11197,107 +11246,21 @@
       },
       {
        "kind": "pr",
-       "number": 3722,
-       "state": "merged",
-       "title": "feat(nvsnap): identity pool: restore several replicas of a Dynamo worker in one namespace"
-      },
-      {
-       "kind": "pr",
-       "number": 3730,
-       "state": "merged",
-       "title": "feat(nvsnap): restore Kubernetes-discovery Dynamo workers across instances (shared Dynamo namespace)"
+       "number": 4316,
+       "state": "open",
+       "title": "perf(llm-api-gateway): read each request body once"
       }
      ],
      "size": "L",
      "started": "2026-11-25",
      "status": "shipped",
-     "summary": "Restores Dynamo workers that share an etcd namespace under their own captured lease, so they can start warm instead of cold.",
+     "summary": "Lets Dynamo workers sharing an etcd namespace restore with their own lease and keys instead of starting cold.",
      "theme": "Compute",
      "title": "Restore Dynamo workers under their own etcd identity"
     },
     {
-     "id": "request-trace-uploader",
-     "last_activity": "2026-12-11",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 3893,
-       "state": "merged",
-       "title": "fix(request-trace-uploader): recover jobs stuck pending and release stranded batches"
-      },
-      {
-       "kind": "pr",
-       "number": 3898,
-       "state": "merged",
-       "title": "fix(request-trace-uploader): keep draining while the frontend still writes"
-      },
-      {
-       "kind": "pr",
-       "number": 3943,
-       "state": "merged",
-       "title": "feat(request-trace-uploader): keep inline media that an outside check has cleared"
-      },
-      {
-       "kind": "pr",
-       "number": 4154,
-       "state": "merged",
-       "title": "feat(request-trace-uploader): release stranded jobs and upload destinations concurrently"
-      },
-      {
-       "kind": "pr",
-       "number": 3848,
-       "state": "merged",
-       "title": "fix(request-trace-uploader): hold a failing destination apart from the others"
-      }
-     ],
-     "size": "L",
-     "started": "2026-12-02",
-     "status": "shipped",
-     "summary": "Uploads request traces in batches with retries, stranded-job release, and optional outside checks on inline media.",
-     "theme": "Observability",
-     "title": "Dynamo request trace upload pipeline"
-    },
-    {
-     "id": "node-model-cache",
-     "last_activity": "2026-12-11",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 4136,
-       "state": "open",
-       "title": "fix(nvca): reclaim Released model cache PVs after the idle period"
-      },
-      {
-       "kind": "pr",
-       "number": 4137,
-       "state": "open",
-       "title": "fix(nvca): reclaim Released model cache PVs after the idle period [3.22 backport]"
-      },
-      {
-       "kind": "pr",
-       "number": 3678,
-       "state": "merged",
-       "title": "fix(nvca): publish the NVMesh model cache primary PV only after the writer detaches"
-      },
-      {
-       "kind": "pr",
-       "number": 4138,
-       "state": "merged",
-       "title": "fix(nvsnap): keep node data off the runtime's image filesystem (agent.dataRoot, agent guard)"
-      }
-     ],
-     "size": "L",
-     "started": "2026-11-24",
-     "status": "shipped",
-     "summary": "Caches model weights on each node so instances reuse them, and reclaims released cache volumes after an idle period.",
-     "theme": "Compute",
-     "title": "Node-local model cache with single-flight downloads"
-    },
-    {
      "id": "rdma-checkpoint-rails",
-     "last_activity": "2026-12-11",
+     "last_activity": "2026-12-07",
      "milestone": null,
      "refs": [
       {
@@ -11305,18 +11268,12 @@
        "number": 3973,
        "state": "merged",
        "title": "feat(nvsnap): rails over the RDMA VFs tenant pods already hold"
-      },
-      {
-       "kind": "pr",
-       "number": 4019,
-       "state": "merged",
-       "title": "fix(nvsnap): refuse NCCL GIN/GDAKI capture by name at quiesce; no verbs exports"
       }
      ],
      "size": "L",
      "started": "2026-12-05",
      "status": "shipped",
-     "summary": "Copies checkpoints between nodes over RDMA VFs that tenant pods already hold, avoiding slower HTTP transfers.",
+     "summary": "Copies checkpoints between nodes over RDMA VFs that tenant pods already hold, speeding up restores across nodes.",
      "theme": "Compute",
      "title": "Copy checkpoints between nodes over RDMA rails"
     },
@@ -11333,9 +11290,9 @@
       },
       {
        "kind": "pr",
-       "number": 4233,
+       "number": 4172,
        "state": "merged",
-       "title": "feat(stargate): allow opt-in retries after tunnel loss"
+       "title": "fix(stargate): stop routing to an instance whose tunnel closed"
       },
       {
        "kind": "pr",
@@ -11345,60 +11302,42 @@
       },
       {
        "kind": "pr",
-       "number": 4211,
+       "number": 4233,
        "state": "merged",
-       "title": "fix(pylon): reconnect a registration stream that stops getting acks"
-      },
-      {
-       "kind": "pr",
-       "number": 4172,
-       "state": "merged",
-       "title": "fix(stargate): stop routing to an instance whose tunnel closed"
+       "title": "feat(stargate): allow opt-in retries after tunnel loss"
       }
      ],
      "size": "L",
      "started": "2026-12-12",
      "status": "shipped",
-     "summary": "Keeps reverse tunnels open during drain, recovers stale tunnels on reconnect, and allows opt-in retries after tunnel loss.",
-     "theme": "Networking",
+     "summary": "Recovers stale reverse tunnels and optionally retries requests after tunnel loss, reducing failed inference calls.",
+     "theme": "Routing",
      "title": "Recover reverse tunnels and retry after tunnel loss"
     },
     {
-     "id": "checkpoint-observability",
-     "last_activity": "2026-12-23",
+     "id": "large-llm-request-bodies",
+     "last_activity": "2026-12-26",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 3983,
-       "state": "merged",
-       "title": "feat(nvsnap): health metrics and missing-data alerts"
-      },
-      {
-       "kind": "pr",
-       "number": 4358,
+       "number": 4314,
        "state": "open",
-       "title": "fix(nvsnap): report startup phases and verify operator tooling"
+       "title": "feat(llm-api-gateway): early 401 and read timeout for inference uploads"
       },
       {
        "kind": "pr",
-       "number": 4186,
+       "number": 4302,
        "state": "merged",
-       "title": "fix(nvsnap): bounded, redacted failure evidence"
-      },
-      {
-       "kind": "pr",
-       "number": 4138,
-       "state": "merged",
-       "title": "fix(nvsnap): keep node data off the runtime's image filesystem (agent.dataRoot, agent guard)"
+       "title": "fix(llm-api-gateway): cap forwarded bodies and keep HTML characters"
       }
      ],
      "size": "M",
-     "started": "2026-12-06",
+     "started": "2026-12-18",
      "status": "in_progress",
-     "summary": "Adds health metrics and missing-data alerts for checkpoints, and reports startup phases and bounded, redacted failure evidence.",
-     "theme": "Observability",
-     "title": "Checkpoint health metrics and failure evidence"
+     "summary": "Gives inference routes their own body read timeout so large multimodal uploads on slow links are not rejected with 408.",
+     "theme": "Routing",
+     "title": "Allow slow large uploads on LLM inference routes"
     },
     {
      "id": "control-plane-ha-validation",
@@ -11422,20 +11361,39 @@
        "number": 2548,
        "state": "open",
        "title": "feat(nvca): pass the stack HA mode to the control-plane validator from the nvca-operator chart and nvcf-cli check"
-      },
-      {
-       "kind": "issue",
-       "number": 4275,
-       "state": "open",
-       "title": "nvca cluster validator: HA validation follow-ups"
       }
      ],
      "size": "M",
      "started": "2026-10-14",
      "status": "in_progress",
-     "summary": "Adds HA mode and HA Guarantee and Topology checks to the cluster validator, so weakened HA installs are caught before they ship.",
+     "summary": "Checks that nodes, zones and storage can satisfy the configured HA mode, catching installs weakened by overrides.",
      "theme": "Operations",
      "title": "Validate HA placement in the control-plane cluster validator"
+    },
+    {
+     "id": "checkpoint-observability",
+     "last_activity": "2026-12-16",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 3983,
+       "state": "merged",
+       "title": "feat(nvsnap): health metrics and missing-data alerts"
+      },
+      {
+       "kind": "pr",
+       "number": 4186,
+       "state": "merged",
+       "title": "fix(nvsnap): bounded, redacted failure evidence"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-06",
+     "status": "shipped",
+     "summary": "Adds checkpoint health metrics and missing-data alerts, and reports failures by code without leaking tool output.",
+     "theme": "Observability",
+     "title": "Checkpoint health metrics and failure evidence"
     },
     {
      "id": "pylon-input-calibration",
@@ -11458,34 +11416,28 @@
      "size": "M",
      "started": "2026-12-02",
      "status": "shipped",
-     "summary": "Calibrates Pylon input rates per function and warms engines before calibration, so routing reflects real capacity.",
-     "theme": "LLM routing",
+     "summary": "Lets operators calibrate input rates per function so Pylon admits traffic according to each model's real capacity.",
+     "theme": "Routing",
      "title": "Per-function Pylon input rate calibration"
     },
     {
-     "id": "large-llm-request-bodies",
-     "last_activity": "2026-12-18",
+     "id": "isolated-control-planes",
+     "last_activity": "2026-12-14",
      "milestone": null,
      "refs": [
       {
        "kind": "issue",
-       "number": 4219,
+       "number": 1481,
        "state": "open",
-       "title": "feat(llm-api-gateway): support direct requests up to 256 MiB"
-      },
-      {
-       "kind": "issue",
-       "number": 4220,
-       "state": "open",
-       "title": "feat(vanity-gateway): support 256 MiB requests routed to LLM Gateway"
+       "title": "Support isolated NVCF control planes in one Kubernetes cluster"
       }
      ],
-     "size": "M",
-     "started": "2026-12-14",
-     "status": "planned",
-     "summary": "Lets large multimodal inputs pass through the gateways without exceeding the default 50 MiB request limit.",
-     "theme": "LLM routing",
-     "title": "Support 256 MiB multimodal requests on LLM routes"
+     "size": "L",
+     "started": "2026-09-02",
+     "status": "proposed",
+     "summary": "Proposes running several NVCF control planes in one Kubernetes cluster without name, route or migration collisions.",
+     "theme": "Control plane",
+     "title": "Run isolated NVCF control planes in one cluster"
     },
     {
      "id": "cluster-groups-from-icms",
@@ -11502,7 +11454,7 @@
      "size": "S",
      "started": "2026-12-08",
      "status": "shipped",
-     "summary": "Reads cluster groups from ICMS instead of a deprecated endpoint, so the CLI keeps working once that endpoint is removed.",
+     "summary": "Reads cluster groups from ICMS instead of a deprecated API endpoint so the CLI keeps working after removal.",
      "theme": "Operations",
      "title": "List cluster groups from ICMS in nvcf-cli"
     },
@@ -11521,46 +11473,15 @@
      "size": "S",
      "started": "2026-12-15",
      "status": "shipped",
-     "summary": "Documents how to size additionalResourceOverhead for DaemonSets, so instance capacity matches what node agents consume.",
+     "summary": "Documents how to size additionalResourceOverhead so DaemonSet storage is counted when sizing instances.",
      "theme": "Operations",
      "title": "Account for DaemonSet storage in instance sizing"
-    },
-    {
-     "id": "isolated-control-planes",
-     "last_activity": "2026-12-14",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "issue",
-       "number": 1481,
-       "state": "open",
-       "title": "Support isolated NVCF control planes in one Kubernetes cluster"
-      }
-     ],
-     "size": "L",
-     "started": "2026-09-02",
-     "status": "proposed",
-     "summary": "Would let two NVCF control planes share one Kubernetes cluster without overlapping names, routes, or migration state.",
-     "theme": "Control plane",
-     "title": "Run isolated NVCF control planes in one cluster"
-    },
-    {
-     "id": "self-hosted-install-simplification",
-     "last_activity": null,
-     "milestone": null,
-     "refs": [],
-     "size": "L",
-     "started": null,
-     "status": "planned",
-     "summary": "Plans a phased self-hosted install path with fewer manual steps, tracked as a roadmap item with no code yet.",
-     "theme": "Operations",
-     "title": "Simplify self-hosted NVCF installation in phases"
     }
    ],
-   "input_hash": "edab92b8b838c6b1",
+   "input_hash": "12ef4ccf7750d2af",
    "model": "claude-haiku-5-5",
    "name": "nvcf",
-   "summary": "The project is hardening self-hosted and managed clusters with least-privilege RBAC, scoped credentials, and delegated worker identity, while adding high availability for Helm functions. Its largest bet is GPU checkpoint and restore for fast starts, alongside multi-tenant API keys and OCI artifact references."
+   "summary": "The project is hardening its platform while pushing two large lines of work: GPU checkpoint and restore (nvsnap) and high-availability utils for Helm functions. Security work is also central, with least-privilege RBAC, worker credential isolation and endpoint-bound API keys in flight."
   },
   "dsx-ai-factory/nvidia-workload-identity": {
    "classified_at": "2026-12-26T13:30:46.328267+00:00",
@@ -16434,25 +16355,13 @@
    "summary": "Topograph is widening its provider set, adding HTTP-based and cloud fabric sources, while hardening Slurm and Kubernetes output and CI security. Current work centers on making Slurm topology output valid for slurmctld and on running node metadata without topology discovery."
   },
   "dsx-ai-factory/vmctl": {
-   "classified_at": "2026-12-24T14:12:37.803804+00:00",
+   "classified_at": "2026-12-31T14:56:43.318883+00:00",
    "features": [
     {
      "id": "portable-stack-snapshots",
-     "last_activity": "2026-12-08",
+     "last_activity": "2026-12-09",
      "milestone": null,
      "refs": [
-      {
-       "kind": "pr",
-       "number": 375,
-       "state": "open",
-       "title": "Fall back to byte ranges for large protected checkpoint pulls"
-      },
-      {
-       "kind": "issue",
-       "number": 343,
-       "state": "open",
-       "title": "Apply snapshots to compatible edited stack definitions"
-      },
       {
        "kind": "pr",
        "number": 327,
@@ -16476,18 +16385,36 @@
        "number": 341,
        "state": "merged",
        "title": "Restore native SR-IOV device families from checkpoints"
+      },
+      {
+       "kind": "pr",
+       "number": 380,
+       "state": "merged",
+       "title": "Reuse verified machine files during protected checkpoint restore"
+      },
+      {
+       "kind": "pr",
+       "number": 375,
+       "state": "open",
+       "title": "Fall back to byte ranges for large protected checkpoint pulls"
+      },
+      {
+       "kind": "issue",
+       "number": 343,
+       "state": "open",
+       "title": "Apply snapshots to compatible edited stack definitions"
       }
      ],
      "size": "XL",
      "started": "2026-11-15",
      "status": "in_progress",
-     "summary": "Pauses a stack, captures device and storage state, and restores it later, including encrypted and registry-based transfers.",
+     "summary": "Pauses a stack, captures execution and storage state, and restores it later, with encryption and OCI transfers. Lets operators move running environments between hosts.",
      "theme": "Snapshots",
      "title": "Capture and restore portable stack checkpoints"
     },
     {
      "id": "pci-passthrough-stacks",
-     "last_activity": "2026-12-18",
+     "last_activity": "2026-12-07",
      "milestone": null,
      "refs": [
       {
@@ -16498,15 +16425,15 @@
       },
       {
        "kind": "pr",
-       "number": 397,
+       "number": 318,
        "state": "merged",
-       "title": "Reject snapshot restores on mismatched host CPUs for KVM passthrough guests"
+       "title": "Persist PCI hardware positions and remove device count quotas"
       }
      ],
      "size": "XL",
-     "started": "2026-11-10",
+     "started": "2026-11-08",
      "status": "in_progress",
-     "summary": "Lets stacks attach host PCI functions, including device bundles like GPU and audio, directly to a VM for hardware access.",
+     "summary": "Lets stacks attach host PCI functions, including multi-function bundles such as GPU graphics and audio, to a single VM. Needed for real accelerator and NIC workloads.",
      "theme": "Devices",
      "title": "Passthrough host PCI functions to stack VMs"
     },
@@ -16537,7 +16464,7 @@
      "size": "L",
      "started": "2026-11-18",
      "status": "shipped",
-     "summary": "Lets teams install, build, and pin QEMU runtimes from their own mirror, with matching builds per host architecture.",
+     "summary": "Lets teams install, build, and pin a specific QEMU runtime per stack, verified by checksum. Keeps native-device VMs reproducible across hosts.",
      "theme": "Runtime",
      "title": "Manage and pin QEMU builds for native-device VMs"
     },
@@ -16548,33 +16475,33 @@
      "refs": [
       {
        "kind": "pr",
+       "number": 359,
+       "state": "merged",
+       "title": "Add a configurable BlueField BMC board to stack machines"
+      },
+      {
+       "kind": "pr",
        "number": 368,
        "state": "merged",
        "title": "Support device-declared I\u00b2C targets on the BlueField BMC board"
       },
       {
        "kind": "pr",
-       "number": 359,
+       "number": 372,
        "state": "merged",
-       "title": "Add a configurable BlueField BMC board to stack machines"
+       "title": "Fix AST2600 IPMB target receive in native QEMU"
       },
       {
        "kind": "issue",
        "number": 367,
        "state": "open",
        "title": "BlueField BMC HTTP downloads stall near 64 KiB with passt host egress"
-      },
-      {
-       "kind": "pr",
-       "number": 372,
-       "state": "merged",
-       "title": "Fix AST2600 IPMB target receive in native QEMU"
       }
      ],
      "size": "L",
      "started": "2026-11-29",
      "status": "shipped",
-     "summary": "Runs vendor BlueField BMC firmware in a VM and lets device packages handle I2C transactions from that firmware.",
+     "summary": "Runs BlueField-3 BMC firmware inside a stack under TCG, and lets device packages handle I2C transactions from BMC firmware.",
      "theme": "BMC",
      "title": "BlueField BMC board with device-declared I2C targets"
     },
@@ -16600,24 +16527,18 @@
        "number": 342,
        "state": "merged",
        "title": "Preserve immutable BMC virtual media in stack checkpoints"
-      },
-      {
-       "kind": "pr",
-       "number": 330,
-       "state": "merged",
-       "title": "Accept bmc-mock's live dumpxml and device-update forms in the BMC shim"
       }
      ],
      "size": "L",
      "started": "2026-11-03",
      "status": "shipped",
-     "summary": "Lets a BMC insert large installer images and both OS and configuration CDs, and keeps that media across checkpoints.",
+     "summary": "Lets a BMC insert large installer images and both OS and configuration CDs, and keeps virtual media in checkpoints. Supports real provisioning flows.",
      "theme": "BMC",
      "title": "BMC virtual media insertion and import limits"
     },
     {
      "id": "native-device-arm-platform",
-     "last_activity": "2026-12-11",
+     "last_activity": "2026-12-10",
      "milestone": null,
      "refs": [
       {
@@ -16631,18 +16552,12 @@
        "number": 381,
        "state": "merged",
        "title": "Allow devices to opt into Arm platform-bus placement"
-      },
-      {
-       "kind": "pr",
-       "number": 386,
-       "state": "merged",
-       "title": "Reset the AST2600 I2C global registers on a guest reset in native QEMU"
       }
      ],
      "size": "L",
      "started": "2026-12-09",
      "status": "shipped",
-     "summary": "Gives native device packages ACPI MMIO and SMCCC access on Arm, so stock guest drivers can run against modeled devices.",
+     "summary": "Gives native Arm devices ACPI MMIO companions and SMCCC calls so stock guest drivers can talk to device models.",
      "theme": "Devices",
      "title": "Expose Arm ACPI and firmware calls to native devices"
     },
@@ -16667,7 +16582,7 @@
      "size": "L",
      "started": "2026-11-13",
      "status": "shipped",
-     "summary": "Adds a stack 1.0 schema, validation, and normalized YAML output with stable attachment identities.",
+     "summary": "Adds a validated stack format 1.0 schema and a command that emits normalized YAML. Existing 0.x stacks keep working unchanged.",
      "theme": "Stacks",
      "title": "Validate stack format 1.0 with normalized config output"
     },
@@ -16686,7 +16601,7 @@
      "size": "L",
      "started": "2026-11-02",
      "status": "shipped",
-     "summary": "Lets a producer publish a stack image so a consumer can deploy unchanged YAML without the build directory or Packer.",
+     "summary": "Lets a producer publish a VM image to a registry so consumers can deploy the same YAML without build sources or Packer.",
      "theme": "Stacks",
      "title": "Publish stack images for source-free deployment"
     },
@@ -16711,7 +16626,7 @@
      "size": "L",
      "started": "2026-10-31",
      "status": "shipped",
-     "summary": "Gives stack VMs a TPM 2.0 whose identity persists across stop, start, and host restarts, for attestation flows.",
+     "summary": "Adds an optional TPM 2.0 that keeps its identity across stop, start, and host restarts. Lets attestation services enroll VMs reliably.",
      "theme": "Security",
      "title": "Persistent TPM 2.0 for stack VMs"
     },
@@ -16730,7 +16645,7 @@
      "size": "M",
      "started": "2026-11-28",
      "status": "shipped",
-     "summary": "Lets a BMC stage a virtual TPM clear for its bound host, applied on the next cold start.",
+     "summary": "Lets a BMC stage a TPM clear for its bound host, applied on next cold start. Lets operators reset host trust state without touching the guest directly.",
      "theme": "Security",
      "title": "BMC-staged virtual TPM clear"
     },
@@ -16755,7 +16670,7 @@
      "size": "L",
      "started": "2026-11-02",
      "status": "shipped",
-     "summary": "Adds a per-machine boot order so a host keeps its network boot path after a one-time network boot is consumed.",
+     "summary": "Adds an optional per-machine boot order so disk-first with network fallback survives a one-time network boot. Prevents provisioning hosts from losing their network path.",
      "theme": "Boot",
      "title": "Durable boot intent and boot order for hosts"
     },
@@ -16780,7 +16695,7 @@
      "size": "M",
      "started": "2026-11-17",
      "status": "shipped",
-     "summary": "Keeps CLI and BMC requests from running synchronous recovery, and isolates unrelated reconciliation failures from commands.",
+     "summary": "Stops CLI and BMC requests from running full recovery sweeps and isolates unrelated reconciliation failures. Keeps commands fast when one stack is broken.",
      "theme": "Scheduling",
      "title": "Isolate daemon requests from full recovery sweeps"
     },
@@ -16799,13 +16714,13 @@
      "size": "M",
      "started": "2026-12-04",
      "status": "shipped",
-     "summary": "Reconciles each machine independently and adds vm wait, so callers can wait for a result without polling.",
+     "summary": "Reconciles each machine independently and adds vm wait so callers can block on a committed power state without polling.",
      "theme": "Scheduling",
      "title": "Wait for committed machine state with vm wait"
     },
     {
      "id": "per-stack-ssh-identity",
-     "last_activity": "2026-11-16",
+     "last_activity": "2026-11-18",
      "milestone": null,
      "refs": [
       {
@@ -16819,12 +16734,18 @@
        "number": 298,
        "state": "merged",
        "title": "Verify guest host keys against an optional managed known_hosts"
+      },
+      {
+       "kind": "pr",
+       "number": 334,
+       "state": "merged",
+       "title": "Add vm stack identity to print a stack's guest SSH identity"
       }
      ],
      "size": "M",
      "started": "2026-10-31",
      "status": "shipped",
-     "summary": "Gives each stack a persistent SSH identity and optional managed host key verification for guest access.",
+     "summary": "Gives each stack a persistent Ed25519 SSH identity and verifies guest host keys against a managed known_hosts file.",
      "theme": "Security",
      "title": "Per-stack SSH identities and managed known_hosts"
     },
@@ -16849,7 +16770,7 @@
      "size": "M",
      "started": "2026-10-31",
      "status": "shipped",
-     "summary": "Keeps each VM's PCI layout stable across edits, so removing a device no longer moves other guest devices.",
+     "summary": "Keeps each VM's PCI layout stable when devices are removed or reordered, and removes fixed device count limits.",
      "theme": "Devices",
      "title": "Persistent PCI positions and no device count quotas"
     },
@@ -16874,7 +16795,7 @@
      "size": "M",
      "started": "2026-11-07",
      "status": "shipped",
-     "summary": "Lets each disk attachment choose virtio-blk or NVMe, so stacks can match guest storage expectations.",
+     "summary": "Lets stacks choose virtio-blk or NVMe for each disk attachment, enabling NVMe-only guest software.",
      "theme": "Storage",
      "title": "Per-attachment NVMe disk controllers"
     },
@@ -16899,7 +16820,7 @@
      "size": "M",
      "started": "2026-11-29",
      "status": "shipped",
-     "summary": "Lets native device packages attach as USB-only peripherals on a shared xHCI controller instead of requiring PCI.",
+     "summary": "Lets native device packages attach as USB peripherals on a shared xHCI controller instead of requiring a PCI function.",
      "theme": "Devices",
      "title": "USB-only attachments for native device ports"
     },
@@ -16924,8 +16845,8 @@
      "size": "M",
      "started": "2026-11-06",
      "status": "shipped",
-     "summary": "Lets device packages store firmware and lets BMC adapters stage and activate it through the daemon with authentication.",
-     "theme": "Firmware",
+     "summary": "Lets native device packages stage and activate firmware through the daemon, with BMC requests authenticated by peer identity.",
+     "theme": "Devices",
      "title": "Expose native firmware SDK and BMC firmware operations"
     },
     {
@@ -16943,8 +16864,8 @@
      "size": "M",
      "started": "2026-12-14",
      "status": "shipped",
-     "summary": "Adds an in-band IPMI interface to stack VMs with a single ipmi setting, for guest management tooling.",
-     "theme": "Management",
+     "summary": "Adds an ipmi setting that exposes a simulated BMC over a PCI KCS interface, so in-guest tools like ipmitool work.",
+     "theme": "BMC",
      "title": "Attach an in-band IPMI interface to stack VMs"
     },
     {
@@ -16962,7 +16883,7 @@
      "size": "M",
      "started": "2026-12-05",
      "status": "in_progress",
-     "summary": "Lets stacks set an SMBIOS SKU so guests can identify their platform through the system record.",
+     "summary": "Lets a stack set the SMBIOS SKU so guests can identify their platform. Matters for stock switch software that checks hardware identity.",
      "theme": "Firmware",
      "title": "Support SMBIOS system SKU for stock switch guests"
     },
@@ -16993,7 +16914,7 @@
      "size": "M",
      "started": "2026-11-04",
      "status": "shipped",
-     "summary": "Moves Go module paths to the NVIDIA namespace and standardizes first-party code on MIT licensing.",
+     "summary": "Moves Go module paths to the NVIDIA namespace and relicenses first-party code under MIT, with a closed contribution model.",
      "theme": "Project",
      "title": "Move to NVIDIA module path and MIT license"
     },
@@ -17012,7 +16933,7 @@
      "size": "M",
      "started": "2026-11-18",
      "status": "planned",
-     "summary": "Would let a snapshot restore onto a slightly edited stack when the changes are compatible, instead of the captured manifest.",
+     "summary": "Would let a checkpoint restore onto a slightly changed stack manifest when the changes are compatible. Reduces re-creation after small config edits.",
      "theme": "Snapshots",
      "title": "Apply snapshots to compatible edited stack definitions"
     },
@@ -17031,8 +16952,8 @@
      "size": "L",
      "started": "2026-11-09",
      "status": "proposed",
-     "summary": "Explores letting emulated SuperNICs read and write registered GPU buffers through a host backend, to be validated on VFIO.",
-     "theme": "GPU",
+     "summary": "Explores letting emulated SuperNIC devices access registered GPU memory through a host backend. Still a proof of concept with unresolved safety questions.",
+     "theme": "Devices",
      "title": "Registered GPU buffer access for emulated SuperNICs"
     },
     {
@@ -17048,26 +16969,45 @@
       },
       {
        "kind": "pr",
-       "number": 382,
+       "number": 383,
        "state": "merged",
-       "title": "Scope device power checks to the caller and target"
+       "title": "Add board power commands to the BMC virsh shim"
       }
      ],
      "size": "M",
      "started": "2026-12-10",
      "status": "shipped",
-     "summary": "Counts each VM's power transitions and exposes the count so BMC retries can reuse a result only while power is unchanged.",
+     "summary": "Counts each VM's power transitions so a BMC can tell a repeated power request from a new one and avoid cycling a board twice.",
      "theme": "BMC",
      "title": "Count VM power transitions and expose the count"
+    },
+    {
+     "id": "kvm-cpu-restore-check",
+     "last_activity": "2026-12-18",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 397,
+       "state": "merged",
+       "title": "Reject snapshot restores on mismatched host CPUs for KVM passthrough guests"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-18",
+     "status": "shipped",
+     "summary": "Records host CPU models for KVM guests using host or max CPU and rejects restores onto a host with a different CPU before loading state.",
+     "theme": "Snapshots",
+     "title": "Reject snapshot restores on mismatched host CPUs"
     }
    ],
-   "input_hash": "551a97dace66e126",
+   "input_hash": "7f23e66df2c1a0b1",
    "model": "claude-haiku-5-5",
    "name": "vmctl",
-   "summary": "The project is moving toward portable, production-grade stack checkpoints and passthrough of real hardware into VMs, alongside a BlueField BMC board and firmware and device SDK work. Recent merges also tightened stack format 1.0, managed QEMU builds, and host boot and power control."
+   "summary": "vmctl is moving toward portable, reproducible VM stacks for BMC-managed hardware: checkpoints, stack format 1.0, QEMU runtime pinning, and native device support are shipped, while host PCI passthrough and checkpoint transfer hardening are still in progress. The recent focus is making guests more faithful to real hardware (PCI, TPM, IPMI, SMBIOS, firmware) while keeping restores safe."
   },
   "dsx-ai-factory/vmctl-examples": {
-   "classified_at": "2026-12-24T14:12:37.803804+00:00",
+   "classified_at": "2026-12-31T14:56:43.318883+00:00",
    "features": [
     {
      "id": "mixed-bf4-bf3-nico",
@@ -17079,37 +17019,31 @@
        "number": 53,
        "state": "open",
        "title": "Support mixed BlueField-4 and BlueField-3 boards in NICo local"
-      },
-      {
-       "kind": "pr",
-       "number": 43,
-       "state": "open",
-       "title": "NICo: authorize the stack SSH key during stock BFB installation"
       }
      ],
      "size": "XL",
-     "started": "2026-12-14",
+     "started": "2026-12-19",
      "status": "in_progress",
-     "summary": "Adds an opt-in NICo local topology with one BlueField-4 and two BlueField-3 boards, with firmware verified before enrollment.",
-     "theme": "DPU Hardware",
+     "summary": "Adds an opt-in topology with one BlueField-4 and two BlueField-3 boards, verifying firmware before enrollment. Lets NICo local test mixed hardware generations.",
+     "theme": "DPU Provisioning",
      "title": "Support mixed BlueField-4 and BlueField-3 boards in NICo local"
     },
     {
      "id": "stock-dpu-bmc-nico",
-     "last_activity": "2026-12-15",
+     "last_activity": "2026-12-17",
      "milestone": null,
      "refs": [
+      {
+       "kind": "pr",
+       "number": 47,
+       "state": "merged",
+       "title": "NICo local: provision three BlueField-3 DPUs with BMC Mock and the stock BFB over PCI RShim"
+      },
       {
        "kind": "pr",
        "number": 41,
        "state": "merged",
        "title": "Support stock DPU BMCs in NICo example"
-      },
-      {
-       "kind": "pr",
-       "number": 43,
-       "state": "open",
-       "title": "NICo: authorize the stack SSH key during stock BFB installation"
       },
       {
        "kind": "issue",
@@ -17121,9 +17055,9 @@
      "size": "L",
      "started": "2026-12-09",
      "status": "in_progress",
-     "summary": "Lets the NICo local example use the stock BlueField-3 DPU BMC and stock BFB, with real DPU ready events passed to the BMC.",
-     "theme": "NICo",
-     "title": "Support stock DPU BMCs in NICo example"
+     "summary": "Lets the NICo local example use stock BlueField-3 DPU BMCs with real ready events and modeled firmware inventory. Removes the need for vendor BMC firmware downloads.",
+     "theme": "DPU Provisioning",
+     "title": "Support stock DPU BMCs in NICo local example"
     },
     {
      "id": "stock-bfb-rshim",
@@ -17132,27 +17066,21 @@
      "refs": [
       {
        "kind": "pr",
-       "number": 5,
-       "state": "merged",
-       "title": "Provision DPF and NICo DPUs with the stock NVIDIA BFB over RShim"
-      },
-      {
-       "kind": "pr",
        "number": 47,
        "state": "merged",
        "title": "NICo local: provision three BlueField-3 DPUs with BMC Mock and the stock BFB over PCI RShim"
       },
       {
        "kind": "pr",
-       "number": 9,
-       "state": "merged",
-       "title": "Integrate RShim DMA daemon into NICo and DPF images"
+       "number": 43,
+       "state": "open",
+       "title": "NICo: authorize the stack SSH key during stock BFB installation"
       }
      ],
      "size": "XL",
-     "started": "2026-10-23",
-     "status": "shipped",
-     "summary": "Provisions DPUs with the checksum-verified vendor BFB over emulated RShim, as the main DPF path and an opt-in NICo mode.",
+     "started": "2026-12-14",
+     "status": "in_progress",
+     "summary": "Provisions three BlueField-3 DPUs with a pinned stock BFB over PCI RShim, each paired with its own BMC Mock. A follow-up PR authorizes the stack SSH key during installation.",
      "theme": "DPU Provisioning",
      "title": "Provision DPUs with stock NVIDIA BFB over RShim"
     },
@@ -17171,8 +17099,8 @@
      "size": "XL",
      "started": "2026-10-30",
      "status": "shipped",
-     "summary": "Adds AMD64 and ARM64 guest labs running perftest, rdma-core, and rdma-unit-test compatibility checks for InfiniBand validation.",
-     "theme": "InfiniBand",
+     "summary": "Adds AMD64 and ARM64 guest labs and reproducible compatibility profiles for RDMA and InfiniBand test suites. Gives repeatable acceptance results for InfiniBand fabrics.",
+     "theme": "Networking",
      "title": "Add InfiniBand guest lab and acceptance workflow"
     },
     {
@@ -17190,7 +17118,7 @@
      "size": "L",
      "started": "2026-11-06",
      "status": "shipped",
-     "summary": "Runs vendor DOCA OVS with hardware offload in the DPF example, replacing the kernel OVS profile for service chains.",
+     "summary": "Replaces the kernel OVS profile with vendor DOCA OVS using DPDK ports and hardware offload for service chains. Puts the DPF example on the offloaded datapath.",
      "theme": "Networking",
      "title": "Run DOCA OVS with hardware offload in DPF example"
     },
@@ -17209,9 +17137,28 @@
      "size": "M",
      "started": "2026-12-20",
      "status": "in_progress",
-     "summary": "Keeps irqbalance off the OVS polling CPU in the NICo local BF3 guest so receive queue refills are not delayed.",
+     "summary": "Keeps irqbalance-managed interrupts off the CPU that OVS polls on the eight-vCPU BF3 guest. Prevents delayed receive queue refills under load.",
      "theme": "Performance",
      "title": "Keep balanced IRQs off the OVS polling CPU"
+    },
+    {
+     "id": "nico-v2-4-3-dpf-v30",
+     "last_activity": "2026-12-19",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 52,
+       "state": "merged",
+       "title": "Run nico-local with NICo v2.4.3 and DPF v30.0.0"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-18",
+     "status": "shipped",
+     "summary": "Pins the nico-local example to NICo v2.4.3 and DPF v30.0.0. Adds Redfish certificate enrollment and authenticated RShim status checks.",
+     "theme": "Platform",
+     "title": "Run nico-local on NICo v2.4.3 and DPF v30.0.0"
     },
     {
      "id": "retire-simulated-gpu-labs",
@@ -17223,25 +17170,13 @@
        "number": 28,
        "state": "merged",
        "title": "Remove Mokka/nvidia-smi GPU demos and update library pin"
-      },
-      {
-       "kind": "pr",
-       "number": 8,
-       "state": "merged",
-       "title": "feat(nico-local): NVLink GB200 rack with NICo-managed partitions"
-      },
-      {
-       "kind": "pr",
-       "number": 6,
-       "state": "merged",
-       "title": "nvlink-gpu: NVLink switch and GB200 GPU trays without a fabric manager"
       }
      ],
      "size": "M",
-     "started": "2026-10-27",
+     "started": "2026-11-16",
      "status": "shipped",
-     "summary": "Removes the simulated GPU, NVLink rack, and standalone NVLink labs that depended on the retired guest stack.",
-     "theme": "Examples",
+     "summary": "Removes the standalone NVLink lab and simulated-GPU rack mode that depended on the retired Mokka guest stack. Keeps ordinary NICo and DPF onboarding intact.",
+     "theme": "Cleanup",
      "title": "Retire simulated GPU and NVLink labs"
     },
     {
@@ -17265,7 +17200,7 @@
      "size": "M",
      "started": "2026-11-06",
      "status": "shipped",
-     "summary": "Adds a pinned, reusable WeavePhysical workflow for an existing BF4/CX9 fixture, with upstream sources verified by hash.",
+     "summary": "Adds a pinned DOCA Platform Weave physical workflow for a BF4 and CX9 fixture. Verifies upstream hashes and preserves existing DPF resources between runs.",
      "theme": "Testing",
      "title": "Add reusable BF4/CX9 Weave physical-suite example"
     },
@@ -17284,8 +17219,8 @@
      "size": "M",
      "started": "2026-11-06",
      "status": "shipped",
-     "summary": "Runs host-safe example CI on pull requests and merge queues using only the standard read-only token.",
-     "theme": "Developer Workflow",
+     "summary": "Runs host-safe example checks on pull requests, merge queues and pushes using only the standard read-only token. Lets fork PRs run without extra secrets.",
+     "theme": "CI",
      "title": "Run example host-safe CI on public pull requests"
     },
     {
@@ -17301,27 +17236,21 @@
       },
       {
        "kind": "pr",
-       "number": 32,
-       "state": "merged",
-       "title": "Fix Weave MIT licensing and remove upstream patch context"
-      },
-      {
-       "kind": "pr",
        "number": 22,
        "state": "merged",
        "title": "docs: require MIT-only first-party source"
       },
       {
        "kind": "pr",
-       "number": 26,
+       "number": 32,
        "state": "merged",
-       "title": "Add the missing documentation license header and regression checks"
+       "title": "Fix Weave MIT licensing and remove upstream patch context"
       }
      ],
      "size": "M",
      "started": "2026-11-04",
      "status": "shipped",
-     "summary": "Moves first-party examples to MIT licensing with header checks and a policy against vendored non-MIT source.",
+     "summary": "Moves NVIDIA-owned examples to MIT with complete license headers and a checker. Records policy that third-party source must be pinned and not relabeled.",
      "theme": "Licensing",
      "title": "Adopt MIT-only licensing for first-party examples"
     },
@@ -17346,18 +17275,18 @@
      "size": "S",
      "started": "2026-12-14",
      "status": "shipped",
-     "summary": "Passes native QEMU build arguments for ARM64 NICo and DPF roots, fixing root builds that forced an incompatible CPU model.",
-     "theme": "ARM64",
+     "summary": "Passes native KVM and host CPU settings to QEMU for NICo and DPF root builds. Fixes the ARM64 Ubuntu build that forced an unsupported CPU model.",
+     "theme": "Build",
      "title": "Use native QEMU build arguments for ARM64 roots"
     }
    ],
-   "input_hash": "1daab010d366e550",
+   "input_hash": "a009407cf2828692",
    "model": "claude-haiku-5-5",
    "name": "vmctl-examples",
-   "summary": "The project is moving toward realistic BlueField DPU and NICo lab coverage: stock vendor BFB and BMC flows are now the main path, and mixed BlueField-4 and BlueField-3 topologies are in progress. Simulated GPU and NVLink labs were retired to keep focus on DPU, DPF, and NICo workflows."
+   "summary": "The project is moving toward NICo local labs that provision BlueField DPUs with stock vendor firmware and stock BFB images, including mixed BF4 and BF3 boards. Recent work also extends DOCA OVS offload and InfiniBand acceptance testing for DPF and NICo environments."
   },
   "dsx-ai-factory/vmctl-library": {
-   "classified_at": "2026-12-24T14:12:37.803804+00:00",
+   "classified_at": "2026-12-31T14:56:43.318883+00:00",
    "features": [
     {
      "id": "native-dpu-emulation",
@@ -17372,27 +17301,9 @@
       },
       {
        "kind": "pr",
-       "number": 98,
-       "state": "merged",
-       "title": "Expose device-backed BIOS settings in the stock BlueField-3 BMC"
-      },
-      {
-       "kind": "pr",
-       "number": 81,
-       "state": "merged",
-       "title": "Add BlueField-3 FRU and IPMB inventory device"
-      },
-      {
-       "kind": "pr",
-       "number": 87,
-       "state": "merged",
-       "title": "Add BlueField MCTP device"
-      },
-      {
-       "kind": "pr",
-       "number": 76,
-       "state": "merged",
-       "title": "Expose the managed RShim boot channel over USB redirection"
+       "number": 116,
+       "state": "open",
+       "title": "Fix paired BF4 hash steering and managed uplink scheduling"
       },
       {
        "kind": "pr",
@@ -17402,22 +17313,46 @@
       },
       {
        "kind": "pr",
-       "number": 116,
-       "state": "open",
-       "title": "Fix paired BF4 hash steering and managed uplink scheduling"
+       "number": 98,
+       "state": "merged",
+       "title": "Expose device-backed BIOS settings in the stock BlueField-3 BMC"
       },
       {
        "kind": "pr",
-       "number": 40,
+       "number": 87,
        "state": "merged",
-       "title": "mlx5: answer MFRL for mlxfwreset and report pci_rescan_required"
+       "title": "Add BlueField MCTP device"
+      },
+      {
+       "kind": "pr",
+       "number": 81,
+       "state": "merged",
+       "title": "Add BlueField-3 FRU and IPMB inventory device"
+      },
+      {
+       "kind": "pr",
+       "number": 72,
+       "state": "open",
+       "title": "Separate device checkpoint capture from live execution"
+      },
+      {
+       "kind": "pr",
+       "number": 31,
+       "state": "merged",
+       "title": "Add RShim device to component library"
+      },
+      {
+       "kind": "pr",
+       "number": 32,
+       "state": "merged",
+       "title": "Add RShim guest daemon build inputs"
       }
      ],
      "size": "XXL",
-     "started": "2026-11-06",
+     "started": "2026-11-05",
      "status": "in_progress",
-     "summary": "Lets unmodified BlueField software discover, boot and manage emulated DPUs, including BMC inventory, RShim boot, and DOCA access.",
-     "theme": "DPU emulation",
+     "summary": "Lets unmodified BlueField software boot, discover, and operate on emulated DPUs, so lab stacks can test real DPU firmware and DOCA behavior.",
+     "theme": "DPU Emulation",
      "title": "Run stock BlueField software on emulated DPUs"
     },
     {
@@ -17457,27 +17392,21 @@
       },
       {
        "kind": "pr",
-       "number": 57,
-       "state": "merged",
-       "title": "Preserve mlx5 and RShim state across stack checkpoints"
-      },
-      {
-       "kind": "pr",
        "number": 70,
        "state": "merged",
        "title": "Add multiport/RDMA checkpoint qualification fixtures"
       },
       {
        "kind": "pr",
-       "number": 68,
+       "number": 57,
        "state": "merged",
-       "title": "Add explicit reset-to-blank GPU checkpoint policy"
+       "title": "Preserve mlx5 and RShim state across stack checkpoints"
       }
      ],
      "size": "XL",
      "started": "2026-11-15",
      "status": "in_progress",
-     "summary": "Saves and restores mlx5 and BF4/CX9 device state, including DPA execution, so stack checkpoints can resume guests.",
+     "summary": "Saves and restores mlx5 device state, including DPA execution, so emulated VMs can resume after stack checkpoints without losing guest-programmed device state.",
      "theme": "Checkpointing",
      "title": "Checkpoint and restore emulated devices with DPA state"
     },
@@ -17500,12 +17429,6 @@
       },
       {
        "kind": "pr",
-       "number": 71,
-       "state": "merged",
-       "title": "Fix overlapping default SF MACs on BF4 and ConnectX-9"
-      },
-      {
-       "kind": "pr",
        "number": 56,
        "state": "merged",
        "title": "fix(mlx5): support HWS inner TTL and hop-limit selectors"
@@ -17520,8 +17443,8 @@
      "size": "XL",
      "started": "2026-11-06",
      "status": "shipped",
-     "summary": "Adds BF4 and ConnectX-9 NIC models with configurable resource limits and shared-FDB multiport forwarding for qualification.",
-     "theme": "NIC devices",
+     "summary": "Adds BF4 and ConnectX-9 NIC profiles with configurable resource limits, giving the lab more realistic next-generation NIC coverage for qualification.",
+     "theme": "Devices",
      "title": "Add BF4 and ConnectX-9 device profiles"
     },
     {
@@ -17546,18 +17469,12 @@
        "number": 69,
        "state": "merged",
        "title": "Restore coordinated BF4/CX9 multiport checkpoint state"
-      },
-      {
-       "kind": "pr",
-       "number": 70,
-       "state": "merged",
-       "title": "Add multiport/RDMA checkpoint qualification fixtures"
       }
      ],
      "size": "L",
      "started": "2026-11-18",
      "status": "in_progress",
-     "summary": "Forwards traffic across paired uplinks with shared FDB steering, so both physical ports see offloaded traffic correctly.",
+     "summary": "Lets two paired uplinks share forwarding tables so offloaded traffic reaches the correct physical port, which matters for multiport OVS qualification.",
      "theme": "Networking",
      "title": "Support paired-uplink shared FDB steering"
     },
@@ -17576,7 +17493,7 @@
      "size": "L",
      "started": "2026-10-30",
      "status": "shipped",
-     "summary": "Lets stock Linux RDMA tools exercise InfiniBand verbs between two emulated HCAs without physical hardware.",
+     "summary": "Connects two emulated mlx5-compatible InfiniBand HCAs so stock Linux drivers and RDMA tools can test RC transfers without physical IB hardware.",
      "theme": "RDMA",
      "title": "Emulate two-HCA InfiniBand RDMA without hardware"
     },
@@ -17607,7 +17524,7 @@
      "size": "L",
      "started": "2026-11-06",
      "status": "shipped",
-     "summary": "Lets vendor OVS and DOCA Flow offload routed traffic, MAC and TTL rewrites, and tunnel matches to emulated mlx5 NICs.",
+     "summary": "Lets DPF's DOCA OVS offload routed traffic, including MAC rewrites and TTL changes, through the emulated mlx5 device with correct checksums.",
      "theme": "Networking",
      "title": "Offload OVS and DOCA Flow actions to mlx5"
     },
@@ -17642,22 +17559,16 @@
       },
       {
        "kind": "pr",
-       "number": 57,
+       "number": 31,
        "state": "merged",
-       "title": "Preserve mlx5 and RShim state across stack checkpoints"
-      },
-      {
-       "kind": "pr",
-       "number": 32,
-       "state": "merged",
-       "title": "Add RShim guest daemon build inputs"
+       "title": "Add RShim device to component library"
       }
      ],
      "size": "L",
      "started": "2026-11-05",
      "status": "shipped",
-     "summary": "Exposes the managed DPU boot channel over FIFO or USB redirection so BFB images can be installed on emulated DPUs.",
-     "theme": "DPU boot",
+     "summary": "Provides a managed RShim boot path with USB redirection and BFB support, letting BMC clients update and boot emulated DPUs over the standard channel.",
+     "theme": "Boot Management",
      "title": "Managed RShim boot channel for BlueField DPUs"
     },
     {
@@ -17665,6 +17576,12 @@
      "last_activity": "2026-12-15",
      "milestone": null,
      "refs": [
+      {
+       "kind": "pr",
+       "number": 98,
+       "state": "merged",
+       "title": "Expose device-backed BIOS settings in the stock BlueField-3 BMC"
+      },
       {
        "kind": "pr",
        "number": 87,
@@ -17679,27 +17596,15 @@
       },
       {
        "kind": "pr",
-       "number": 98,
-       "state": "merged",
-       "title": "Expose device-backed BIOS settings in the stock BlueField-3 BMC"
-      },
-      {
-       "kind": "pr",
        "number": 92,
        "state": "merged",
        "title": "Let a host BMC report its host's SMBIOS serial"
-      },
-      {
-       "kind": "pr",
-       "number": 96,
-       "state": "merged",
-       "title": "Trim unused BlueField IPMB FRU padding"
       }
      ],
      "size": "L",
      "started": "2026-12-03",
      "status": "shipped",
-     "summary": "Lets a stock BlueField-3 BMC read DPU inventory, FRU data and OS state over MCTP and IPMB.",
+     "summary": "Presents FRU inventory, MCTP endpoints, and BIOS settings to stock BlueField-3 BMC firmware, so DPUs are discovered the way they are on real hardware.",
      "theme": "BMC",
      "title": "Emulate BlueField BMC inventory and MCTP discovery"
     },
@@ -17722,6 +17627,18 @@
       },
       {
        "kind": "pr",
+       "number": 26,
+       "state": "merged",
+       "title": "Serve management registers through ACCESS_REG on the primary DPU function"
+      },
+      {
+       "kind": "pr",
+       "number": 29,
+       "state": "merged",
+       "title": "mlx5: answer PFCC (flow control) through ACCESS_REG"
+      },
+      {
+       "kind": "pr",
        "number": 36,
        "state": "merged",
        "title": "mlx5: serve expansion-ROM NV TLVs and MNVDI for mlxconfig"
@@ -17734,21 +17651,21 @@
       },
       {
        "kind": "pr",
-       "number": 26,
+       "number": 33,
        "state": "merged",
-       "title": "Serve management registers through ACCESS_REG on the primary DPU function"
+       "title": "mlx5: log unserved management gateway accesses and failed ICMD requests"
       },
       {
        "kind": "pr",
-       "number": 29,
+       "number": 47,
        "state": "merged",
-       "title": "mlx5: answer PFCC (flow control) through ACCESS_REG"
+       "title": "mlx5: bound the management gateway log and keep payloads out of it"
       }
      ],
      "size": "L",
      "started": "2026-11-03",
      "status": "shipped",
-     "summary": "Answers mlxconfig, mlxfwreset and firmware register queries so DPF agents can apply configuration and reboot DPUs.",
+     "summary": "Serves mlxconfig, mlxfwreset, and management registers so DPF and vendor tools can apply NV configuration and reset emulated NICs as on hardware.",
      "theme": "Firmware",
      "title": "Emulate mlx5 firmware config and reset registers"
     },
@@ -17774,18 +17691,24 @@
        "number": 95,
        "state": "merged",
        "title": "Answer a repeated board cycle from the host's power generation"
+      },
+      {
+       "kind": "pr",
+       "number": 67,
+       "state": "merged",
+       "title": "Quiesce power-controller watchers during checkpoints"
       }
      ],
      "size": "L",
-     "started": "2026-12-10",
+     "started": "2026-11-18",
      "status": "shipped",
-     "summary": "Power-cycles VM boards through the host BMC with ordered shutdown and startup and retry-safe cycle requests.",
-     "theme": "Power control",
+     "summary": "Lets a host BMC cycle VM boards in order with a retry window, so NICo power operations match real hardware behavior during failures and retries.",
+     "theme": "Power Management",
      "title": "Power-cycle VM boards through host BMC"
     },
     {
      "id": "bmc-vm-adapter",
-     "last_activity": "2026-11-10",
+     "last_activity": "2026-12-08",
      "milestone": null,
      "refs": [
       {
@@ -17799,38 +17722,44 @@
        "number": 48,
        "state": "merged",
        "title": "bmc: accept bmc-mock's virsh dumpxml, attach-device and update-device forms"
+      },
+      {
+       "kind": "pr",
+       "number": 85,
+       "state": "merged",
+       "title": "Let a BMC factory reset restart the BMC's DHCP interfaces"
       }
      ],
      "size": "M",
      "started": "2026-11-06",
      "status": "shipped",
-     "summary": "Runs upstream bmc-mock unchanged as a library, with a small VM adapter for power and management actions.",
+     "summary": "Runs the upstream BMC mock as a library behind a small VM adapter, reducing patches to upstream code and keeping VM-specific behavior separate.",
      "theme": "BMC",
      "title": "Run BMC mock as a VM management adapter"
     },
     {
      "id": "gb200-gpu-simulation",
-     "last_activity": "2026-10-28",
+     "last_activity": "2026-11-16",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 15,
+       "number": 50,
        "state": "merged",
-       "title": "feat(devices): simulated GB200 GPUs with an NVLink to the switch"
+       "title": "Remove imported fixture and upstream iPXE patch context"
       },
       {
        "kind": "pr",
-       "number": 17,
+       "number": 60,
        "state": "merged",
-       "title": "feat(nico): lab Scout from NICo's recipe with simulated GB200 GPUs"
+       "title": "Remove Mokka/nvidia-smi guest and Scout integration"
       }
      ],
      "size": "L",
-     "started": "2026-10-27",
+     "started": "2026-11-11",
      "status": "shipped",
-     "summary": "Simulates GB200 GPUs that unmodified NICo Scout and nvidia-smi discover as real hardware.",
-     "theme": "GPU simulation",
+     "summary": "Presents simulated GB200 GPUs to NICo Scout using synthetic fixtures, letting GPU discovery run in the lab without proprietary profile data in the repository.",
+     "theme": "GPU Simulation",
      "title": "Simulate GB200 GPUs visible to NICo Scout"
     },
     {
@@ -17848,28 +17777,9 @@
      "size": "M",
      "started": "2026-12-17",
      "status": "shipped",
-     "summary": "Lets guest software be tested against simulated GPUs that fail and recover while their VM runs.",
-     "theme": "GPU simulation",
+     "summary": "Lets operators fail and recover one simulated GPU while its VM runs, so guest software can be tested against unhealthy hardware.",
+     "theme": "GPU Simulation",
      "title": "Inject runtime GPU failures into simulated trays"
-    },
-    {
-     "id": "nvlink-switch-tray",
-     "last_activity": "2026-10-28",
-     "milestone": null,
-     "refs": [
-      {
-       "kind": "pr",
-       "number": 14,
-       "state": "merged",
-       "title": "nvswitch: add NVLink switch tray image with simulated NVOS"
-      }
-     ],
-     "size": "L",
-     "started": "2026-10-26",
-     "status": "shipped",
-     "summary": "Adds NVLink switch tray images with simulated NVOS serving NMX-C gRPC for NICo and RMS.",
-     "theme": "NVLink",
-     "title": "Simulate NVLink switch trays with NVOS"
     },
     {
      "id": "nico-lab-dpf-registry",
@@ -17881,12 +17791,6 @@
        "number": 106,
        "state": "merged",
        "title": "Reserve the NICo lab DPF registry port and run the HTTPS proxy in Kubernetes"
-      },
-      {
-       "kind": "pr",
-       "number": 110,
-       "state": "merged",
-       "title": "Check Kubernetes readiness and report NICo PXE and BFB failures"
       },
       {
        "kind": "issue",
@@ -17902,28 +17806,22 @@
       },
       {
        "kind": "pr",
-       "number": 108,
-       "state": "merged",
-       "title": "Stream zstd and gzip VMI exports into the NICo PXE publisher"
-      },
-      {
-       "kind": "pr",
-       "number": 107,
-       "state": "merged",
-       "title": "Stage iPXE and initialize the NICo PXE builder on both architectures"
-      },
-      {
-       "kind": "pr",
        "number": 115,
        "state": "merged",
        "title": "Update NICo images and Scout for NICo v2.4.3 and DPF v30.0.0"
+      },
+      {
+       "kind": "pr",
+       "number": 110,
+       "state": "merged",
+       "title": "Check Kubernetes readiness and report NICo PXE and BFB failures"
       }
      ],
      "size": "M",
      "started": "2026-12-16",
      "status": "in_progress",
-     "summary": "Reserves a DPF registry NodePort and runs the HTTPS chart proxy in Kubernetes so DPU chart fetches succeed.",
-     "theme": "NICo lab",
+     "summary": "Reserves a fixed port and runs an HTTPS chart proxy in Kubernetes so DPF can fetch charts reliably, with a follow-up on first-boot timeouts.",
+     "theme": "NICo Lab",
      "title": "Serve the DPF chart registry on a reserved port"
     },
     {
@@ -17931,6 +17829,12 @@
      "last_activity": "2026-12-17",
      "milestone": null,
      "refs": [
+      {
+       "kind": "pr",
+       "number": 107,
+       "state": "merged",
+       "title": "Stage iPXE and initialize the NICo PXE builder on both architectures"
+      },
       {
        "kind": "pr",
        "number": 108,
@@ -17942,19 +17846,13 @@
        "number": 110,
        "state": "merged",
        "title": "Check Kubernetes readiness and report NICo PXE and BFB failures"
-      },
-      {
-       "kind": "pr",
-       "number": 107,
-       "state": "merged",
-       "title": "Stage iPXE and initialize the NICo PXE builder on both architectures"
       }
      ],
      "size": "M",
      "started": "2026-12-16",
      "status": "shipped",
-     "summary": "Streams zstd and gzip VM images into the NICo PXE publisher and checks Kubernetes readiness with clear failure reporting.",
-     "theme": "NICo lab",
+     "summary": "Streams compressed VM images into the NICo PXE publisher and reports Kubernetes readiness and BFB failures, making lab image publishing easier to diagnose.",
+     "theme": "NICo Lab",
      "title": "Publish NICo PXE images with Kubernetes readiness checks"
     },
     {
@@ -17978,7 +17876,7 @@
      "size": "M",
      "started": "2026-12-16",
      "status": "shipped",
-     "summary": "Publishes tested, versioned device source tags through a release workflow, with per-device changelogs.",
+     "summary": "Adds changelogs and an automated validate, race-test, and tag workflow for device source releases, so consumers can pin tested versions.",
      "theme": "Releases",
      "title": "Publish versioned device source releases"
     },
@@ -17997,8 +17895,8 @@
      "size": "M",
      "started": "2026-11-24",
      "status": "shipped",
-     "summary": "Lets DOCA discover the emulated BlueField and run local DMA and read-only paired-host introspection.",
-     "theme": "DPU emulation",
+     "summary": "Lets DOCA complete local DMA setup and read paired-host state through a representor, enabling read-only host introspection tests on emulated DPUs.",
+     "theme": "DPU Emulation",
      "title": "Enable DOCA DMA and paired-host introspection"
     },
     {
@@ -18017,30 +17915,12 @@
        "number": 39,
        "state": "merged",
        "title": "Add component library CI"
-      },
-      {
-       "kind": "pr",
-       "number": 37,
-       "state": "merged",
-       "title": "chore: bump vmctl pin to latest main"
-      },
-      {
-       "kind": "pr",
-       "number": 59,
-       "state": "merged",
-       "title": "Update core pin to include license header corrections"
-      },
-      {
-       "kind": "pr",
-       "number": 61,
-       "state": "merged",
-       "title": "Update core pin for the x/crypto security upgrade"
       }
      ],
      "size": "M",
      "started": "2026-11-06",
      "status": "shipped",
-     "summary": "Pins Core source for local builds and CI checkouts over HTTPS, so forks can run checks without extra tokens.",
+     "summary": "Pins the Core source revision and updates it through explicit pin bumps, so local and CI builds use a known, reproducible vmctl baseline.",
      "theme": "Build",
      "title": "Pinned Core source workspace for local builds"
     },
@@ -18057,15 +17937,15 @@
       },
       {
        "kind": "pr",
-       "number": 53,
-       "state": "merged",
-       "title": "fix: align library licensing and remove upstream source context"
-      },
-      {
-       "kind": "pr",
        "number": 113,
        "state": "merged",
        "title": "Fix copyright wording"
+      },
+      {
+       "kind": "pr",
+       "number": 53,
+       "state": "merged",
+       "title": "fix: align library licensing and remove upstream source context"
       },
       {
        "kind": "pr",
@@ -18083,7 +17963,7 @@
      "size": "M",
      "started": "2026-11-04",
      "status": "shipped",
-     "summary": "Adopts MIT licensing for NVIDIA-owned library source with enforced copyright headers and license checks.",
+     "summary": "Moves NVIDIA-owned library source to MIT and corrects source headers, so downstream users get a single clear license across the repository.",
      "theme": "Licensing",
      "title": "Adopt MIT licensing for library source"
     },
@@ -18102,18 +17982,18 @@
      "size": "M",
      "started": "2026-11-06",
      "status": "shipped",
-     "summary": "Runs component library checks on pull requests and merge queues with read-only tokens, so forks can build.",
+     "summary": "Runs device and source checks on pull requests and merge queues using read-only tokens, so fork contributions can be validated without extra secrets.",
      "theme": "CI",
      "title": "Run component library CI on pull requests"
     }
    ],
-   "input_hash": "915695b72ebe36a9",
+   "input_hash": "67a979e774799ac0",
    "model": "claude-haiku-5-5",
    "name": "vmctl-library",
-   "summary": "The library is moving toward unmodified BlueField and ConnectX software running on emulated DPUs and NICs, with checkpoint and restore of device state, including DPA execution. The main open work is BF4 and ConnectX-9 multiport qualification and checkpoint fixes."
+   "summary": "The project is moving toward running stock BlueField software on emulated DPUs, with device checkpointing and paired BF4/CX9 multiport steering still in progress. Recent merges cover BMC power control, RShim boot paths, BlueField inventory, and NICo lab image reliability."
   },
   "dsx-ai-factory/vmctl-vis": {
-   "classified_at": "2026-12-24T14:12:37.803804+00:00",
+   "classified_at": "2026-12-31T14:56:43.318883+00:00",
    "features": [
     {
      "id": "device-layout-redraw",
@@ -18130,8 +18010,8 @@
      "size": "L",
      "started": "2026-11-14",
      "status": "shipped",
-     "summary": "Devices now sit flush against the machines that bind them, with shared devices drawn as one card, making bindings easier to read.",
-     "theme": "Topology",
+     "summary": "Devices now sit flush against the machines that bind them, and multi-bound devices render as one card, making topology easier to read.",
+     "theme": "Visualization",
      "title": "Draw devices as flush cards on bound machines"
     },
     {
@@ -18149,8 +18029,8 @@
      "size": "M",
      "started": "2026-11-11",
      "status": "shipped",
-     "summary": "Replaces the copied Gruvbox palette with original NVIDIA-authored light and dark colors, removing the upstream attribution and assets.",
-     "theme": "Theming",
+     "summary": "Replaces copied Gruvbox colors with original NVIDIA-authored palettes for light and dark mode, removing the attribution dependency.",
+     "theme": "Visualization",
      "title": "Replace Gruvbox palette with original NVIDIA colors"
     },
     {
@@ -18168,7 +18048,7 @@
      "size": "M",
      "started": "2026-11-09",
      "status": "shipped",
-     "summary": "Adds a Content Security Policy to the browser UI that blocks injected scripts and JavaScript evaluation while keeping live reload working.",
+     "summary": "Adds a Content Security Policy to the browser UI that restricts scripts and blocks JavaScript evaluation, reducing injected-script risk.",
      "theme": "Security",
      "title": "Protect browser UI with a content security policy"
     },
@@ -18193,7 +18073,7 @@
      "size": "M",
      "started": "2026-11-11",
      "status": "shipped",
-     "summary": "Adds an automated license header check and documents source-release licensing and dependency provenance to support compliance review.",
+     "summary": "Adds an automated license header check and documents source-release licensing and dependency provenance for review.",
      "theme": "Compliance",
      "title": "Enforce license headers and clarify source licensing"
     },
@@ -18212,7 +18092,7 @@
      "size": "M",
      "started": "2026-11-18",
      "status": "shipped",
-     "summary": "Removes fixed caps on the number of network captures, so larger stacks can be visualized without arbitrary cutoffs.",
+     "summary": "Removes fixed caps on network capture counts so users can visualize larger stack configurations without truncation.",
      "theme": "Networking",
      "title": "Remove arbitrary network capture count limits"
     },
@@ -18231,8 +18111,8 @@
      "size": "S",
      "started": "2026-11-17",
      "status": "shipped",
-     "summary": "Alternates shading across stacked devices and covers multiple connected devices, making stacks easier to tell apart.",
-     "theme": "Topology",
+     "summary": "Alternates shading for stacked devices and covers multiple connected devices, making stacked layouts easier to distinguish.",
+     "theme": "Visualization",
      "title": "Alternate stacked device shading across connected devices"
     },
     {
@@ -18250,7 +18130,7 @@
      "size": "S",
      "started": "2026-11-30",
      "status": "shipped",
-     "summary": "Aligns SECURITY.md with core project policy and adds browser, native, and backend mode to vulnerability report details.",
+     "summary": "Aligns SECURITY.md with core project policy and adds browser/native/backend mode to vulnerability reports via NVIDIA Product Security.",
      "theme": "Security",
      "title": "Align security policy and private vulnerability reporting"
     },
@@ -18269,22 +18149,22 @@
      "size": "M",
      "started": "2026-11-17",
      "status": "shipped",
-     "summary": "Limits native CI and release builds to Linux x64 and ARM64, so the two Linux release archives form a complete, validated release.",
-     "theme": "Releases",
+     "summary": "Limits native CI and release builds to Linux x64 and ARM64, producing complete Linux release packages with checksum validation.",
+     "theme": "Release",
      "title": "Ship portable Linux x64 and ARM64 releases"
     }
    ],
-   "input_hash": "b186740d4b1b1a8f",
+   "input_hash": "6e6c1ccd206daba8",
    "model": "claude-haiku-5-5",
    "name": "vmctl-vis",
-   "summary": "Recent work has focused on the topology graph's device layout and on hardening the browser UI and license compliance. Remaining effort points toward a more polished visualizer and more reliable, compliant releases, with no open PRs, issues, or milestones yet."
+   "summary": "The project is polishing the stack topology view, with device layout and shading changes that make connected machines easier to read. Recent work also hardens the browser UI and tightens licensing, security reporting, and Linux-only release builds."
   },
   "dsx-ai-factory/workload-map": {
-   "classified_at": "2026-12-24T14:12:37.803804+00:00",
+   "classified_at": "2026-12-31T14:56:43.318883+00:00",
    "features": [
     {
      "id": "workload-metrics-exporter",
-     "last_activity": "2026-12-24",
+     "last_activity": "2026-12-31",
      "milestone": null,
      "refs": [
       {
@@ -18301,39 +18181,51 @@
       },
       {
        "kind": "pr",
-       "number": 862,
-       "state": "open",
-       "title": "feat(exporter): expose the running version in a build info metric"
+       "number": 566,
+       "state": "merged",
+       "title": "feat(exporter): implement collector metric formatting"
       },
       {
        "kind": "pr",
-       "number": 910,
-       "state": "open",
-       "title": "feat(exporter): add --validate-config for offline checks"
+       "number": 560,
+       "state": "merged",
+       "title": "feat(exporter): implement publication store"
       },
       {
        "kind": "pr",
-       "number": 716,
-       "state": "open",
-       "title": "feat(exporter): support TLS certificates for Prometheus scrapes"
+       "number": 646,
+       "state": "merged",
+       "title": "feat(exporter): add configurable Pod-to-workload association"
       },
       {
        "kind": "pr",
        "number": 886,
        "state": "open",
        "title": "feat(exporter): elect one replica to serve workload metrics"
+      },
+      {
+       "kind": "pr",
+       "number": 717,
+       "state": "open",
+       "title": "feat(exporter): add support for pushing workload metrics over OTLP"
+      },
+      {
+       "kind": "issue",
+       "number": 953,
+       "state": "open",
+       "title": "feat(exporter): Add a file adapter for scheduled cluster workload snapshots"
       }
      ],
      "size": "XL",
-     "started": "2026-11-02",
+     "started": "2026-10-31",
      "status": "in_progress",
-     "summary": "A Prometheus exporter that publishes workload state and pod-to-workload attribution from Karta descriptions, so existing metrics can be queried per workload and role.",
+     "summary": "Publishes workload state and pod-to-workload attribution as Prometheus metrics, so existing cluster metrics can be queried per workload and role.",
      "theme": "Observability",
      "title": "Export workload state and pod attribution as metrics"
     },
     {
      "id": "exporter-otlp-push",
-     "last_activity": "2026-12-16",
+     "last_activity": "2026-12-30",
      "milestone": null,
      "refs": [
       {
@@ -18352,38 +18244,32 @@
      "size": "L",
      "started": "2026-10-18",
      "status": "in_progress",
-     "summary": "Lets the exporter send its gauges directly to an OTLP receiver, so collectors do not have to scrape the Prometheus endpoint first.",
+     "summary": "Lets the exporter send its gauges directly to OTLP receivers over http or grpc, instead of requiring a Prometheus scrape.",
      "theme": "Observability",
      "title": "Push workload metrics to OTLP receivers"
     },
     {
      "id": "exporter-tls-scrapes",
-     "last_activity": "2026-12-24",
+     "last_activity": "2026-12-31",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
        "number": 716,
-       "state": "open",
+       "state": "merged",
        "title": "feat(exporter): support TLS certificates for Prometheus scrapes"
-      },
-      {
-       "kind": "issue",
-       "number": 712,
-       "state": "open",
-       "title": "feat(exporter): Support TLS certificates for Prometheus scrapes"
       }
      ],
      "size": "M",
      "started": "2026-11-25",
-     "status": "in_progress",
-     "summary": "Lets operators give the exporter a serving certificate so Prometheus can verify its identity when scraping workload metrics.",
-     "theme": "Security",
+     "status": "shipped",
+     "summary": "Lets operators mount a TLS certificate so Prometheus can verify the exporter's identity when scraping.",
+     "theme": "Observability",
      "title": "Serve exporter metrics over TLS for Prometheus"
     },
     {
      "id": "exporter-replica-election",
-     "last_activity": "2026-12-20",
+     "last_activity": "2026-12-30",
      "milestone": null,
      "refs": [
       {
@@ -18402,13 +18288,13 @@
      "size": "L",
      "started": "2026-11-05",
      "status": "in_progress",
-     "summary": "Lets the exporter run several replicas that elect one Lease holder to serve workload series, so a standby can take over without gaps.",
+     "summary": "Allows multiple exporter replicas, with one Lease holder serving workload series so scrapes do not mix caches.",
      "theme": "Observability",
      "title": "Run exporter replicas with one elected metrics holder"
     },
     {
      "id": "unified-workload-discovery",
-     "last_activity": "2026-12-16",
+     "last_activity": "2026-12-28",
      "milestone": null,
      "refs": [
       {
@@ -18427,9 +18313,40 @@
      "size": "L",
      "started": "2026-12-08",
      "status": "planned",
-     "summary": "Replaces per-tool discovery with one controller that builds a shared workload tree and publishes Workload CRs for consumers to read.",
+     "summary": "Replaces separate discovery code in each tool with one controller that builds a shared workload tree and publishes Workload CRs.",
      "theme": "Discovery",
      "title": "One discovery controller for exporter and Workload CRs"
+    },
+    {
+     "id": "workload-tree-traversal",
+     "last_activity": "2026-12-31",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 947,
+       "state": "open",
+       "title": "feat(tree): include the root component as a node in WorkloadTree"
+      },
+      {
+       "kind": "issue",
+       "number": 864,
+       "state": "open",
+       "title": "feat(tree): include the root component as a node in WorkloadTree"
+      },
+      {
+       "kind": "issue",
+       "number": 783,
+       "state": "open",
+       "title": "feat(headlamp-plugin): pod attribution and pods toggle on the structure tree"
+      }
+     ],
+     "size": "M",
+     "started": "2026-12-06",
+     "status": "in_progress",
+     "summary": "Makes the root component and the full tree of components and pods available to consumers, so they can render the whole structure.",
+     "theme": "Visibility",
+     "title": "Expose full workload tree from root to pods"
     },
     {
      "id": "headlamp-workload-structure",
@@ -18443,6 +18360,12 @@
        "title": "feat(headlamp-plugin): show pods under the structure map"
       },
       {
+       "kind": "issue",
+       "number": 783,
+       "state": "open",
+       "title": "feat(headlamp-plugin): pod attribution and pods toggle on the structure tree"
+      },
+      {
        "kind": "pr",
        "number": 786,
        "state": "merged",
@@ -18453,67 +18376,25 @@
        "number": 757,
        "state": "merged",
        "title": "feat(headlamp-plugin): add the workload detail page"
-      },
-      {
-       "kind": "issue",
-       "number": 783,
-       "state": "open",
-       "title": "feat(headlamp-plugin): pod attribution and pods toggle on the structure tree"
-      },
-      {
-       "kind": "issue",
-       "number": 787,
-       "state": "open",
-       "title": "feat(headlamp-plugin): pods tile with per-component breakdown on the workload detail page"
       }
      ],
      "size": "L",
      "started": "2026-11-30",
      "status": "in_progress",
-     "summary": "Adds workload detail pages with a structure map of components and instances, and an optional pods view, so users can inspect a workload in the Headlamp UI.",
-     "theme": "Visualization",
+     "summary": "Adds a structure map, detail page and pod toggle to the Headlamp plugin, so users see components and pods for a workload.",
+     "theme": "Visibility",
      "title": "Show workload structure and pods in Headlamp"
     },
     {
      "id": "kli-workload-cli",
-     "last_activity": "2026-12-24",
+     "last_activity": "2026-12-30",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
-       "number": 930,
+       "number": 933,
        "state": "open",
-       "title": "feat(cli): show each setting and its source with config view"
-      },
-      {
-       "kind": "pr",
-       "number": 878,
-       "state": "merged",
-       "title": "feat(cli): print workload identifiers with get -o name"
-      },
-      {
-       "kind": "pr",
-       "number": 668,
-       "state": "merged",
-       "title": "feat(cli): add --sort-by to kli get"
-      },
-      {
-       "kind": "pr",
-       "number": 658,
-       "state": "merged",
-       "title": "feat(cli): add --no-headers to kli get and definitions"
-      },
-      {
-       "kind": "pr",
-       "number": 659,
-       "state": "merged",
-       "title": "feat(cli): add --catalog-only to kli definitions"
-      },
-      {
-       "kind": "pr",
-       "number": 793,
-       "state": "merged",
-       "title": "feat(cli): add catalog-only manifest describe"
+       "title": "feat(cli): report kli validate results as JSON with -o json"
       },
       {
        "kind": "issue",
@@ -18526,31 +18407,43 @@
        "number": 846,
        "state": "open",
        "title": "feat(cli): Wait for a normalized workload phase"
+      },
+      {
+       "kind": "issue",
+       "number": 847,
+       "state": "open",
+       "title": "feat(cli): Focus describe output on one component subtree"
+      },
+      {
+       "kind": "issue",
+       "number": 848,
+       "state": "open",
+       "title": "feat(cli): Return static validation findings as JSON"
       }
      ],
      "size": "L",
-     "started": "2026-11-11",
+     "started": "2026-12-15",
      "status": "in_progress",
-     "summary": "A read-only CLI for listing, describing and validating workloads and definitions, with offline checks and scriptable output for operators.",
+     "summary": "Gives kli read-only workload views, with JSON validation output and planned wait and watch commands for scripts.",
      "theme": "CLI",
      "title": "Inspect workloads from the kli command line"
     },
     {
      "id": "workload-catalog-expansion",
-     "last_activity": "2026-12-17",
+     "last_activity": "2026-12-28",
      "milestone": null,
      "refs": [
-      {
-       "kind": "pr",
-       "number": 649,
-       "state": "merged",
-       "title": "feat(catalog): Add Argo Rollouts to the catalog"
-      },
       {
        "kind": "pr",
        "number": 651,
        "state": "merged",
        "title": "feat(catalog): add OpenKruise CloneSet to the Karta catalog"
+      },
+      {
+       "kind": "pr",
+       "number": 649,
+       "state": "merged",
+       "title": "feat(catalog): Add Argo Rollouts to the catalog"
       },
       {
        "kind": "pr",
@@ -18563,18 +18456,6 @@
        "number": 636,
        "state": "merged",
        "title": "feat(catalog): add experimental Kueue Workload support"
-      },
-      {
-       "kind": "pr",
-       "number": 795,
-       "state": "merged",
-       "title": "fix(catalog): correct Standard KServe InferenceService display"
-      },
-      {
-       "kind": "pr",
-       "number": 796,
-       "state": "merged",
-       "title": "fix(catalog): resolve optional KServe LLM serving components"
       },
       {
        "kind": "pr",
@@ -18598,8 +18479,8 @@
      "size": "L",
      "started": "2026-11-08",
      "status": "in_progress",
-     "summary": "Adds Argo Rollouts, OpenKruise CloneSet, Volcano Job and experimental Kueue support, and corrects KServe and Dynamo definitions against live clusters.",
-     "theme": "Coverage",
+     "summary": "Adds tested definitions for Argo Rollouts, OpenKruise CloneSet, Volcano Job and Kueue, and fixes Dynamo v1beta1 roles.",
+     "theme": "Catalog",
      "title": "Expand the tested built-in workload catalog"
     },
     {
@@ -18629,20 +18510,27 @@
      "size": "XL",
      "started": "2026-07-25",
      "status": "proposed",
-     "summary": "Proposes CEL expressions, separate read and write locations, and cross-resource references so a Karta can read values from related resources.",
+     "summary": "Proposes CEL expressions, separate read and write locations, and references to related resources, replacing single JQ paths.",
      "theme": "Core",
      "title": "Separate read and write paths with CEL expressions"
     },
     {
      "id": "kubeflow-trainer-v2",
-     "last_activity": null,
+     "last_activity": "2026-11-29",
      "milestone": null,
-     "refs": [],
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 689,
+       "state": "open",
+       "title": "docs(keps): propose CEL reads, writes and resource references"
+      }
+     ],
      "size": "M",
-     "started": null,
+     "started": "2026-11-15",
      "status": "planned",
-     "summary": "Adds a Karta for Kubeflow Trainer v2 TrainJob, which reads values from the ClusterTrainingRuntime it references and so needs cross-resource expressions.",
-     "theme": "Coverage",
+     "summary": "Adds a tested definition for TrainJob, which reads values from the ClusterTrainingRuntime it references.",
+     "theme": "Catalog",
      "title": "Add a tested Kubeflow Trainer v2 definition"
     },
     {
@@ -18684,8 +18572,8 @@
      "size": "L",
      "started": "2026-11-22",
      "status": "in_progress",
-     "summary": "Exposes workload Pod templates to Kyverno CEL policies so admission rules can check container images on workloads before Pods are created.",
-     "theme": "Policy",
+     "summary": "Exposes workload Pod templates to Kyverno CEL policies, so admission rules can check images on submitted jobs.",
+     "theme": "Governance",
      "title": "Let Kyverno policies read Karta Pod templates"
     },
     {
@@ -18709,13 +18597,13 @@
      "size": "L",
      "started": "2026-12-16",
      "status": "proposed",
-     "summary": "Proposes a WorkloadAction resource for one-time operations and a shadow resource per workload that carries normalized status for tools to read.",
-     "theme": "Core",
+     "summary": "Proposes a WorkloadAction resource for one-off operations and a shadow resource that reports normalized state for each workload.",
+     "theme": "Ecosystem",
      "title": "Add workload action and shadow resources"
     },
     {
      "id": "ui-e2e-test-tool",
-     "last_activity": "2026-12-23",
+     "last_activity": "2026-12-30",
      "milestone": null,
      "refs": [
       {
@@ -18732,12 +18620,6 @@
       },
       {
        "kind": "issue",
-       "number": 916,
-       "state": "open",
-       "title": "test(headlamp-plugin): UI e2e tool workspace and shared package"
-      },
-      {
-       "kind": "issue",
        "number": 917,
        "state": "open",
        "title": "test(headlamp-plugin): cluster-backed UI e2e flow on kind clusters"
@@ -18747,13 +18629,19 @@
        "number": 918,
        "state": "open",
        "title": "test(headlamp-plugin): cluster-independent UI e2e flow with a stub API"
+      },
+      {
+       "kind": "issue",
+       "number": 916,
+       "state": "open",
+       "title": "test(headlamp-plugin): UI e2e tool workspace and shared package"
       }
      ],
      "size": "L",
      "started": "2026-12-08",
      "status": "in_progress",
-     "summary": "A TypeScript UI test tool that runs the built plugin in Headlamp on kind clusters and a stub API, so each change is checked end to end.",
-     "theme": "Quality",
+     "summary": "Adds a UI test tool that runs the built plugin in a real Headlamp, on kind clusters and against a stub API.",
+     "theme": "Testing",
      "title": "Test the Headlamp plugin against a real Headlamp"
     },
     {
@@ -18766,12 +18654,6 @@
        "number": 575,
        "state": "open",
        "title": "build(headlamp-plugin): release packaging and Artifact Hub listing"
-      },
-      {
-       "kind": "pr",
-       "number": 903,
-       "state": "open",
-       "title": "docs(headlamp-plugin): write the README install guide"
       },
       {
        "kind": "issue",
@@ -18789,13 +18671,13 @@
      "size": "M",
      "started": "2026-11-02",
      "status": "planned",
-     "summary": "Packages the plugin and WASM engine as a release with checksums and an install guide, so users can install it from Headlamp's Plugin Catalog.",
+     "summary": "Packages the plugin as a tarball with checksum and lists it on Artifact Hub, so users can install it from Headlamp.",
      "theme": "Distribution",
      "title": "Publish the Headlamp plugin in the Plugin Catalog"
     },
     {
      "id": "karta-validation-hardening",
-     "last_activity": "2026-12-24",
+     "last_activity": "2026-12-25",
      "milestone": null,
      "refs": [
       {
@@ -18806,15 +18688,9 @@
       },
       {
        "kind": "pr",
-       "number": 932,
+       "number": 875,
        "state": "open",
-       "title": "fix(cli): reject multiple YAML documents in kli validate"
-      },
-      {
-       "kind": "pr",
-       "number": 877,
-       "state": "open",
-       "title": "fix(exporter): reject malformed kinds in selection settings"
+       "title": "feat(sdk)!: reject pods matching several components"
       },
       {
        "kind": "issue",
@@ -18824,46 +18700,28 @@
       },
       {
        "kind": "issue",
-       "number": 857,
-       "state": "open",
-       "title": "fix(cli): Reject multiple YAML documents in kli validate"
-      },
-      {
-       "kind": "issue",
        "number": 854,
        "state": "open",
        "title": "fix(sdk): Reject workloads that do not match the Karta definition"
-      },
-      {
-       "kind": "issue",
-       "number": 858,
-       "state": "open",
-       "title": "fix(exporter): Reject malformed kinds in selection settings"
       }
      ],
      "size": "M",
      "started": "2026-12-15",
      "status": "in_progress",
-     "summary": "Makes kli validate and the SDK catch multi-document YAML, unknown JQ functions, malformed kinds and mismatched workload types before a workload is read.",
-     "theme": "Validation",
+     "summary": "Catches mismatched workload types, duplicate instances and non-compiling JQ before a definition is used, instead of at read time.",
+     "theme": "Core",
      "title": "Reject invalid Karta definitions before they run"
     },
     {
      "id": "pod-component-attribution",
-     "last_activity": "2026-12-22",
+     "last_activity": "2026-12-25",
      "milestone": null,
      "refs": [
       {
        "kind": "pr",
        "number": 875,
        "state": "open",
-       "title": "fix(sdk): reject pods matching several components"
-      },
-      {
-       "kind": "pr",
-       "number": 837,
-       "state": "merged",
-       "title": "feat(karta-wasm): expose pod attribution and per-component ready rollups"
+       "title": "feat(sdk)!: reject pods matching several components"
       },
       {
        "kind": "issue",
@@ -18875,13 +18733,13 @@
      "size": "M",
      "started": "2026-12-15",
      "status": "in_progress",
-     "summary": "Reports pods that match several components instead of silently picking the first, so pod attribution does not depend on definition order.",
+     "summary": "Reports pods that match several components as errors, so pod attribution no longer depends on definition order.",
      "theme": "Core",
      "title": "Attribute each pod to one workload component"
     },
     {
      "id": "definition-loader",
-     "last_activity": "2026-12-16",
+     "last_activity": "2026-12-30",
      "milestone": null,
      "refs": [
       {
@@ -18889,12 +18747,18 @@
        "number": 838,
        "state": "open",
        "title": "feat(definitions): load Karta definitions from catalog, cluster and files with one precedence rule"
+      },
+      {
+       "kind": "issue",
+       "number": 889,
+       "state": "open",
+       "title": "Add a values-only mode for using an existing Karta CRD"
       }
      ],
      "size": "M",
      "started": "2026-12-15",
      "status": "planned",
-     "summary": "Adds one loader that merges definitions from the built-in catalog, cluster objects and local files under one documented precedence rule.",
+     "summary": "Proposes one loader that merges built-in, cluster and file definitions with a single documented precedence rule.",
      "theme": "Core",
      "title": "Load Karta definitions from catalog, cluster and files"
     },
@@ -18920,6 +18784,25 @@
        "number": 763,
        "state": "merged",
        "title": "feat(exporter): add KAI shared-GPU views to Grafana dashboards"
+      }
+     ],
+     "size": "L",
+     "started": "2026-11-04",
+     "status": "shipped",
+     "summary": "Provides overview and deep-dive Grafana dashboards that query raw DSX, DCGM and cAdvisor metrics, with no recording rules required.",
+     "theme": "Observability",
+     "title": "Ship portable Grafana dashboards for workloads"
+    },
+    {
+     "id": "kai-shared-gpu-views",
+     "last_activity": "2026-12-13",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "pr",
+       "number": 763,
+       "state": "merged",
+       "title": "feat(exporter): add KAI shared-GPU views to Grafana dashboards"
       },
       {
        "kind": "pr",
@@ -18928,12 +18811,31 @@
        "title": "docs(exporter): attribute GPUs shared through a reservation Pod"
       }
      ],
-     "size": "L",
-     "started": "2026-11-04",
+     "size": "M",
+     "started": "2026-11-05",
      "status": "shipped",
-     "summary": "Provides workload overview and structure dashboards that import with any datasource, so teams can see workload health without custom recording rules.",
+     "summary": "Adds recording rules and an optional dashboard section that credit shared GPU activity to the workloads actually using it.",
      "theme": "Observability",
-     "title": "Ship portable Grafana dashboards for workloads"
+     "title": "Attribute GPUs shared through KAI reservations"
+    },
+    {
+     "id": "exporter-snapshot-files",
+     "last_activity": "2026-12-31",
+     "milestone": null,
+     "refs": [
+      {
+       "kind": "issue",
+       "number": 953,
+       "state": "open",
+       "title": "feat(exporter): Add a file adapter for scheduled cluster workload snapshots"
+      }
+     ],
+     "size": "S",
+     "started": "2026-12-31",
+     "status": "proposed",
+     "summary": "Proposes a file adapter so the exporter can save point-in-time workload snapshots for later comparison, without serving metrics.",
+     "theme": "Observability",
+     "title": "Write scheduled workload snapshots to files"
     },
     {
      "id": "suspend-without-resume",
@@ -18950,15 +18852,15 @@
      "size": "S",
      "started": "2026-12-20",
      "status": "proposed",
-     "summary": "Lets a definition describe an irreversible stop without inventing a dummy resume action that would wrongly suggest the workload can be resumed.",
+     "summary": "Lets a definition describe an irreversible stop, instead of requiring a dummy resume action that would wrongly suggest resumability.",
      "theme": "Core",
      "title": "Allow suspend definitions without resume actions"
     }
    ],
-   "input_hash": "597f45d0dddabd90",
+   "input_hash": "e8f93fa1eadb6b39",
    "model": "claude-haiku-5-5",
    "name": "workload-map",
-   "summary": "Karta is moving from a catalog of describable workloads toward observability and tooling built on that description: the DSX workload exporter, Headlamp and CLI views, and a Kyverno and policy ecosystem. The next big step is cross-resource expressions and CEL, which Kubeflow Trainer v2 depends on."
+   "summary": "The project is heading toward production-ready workload metrics export, plus fuller workload visibility in the CLI, Headlamp and Grafana. It is also broadening its tested catalog. The biggest structural bets are CEL-based reads and writes across resources, which Kubeflow Trainer v2 depends on, and a wider ecosystem of tools that read the same Karta description."
   }
  }
 }

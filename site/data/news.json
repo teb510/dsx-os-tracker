@@ -1,6 +1,111 @@
 {
- "generated_at": "2026-12-30T14:52:04.543785+00:00",
+ "generated_at": "2026-12-31T14:54:22.903293+00:00",
  "items": [
+  {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "c3baa63af2bf0d8d",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "KAYTUS promotes MotusAI V2 for NeoCloud providers shifting from GPU rentals to token services; no tracked project is named."
+   },
+   "origin": "google:\"DSX OS\" NVIDIA",
+   "origins": [
+    "google:\"DSX OS\" NVIDIA"
+   ],
+   "published": "2026-12-31T10:19:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "KAYTUS MotusAI V2 Accelerates NeoCloud Providers\u2019 Transition from GPU Rentals to Token Service Delivery",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdzZSY05ONzJ2RmNrYjU4WmxvMHNkY2wyTkhHNjdJaVg2Z2tiNFFkZWhHeUhCMURrSHQ2TFM2TnBiZFV5WFN3YTU4UWM4OU1uN3dkVklnbHROdWQ1bFJtYVcwdmJ0ZERQYVFZZnYzN0Y3Z3BjZHE0cDhFTEV2cTNWM21EWXozX1pBUDIxM1VoWXhwUUFFMkZKejk1cWRoY1hLRjQ1eA?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "1c05380ac4ed4851",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Andhra Pradesh state program offers H100 compute access to students and startups; no tracked project is involved."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-31T09:32:13+00:00",
+   "snippet": "",
+   "source": "Indian Startup News",
+   "title": "Rs 100 an hour for H100: Andhra Pradesh opens state-run AI compute to students and startups",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObWlieTk1VGxHYzJocnpwaDNDNFcweDVRZjNDTnB0Wml3dXJDVTNXMTBoNnc0Qm1sTV9VaENRUXYydkVnVGY2SjF0T2w2SUhlOEdoU3ZJWDdaQ1VUSmtMRkRMMllIRE5BZkdOU2k1b1lJN3VpTFdoS2NwSGJxZElKQXk3aDh2b0VkVzZLYkZNcnNrT3djZHFUc1NpN1NXcDNqd3JsdnVEQjBYRVZ6RURFTmZESVVmM0FwRXFvYk5nUWRjS0NxQ1h3dWU0clFGTjTSAc8BQVVfeXFMTm1pYnk5NVRsR2MyaHJ6cGgzQzRXMHg1UWYzQ05wdFppd3VyQ1UzVzEwaDZ3NEJtbE1fVWhDUVF2MnZFZ1RmNkoxdE9sNklIZThHaFN2SVg3WkNVVEprTEZETDJZSEROQWZHTlNpNW9ZSTd1aUxXaEtjcEhicWRJSkF5N2g4dm9FZFc2S2JGTXJza093Y2RxVHNTaTdTV3AzandybHZ1REIwWEVWekVERU5mRElVZjNBcEVxb2JOZ1FkY0tDcUNYd3VlNHJRRk40?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "33b4fdf14ff6dbca",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Opinion piece on Nvidia expanding control beyond chips; does not substantively cover tracked DSX projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-31T09:21:10+00:00",
+   "snippet": "",
+   "source": "PNN Digital",
+   "title": "The New AI Border: Why Nvidia Is Taking Control Beyond The Chip",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iUFJGcWFOMFRWNXRxLTJYdk04dmgxWGdwM2theW40Mk1UMDMzZ2pSTnNQdUFYcHFydnBuTlpFSlpfNU5pbG44RkViS1ZIZjhMTHJUcVY2bDYzSGRZNUE1V01vVQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "0066dc6fe6762996",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Explainer comparing AMD Instinct MI450 and Helios racks with Nvidia; no tracked project is covered."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-31T04:21:33+00:00",
+   "snippet": "",
+   "source": "MEXC",
+   "title": "AMD AI Chips Explained: Instinct MI450, Helios Racks and the Race With Nvidia",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sX0paZkZobkpockxWM3Z3Y2JTNDh2NXJlX3Y5aVplal9jN0FmZzRfSmY4bjZpX0JjRlRPMGhRX242UzR4QjZUSnJFUHVWWWJDOXNHZUJqRWtiV3RqM0ZFbC1ZYmhUUXR4c0syWm96bERCMkNwam1SWTh6ZnVQUQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "d163a9823c1cde5e",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Legal analysis of an EU Commission case against Nvidia's merger review; not about tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-30T17:31:18+00:00",
+   "snippet": "",
+   "source": "Fieldfisher",
+   "title": "Too small to notify, too late to refer: Nvidia's win over the EU Commission",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2dZbS1lTFBYZDRmNzFMbXpVc3JCTGQ1djRpdDFYX2FUYU1BZEVUYnpnLVlWdmhKdjZSNUNadkRIUGFDQmxxdWZ1eU5VRVBIRmpBaUxORVl2UnRlSmFYSjNNeFdpZXNYMVRMRkxIRnVud1hOM1JkTnQxLWNhNWl5cVBKM2IwZVM3LVlZYjNHZ19FOEpTOW5HaF9NcDV6WVlwWWZhblBPX1BUb0VfSndrdV9ZSQ?oc=5"
+  },
   {
    "first_seen": "2026-12-30T14:52:04.543785+00:00",
    "id": "6f69596eb7d98064",
@@ -42,6 +147,27 @@
    "source": "Chosunbiz",
    "title": "Google\u2019s AI chip production to approach Nvidia\u2019s next year",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Ic3M3bUo0ZFZIRFdDbWNNckt2eE9kOXJ6bnl3bFhKMUFWWEhqdDlPOWpfdFFwMl9iZ015dG5NMnE0T0pNZjdyNjBsS1IzWDJxSEpBS3JWTkRjT1NkMXF0OXN3Y2dmeGdPNFpRQ3U4ZkZ3RzdEeUdfMFVB0gGOAUFVX3lxTE5vWVlrS0R4XzNBWE5OUGFxNWQ1S0k3ZjVwWmEzQkpsWkxTS1h6a1g3WjhiSlFRbTZ4LVk4Z3hfQXJkTVE2aHZBTkN6SkNEZXc0R1RzS0FtVkZZdi1UU21NLXFIX3FGTHVWNVNKTkV2eWhlRS13eDRBaF9pRGFZODlRejE0akp0SUVuUjVpV2c?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "d47c2b1c82b2867e",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Generic stock-picking article listing AI stocks, including Nvidia; no tracked project is discussed."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-29T21:42:00+00:00",
+   "snippet": "",
+   "source": "The Motley Fool",
+   "title": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5"
   },
   {
    "first_seen": "2026-12-30T14:52:04.543785+00:00",
@@ -841,6 +967,27 @@
    "source": "VOCO News",
    "title": "Jensen Huang Says Nvidia Will Become a Frontier AI Model Company, Shifting the View on Its Hugging Face Deal",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QV1MyZnhnaksyajJQQkxCS3JNMS1yTVNNNGtMVExKcXA0cmNsclpmSFFRY0k5Z0NhYmpnNFVNNmt6eDlMaHA1S1dnQWJ3emJiVk9kMnR0QWZmMHl0a2twcXNKeWdTNXVXUGdNZ1pzakhZS0IxalN3XzJEUQ?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "601f8afc7d200313",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Foxconn, Wistron and Gigabyte expand into renting AI compute; no tracked DSX project is named."
+   },
+   "origin": "google:\"DSX AI Factory\"",
+   "origins": [
+    "google:\"DSX AI Factory\""
+   ],
+   "published": "2026-12-28T01:26:00+00:00",
+   "snippet": "",
+   "source": "Technetbook",
+   "title": "Foxconn, Wistron, and Gigabyte Move Beyond Hardware to Rent Out AI Compute",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTktMN0M2OVdlUWFOZFRWclQ5S2p6TEVCdHc2dDJzZGZaRk8zaG5sc1U5RGJ5bTBaNVVfUTh4MVFGMG1hS3ctcjBmMmFIeFBManVCa3BGUUJLZzdSbDZfNldhYllBUlgtVXlRRVFDZzh0dldrOTBpYUNRVGxlMl9UbA?oc=5"
   },
   {
    "first_seen": "2026-12-28T18:18:07.751220+00:00",
@@ -2068,6 +2215,27 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdWpYU2VUVjd3WXR1aDViRzNpTDBLUUVLOVBsVjV1TW1YcVlfZ1R1UVhOU2NoYWRWUjVoOURFNllrVVE5UkxFZjZCZWxDWnhNSDZhQXJEZEhmMDlMYXpfUDdkeW1nNXNVcUt2Y2RUVnRBUUE3b3B6NzAzWHhsaFAyNVF0Um9TbExIWE1wdUNSMjVCTWs?oc=5"
   },
   {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "25a4581dbe90b56c",
+   "llm": {
+    "category": "partnership",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Deloitte India launches an NVIDIA-powered data centre digital twin for AI factories; no tracked repo is named, only a loose DSX-adjacent theme."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-17T08:00:00+00:00",
+   "snippet": "",
+   "source": "CXOToday.com",
+   "title": "Deloitte India Launches NVIDIA-Powered Data Centre Digital Twin for AI Factories",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMTJrWmFQaHVqbG5xaWh3dFU5S0ZYNGtkQ29GcFVyZTRCTlZPcGZMWDNwTWw1MnNMYVdob25JVjRSYTVLaDRYSVhrZUR6RzN3aDBzR2NmOTZjdmdyTjdaMFRNMXN4bzZndENkcnk2eEFqLWlmUkVIb05FUjRWS0pJamtoUThKOTZLMGFvdmExanRzQlgtcnZqWF9lNHBzRnVJQ0duU1BhUnBwTk9C?oc=5"
+  },
+  {
    "first_seen": "2026-12-17T13:31:22.454198+00:00",
    "id": "79fa60b03c8e12ca",
    "llm": {
@@ -2493,6 +2661,27 @@
    "source": "marketscreener.com",
    "title": "Nvidia Gets Favorable Backing From EU Court Against EC's Decision to Review its Acquisition of Run:ai",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM2V0RzJBekVMbExWTkZNODIxTTdtSDRFaGN0eFI5dEZOLVExSU5lOUd3TXNfQVpNQUVQb3pLQURsMW51UkRjbDlnTi1qTi1KZ29ad3lCeEZpc0JVMzFwbDQydGVtcW9vaFdXLVVmdzZFOFVjS29zeU0xMVBoSnExZi1wZFVaTWhOR0tEbkE3aTRBS285Ti1ZNV9YWFNqV01NT3UzVGkwamVRYUQ0R2tDZFBKa2l5dlp1b29Eb1J3eEFZUk81YXFxQmowYzRaWFd4d2NXWkxsRUhjU2N3cnF4eV9QM1RvbWo4?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "3d4b480d46855040",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Court ruling that the EU could vet small deals but was late in the Nvidia case; not about tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T12:55:56+00:00",
+   "snippet": "",
+   "source": "The Mighty 790 KFGO",
+   "title": "EU has right to vet small deals but was too late in Nvidia case, court says",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd18tNDZlUmdxdUR4UkN0YkFPTXVMODFXdFVUUHg1SVYwRFFVR0VuRERKUnkxMEpBTWl2cmYyRTN3SVNjd21hTjBKdXdOWjBHNkVaZUtjSTJYQ19zYXBmbHZMQ1ktb0tWRGZQM0t2dC1iYjZQNGE4SGFkN1ZZNmZLLXZBSDRoSnF4X0FEMUo1Ukp4ZjVwRzVKWXBxRkEzR3FYLVFYSHdB?oc=5"
   },
   {
    "first_seen": "2026-12-16T17:32:54.531899+00:00",
@@ -3359,6 +3548,27 @@
    "source": "The Edge Malaysia",
    "title": "Nvidia, EU both get to claim court wins over deal-probe blunder",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YM1F4ZDBSaGhzdnpjaDRkZkhIdWU3UWpUbEctUzNtTmdZN3RIU1BiYXpMZTcza0tSb2lmQ0EtTXgtYWRubWZFcFVXbXp5UVl6?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "3045cc146fc385a6",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": true,
+    "repos": [],
+    "summary": "Court win for Nvidia against EU antitrust scrutiny of its Run:AI acquisition; touches run-ai only tangentially as a legal matter."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-16T08:00:00+00:00",
+   "snippet": "",
+   "source": "CGTN",
+   "title": "NVIDIA WINS COURT FIGHT AGAINST EU ANTITRUST SCRUTINY OF RUN:AI DEAL",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00SmJ0SFV1UGJQVmRnZVU0Wm5zc2Nqa1Z6b21YXzFmN21uN1NHX2xHbktwNUNFQ1NTZy1uR01xY2xmOHlncDhmQjdRd2ZZV1pEbDBtcll2dnNfSkM0MktROVI1dHhKMDN3OVhBNnNDcTI2N0U?oc=5"
   },
   {
    "first_seen": "2026-12-16T17:32:54.531899+00:00",
@@ -4889,6 +5099,27 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFRERVNKeEwyLWM2SjBibXlpS3BkMGpUdDdPd0hvbWdHamc4WlpWdWhIM3ZUQUx0ZGRRbU4xMDZuaTV0Mlc2N0Q1MUxZdmlEN255OXJIWUo0WWJnQ0J5cU15Z3Nsb1lfb0hYRG9EWFBBck9uS2VJeW9DcDJvYjZDdTQ2Qjl0M1XSAYwBQVVfeXFMT01EdWc2UTlOZUhzMVMxemFsdUtfSHUzbEJySndLbmx2alFUTHdQXzVqU2RtdW5tYjJtblB1ZmNDU1pGN3lxNWNLSU92MWpRaHN2Wld0Y2xTRHA1YjFXbzhfMERkMzF3OENNTWVKbG5XUVFJSzY1V0x5REdmVDM4TGl4ZDU4WG1SYmp5SmQ?oc=5"
   },
   {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "40e957718418453a",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia reportedly moves regional cloud providers to a rent-only, no-resale model as Vera Rubin enters mass production."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-10T08:00:00+00:00",
+   "snippet": "",
+   "source": "BigGo Finance",
+   "title": "Nvidia Shifts Regional Cloud Providers to \"Rent-Only, No-Resale\" Model, New Framework Takes Effect as Vera Rubin Enters Mass Production",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvanRONzJYVU5QZ0V1VkZwV295RkZtQlRLdXFpNmZYUldJSDZneENKZnJjM0VpeVNDTjVIMmtVYXRHMllIOG1nQTdjR1VYTkc1NE1XYWtFbTYtQ2FmMEluTWJ4QlJNZlpjRVpOZFd3TjVmT283Rmc?oc=5"
+  },
+  {
    "first_seen": "2026-12-10T23:07:38.224920+00:00",
    "id": "9ddc5c048297118b",
    "llm": {
@@ -5296,6 +5527,27 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcy10d3RWUVlYUG9FTlhuaWNMSDVWRV92dnpsb3pIUm1KMmo4Yjc2dHpUYS0xUGY0cGdiT2tKNXpzTXFQc3BiQkZ2bDNRQ044czNBcS04SlBWZnlWLXFYeGdMSmxOblAzZEJ4SE1GcnhDZE1Qejc1ZnZJUTNvclZfeXdCRDBvdnRvcGlR?oc=5"
   },
   {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "7e9ed236d2ad1346",
+   "llm": {
+    "category": "technical_deep_dive",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "AWS blog on scaling LLM inference on EKS with NVIDIA ModelExpress and EFA; no tracked repo is named."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-08T08:00:00+00:00",
+   "snippet": "",
+   "source": "Amazon Web Services",
+   "title": "Scaling LLM inference faster on Amazon EKS with NVIDIA ModelExpress and EFA",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZXJ4OHhOTEUwLUdZVHVNeU1ReWU5bnAwem1wUGZfRlBrQjZRYnhoMmRoQy02MVhXcHNkV05qTkFtbTNiUWU5bHNGaHg1M0JwaFJielF1bUI1WklNNFJiOHpla3hNNDR4c2VSOXZadzk0OWRlal9QNlN5YUNKTVhKSWMwX21JUzU4bUlXa0p6V2dhcC04WUtqNGVzdVlTamx0WEc2dWNwSnZSRXVGcFowRlRZQlQ1Z2M?oc=5"
+  },
+  {
    "first_seen": "2026-12-15T02:09:32.801130+00:00",
    "id": "9f2948261ba62f09",
    "llm": {
@@ -5329,7 +5581,8 @@
    },
    "origin": "google:\"NVIDIA DSX\"",
    "origins": [
-    "google:\"NVIDIA DSX\""
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX AI Factory\""
    ],
    "published": "2026-12-08T03:36:07+00:00",
    "snippet": "",
@@ -5803,6 +6056,27 @@
    "source": "Foreign Policy Journal",
    "title": "OpenAI Spending Worries Overshadow Cerebras (NASDAQ: CBRS) And Nvidia (NASDAQ: NVDA) Partnership Boost",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWXFZd21zQmRCc3lZU0drQVdVUGthOEtETHkwWkFFemxpdXdreGpFY3VGV1dwZWlnSGVQV0U0WnZTNkdRR3k1RW1RNkxzNGk5QWtUUXNQbXRpZFNTTmxNaTJvanZEMGJ3cjFleWJOVlRBQVRuLWdEOUxOQkt2dDJpdGlWMm40UERiaW5GdE9CSlF6cThEOERyZEkzeVVDeUFHRU1OaWs0cHBnR3JISi16M25tVENDeElDTHVBVFFNZEJVTEhQdGFsSU5IOUFCNHl5Z2N6ajVjSGFSYWdsbVE?oc=5"
+  },
+  {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "30c353985651f041",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Nvidia forms an intelligence team to address chip-tracking challenges; not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-05T08:00:00+00:00",
+   "snippet": "",
+   "source": "FlipItMoney",
+   "title": "Nvidia forms intelligence team to tackle Jensen Huang\u2019s chip-tracking challenge",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNHJCYi1DY1liLXNmWEltWl9IR2R6VHhUTU13RDFKN1BVVDRHRUpRMG9HSmlNNVdsTGJKS1o0STIxUkJXemxsS1B6RVd3N0I0QnBLRW5YUUQ4bWc0RG5KVWVKV210UHBBV0l5YWVaNVQzQXRsY2JjSlFoZmhhWmVuamQ5STNQZUZRd2w0SW1PU25ycEVncHhvLWdTLWQxel8yWUR1bmZwY08?oc=5"
   },
   {
    "first_seen": "2026-12-06T15:53:36.937414+00:00",
@@ -6355,6 +6629,27 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRGkySlBITE1xb0VTelRFV3ptMTktOWE2Qnd2YkVOeGJqOHBzYjEtRWdNN0hDN1BEOWo3WFpjQWpfdU9vSDluWTZxdEpmT1N0UVVQVkNiYXRPaUNUd085YW1ZcGQ2U1lBSkwyVDhOWUF6YU5mR1pHX1JzMXp1cFdQN250NFp2V0NlSm9hOTg3VUxGYlJfZWZ4a0JmOVVRcG03X2FGS3ozNVU4UHU5VjlUSndFSWpId0VydVEzMWYyZmNVYnJrZkhiaHNhakhra0E?oc=5"
   },
   {
+   "first_seen": "2026-12-31T14:54:22.903293+00:00",
+   "id": "6f7ecee79ff114ca",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Commentary on Jensen Huang's remarks about Nvidia's compliance obligations; not about tracked projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-04T08:00:00+00:00",
+   "snippet": "",
+   "source": "TIKR.com",
+   "title": "Jensen Huang Admits \u201cThe Company That We Became Is Not the Company I Built.\u201d Nvidia\u2019s Compliance Bill Is Coming",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX0NLdEdyLUE1Zi1VYlR0RzB5bm1fazZSY1RqSUlkUWd5VHZweGpZZXUtaldySFdvazJfb2ZXUzk5UWpuYW9CQTBnb3VYZWpfWnN0bW9CVnlnclc5dWhKUGdKbVBDelY5MmVQMmJPcWh6OWlHZndzdWVlVDhLbkpuaGI1MGZzWXY3djJ4OURNQ3p2bDVWTzFRaGJadDY4UGdibzNkeFZaX241cEpXQWQ5ZHBWYnFRemRTTEFwNkdmT2lCWmFSY3QwRGdQRjAtUQ?oc=5"
+  },
+  {
    "first_seen": "2026-12-07T19:59:02.611875+00:00",
    "id": "f7e687da516c0045",
    "llm": {
@@ -6538,7 +6833,8 @@
    "origin": "google:\"NVIDIA DSX\"",
    "origins": [
     "google:\"NVIDIA DSX\"",
-    "google:\"DSX Exchange\" NVIDIA"
+    "google:\"DSX Exchange\" NVIDIA",
+    "google:\"DSX AI Factory\""
    ],
    "published": "2026-12-03T23:50:20+00:00",
    "snippet": "",

@@ -30,6 +30,11 @@
    "name": "1g4-mirror",
    "type": "User"
   },
+  "20110021": {
+   "blog": "",
+   "name": "2011cc",
+   "type": "User"
+  },
   "2016Dream": {
    "blog": "",
    "name": "2016Dream",
@@ -185,6 +190,11 @@
    "name": "Areli Arana",
    "type": "User"
   },
+  "Aashikhandelwal05": {
+   "blog": "",
+   "name": "Aashi Khandelwal",
+   "type": "User"
+  },
   "Aayush-Joshi23": {
    "blog": "",
    "name": "Aayush Joshi",
@@ -214,6 +224,11 @@
    "blog": "",
    "name": "AcmeCorp-staging1",
    "type": "Organization"
+  },
+  "AdamasABC": {
+   "blog": "",
+   "name": "Adamas University - ABC Club",
+   "type": "User"
   },
   "AdityaGaur7": {
    "blog": "https://www.linkedin.com/in/aditya-gaur-2a3256208",
@@ -319,6 +334,11 @@
    "blog": "",
    "name": "Amandapaulaf",
    "type": "User"
+  },
+  "AmphionTeam": {
+   "blog": "https://amphion.dev/",
+   "name": "Amphion Team",
+   "type": "Organization"
   },
   "AndEsterson": {
    "blog": "",
@@ -534,6 +554,11 @@
    "blog": "",
    "name": "Bhaskar916kdm",
    "type": "User"
+  },
+  "Bhooyam-Agri": {
+   "blog": "https://bhooyam.in",
+   "name": "Bhooyam Agritech",
+   "type": "Organization"
   },
   "Biczokkata": {
    "blog": "",
@@ -1385,6 +1410,11 @@
    "name": "IEEE-NITK",
    "type": "Organization"
   },
+  "Imbad0202": {
+   "blog": "",
+   "name": "Edward Cheng-I Wu",
+   "type": "User"
+  },
   "InceptionISA": {
    "blog": "",
    "name": "Inception",
@@ -1533,6 +1563,11 @@
   "Jtmitc09": {
    "blog": "",
    "name": "Jackson Mitchell",
+   "type": "User"
+  },
+  "Juba-1": {
+   "blog": "",
+   "name": "Juba-1",
    "type": "User"
   },
   "JustChung": {
@@ -2255,6 +2290,11 @@
    "name": "XiangShan",
    "type": "Organization"
   },
+  "OptiPop": {
+   "blog": "http://review.optipop-rom.com",
+   "name": "OptiPop ROM",
+   "type": "Organization"
+  },
   "Ortley": {
    "blog": "https://black-mesa-research.neocities.org/",
    "name": "Ortley",
@@ -2700,6 +2740,11 @@
    "name": "Sledge",
    "type": "Organization"
   },
+  "SmPMODXL": {
+   "blog": "",
+   "name": "SmPMODXL",
+   "type": "Organization"
+  },
   "SmallAi-API": {
    "blog": "https://www.smallai.asia",
    "name": "smai.ai",
@@ -2895,6 +2940,11 @@
    "name": "Roopesh S",
    "type": "User"
   },
+  "TegraDevelopment": {
+   "blog": "",
+   "name": "Tegra Development",
+   "type": "Organization"
+  },
   "Temamamankabeto": {
    "blog": "",
    "name": "Temam",
@@ -3085,6 +3135,11 @@
    "name": "Billal Mesloub",
    "type": "User"
   },
+  "Urko80": {
+   "blog": "",
+   "name": "Urko80",
+   "type": "User"
+  },
   "Usermoli": {
    "blog": "",
    "name": "moli",
@@ -3268,6 +3323,11 @@
   "YanpengQi": {
    "blog": "",
    "name": "YanpengQi",
+   "type": "User"
+  },
+  "Yashi11": {
+   "blog": "",
+   "name": "Yashashvi Singh",
    "type": "User"
   },
   "Yasith200109": {
@@ -4085,6 +4145,11 @@
    "name": "Jackie_Lu",
    "type": "User"
   },
+  "bapul-droid": {
+   "blog": "",
+   "name": "bapul",
+   "type": "User"
+  },
   "bazel-contrib": {
    "blog": "",
    "name": "Bazel Contrib",
@@ -4208,6 +4273,11 @@
   "blakeblackshear": {
    "blog": "https://www.concert.co",
    "name": "Blake Blackshear",
+   "type": "User"
+  },
+  "blockbusta": {
+   "blog": "",
+   "name": "blockbusta",
    "type": "User"
   },
   "blocto": {
@@ -4423,6 +4493,11 @@
   "carmel13-meet": {
    "blog": "",
    "name": "carmel13-meet",
+   "type": "User"
+  },
+  "cassieliang6709": {
+   "blog": "https://www.cassieliang.com",
+   "name": "Liang Yue",
    "type": "User"
   },
   "cballou": {
@@ -4845,6 +4920,11 @@
    "name": "Databricks Labs",
    "type": "Organization"
   },
+  "datazip-inc": {
+   "blog": "https://datazip.io",
+   "name": "Datazip, Inc",
+   "type": "Organization"
+  },
   "davgross": {
    "blog": "https://sniggle.net/dave/resume.html",
    "name": "David Gross",
@@ -4908,6 +4988,11 @@
   "defilantech": {
    "blog": "defilan.com",
    "name": "Defilan Technologies",
+   "type": "Organization"
+  },
+  "degoog-org": {
+   "blog": "",
+   "name": "Degoog",
    "type": "Organization"
   },
   "dellwon": {
@@ -5009,6 +5094,11 @@
    "blog": "https://www.dingodb.com",
    "name": "Dingo",
    "type": "Organization"
+  },
+  "dipendragupta748-lang": {
+   "blog": "",
+   "name": "dipendragupta748-lang",
+   "type": "User"
   },
   "divelab": {
    "blog": "http://people.tamu.edu/~sji/",
@@ -5178,6 +5268,11 @@
   "e7t1s2n9yo": {
    "blog": "",
    "name": "e7t1s2n9yo",
+   "type": "User"
+  },
+  "eLoeL0": {
+   "blog": "",
+   "name": "martinhatlas",
    "type": "User"
   },
   "eahmedmahfouz": {
@@ -5578,6 +5673,11 @@
   "fluent": {
    "blog": "http://www.fluentd.org/",
    "name": "Fluentd: Unified Logging Layer",
+   "type": "Organization"
+  },
+  "fluffy-linux": {
+   "blog": "",
+   "name": "Fluffy Linux",
    "type": "Organization"
   },
   "fluvio-community": {
@@ -6258,6 +6358,11 @@
   "iDaily": {
    "blog": "",
    "name": "iDaily",
+   "type": "User"
+  },
+  "iam-veeramalla": {
+   "blog": "www.youtube.com/@AbhishekVeeramalla",
+   "name": "Abhishek Veeramalla",
    "type": "User"
   },
   "iamsaquib8": {
@@ -7090,6 +7195,11 @@
    "name": "Kye Gomez",
    "type": "User"
   },
+  "l3asu": {
+   "blog": "",
+   "name": "Mr.P",
+   "type": "User"
+  },
   "lablup": {
    "blog": "https://www.lablup.com",
    "name": "Lablup",
@@ -7250,6 +7360,11 @@
    "name": "lin82-2023",
    "type": "User"
   },
+  "linckandrea": {
+   "blog": "",
+   "name": "linckandrea",
+   "type": "User"
+  },
   "lingdojo": {
    "blog": "https://kanadojo.com",
    "name": "lingdojo",
@@ -7363,6 +7478,11 @@
   "loft-sh": {
    "blog": "https://vcluster.com",
    "name": "vCluster Labs",
+   "type": "Organization"
+  },
+  "logisim-evolution": {
+   "blog": "",
+   "name": "logisim-evolution",
    "type": "Organization"
   },
   "logtheta": {
@@ -7584,6 +7704,11 @@
    "blog": "",
    "name": "matlogica",
    "type": "Organization"
+  },
+  "mattbrocklehurst": {
+   "blog": "",
+   "name": "Matt Brocklehurst",
+   "type": "User"
   },
   "matter-labs": {
    "blog": "https://matter-labs.io",
@@ -8430,6 +8555,11 @@
    "name": "openkcloud",
    "type": "Organization"
   },
+  "openng-org": {
+   "blog": "https://www.openng.org/",
+   "name": "OpenNG",
+   "type": "Organization"
+  },
   "openpmix": {
    "blog": "https://pmix.org",
    "name": "OpenPMIx",
@@ -8565,6 +8695,11 @@
    "name": "OtterScale",
    "type": "Organization"
   },
+  "oumi-ai": {
+   "blog": "https://oumi.ai/",
+   "name": "Oumi",
+   "type": "Organization"
+  },
   "ovn-kubernetes": {
    "blog": "https://ovn-kubernetes.io/",
    "name": "OVN-Kubernetes",
@@ -8670,10 +8805,20 @@
    "name": "Petasus AI",
    "type": "Organization"
   },
+  "petercorke": {
+   "blog": "http://petercorke.com",
+   "name": "Peter Corke",
+   "type": "User"
+  },
   "petl-developers": {
    "blog": "",
    "name": "PETL developers",
    "type": "Organization"
+  },
+  "petrichor20211": {
+   "blog": "",
+   "name": "Yutong Bian",
+   "type": "User"
   },
   "phdata": {
    "blog": "https://phdata.io",
@@ -9330,6 +9475,11 @@
    "name": "Sai kamalesh",
    "type": "User"
   },
+  "sailfishos-mirror": {
+   "blog": "https://sailfishos.org/",
+   "name": "Sailfish OS Mirror",
+   "type": "Organization"
+  },
   "sairamgopi1972": {
    "blog": "",
    "name": "sairamgopi1972",
@@ -9905,6 +10055,11 @@
    "name": "statsmodels",
    "type": "Organization"
   },
+  "stb-tester": {
+   "blog": "https://stb-tester.com",
+   "name": "Stb-tester.com Ltd",
+   "type": "Organization"
+  },
   "stefankoegl": {
    "blog": "",
    "name": "Stefan K\u00f6gl",
@@ -10230,6 +10385,11 @@
    "name": "Theresia Yazbeck",
    "type": "User"
   },
+  "thinkrail": {
+   "blog": "",
+   "name": "thinkrail",
+   "type": "Organization"
+  },
   "thisgeek": {
    "blog": "",
    "name": "Christopher Joslyn",
@@ -10269,6 +10429,11 @@
    "blog": "",
    "name": "tiancb",
    "type": "User"
+  },
+  "tile-ai": {
+   "blog": "",
+   "name": "tile-ai",
+   "type": "Organization"
   },
   "tinkerbell": {
    "blog": "https://tinkerbell.org",
@@ -11302,6 +11467,16 @@
   }
  },
  "people": {
+  "0xKattyEye": {
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile company, bio, or commit signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "0xmsu": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "medium",
@@ -11472,6 +11647,16 @@
    "org": "NTT DATA",
    "v": 2
   },
+  "Alchemica369": {
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no employer signal; gmail address only",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "Alex-Wengg": {
    "checked_at": "2026-12-28T16:51:28.589731+00:00",
    "confidence": "medium",
@@ -11625,10 +11810,10 @@
    "v": 2
   },
   "Arizona-dev": {
-   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "high",
    "domain": "cegedim.com",
-   "evidence": "profile company @Cegedim.Cloud and cegedim.com commit email",
+   "evidence": "cegedim.com commit email and profile company @Cegedim.Cloud; 34 commits to iw-all-stars",
    "internal": false,
    "method": "claude",
    "org": "Cegedim",
@@ -11776,10 +11961,10 @@
    "v": 2
   },
   "Birdrock": {
-   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "high",
    "domain": "broadcom.com",
-   "evidence": "broadcom.com commit email; commits to cloudfoundry are community work, not employer evidence",
+   "evidence": "broadcom.com commit email domain; 12 commits to Cloud Foundry repos",
    "internal": false,
    "method": "claude",
    "org": "Broadcom",
@@ -11939,10 +12124,10 @@
    "v": 2
   },
   "Csant01": {
-   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "high",
    "domain": "loft.sh",
-   "evidence": "profile company @loft-sh and loft.sh commit email",
+   "evidence": "loft.sh corporate commit email and @loft-sh profile company",
    "internal": false,
    "method": "claude",
    "org": "vCluster Labs",
@@ -12113,6 +12298,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "no employer signals; only gmail commit email and no org activity",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "EZfan": {
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no employer signal in public profile or commits",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -13348,6 +13543,16 @@
    "org": "Marketlane AI",
    "v": 2
   },
+  "Qin-sx": {
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile fields or commit signal",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
   "QuasarFlash": {
    "checked_at": "2026-12-29T15:08:53.319879+00:00",
    "confidence": "unknown",
@@ -14172,6 +14377,16 @@
    "org": "Exea Labs",
    "v": 2
   },
+  "aayushprsingh": {
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "medium",
+   "domain": "bhooyam.in",
+   "evidence": "profile company Bhooyam and 2 commits to Bhooyam-Agri repo",
+   "internal": false,
+   "method": "claude",
+   "org": "Bhooyam Agritech",
+   "v": 2
+  },
   "ab-rar-6024": {
    "checked_at": "2026-12-28T16:51:28.589731+00:00",
    "confidence": "unknown",
@@ -14563,7 +14778,7 @@
    "web_checked_at": "2026-11-27T04:41:09.187566+00:00"
   },
   "andlee-NVDA": {
-   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "high",
    "domain": "nvidia.com",
    "evidence": "profile company @NVIDIA and nvidia.com commit email",
@@ -15155,10 +15370,10 @@
    "v": 2
   },
   "benyamin-persia": {
-   "checked_at": "2026-11-29T15:39:25.691454+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "unknown",
    "domain": "",
-   "evidence": "no profile company; generic bio; only personal hotmail.com commit email and no org commits",
+   "evidence": "bio names no employer; hotmail address only",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -15957,10 +16172,10 @@
    "v": 2
   },
   "darrylych": {
-   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "unknown",
    "domain": "",
-   "evidence": "no company, bio, or org signal; only gmail.com commit email",
+   "evidence": "no employer signal; gmail address only",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -16307,6 +16522,16 @@
    "confidence": "high",
    "domain": "",
    "evidence": "nvidia.com commit email",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "dryu-nv": {
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "high",
+   "domain": "",
+   "evidence": "nvidia.com commit email domain",
    "internal": true,
    "method": "claude",
    "org": "",
@@ -16957,10 +17182,10 @@
    "v": 2
   },
   "glaguteta": {
-   "checked_at": "2026-11-27T16:45:37.894697+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "high",
-   "domain": "",
-   "evidence": "nvidia.com email and profile company NVIDIA",
+   "domain": "nvidia.com",
+   "evidence": "profile company NVIDIA and nvidia.com commit email",
    "internal": true,
    "method": "claude",
    "org": "",
@@ -17119,12 +17344,12 @@
    "v": 2
   },
   "haikaljamal13": {
-   "checked_at": "2026-12-28T16:51:28.589731+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "unknown",
    "domain": "",
-   "evidence": "",
+   "evidence": "no profile company, bio, email domains, or org commits",
    "internal": false,
-   "method": "heuristic",
+   "method": "claude",
    "org": "",
    "v": 2
   },
@@ -17159,16 +17384,15 @@
    "v": 2
   },
   "harshal-paltse": {
-   "checked_at": "2026-11-27T16:45:37.894697+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "unknown",
    "domain": "",
-   "evidence": "few public JetBrains commits only",
+   "evidence": "commits only to personal-style projects (thinkrail, openslop) with gmail addresses; no employer signal",
    "internal": false,
    "method": "claude",
    "org": "",
    "v": 2,
-   "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
-   "web_v": 2
+   "web_checked_at": "2026-11-27T16:45:37.894697+00:00"
   },
   "hasayesh": {
    "checked_at": "2026-11-27T03:54:41.535906+00:00",
@@ -17282,6 +17506,16 @@
    "org": "",
    "v": 2
   },
+  "hitmannoob": {
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "high",
+   "domain": "",
+   "evidence": "explicit profile company Voicing AI",
+   "internal": false,
+   "method": "claude",
+   "org": "Voicing AI",
+   "v": 2
+  },
   "hnt2601": {
    "checked_at": "2026-11-27T16:45:37.894697+00:00",
    "confidence": "unknown",
@@ -17376,12 +17610,12 @@
    "v": 2
   },
   "iOSDevAkash": {
-   "checked_at": "2026-12-28T16:51:28.589731+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "unknown",
    "domain": "",
-   "evidence": "",
+   "evidence": "no employer signal; gmail address only",
    "internal": false,
-   "method": "heuristic",
+   "method": "claude",
    "org": "",
    "v": 2
   },
@@ -17530,12 +17764,12 @@
    "v": 2
   },
   "ishaiboro": {
-   "checked_at": "2026-12-28T16:51:28.589731+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "high",
    "domain": "",
-   "evidence": "GitHub profile company",
+   "evidence": "profile company run:ai; 46 commits to NVIDIA org repos (100% share)",
    "internal": true,
-   "method": "heuristic",
+   "method": "claude",
    "org": "",
    "v": 2
   },
@@ -17559,6 +17793,16 @@
    "org": "",
    "v": 2,
    "web_checked_at": "2026-11-27T16:45:37.894697+00:00"
+  },
+  "itay-nvn": {
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "high",
+   "domain": "run.ai",
+   "evidence": "run.ai corporate commit email; Run:ai counts as NVIDIA",
+   "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
   },
   "j-griffith": {
    "checked_at": "2026-12-17T13:18:38.156662+00:00",
@@ -17794,13 +18038,13 @@
    "v": 2
   },
   "jayvicsanantonio": {
-   "checked_at": "2026-12-28T16:51:28.589731+00:00",
-   "confidence": "medium",
-   "domain": "jayvicsanantonio.dev",
-   "evidence": "commits from an @jayvicsanantonio.dev address",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "only 2 commits to zed-industries extensions repo; personal domain only",
    "internal": false,
-   "method": "heuristic",
-   "org": "jayvicsanantonio.dev",
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "jayzuccarelli": {
@@ -17965,13 +18209,13 @@
    "v": 2
   },
   "jml-derek": {
-   "checked_at": "2026-11-30T19:24:44.553562+00:00",
-   "confidence": "unknown",
-   "domain": "",
-   "evidence": "only gmail.com commit emails; 2 commits to CodeLinaro-mirror, too little signal",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "low",
+   "domain": "linaro.org",
+   "evidence": "2 commits to CodeLinaro-mirror (Linaro LA platform repos); no corporate email",
    "internal": false,
    "method": "claude",
-   "org": "",
+   "org": "Linaro",
    "v": 2
   },
   "jmmclean": {
@@ -18611,13 +18855,13 @@
    "v": 2
   },
   "kvnloo": {
-   "checked_at": "2026-12-28T16:51:28.589731+00:00",
-   "confidence": "high",
-   "domain": "",
-   "evidence": "GitHub profile company",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "medium",
+   "domain": "october.dev",
+   "evidence": "23 commits to october-dev repos; profile company @loo-ai is not a known employer",
    "internal": false,
-   "method": "heuristic",
-   "org": "loo-ai",
+   "method": "claude",
+   "org": "October",
    "v": 2
   },
   "kxtran": {
@@ -18762,13 +19006,13 @@
    "v": 2
   },
   "lfarizav": {
-   "checked_at": "2026-12-28T16:51:28.589731+00:00",
-   "confidence": "high",
-   "domain": "",
-   "evidence": "GitHub profile company",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "low",
+   "domain": "unal.edu.co",
+   "evidence": "university email domain unal.edu.co suggests academic affiliation, not employer",
    "internal": false,
-   "method": "heuristic",
-   "org": "Beanters",
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "lia-campbell": {
@@ -19107,13 +19351,13 @@
    "v": 2
   },
   "manzil-infinity180": {
-   "checked_at": "2026-12-28T16:51:28.589731+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "high",
-   "domain": "",
-   "evidence": "GitHub profile company",
+   "domain": "aflock.ai",
+   "evidence": "profile company names @aflock-ai; 35 commits to aflock-ai rookery repo",
    "internal": false,
-   "method": "heuristic",
-   "org": "Building & Learning at @aflock-ai",
+   "method": "claude",
+   "org": "aflock.ai",
    "v": 2
   },
   "marklee77": {
@@ -19467,10 +19711,10 @@
    "v": 2
   },
   "mmoore71": {
-   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "unknown",
    "domain": "",
-   "evidence": "no company or org signal; only gmail.com commit email; personal blog domain only",
+   "evidence": "no employer signal; gmail address only",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -19888,16 +20132,14 @@
    "v": 2
   },
   "noahkhomer18": {
-   "checked_at": "2026-11-27T16:45:37.894697+00:00",
-   "confidence": "unknown",
-   "domain": "",
-   "evidence": "No clear employer signals",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "low",
+   "domain": "defilan.com",
+   "evidence": "4 commits to Defilan Technologies repo (LLMKube); other commits go to small community-style orgs with no corporate email",
    "internal": false,
    "method": "claude",
-   "org": "",
-   "v": 2,
-   "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
-   "web_v": 2
+   "org": "Defilan Technologies",
+   "v": 2
   },
   "noiyemini": {
    "checked_at": "2026-12-28T16:51:28.589731+00:00",
@@ -19914,6 +20156,16 @@
    "confidence": "unknown",
    "domain": "",
    "evidence": "bio refers to collaboration with another user, not an employer; personal gmail",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "notsomeonebutnoone": {
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "bio mentions engineering and GTM content but names no employer; commits are to community projects",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -20192,13 +20444,13 @@
    "v": 2
   },
   "patelpayal": {
-   "checked_at": "2026-12-28T16:51:28.589731+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "high",
-   "domain": "",
-   "evidence": "GitHub profile company",
-   "internal": false,
-   "method": "heuristic",
-   "org": "Yahoo!",
+   "domain": "nvidia.com",
+   "evidence": "nvidia.com commit email and 34 commits to NVIDIA org repos (61% share); profile lists Yahoo! but may be outdated",
+   "internal": true,
+   "method": "claude",
+   "org": "",
    "v": 2
   },
   "patrickmichalina": {
@@ -20324,16 +20576,15 @@
    "v": 2
   },
   "peter-xxxxx": {
-   "checked_at": "2026-11-27T16:45:37.894697+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "unknown",
    "domain": "",
-   "evidence": "no employer signal",
+   "evidence": "personal outlook email and personal site; no employer signal",
    "internal": false,
    "method": "claude",
    "org": "",
    "v": 2,
-   "web_checked_at": "2026-11-27T16:45:37.894697+00:00",
-   "web_v": 2
+   "web_checked_at": "2026-11-27T16:45:37.894697+00:00"
   },
   "pgqihere": {
    "checked_at": "2026-12-13T21:49:57.012204+00:00",
@@ -20708,10 +20959,10 @@
    "web_v": 2
   },
   "redhat-telco-guy": {
-   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "high",
    "domain": "redhat.com",
-   "evidence": "profile company Red Hat and redhat.com commit email",
+   "evidence": "redhat.com commit email domain and profile company Red Hat",
    "internal": false,
    "method": "claude",
    "org": "Red Hat",
@@ -20911,20 +21162,20 @@
    "v": 2
   },
   "rollandf": {
-   "checked_at": "2026-12-28T16:51:28.589731+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "high",
-   "domain": "",
-   "evidence": "GitHub profile company",
+   "domain": "nvidia.com",
+   "evidence": "profile company NVIDIA, nvidia.com commit email, and 85 commits to Mellanox repos (NVIDIA-owned)",
    "internal": true,
-   "method": "heuristic",
+   "method": "claude",
    "org": "",
    "v": 2
   },
   "roma-glushko": {
-   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "medium",
-   "domain": "nvidia.com",
-   "evidence": "profile company @NVIDIA and NVIDIA public org membership, but a datarobot.com commit email conflicts",
+   "domain": "",
+   "evidence": "profile company @NVIDIA and NVIDIA public org membership, but datarobot.com commit email conflicts",
    "internal": true,
    "method": "claude",
    "org": "",
@@ -21142,10 +21393,10 @@
    "v": 2
   },
   "sakibhasan512": {
-   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "unknown",
    "domain": "",
-   "evidence": "no company, org, or corporate email signal; only gmail.com",
+   "evidence": "no employer signals; gmail only and no org commits",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -21219,6 +21470,16 @@
    "internal": false,
    "method": "claude",
    "org": "Northeastern University",
+   "v": 2
+  },
+  "sandipkumardey": {
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "low",
+   "domain": "datazip.io",
+   "evidence": "3 commits to Datazip repo (olake-docs); no corporate email",
+   "internal": false,
+   "method": "claude",
+   "org": "Datazip",
    "v": 2
   },
   "sandoichi": {
@@ -21437,6 +21698,16 @@
    "domain": "",
    "evidence": "explicit profile company Nvidia",
    "internal": true,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "shanayaj77": {
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "no profile fields or commit signal",
+   "internal": false,
    "method": "claude",
    "org": "",
    "v": 2
@@ -22398,12 +22669,12 @@
    "v": 2
   },
   "treythomas123": {
-   "checked_at": "2026-12-28T16:51:28.589731+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "high",
    "domain": "",
-   "evidence": "GitHub profile company",
+   "evidence": "profile company NVIDIA; commit emails are personal domains",
    "internal": true,
-   "method": "heuristic",
+   "method": "claude",
    "org": "",
    "v": 2
   },
@@ -22492,6 +22763,16 @@
    "confidence": "low",
    "domain": "",
    "evidence": "'runai' login suffix; 8 NVIDIA org commits but no corporate email",
+   "internal": false,
+   "method": "claude",
+   "org": "",
+   "v": 2
+  },
+  "under-stand": {
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
+   "confidence": "unknown",
+   "domain": "",
+   "evidence": "bio lists inference/GPU topics but names no employer",
    "internal": false,
    "method": "claude",
    "org": "",
@@ -22796,13 +23077,13 @@
    "v": 2
   },
   "withjam": {
-   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "medium",
-   "domain": "withjam.com",
-   "evidence": "withjam.com commit email; 13 commits to Shaman AI loco-app and 5 to MarkLogic Community repos",
+   "domain": "",
+   "evidence": "13 commits to ShamanAIFramework repos; 5 commits to MarkLogic community repos",
    "internal": false,
    "method": "claude",
-   "org": "WithJam",
+   "org": "Shaman AI",
    "v": 2
   },
   "wjinxu": {
@@ -23283,10 +23564,10 @@
    "v": 2
   },
   "youssef-lyceum": {
-   "checked_at": "2026-11-30T19:24:44.553562+00:00",
+   "checked_at": "2026-12-31T14:40:14.809228+00:00",
    "confidence": "high",
    "domain": "lyceum.technology",
-   "evidence": "lyceum.technology commit email; a single commit to an NVIDIA repo is not enough for internal",
+   "evidence": "lyceum.technology commit email domain",
    "internal": false,
    "method": "claude",
    "org": "Lyceum",
