@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:54:22.903293+00:00",
+ "generated_at": "2027-01-01T15:15:47.838779+00:00",
  "items": [
   {
    "first_seen": "2026-12-31T14:54:22.903293+00:00",
@@ -190,6 +190,27 @@
    "source": "Crypto Briefing",
    "title": "Nvidia discusses AI factory power management with GE Vernova",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aRUhhYmFkNkdrRmxybFdTdXVSRENNd3lFM24yVVpiTVBvRFoxNnc2T0pidmluMHJRc21zbHJWT0VhcG9jdHl6aFFFbVFGZHhJSDNyWEo2dFNXck9fSG9USk1ZQjFfamJIYmFPSnhyX3JiRUJEdEhMU1lxbVdWUQ?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T15:15:47.838779+00:00",
+   "id": "0822b77dd1984456",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "General article about Nvidia wanting to track where its chips are deployed; not about tracked DSX projects."
+   },
+   "origin": "google:\"Fleet Intelligence\" NVIDIA",
+   "origins": [
+    "google:\"Fleet Intelligence\" NVIDIA"
+   ],
+   "published": "2026-12-29T12:59:49+00:00",
+   "snippet": "",
+   "source": "yespress.io",
+   "title": "Nvidia wants to know where its chips go",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsb1dLLWh6by14Zzd0UnpkZ0txVEJmTFdabWhqWHM3djUxZ0R2MC1KT0ktRDhlWGtKZnBhem1HOUNCc0xNb0hBZHBDMW9WM0RnTnBVRHZydjZnNV9yV2ZuQVNB?oc=5"
   },
   {
    "first_seen": "2026-12-30T14:52:04.543785+00:00",
@@ -402,6 +423,27 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEpkcnZraFJTdVJzbGg3dnBYUGVIaERiSG01WUl0aXhUUGpUU1ZPOWhyT0V0S3FkUE14Rm5jRW81c0JUdEJkcFNiNVNBMzBkajF6NXBycFRlbS1LbjZ3WVVOaU1DSndOYjdUTHVDMXN3ekQ0NHAyTmpBY2lhaXpka3JwOVhhdnRvcHR6X3VQbEZzRFdwUU9SbG4yMk81NGM?oc=5"
   },
   {
+   "first_seen": "2027-01-01T15:15:47.838779+00:00",
+   "id": "85fd9d8b9816b0bb",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Stock investment opinion piece about AI chip companies; not about tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-28T14:42:16+00:00",
+   "snippet": "",
+   "source": "Longbridge",
+   "title": "Not Nvidia. Not Broadcom. This Is the AI Chip Stock I Would Buy and Hold for the Next 10 Years",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VLVJjOVhETVlvajE0eGtSZ3Zna3RFaDBWb25yRTNjSFhLVHFYemNiajg1WHlLQ3F3a1lNNUljTkx4ejNLRWZYZWpuV3d6VmZkaXc?oc=5"
+  },
+  {
    "first_seen": "2026-12-28T18:18:07.751220+00:00",
    "id": "40e30f1ac692d0c1",
    "llm": {
@@ -589,6 +631,27 @@
    "source": "TechGig",
    "title": "L&T's Vyoma.AI launches Nvidia-backed AI computing platform in India",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObHhIa0ttYld5Nl8xQmdrYnFOT19BdzNjY0lId25YSGZyekdtVXluTThxUG03RzhIb3lydlVsb2NYVUROSnlrU0RSWllQRU5YQWdhS19MbEd0bDNVSTNUeVVPMm1NSl8xaThEU1JFTTIydldiWVRBblY3WWVYeGVLZmNWNjJMbG9UOEpCRW1BQ3IxRU5YdGU1c2RIMXJnQmJ5SmNsMF8wdnZJQkUtZ1VZ0gG0AUFVX3lxTFBsRmJFS3ZsM0I0SUFsSmxnOTFJdGJvcUh0emU0RllQTlVtM0VwVzg0S0dva0VjSU90ODdPdFB6bzVrZ1hvbXJUSHc1b1V4Y1pyMzVrZXVWMTd2MnJQSjBXcWdOS3JqN1l3a1RGeEZyQnZieTNselozLTEtSHZZOHdMZ2pKWkNUc2RJQ0NsWTc3c3pmRzlUZTdSV21TVUhXT1JrdllCMzFDc1BMMnZRM2l4Tm9uYw?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T15:15:47.838779+00:00",
+   "id": "09c51bb464501ddf",
+   "llm": {
+    "category": "business",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "L&T spins out NVIDIA-backed LTN Compute for AI infrastructure; no tracked project involved."
+   },
+   "origin": "google:\"NVIDIA DSX\"",
+   "origins": [
+    "google:\"NVIDIA DSX\""
+   ],
+   "published": "2026-12-28T11:07:55+00:00",
+   "snippet": "",
+   "source": "Dealroom",
+   "title": "L&T spins out NVIDIA-backed LTN Compute in $156M AI infrastructure play",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUWxrbl9LbGRlLVlKWHNhd2FlX184b2daZDNtcWR1OW9YWW42NFpmYi1wTDRZc09iaWhEV2s4aGVMSEU0TFdqNXN1WDJNT3FKSTd0Q2RIWURRSV9kWEgwNW1ydFBzc0xGMzBSWlVvRUpOTW5LU2xtNG54SWtnaUhGZm5Oc09mR1NyNGNlUzF3RVVWZ3FUeUZLbTVyazh3N00tV3hydW11Zw?oc=5"
   },
   {
    "first_seen": "2026-12-28T18:18:07.751220+00:00",
@@ -1223,6 +1286,27 @@
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IdWV3bHBtbnVmdHliMFc5LS0xcC1TRjNGMWZPWlZpd2pDckdqUENXOTktS1FaR1Nid1JqYVdZUEticU9wbDNVX3FWSkhMU0E3ZjZxNFducFRnY3BrMGlncWk0NWUzWE9CRkZXMkJVXzMwczVrMUd0TFc0UnA?oc=5"
   },
   {
+   "first_seen": "2027-01-01T15:15:47.838779+00:00",
+   "id": "3d764f5809369373",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Moonshot AI model reported to run on domestic Chinese chips; unrelated to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-22T08:00:00+00:00",
+   "snippet": "",
+   "source": "The Straits Times",
+   "title": "China\u2019s Moonshot AI says new model can run on domestic chips",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdzhWRTkxNXBnMWVVaU0zU1pkVUlUR01TWkx3RmJqci1aa3NkQjdMTXh2T0lZOHNhVU82alFvdlFqYUNMWGZ6OG9VUU5BVlA2RUtLZUJIZWhZalRVdklJSHJDbVJIczVGaU5pR01Lbkx6Zy1fdFMxdUFzeHN4YUdDVHppLTNoeFJCYXE3enNsUjdXR0kxRXRlNncxUExyYmFwMUNuUnNR?oc=5"
+  },
+  {
    "first_seen": "2026-12-25T14:07:36.078309+00:00",
    "id": "0dd0888838f90077",
    "llm": {
@@ -1647,7 +1731,8 @@
    },
    "origin": "google:\"NVIDIA DSX\"",
    "origins": [
-    "google:\"NVIDIA DSX\""
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX AI Factory\""
    ],
    "published": "2026-12-18T12:12:02+00:00",
    "snippet": "",
@@ -1977,6 +2062,27 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaFRhYkg3ZTMtTjZ3OHNVMjBGN3RhTHFHY0FoZWZkemViVHFPRkRoazNJTm15dXlWUXJzVWZuclZhWlp2SFAzNU5LWlR5VWREWnBqRFRlWXEwdUZYc015b25DOXVVUGZ3bFBfWksxYmVvakNYQW9zWEd3Q08yNERZQ05nSlR6U0oxanhXQm1jRFkyUHJq?oc=5"
   },
   {
+   "first_seen": "2027-01-01T15:15:47.838779+00:00",
+   "id": "4e41df5cdd53545f",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "EU court ruling on Nvidia's antitrust challenge over its Run:ai acquisition; corporate legal news, not about tracked repos."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-17T14:31:21+00:00",
+   "snippet": "",
+   "source": "ETLegalWorld",
+   "title": "EU court backs Nvidia in fight against EU antitrust scrutiny of AI startup",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeENZMHY1d3NSZVRsRFVfSzRCbDNqeHdmSTUzM05OV19WWmFya2VDQ3puNkpRSmRDa0JOSE9lZFB5aGxCaENwdm5tMHRnR3lRRzZVc0RRMU9GR3h0dUxsRmJucGsxWTBySXpPWUZyNm4wbkR4LUJwcjBXZm82REtTVlZfdlJzbUVKM1VVa1haS0F1SllqdDFvMW1qUUpDdVZpX2FnVWw1N1lqdHNjSnpyX3ljTU50LWZRelFmUmxTV2RMNU9XNUd5U2pfcVlORHZXek1xWEpnS3dKVmJ1S3p30gHkAUFVX3lxTE45TGVRMENOcE9DeTl2MXIwd2gweFowc1VrLWdpMk1qa2F6YTdqZjg4UHJlUlVydDlFdDhGM3JlZ3Z2QjRDZDI4RWI1UWtXTEdsMXA0TzJ4ek96QmF5eWVoUXBSeXo5NXJqbUdNVV9ubVFCOUJyV1p4cmg2QXRzLU1aRDRqVUIyRWI5ejlPYkN3UXV6cnNsLWFpNU1HQm1CRXZCdkdvOFV6VklUMW9meWVpODlQdGRRWXpKNTlaeVZwWk9SeUI0ZE9IMlpsWlZkTldJSXp1X1o2WWk3ME04WWRkaXFMYg?oc=5"
+  },
+  {
    "first_seen": "2026-12-19T12:32:33.488953+00:00",
    "id": "c5864d2ce668dec5",
    "llm": {
@@ -2234,6 +2340,27 @@
    "source": "CXOToday.com",
    "title": "Deloitte India Launches NVIDIA-Powered Data Centre Digital Twin for AI Factories",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMTJrWmFQaHVqbG5xaWh3dFU5S0ZYNGtkQ29GcFVyZTRCTlZPcGZMWDNwTWw1MnNMYVdob25JVjRSYTVLaDRYSVhrZUR6RzN3aDBzR2NmOTZjdmdyTjdaMFRNMXN4bzZndENkcnk2eEFqLWlmUkVIb05FUjRWS0pJamtoUThKOTZLMGFvdmExanRzQlgtcnZqWF9lNHBzRnVJQ0duU1BhUnBwTk9C?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T15:15:47.838779+00:00",
+   "id": "46c013576e034d36",
+   "llm": {
+    "category": "analysis_opinion",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Legal analysis of the General Court judgment in Nvidia/Run:ai; mentions the Run:ai deal, not the run-ai repo's technology."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-17T08:00:00+00:00",
+   "snippet": "",
+   "source": "Clifford Chance",
+   "title": "Navigating call-in powers and referrals: practical lessons from the General Court's judgment in Nvidia/Run:ai",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPSXQ1VzhzdjNGWjloQlBkVzJKWkN6Q3JkNGZOOW1NME9hU3V6cG1uVFRqS2tJUGdyY0VYRjZUY2VUemN6dWk3UERFNEdlVmtRelk4a3h2bHRxRFhOSC1iajZ6SWlrc2lEM3hxMW53MnFPOUZIdFNvNS1HQXlXbEdEcEk2eEx2Q05LMmNGVUtlbzRhYmM1Tm9fSGV0Q2U1TGU3eFZGNHRCWE9mZ1U3bGhXRE52bHh6LVVoMUllM1B2WTE3RE13TERRUWYtbmo4d2t2UDdSUEp5dVA1dXNoREczQ2ZHRklwY2N1OFl3b0F5RU9JZy1LOTJVbUhQWkNNUVhzdnY3ZFdvb2dNd3JjU2trU2dHbjBaSXFpalVYVTlPMUY3ZUJ3LXc?oc=5"
   },
   {
    "first_seen": "2026-12-17T13:31:22.454198+00:00",
@@ -5195,7 +5322,8 @@
    },
    "origin": "google:\"NVIDIA DSX\"",
    "origins": [
-    "google:\"NVIDIA DSX\""
+    "google:\"NVIDIA DSX\"",
+    "google:\"DSX AI Factory\""
    ],
    "published": "2026-12-09T11:57:29+00:00",
    "snippet": "",
@@ -5546,6 +5674,27 @@
    "source": "Amazon Web Services",
    "title": "Scaling LLM inference faster on Amazon EKS with NVIDIA ModelExpress and EFA",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZXJ4OHhOTEUwLUdZVHVNeU1ReWU5bnAwem1wUGZfRlBrQjZRYnhoMmRoQy02MVhXcHNkV05qTkFtbTNiUWU5bHNGaHg1M0JwaFJielF1bUI1WklNNFJiOHpla3hNNDR4c2VSOXZadzk0OWRlal9QNlN5YUNKTVhKSWMwX21JUzU4bUlXa0p6V2dhcC04WUtqNGVzdVlTamx0WEc2dWNwSnZSRXVGcFowRlRZQlQ1Z2M?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T15:15:47.838779+00:00",
+   "id": "c982a563bd34c962",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Amazon Ergo benchmark on Nvidia Vera Rubin GPUs; generic AI hardware coverage, no tracked projects."
+   },
+   "origin": "google:\"NVIDIA Dynamo\"",
+   "origins": [
+    "google:\"NVIDIA Dynamo\""
+   ],
+   "published": "2026-12-08T08:00:00+00:00",
+   "snippet": "",
+   "source": "explainx.ai",
+   "title": "Amazon Ergo on Vera Rubin: 89,500 Tokens/s per GPU",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTVJQRWFVRWlQWmJqZzREbkdmejlDYm02emc2TF92RVdxN0VRT25fN2E2Zjd0ZkpROUlmU3lFcnlIX0t6MlNJNHV4a2RXb25iZkM0VVR2a3ROSzBWOU8wcnBKZ0pPejd0Z1hyeGstQmE4ZlduYWtCclczQmVieXJxVWo1cVJFeElQZmthRjF0WkJoUWZuUGhlREVtTWl5QWtrOG1Ud25tQ09EbUw4d1E?oc=5"
   },
   {
    "first_seen": "2026-12-15T02:09:32.801130+00:00",
@@ -6648,6 +6797,27 @@
    "source": "TIKR.com",
    "title": "Jensen Huang Admits \u201cThe Company That We Became Is Not the Company I Built.\u201d Nvidia\u2019s Compliance Bill Is Coming",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX0NLdEdyLUE1Zi1VYlR0RzB5bm1fazZSY1RqSUlkUWd5VHZweGpZZXUtaldySFdvazJfb2ZXUzk5UWpuYW9CQTBnb3VYZWpfWnN0bW9CVnlnclc5dWhKUGdKbVBDelY5MmVQMmJPcWh6OWlHZndzdWVlVDhLbkpuaGI1MGZzWXY3djJ4OURNQ3p2bDVWTzFRaGJadDY4UGdibzNkeFZaX241cEpXQWQ5ZHBWYnFRemRTTEFwNkdmT2lCWmFSY3QwRGdQRjAtUQ?oc=5"
+  },
+  {
+   "first_seen": "2027-01-01T15:15:47.838779+00:00",
+   "id": "bf3b52d9f334e354",
+   "llm": {
+    "category": "other",
+    "importance": "low",
+    "model": "claude-haiku-5-5",
+    "relevant": false,
+    "repos": [],
+    "summary": "Explainer on SpaceX's plan for space-based data centers; unrelated to tracked projects."
+   },
+   "origin": "google:\"Run:ai\" NVIDIA",
+   "origins": [
+    "google:\"Run:ai\" NVIDIA"
+   ],
+   "published": "2026-12-04T08:00:00+00:00",
+   "snippet": "",
+   "source": "Yahoo Finance",
+   "title": "What is SpaceX's Starmind, Elon Musk's plan to put data centers in space?",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQazE0MDdNajdPY3Z1N1RMaENvYXp5UUNRbjNNZ3pKVmxPczdpalZDalo5SlQwMUhQdUZKbE8xXzA1cTVrVmN2QjBSNGEtV1dOSjJEOWp5ZFA0Wlc4QzNxS3drWk5WRDBmNDVsSWVJNVQ3M2xEWjF4ZmNvOUFQLWVYT1hKVmhPQTM2c2NMVmNGQ0RLNThja3dINjlvRTFtaHlicU5UNXUzRVBrQkxid2hTQWJRLWhiWUh6REpWTkxGZGgya3lTZUd2LQ?oc=5"
   },
   {
    "first_seen": "2026-12-07T19:59:02.611875+00:00",
